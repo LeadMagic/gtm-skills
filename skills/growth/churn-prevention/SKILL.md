@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: growth
   tags: [churn, retention, health-scoring, customer-success]
   related_skills: [cs-playbooks, expansion-selling, customer-marketing]

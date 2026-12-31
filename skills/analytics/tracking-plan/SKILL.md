@@ -13,7 +13,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.1"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [tracking-plan, analytics, event-tracking, pixels, attribution, cdp, plg, product-analytics]
   related_skills: [event-analytics, gtm-metrics, campaign-analytics, 1p-tagging-pixels, attribution, a-b-testing, cs-analytics-dashboards]

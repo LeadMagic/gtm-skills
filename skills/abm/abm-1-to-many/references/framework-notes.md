@@ -12,7 +12,7 @@ Use these references to ground outputs in named, repeatable methodology.
 
 ## Operating Assumptions
 
-- 1:many targets 50-200+ accounts where the personalization threshold is data-driven merge fields, not manual research.
+- 1:many targets 50-200+ accounts where the personalization threshold is signal-backed merge fields, not manual research.
 - Automation is the differentiator: if you're manually building each campaign, it's 1:few, not programmatic ABM.
 - Success metrics: account coverage rate, engagement rate per account, meeting conversion from target list, pipeline velocity.
 - Fail modes: enrichment gaps produce "Hi {first_name}" errors that kill credibility; stale account lists (quarterly refresh minimum).

@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: foundation
   tags: [competitive, battlecards, win-loss, matrix, intelligence, competitor]
   related_skills: [gtm-context, positioning-messaging, icp-scoring, battlecard-builder]

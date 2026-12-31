@@ -25,7 +25,7 @@ Last refresh: 2026-09-02.
 8. **Weak artifact coverage.** CI now requires every skill to ship `framework-notes.md`, `output-template.md`, and `check-output.py`, with all three listed in `## Execution Artifacts`.
 9. **Generic authority filler.** `validate-skills.js` rejects decoration placeholder text; `npm run fix:authority` repairs SKILL.md bodies.
 10. **Installation drift.** The installer now uses current `gh skill` and Claude plugin commands, installs at real discovery roots, and exercises every target in dry-run CI.
-11. **Weak artifact validators.** CI executes every `check-output.py`; a checker must reject missing input and its own unfilled template.
+11. **Weak artifact validators.** CI executes every `check-output.py`; a checker must reject missing input, its own unfilled template, and a headings-only skeleton with no substantive body text.
 12. **Hand-maintained catalog drift.** README and public inventory values are generated from the folders on disk.
 13. **Non-portable shared references.** Direct repository-level dependencies are generated into their owning skills and checked for drift, so one-skill installs retain their required resources.
 

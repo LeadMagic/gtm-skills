@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.5.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [sales-team, hiring, compensation, org-design, pods, coaching]
   related_skills: [founder-sales, pipeline-management, sales-enablement, gtm-role-descriptions, hiring-by-role, hiring-agencies, solo-founder-gtm, sales-coaching, gtm-system-architecture]
@@ -87,7 +87,7 @@ and operator data.
   per manager), and pod cost ≤35% of ARR at steady-state ramp. See
   `references/force-management-playbook.md` for worksheets.
 - **Henry Schuck (ZoomInfo) — High-Velocity SDR Model.** Public-operator
-  reference for scaling inbound + outbound SDRs with data-driven routing:
+  reference for scaling inbound + outbound SDRs with metrics-backed routing:
   <90-second inbound response, separate inbound/outbound/SWAT SDR motions,
   SDR-as-feeder-system into AE and other functions, and AE dynamic load
   balancing by trailing performance. Load `references/henry-schuck-sdr-model.md`

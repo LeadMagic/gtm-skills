@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [campaign, analytics, metrics, copy-analysis, benchmarking, optimization]
   related_skills: [a-b-testing, deliverability-monitoring, attribution, gtm-metrics]

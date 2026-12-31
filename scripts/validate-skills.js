@@ -87,6 +87,10 @@ const SENSITIVE_SKILLS_REQUIRING_DISCLAIMER = new Set([
   'yc-ecosystem',
 ]);
 
+const PRIVACY_SKILLS_REQUIRING_DISCLAIMER = new Set([
+  'website-visitor-identification',
+]);
+
 const FORBIDDEN_TERMS = [
   // Keep this list public-safe. Do not commit private company, infra, or founder-specific strings here.
   // Use local one-off history scans for private denylist terms before release.
@@ -107,6 +111,8 @@ const AI_SLOP_PHRASES = [
   'seamless and frictionless',
   'revolutionize your',
   'take your business to the next level',
+  'best-in-class',
+  'data-driven',
 ];
 
 const QUESTIONABLE_PATTERNS = [
@@ -323,9 +329,13 @@ if (duplicateNames.length) {
 console.log(`Validating ${skills.length} skills...\n`);
 
 for (const skill of skills) {
-  const content = fs.readFileSync(skill.path, 'utf8');
-  const parsed = parseFrontmatter(content);
   const skillId = `${skill.category}/${skill.dir}`;
+  const content = fs.readFileSync(skill.path, 'utf8');
+  if (!content.endsWith('\n')) {
+    console.error(`❌ ${skillId}: SKILL.md must end with a final newline`);
+    errors++;
+  }
+  const parsed = parseFrontmatter(content);
 
   if (parsed.error) {
     console.error(`❌ ${skillId}: ${parsed.error}`);
@@ -405,6 +415,13 @@ for (const skill of skills) {
       console.error(`❌ ${skillId}: metadata.${field} missing`);
       errors++; skillErrors++;
     }
+  }
+
+  const authorMatch = fmText.match(/^\s{2}author:\s*(.+?)\s*$/m);
+  const authorValue = authorMatch ? authorMatch[1].replace(/^['"]|['"]$/g, '').trim() : '';
+  if (!authorValue) {
+    console.error(`❌ ${skillId}: metadata.author must have a non-empty author value`);
+    errors++; skillErrors++;
   }
 
   const tags = extractInlineOrList(fmText, 'tags');
@@ -572,6 +589,16 @@ for (const skill of skills) {
       && /qualified professionals/i.test(content);
     if (!hasDisclaimer) {
       console.error(`❌ ${skillId}: sensitive/professional-domain skill missing required disclaimer`);
+      errors++; skillErrors++;
+    }
+  }
+
+  if (PRIVACY_SKILLS_REQUIRING_DISCLAIMER.has(fm.name)) {
+    const hasPrivacyDisclaimer = /## ⚠️ Disclaimer|## Disclaimer/.test(content)
+      && /NOT legal advice/i.test(content)
+      && /privacy/i.test(content);
+    if (!hasPrivacyDisclaimer) {
+      console.error(`❌ ${skillId}: privacy-sensitive skill missing required disclaimer`);
       errors++; skillErrors++;
     }
   }

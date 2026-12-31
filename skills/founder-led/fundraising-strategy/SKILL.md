@@ -9,7 +9,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.2.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [fundraising, venture capital, SAFE, term sheet, pitch deck, seed, series-a, bootstrapper]
   related_skills: [financial-modeling, investor-updates, pitch-deck-builder, pricing-strategy, equity-management, saas-outcomes, saas-metrics-calculator, vc-outreach]

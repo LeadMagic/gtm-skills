@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: demand-gen
   tags: [demand-gen, paid-social, linkedin-ads, advertising, b2b]
   related_skills: [content-marketing, attribution, campaign-analytics, podcast-gtm]

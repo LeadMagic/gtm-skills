@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [social-media, linkedin, twitter, x, content, engagement]
   related_skills: [linkedin-algorithm, linkedin-live-strategy, founder-brand, social-selling, content-distribution]

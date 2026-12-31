@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: sales-plays
   tags: [sales-plays, trigger-based, funding, signals, outbound]
   related_skills: [cold-email-strategy, cold-email-copywriting, signal-scoring, list-building, multi-channel-outreach]

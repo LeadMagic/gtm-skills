@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: sales-revops
   tags: [deal-desk, pricing, proposals, negotiation, business-case]
   related_skills: [pricing-strategy, roi-calculator, pipeline-management, transparency-selling, expansion-selling, crm-toolkit, customer-onboarding, security-assessments, soc2-compliance, data-privacy-compliance, revenue-team-onboarding]

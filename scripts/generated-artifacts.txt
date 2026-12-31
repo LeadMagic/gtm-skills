@@ -1,5 +1,5 @@
 # Files produced by `npm run build` / `scripts/regenerate.sh`.
-# CI drift checks and auto-regenerate on main both read this manifest.
+# CI drift checks and catalog-regeneration workflow on main both read this manifest.
 README.md
 AGENTS.md
 CLAUDE.md

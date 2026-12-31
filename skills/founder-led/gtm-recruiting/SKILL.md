@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.2.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [recruiting, sourcing, offer-negotiation, betts, diversity, gtm-hiring, passive-candidates]
   related_skills: [founder-comp-playbook, gtm-role-descriptions, executive-compensation, job-posting-strategy, hiring-by-role, gtm-leadership, sales-team-building, employment-compliance, hiring-agencies]

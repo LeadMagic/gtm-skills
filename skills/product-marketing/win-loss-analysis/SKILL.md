@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: product-marketing
   tags: [win-loss, buyer-research, competitive-intelligence, product-marketing, sales]
   related_skills: [customer-research, competitive-intel, pipeline-management, positioning-messaging]

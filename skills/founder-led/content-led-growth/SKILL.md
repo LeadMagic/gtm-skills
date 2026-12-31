@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [content-marketing, founder-brand, content-strategy, newsletter, social-media, thought-leadership]
   related_skills: [founder-brand, social-media-strategy, content-marketing, copywriting, podcast-gtm]
@@ -91,7 +91,7 @@ Level 3: ATOMS (daily)
 | Revenue leaders | LinkedIn | Newsletter, podcast | Frameworks, playbooks, data analysis |
 | Marketers | Newsletter, LinkedIn | Podcast, community | Case studies, templates, swipe files |
 | Sales leaders | LinkedIn, podcast | Newsletter | Scripts, frameworks, competitive intel |
-| Investors | X/Twitter, LinkedIn | Podcast, newsletter | Data-driven insights, contrarian takes |
+| Investors | X/Twitter, LinkedIn | Podcast, newsletter | Benchmark insights, contrarian takes |
 
 ## Step-by-Step Process
 

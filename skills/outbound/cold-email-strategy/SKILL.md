@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.4.0"
-  author: LeadMagic
+  author: jesse
   category: outbound
   tags: [cold-email, sequence-design, cadence, outbound, prospecting]
   related_skills:

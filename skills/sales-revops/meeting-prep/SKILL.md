@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: sales-revops
   tags: [meeting-prep, discovery, call-prep, spiced, meddicc, qualification]
   related_skills: [pipeline-management, competitive-intel, objection-handling, demo-scripts, multi-thread-orchestration, roi-calculator]

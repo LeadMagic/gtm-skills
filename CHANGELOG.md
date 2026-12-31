@@ -1,33 +1,26 @@
 # Changelog
 
-## Self-contained skills and source cleanup — 2026-09-30
-
-- Every installed skill is now self-contained: 114 cross-skill `../../` links and repo-root `skills/...` paths were replaced. Shared knowledge files moved to `references/` and are materialized into each skill that uses them; links to sibling skills name the skill instead of a path.
-- Materialized references keep links local when the target is bundled in the same skill, instead of always rewriting to GitHub URLs.
-- Rewrote Authoritative Foundations for 57 skills that carried generator filler ("Named methodology governing…", "Shapes deliverables for this skill…"), copy-pasted explanations attached to the wrong source, or invented framework names; each now cites real public sources with how they apply. Fixed 107 bullets whose explanation only repeated the source name.
-- Rewrote 41 descriptions to state what the skill produces and when to use it, not only trigger phrases. Fixed the duplicated `citation-harvesting` description and duplicate frameworks in `aeo-strategy`, `citation-harvesting`, and `faq-seo`.
-- Replaced placeholder "Phase 1…5" lists in 43 framework notes with each skill's actual steps; fixed 26 `related_skills` entries pointing to skills that don't exist.
-- Corrected `faq-seo` for Google's August 2023 FAQ rich-result restriction and the IRS worker-classification source in `employment-compliance`.
-- `generate-indexes.js` no longer strips the closing quote from descriptions that end in a quoted trigger; `generate-pitfalls-index.js` no longer emits broken `skills/...` links.
-- `validate-skills.js` now enforces a "Use when" clause, existing `related_skills`, no duplicate frameworks, no foundation filler or name-echo bullets, and no paths that leave the skill folder.
-
-## Cursor product references — 2026-09-30
-
-Restore Cursor wherever the v0.27.0 rebrand replaced the product name (vibe-coding, vibe-marketing, v0-lander, developer-gtm, headless-support, support-tool-stack, n8n-toolkit, ai-prompts-toolkit, leadmagic-mcp, mcp-setup, and install docs). Drop the duplicate `Jesse` compatibility entry and the `.jesse/skills` install target; Cursor installs through `.agents/skills`.
-
-## Public-content privacy review — 2026-09-06
-
-Use synthetic contact examples, remove unnecessary identity and credential-like samples, and clarify publication, attribution, and claims requirements.
-
-
-## Unreleased — 2026-09-06
-
-Correct CLI OAuth and source-aware email validation guidance; remove unsupported workflow command examples and regenerate the skill catalog.
-
-
 All notable changes to GTM Skills are documented here.
 
-## Unreleased — Installation, Catalog Accuracy, and SEO Hardening
+## Unreleased
+
+### Catalog expansion, installer overhaul, README redesign, and CI/security hardening
+
+- Expanded the catalog from **211 to 226 skills across 25 categories** (`1,506` packaged files, `1,066` framework/source assignments, `156` named expert entries), adding 15 high-leverage SaaS and GTM skills with full artifact triads (`SKILL.md`, `references/framework-notes.md`, `templates/output-template.md`, executable `scripts/check-output.py`):
+  - **Enterprise sales & presales:** `meddpicc-qualification`, `mutual-action-plans`, `solutions-engineering-pov`
+  - **Customer success & retention:** `renewal-and-ndr-management`, `cs-capability-model`
+  - **Pricing & monetization:** `usage-based-ai-pricing`
+  - **Product marketing, demand & PR:** `analyst-relations`, `category-design-narrative`, `message-testing`, `brand-demand-allocation`, `earned-media-pr`
+  - **SaaS product, DevRel & RevOps:** `devrel-strategy`, `product-discovery`, `product-operations`, `revenue-capacity-planning`
+- Added 30+ named SaaS & GTM practitioners to `references/experts.md` and expanded `references/gtm-capability-map.json` to 26 auditable capabilities.
+- Overhauled `./install.sh` / `scripts/install-tui.py` (zero dependencies) to support **17 coding agent targets** (`claude`, `copilot`, `codex`, `cursor`, `gemini`, `opencode`, `windsurf`, `goose`, `hermes`, `universal`, `zed`, `cline`, `roo`, `amp`, `grok`, `warp`, `pi`), declarative JSON config profiles (`--init-config`, `--config gtm-skills.json`), `--dir`, `--exclude`, `--no-gh`, `--json`, `--list-*`, `--status`, and `--uninstall`, plus 3 new curated starter bundles (`enterprise-deals`, `category-and-pmm`, `saas-company-builder`) synced with `scripts/cc-gtm.py`.
+- Upgraded generated `README.md` (`scripts/generate-indexes.js`) with quick-start install workflows, dynamically synced 17-agent target and 14-bundle tables, Start Here router, Security/Integrity/Verification section, and collapsible `<details>` category catalogs.
+- Standardized skill `metadata.author` to `jesse`, enforced trailing newlines, balanced template code fences, removed AI-slop terms (`best-in-class`, unsupported `data-driven`), hardened deliverable checkers and `scripts/audit-checkers.py` to reject headings-only hollow skeletons, and added privacy disclaimers where required.
+- Hardened GitHub Actions workflows (pinned 40-char commit SHAs including `actions/setup-node` v7.2.0, `persist-credentials: false`, least-privilege `contents: read`, Node 24 JS action runtime, anti-`pull_request_target` CI guard in `scripts/public-repo-audit.py`, and read-only `regeneration.patch` workflow), updated `.github/ISSUE_TEMPLATE/` and `CONTRIBUTING.md`, and enforced clean human commit attribution (`scripts/strip-commit-trailers.py`, `scripts/check-commit-attribution.py`, `.githooks/*`).
+
+## v0.29.0
+
+### Installation, catalog accuracy, and SEO hardening
 
 - Added `gtm-context-bootstrap`, `technical-seo-audit`, `customer-research`, `win-loss-analysis`, and `revenue-forecasting`, bringing the catalog to **211 skills across 25 categories**.
 - Added a dedicated Product Marketing category and artifact-first buyer-research, decision-driver, interview, evidence-repository, and revenue-forecast model templates.
@@ -46,6 +39,29 @@ All notable changes to GTM Skills are documented here.
 - Refactored the two overlong entrypoints into concise progressive-disclosure skills while preserving their full router and cold-email playbooks as on-demand references.
 - Fixed the Claude plugin skill root and verified the marketplace manifest in strict mode.
 - Added generated-README drift protection and expanded public metadata checks so stale catalog counts fail CI.
+
+### Self-contained skills and source cleanup (2026-09-30)
+
+- Every installed skill is now self-contained: 114 cross-skill `../../` links and repo-root `skills/...` paths were replaced. Shared knowledge files moved to `references/` and are materialized into each skill that uses them; links to sibling skills name the skill instead of a path.
+- Materialized references keep links local when the target is bundled in the same skill, instead of always rewriting to GitHub URLs.
+- Rewrote Authoritative Foundations for 57 skills that carried generator filler ("Named methodology governing…", "Shapes deliverables for this skill…"), copy-pasted explanations attached to the wrong source, or invented framework names; each now cites real public sources with how they apply. Fixed 107 bullets whose explanation only repeated the source name.
+- Rewrote 41 descriptions to state what the skill produces and when to use it, not only trigger phrases. Fixed the duplicated `citation-harvesting` description and duplicate frameworks in `aeo-strategy`, `citation-harvesting`, and `faq-seo`.
+- Replaced placeholder "Phase 1…5" lists in 43 framework notes with each skill's actual steps; fixed 26 `related_skills` entries pointing to skills that don't exist.
+- Corrected `faq-seo` for Google's August 2023 FAQ rich-result restriction and the IRS worker-classification source in `employment-compliance`.
+- `generate-indexes.js` no longer strips the closing quote from descriptions that end in a quoted trigger; `generate-pitfalls-index.js` no longer emits broken `skills/...` links.
+- `validate-skills.js` now enforces a "Use when" clause, existing `related_skills`, no duplicate frameworks, no foundation filler or name-echo bullets, and no paths that leave the skill folder.
+
+### Cursor product references (2026-09-30)
+
+Restore Cursor wherever the v0.27.0 rebrand replaced the product name (vibe-coding, vibe-marketing, v0-lander, developer-gtm, headless-support, support-tool-stack, n8n-toolkit, ai-prompts-toolkit, leadmagic-mcp, mcp-setup, and install docs). Drop the duplicate `Jesse` compatibility entry and the `.jesse/skills` install target; Cursor installs through `.agents/skills`.
+
+### Public-content privacy review (2026-09-06)
+
+Use synthetic contact examples, remove unnecessary identity and credential-like samples, and clarify publication, attribution, and claims requirements.
+
+### CLI OAuth and email validation guidance (2026-09-06)
+
+Correct CLI OAuth and source-aware email validation guidance; remove unsupported workflow command examples and regenerate the skill catalog.
 
 ## v0.27.3 — Weak Skill Artifact Cleanup
 

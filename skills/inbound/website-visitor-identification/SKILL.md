@@ -13,7 +13,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: inbound
   tags: [inbound, visitor-id, intent, deanonymization, privacy, abm, clearbit, rb2b]
   related_skills:
@@ -202,6 +202,10 @@ See `templates/output-template.md`.
 
 6. **EU scripts before consent.** Non-essential tags fire on page load. Fix:
    `1p-tagging-pixels` consent-first deployment.
+
+## Disclaimer
+
+This skill provides operational GTM and privacy-workflow guidance based on publicly available frameworks and operator experience. It is NOT legal advice or formal privacy compliance counsel. Consult qualified privacy counsel and data-protection professionals before deploying person-level visitor identification, configuring consent gates under GDPR/CCPA/ePrivacy, or executing vendor DPAs.
 
 ## Execution Artifacts
 

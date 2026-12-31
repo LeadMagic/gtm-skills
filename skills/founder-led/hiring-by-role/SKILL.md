@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.3.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [hiring, interviews, scorecards, recruiting, evaluation, role-specific]
   related_skills: [gtm-recruiting, gtm-role-descriptions, job-posting-strategy, first-hires-playbook, sales-team-building, hiring-contractors, employment-compliance, revops-tech-stack, clay-toolkit, n8n-automation, revenue-team-onboarding]

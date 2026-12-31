@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.1"
-  author: LeadMagic
+  author: jesse
   category: design
   tags: [one-pager, sales, collateral, design, leave-behind]
   related_skills: [sales-enablement, pitch-deck-builder, battlecard-builder]
@@ -177,7 +177,7 @@ One-pager copy with layout guidance:
 3. **No CTA.** What should they do after reading? Visit a URL? Book a call?
    Email someone? Make it specific.
 
-4. **Generic differentiators.** "Best-in-class" means nothing. "Only solution
+4. **Generic differentiators.** "Industry-leading" means nothing. "Only solution
    that verifies emails in real-time at 99%+ accuracy" means something.
 
 5. **person@example.com as contact.** A one-pager with a generic email address

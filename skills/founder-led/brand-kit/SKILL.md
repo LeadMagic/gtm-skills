@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [brand, design, logo, identity, visual, guidelines]
   frameworks:
@@ -114,9 +114,9 @@ approachable." Not "professional" — every brand claims professional.
 
 **Voice guidelines:**
 - **Do:** Use contractions. Write like you talk. Lead with data. Be specific.
-- **Don't:** Use jargon ("leverage," "synergy," "best-in-class"). Write passive
+- **Don't:** Use jargon ("leverage," "synergy," "industry-leading"). Write passive
   voice. Make claims without evidence.
-- **Banned words:** Leverage, synergy, circle back, best-in-class, innovative,
+- **Banned words:** Leverage, synergy, circle back, industry-leading, innovative,
   high-impact, disruptive, advanced. If it would sound ridiculous spoken
   aloud at a dinner table, don't write it.
 

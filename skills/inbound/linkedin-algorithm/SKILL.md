@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: inbound
   tags: [linkedin, algorithm, organic-reach, content, social-media]
   related_skills: [linkedin-live-strategy, social-selling, founder-brand, social-media-strategy, content-distribution]

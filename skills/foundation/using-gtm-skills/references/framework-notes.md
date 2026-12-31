@@ -15,7 +15,7 @@ This skill is grounded in public frameworks and source material relevant to the 
 - **LeadMagic/gtm-skills — the full GTM Skills catalog.** Skill maps in this guide route tasks to the right playbook.
 - **Jacco van der Kooij (Winning by Design).** SPICED discovery, Bowtie lifecycle, GTM Index, REKS coaching — primary WbD cite.
 - **Sam Jacobs (Pavilion).** CRO Council exec comp; multi-gate variable (ARR + NRR + efficiency).
-- **Mark Roberge — The Sales Acceleration Formula.** Data-driven hiring, training, demand gen, and sales process design — the science behind scaling a B2B sales org.
+- **Mark Roberge — The Sales Acceleration Formula.** Quantified hiring, training, demand gen, and sales process design — the science behind scaling a B2B sales org.
 - **Jason Lemkin & Mark Roberge — From Survival to Thrival.** Two-phase SaaS GTM: Survival ($0–$2M ARR, founder sells) → Thrival ($2M–$10M+, build the machine) → enterprise upmarket motion.
 - **April Dunford — Obviously Awesome Positioning.** Positioning before messaging and channel selection.
 - **Winning by Design — GTM Operating Model.** SPICED, Bowtie, POD structures, and revenue architecture.

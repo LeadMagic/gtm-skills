@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.1.0"
-  author: LeadMagic
+  author: jesse
   category: product-led-growth
   tags: [freemium, free-trial, conversion, pql, activation, paywall, plg]
   related_skills: [plg-strategy, growth-experimentation, onboarding-sequences, pricing-psychology, a-b-testing]

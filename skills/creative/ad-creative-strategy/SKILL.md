@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [ads, creative, testing, design, ugc]
   related_skills: [paid-advertising, a-b-testing, graphic-design-gtm, copywriting]

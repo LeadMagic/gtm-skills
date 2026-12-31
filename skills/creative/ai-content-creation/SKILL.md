@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [ai-content, chatgpt, claude, copywriting, blog-writing, ai-copy, content-creation, jasper, perplexity]
   related_skills: [vibe-marketing, copywriting, content-marketing, social-media-strategy, seo-strategy, ad-creative-strategy]

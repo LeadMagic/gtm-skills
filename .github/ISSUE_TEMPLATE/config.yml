@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability or sensitive content report
+    url: https://github.com/LeadMagic/gtm-skills/blob/main/SECURITY.md
+    about: Report security issues privately via the process in SECURITY.md (do not open a public issue).
+  - name: Contributing guide
+    url: https://github.com/LeadMagic/gtm-skills/blob/main/CONTRIBUTING.md
+    about: Contribution rules, quality bar, local validation, and commit conventions.
+  - name: Installation and setup help
+    url: https://github.com/LeadMagic/gtm-skills/blob/main/docs/INSTALL.md
+    about: Installer targets, scripted/declarative config, gh skill, and Claude plugin setup.

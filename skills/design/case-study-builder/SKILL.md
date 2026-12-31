@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: design
   tags: [case-studies, customer-stories, proof, content, sales]
   related_skills: [customer-marketing, sales-enablement, roi-calculator]
@@ -134,7 +134,7 @@ full version (for late-stage deals, website, sales portal).
 1. **No metrics.** "They love our product" is a testimonial, not a case study.
    Every case study needs specific, named numbers.
 
-2. **Marketing language in quotes.** "We leveraged their best-in-class solution"
+2. **Marketing language in quotes.** "We leveraged their industry-leading solution"
    — no human talks like this. Use their actual words.
 
 3. **Too many results.** 3-4 metrics max. Pick the strongest ones. More

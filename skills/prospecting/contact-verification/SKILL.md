@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: \"1.0.0\"
-  author: LeadMagic
+  author: jesse
   category: prospecting
   tags: [verification, email, deliverability, bounce-prevention, data-quality]
   related_skills: [email-finding, lead-enrichment, email-deliverability, list-building]
@@ -53,7 +53,7 @@ Do NOT use for:
 Email verification is grounded in established deliverability practices.
 Industry consensus across major sending platforms (Google Workspace, M365,
 Smartlead, Instantly) converges on a bounce rate ceiling of 2% for cold
-outreach and best-in-class operations targeting under 1%.
+outreach and top-decile operations targeting under 1%.
 
 Data decay is real: 2-3% of B2B emails become invalid every month. A
 10,000-contact database loses 200-300 valid emails monthly. Re-verification

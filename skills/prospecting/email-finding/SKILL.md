@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: \"1.0.0\"
-  author: LeadMagic
+  author: jesse
   category: prospecting
   tags: [email, prospecting, enrichment, discovery, contact-data]
   related_skills: [lead-finding, lead-enrichment, contact-verification, list-building]

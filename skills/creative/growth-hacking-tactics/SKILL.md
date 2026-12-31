@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [growth-hacking, growth-loops, viral, referral, experimentation, PLG, low-cost-acquisition]
   related_skills: [growth-experimentation, vibe-marketing, ai-content-creation, content-led-growth, plg-strategy, referral-programs, freemium-optimization]
@@ -259,7 +259,7 @@ KILLED (last week's losers):
 
 - [ ] North Star Metric defined (ONE metric, not a dashboard)
 - [ ] Growth model mapped (equation linking inputs to North Star)
-- [ ] Biggest lever identified (data-driven, not gut feel)
+- [ ] Biggest lever identified (evidence-backed, not gut feel)
 - [ ] Experiments scored with ICE before running
 - [ ] Every experiment has a hypothesis (not "let's try X and see")
 - [ ] Results documented: metric before → after, learning, decision

@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: sales-revops
   tags: [transparency-sale, Todd-Caponi, radical-honesty, trust, negotiation]
   related_skills: [buyer-psychology, pitch-deck-builder, objection-handling, deal-desk, competitive-intel, battlecard-builder]

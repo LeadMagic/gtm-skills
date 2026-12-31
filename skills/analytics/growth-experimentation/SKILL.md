@@ -4,14 +4,14 @@ description: >-
   Build a growth experimentation system — ICE scoring, growth sprints, experiment
   design, statistical significance, and learning repositories. Use when building
   an experimentation program, running growth sprints, prioritizing tests, or
-  establishing a data-driven growth culture. Triggers on: "experimentation",
+  establishing an evidence-backed growth culture. Triggers on: "experimentation",
   "growth experiments", "A/B testing program", "ICE scoring", "growth sprint",
   "experiment design", "test velocity", or any growth experimentation request.
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [experimentation, growth, testing, ice, sprints]
   frameworks: [Sean Ellis Hacking Growth, Brian Balfour Reforge, Andrew Chen Growth, ICE Scoring]

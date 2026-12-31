@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [content, distribution, repurposing, syndication, amplification]
   related_skills: [content-marketing, social-media-strategy, marketing-strategy, paid-advertising]

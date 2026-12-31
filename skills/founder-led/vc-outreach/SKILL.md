@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [vc, investor-outreach, cold-email, fundraising, warm-intros, pitch, angels]
   related_skills: [fundraising-strategy, yc-ecosystem, pitch-deck-builder, founder-brand, financial-modeling, board-meeting-prep, saas-metrics-calculator]

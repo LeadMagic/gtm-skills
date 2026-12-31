@@ -90,6 +90,10 @@ BUNDLES = {
     "tools-stack": ["clay-toolkit", "sequencing-toolkit", "n8n-toolkit", "ai-prompts-toolkit", "crm-toolkit"],
     "startup-essentials": ["gtm-context-bootstrap", "gtm-context", "icp-scoring", "customer-research", "positioning-messaging", "pricing-strategy",
                            "founder-sales", "pitch-deck-builder", "financial-modeling", "saas-metrics-calculator"],
+    "enterprise-deals": ["meddpicc-qualification", "mutual-action-plans", "solutions-engineering-pov", "deal-desk", "objection-handling", "pipeline-management"],
+    "category-and-pmm": ["positioning-messaging", "message-testing", "category-design-narrative", "analyst-relations", "earned-media-pr", "competitive-intel", "product-launch-play"],
+    "saas-company-builder": ["product-discovery", "product-operations", "positioning-messaging", "message-testing", "usage-based-ai-pricing",
+                             "brand-demand-allocation", "revenue-capacity-planning", "cs-capability-model", "renewal-and-ndr-management", "devrel-strategy"],
 }
 
 def discover_skills():

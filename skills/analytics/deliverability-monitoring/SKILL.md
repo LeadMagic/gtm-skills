@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.1"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [deliverability, email, bounce, spam, blacklist, dmarc, dns, reputation]
   related_skills: [domain-infrastructure, cold-email-strategy, campaign-analytics, sending-platforms]

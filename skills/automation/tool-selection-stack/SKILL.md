@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: automation
   tags: [tools, stack, comparison, budget, gtm-tech]
   related_skills: [revops-tech-stack, gtm-tool-cost-model, gtm-spend-management, solo-founder-gtm, clay-automation]

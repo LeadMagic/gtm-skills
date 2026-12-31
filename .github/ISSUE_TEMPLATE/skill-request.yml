@@ -21,17 +21,32 @@ body:
     attributes:
       label: Category
       options:
-        - foundation
-        - prospecting
-        - outbound
-        - inbound
-        - sales-revops
+        - abm
         - analytics
         - automation
+        - content-seo
+        - creative
+        - customer-success
+        - demand-gen
         - design
-        - growth
+        - events
+        - foundation
         - founder-led
+        - growth
+        - gtm-ops
+        - inbound
         - leadmagic
+        - lifecycle
+        - management-leadership
+        - outbound
+        - partnerships
+        - product-led-growth
+        - product-marketing
+        - prospecting
+        - sales-plays
+        - sales-revops
+        - tools
+        - other / new category
     validations:
       required: true
   - type: textarea

@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.2.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [financial-model, saas-metrics, runway, unit-economics, dcf, valuation, consumption-pricing]
   related_skills: [saas-metrics-calculator, fundraising-strategy, board-meeting-prep, pricing-strategy, pricing-psychology, co-founder-dynamics, yc-ecosystem, investor-updates]
@@ -172,7 +172,7 @@ Monthly Revenue = Σ (customers in tier × avg usage × unit price)
 ```
 
 **Key consumption metrics:**
-- **NRR:** Best-in-class consumption companies hit 130%+ NRR (usage compounds)
+- **NRR:** Top-quartile consumption companies hit 130%+ NRR (usage compounds)
 - **Usage Growth Rate:** 5-10% MoM per existing customer = healthy
 - **Dormancy Rate:** % of customers with zero usage in a month. <5% healthy.
 - **Commitment Coverage:** % of committed spend consumed. <80% at renewal = risk.

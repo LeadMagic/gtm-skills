@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: foundation
   tags: [gtm-skills, installation, discovery, taxonomy, getting-started, router]
   related_skills: [gtm-context-bootstrap, gtm-context, gtm-system-architecture, pipeline-management, sales-enablement, skills-lock]
@@ -25,7 +25,7 @@ metadata:
 
 ## Overview
 
-This is the lightweight router for the 211-skill, 25-category catalog. It selects the smallest useful set of skills, identifies missing inputs, and keeps installation and integrity checks separate from the GTM work itself. Load the complete usage guide only when detailed expert maps or multi-skill patterns are needed.
+This is the lightweight router for the 226-skill, 25-category catalog. It selects the smallest useful set of skills, identifies missing inputs, and keeps installation and integrity checks separate from the GTM work itself. Load the complete usage guide only when detailed expert maps or multi-skill patterns are needed.
 
 ## When to Use
 

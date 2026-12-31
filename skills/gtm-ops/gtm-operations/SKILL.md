@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.2.0"
-  author: LeadMagic
+  author: jesse
   category: gtm-ops
   tags: [gtm-ops, revops, revenue-operations, sales-ops, process-design, project-management, clickup, raci]
   related_skills: [revops-tech-stack, gtm-tool-cost-model, gtm-spend-management, crm-integration, pipeline-management, gtm-metrics, campaign-analytics, campaign-governance, gtm-leadership, revenue-team-onboarding]

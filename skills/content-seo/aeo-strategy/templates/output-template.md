@@ -35,7 +35,7 @@
 | 2 | Comparison | | |
 | 3 | Benchmark / data | | |
 | 4 | How-to | | |
-| 5 | FAQ cluster | → `faq-seo` |
+| 5 | FAQ cluster | [URL] | Coordinate with `faq-seo` |
 
 ## Technical Checklist
 

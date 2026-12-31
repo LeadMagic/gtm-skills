@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.2.0"
-  author: LeadMagic
+  author: jesse
   category: sales-revops
   tags: [pipeline, sales-process, spiced, forecasting, crm, deal-management, wbd]
   related_skills: [gtm-system-architecture, sales-enablement, sales-coaching, buyer-indecision, founder-sales, sales-team-building, meeting-prep, gtm-metrics, crm-integration, revenue-forecasting]

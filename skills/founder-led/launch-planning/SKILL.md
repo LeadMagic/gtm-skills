@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [launch, product-launch, go-to-market, product-hunt, press, channels]
   related_skills: [positioning-messaging, social-media-strategy, content-marketing, sales-enablement, founder-brand]

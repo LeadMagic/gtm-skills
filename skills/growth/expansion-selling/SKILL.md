@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.1.0"
-  author: LeadMagic
+  author: jesse
   category: growth
   tags: [expansion, upsell, cross-sell, nrr, land-expand, revenue-growth]
   related_skills: [churn-prevention, cs-playbooks, cs-analytics-dashboards, pricing-strategy, customer-onboarding, saas-metrics-calculator, saas-outcomes]
@@ -132,7 +132,7 @@ NRR = (Starting MRR + Expansion - Contraction - Churn) / Starting MRR
 **Flywheel note (Dharmesh Shah / HubSpot):** Expansion + advocacy = Delight stage fuel. See `references/dharmesh-shah-hubspot-inbound.md`.
 
 **Expansion as % of New Revenue:**
-Best-in-class SaaS: 30-40% of net new ARR comes from expansion
+Top-quartile SaaS: 30-40% of net new ARR comes from expansion
 Median SaaS: 15-25%
 
 ### Phase 4: Expansion Playbook Execution

@@ -1,26 +1,48 @@
 # Social Media Strategy — Framework Notes
 
-Reference tables for `SKILL.md`. Apply named frameworks to justify recommendations — do not cite as decoration.
+Operational reference for `social-media-strategy` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
 
-## Primary frameworks
+## Framework-to-Decision Mapping
 
-- **Charlie Hills Social Media**
-- **Brendan Gahan Creator Economy**
-- **LinkedIn Algorithm Best Practices**
+- **Charlie Hills** — social media strategy frameworks for B2B. Multi-channel
+content distribution. Personal brand as growth lever.
+- **Brendan Gahan** — creator economy and social engagement. Community over
+audience.
+- **Richard van der Blom (Just Connecting) — Algorithm Insights Report** —
+rewards: dwell time + completion rate, comment threads (especially author
+replies), saves, native documents (carousels). Punishes: external links in
+post body, hashtag stuffing (posts without hashtags now outperform by
+5-10%), 5+ person tags, over-posting (>1/day), AI-sounding text. Full data
+and format rankings → `linkedin-algorithm`.
+- **Jessie Lizak (Reveting)** — weekly LinkedIn Live as anchor content; repurpose
+into clips, carousels, and feed posts. → `linkedin-live-strategy`.
 
-## Key reference tables
+## Process & Threshold Guardrails
 
-| Platform | Best For | Post Cadence | Content Types |
-|---|---|---|---|
-| **LinkedIn** | B2B thought leadership, trust-building | 3-5x/week | Text posts, carousels, polls, video |
-| **X/Twitter** | Real-time commentary, community | 1-3x/day | Threads, short posts, replies |
-| **YouTube** | Long-form education, demos | 1-2x/week | Tutorials, interviews, case studies |
-| **TikTok/Reels** | Brand awareness, younger audience | 3-5x/week | Short-form video, trends |
+- **Phase 1: Platform Selection**: Follow the phase sequence and verify inputs before advancing.
+- **Phase 2: LinkedIn Content Strategy**: Follow the phase sequence and verify inputs before advancing.
+- **Phase 3: Social Media Sizing Guide**: Follow the phase sequence and verify inputs before advancing.
+- **Phase 4: Engagement Tactics**: Follow the phase sequence and verify inputs before advancing.
 
-## Agent routing
+## Common Pitfalls to Prevent
 
-| Question | Action |
-|---|---|
-| Build deliverable | Use `templates/output-template.md` |
-| Validate output | Run `scripts/check-output.py` |
-| Full process | Follow `SKILL.md` step-by-step |
+1. **Company page as primary** — people follow people, not companies. Founder
+2. **Links in LinkedIn posts** — algorithm severely deprioritizes external
+3. **Inconsistent posting** — posting 5x one week then nothing for 3 weeks
+4. **Broadcasting, not engaging** — posting without commenting on others'
+
+## Artifact Quality Criteria
+
+- [ ] All required sections are complete
+- [ ] Output matches the user's stated need
+- [ ] Named frameworks are cited for key recommendations
+- [ ] No vague claims — every recommendation has a specific action
+- [ ] Deliverable is ready for operational use, not just conceptual
+
+## Skill-Local Execution Routing
+
+| Need | File | Purpose |
+|---|---|---|
+| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
+| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
+| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |

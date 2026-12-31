@@ -14,7 +14,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: category-name
   tags: [gtm, sales, marketing]
   related_skills: [related-skill]
@@ -67,7 +67,7 @@ Keep `SKILL.md` focused. Move long tables and libraries into `references/`.
 
 When linking to support files, follow one convention so validation passes:
 
-- **Skill-local files** (this skill's own `references/`, `templates/`, `scripts/`, `assets/`) are referenced relative to the skill directory: `` `references/framework-notes.md` `` or `[notes](references/framework-notes.md)`.
+- **Skill-local files** (this skill's own `references/`, `templates/`, `scripts/`, `assets/`) are referenced relative to the skill directory: `` `references/framework-notes.md` `` or `` `[notes](references/framework-notes.md)` ``.
 - **Shared catalogs** at the repo root are referenced by their root path: `` `references/experts.md` ``. `npm run regenerate` materializes direct dependencies inside each owning skill for portable installation.
 - **Files owned by another skill** are referenced by their full repo path: `` `skills/<category>/<skill>/references/<file>.md` `` — never as a bare `references/<file>.md`, which would be read as skill-local.
 - Inside a skill subdirectory (e.g. a file under `references/`), a link to another category must climb to the repo root: `../../../<category>/<skill>/references/<file>.md`.

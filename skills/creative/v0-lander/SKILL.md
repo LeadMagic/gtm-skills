@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [v0, vercel, landing-page, ai-ui, generative-ui, react, nextjs, tailwind]
   related_skills: [vibe-coding, vibe-marketing, landing-pages, design-system-gtm, ui-ux-gtm]

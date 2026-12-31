@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.1"
-  author: LeadMagic
+  author: jesse
   category: prospecting
   tags: [enrichment, data, waterfall, normalization, clay, apollo, zoominfo]
   related_skills: [lead-finding, email-finding, contact-verification, data-enrichment-strategy, waterfall-enrichment]

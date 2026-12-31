@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.6.0"
-  author: LeadMagic
+  author: jesse
   category: management-leadership
   tags: [onboarding, ramp, security, slack, enablement, sdr, ae]
   related_skills:

@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: customer-success
   tags: [customer-success, cs, retention, onboarding, health-scoring, expansion]
   frameworks: [Lincoln Murphy Desired Outcome, Gainsight CS Index, Winning by Design SPICED Post-Sale, "Allison Pickens — company-wide and product-driven customer success"]

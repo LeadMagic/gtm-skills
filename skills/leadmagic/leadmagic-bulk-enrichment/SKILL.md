@@ -9,7 +9,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: leadmagic
   tags: [leadmagic, bulk, csv, batch, enrichment, validation]
   related_skills: [leadmagic-cli, leadmagic-integrations, api-enrichment, waterfall-enrichment]

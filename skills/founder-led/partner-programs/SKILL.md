@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [partners, channel, co-marketing, integrations, reseller, agency, referral]
   related_skills: [sales-team-building, fundraising-strategy, content-led-growth, launch-planning]

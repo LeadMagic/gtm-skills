@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: outbound
   tags: [cold-email, copywriting, subject-lines, personalization, frameworks]
   related_skills:
@@ -271,7 +271,7 @@ touch, then apply the touch-specific framework.
 
 4. **Voice:** "You/your" should outnumber "I/we" by 3:1. Use contractions.
    Read it aloud — if it sounds like marketing copy, rewrite it. Never use:
-   "leverage," "synergy," "circle back," "best-in-class," "leading provider,"
+   "leverage," "synergy," "circle back," "industry-leading," "leading provider,"
    "robust," "innovative," "advanced."
 
 5. **CTA:** Low friction. For Touch 1-2: a question mark ("Worth a
@@ -343,7 +343,7 @@ Before delivering, verify:
   aloud without sounding like marketing copy?
 - [ ] Personalization tier correct: T3 has a specific signal? T2 has
   industry/role context? T1 has merge fields?
-- [ ] No banned words: "leverage," "synergy," "circle back," "best-in-class,"
+- [ ] No banned words: "leverage," "synergy," "circle back," "industry-leading,"
   "leading provider," "robust," "innovative," "advanced"?
 - [ ] No HTML, images, bold, italics? Plain text only?
 - [ ] CTA appropriate for touch number? (Touch 1-2: question mark, Touch

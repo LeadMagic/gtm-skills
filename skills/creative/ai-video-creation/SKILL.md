@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [ai-video, heygen, synthesia, runway, captions, elevenlabs, video-marketing, ai-avatar]
   related_skills: [vibe-marketing, ai-content-creation, ad-creative-strategy, social-media-strategy, content-distribution, vibe-coding]

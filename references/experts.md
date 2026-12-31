@@ -100,6 +100,41 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 | David Sacks | [davidsacks](https://www.linkedin.com/in/davidsacks/) | [@DavidSacks](https://x.com/DavidSacks) | [SaaStr / All-In clips](https://www.saastr.com/) | [craftventures.com](https://www.craftventures.com/) |
 | Dave Gerhardt | [davegerhardt](https://www.linkedin.com/in/davegerhardt/) | [@davegerhardt](https://x.com/davegerhardt) | [Exit Five podcast](https://exitfive.com/podcast) | [exitfive.com](https://exitfive.com/) |
 | Bessemer (Atlas) | [bessemer-venture-partners](https://www.linkedin.com/company/bessemer-venture-partners/) | — | [Cloud Atlas](https://www.bvp.com/atlas) | [bvp.com/atlas](https://www.bvp.com/atlas) |
+| John Care | [johncare](https://www.linkedin.com/in/johncare/) | — | — | [masteringtechnicalsales.com](https://www.masteringtechnicalsales.com/) |
+| Chris White | [chriswhite-techsales](https://www.linkedin.com/in/chriswhite-techsales/) | — | — | [techsalesadvisors.com](https://www.techsalesadvisors.com/) |
+| Nate Nasralla | [natenasralla](https://www.linkedin.com/in/natenasralla/) | — | — | [fluint.io](https://www.fluint.io/) |
+| Madhavan Ramanujam | [madhavanramanujam](https://www.linkedin.com/in/madhavanramanujam/) | — | — | [simon-kucher.com](https://www.simon-kucher.com/) |
+| Patrick Campbell | [patrickccampbell](https://www.linkedin.com/in/patrickccampbell/) | [@Patticus](https://x.com/Patticus) | — | [paddle.com](https://www.paddle.com/) |
+| Carter Lusher | [carterlusher](https://www.linkedin.com/in/carterlusher/) | — | — | [sagecircle.com](https://www.sagecircle.com/) |
+| Play Bigger | — | — | — | [playbigger.com](https://www.playbigger.com/) |
+| Geoffrey Moore | [geoffreyamoore](https://www.linkedin.com/in/geoffreyamoore/) | — | — | [geoffreyamoore.com](https://www.geoffreyamoore.com/) |
+| Andy Raskin | [andyraskin](https://www.linkedin.com/in/andyraskin/) | [@araskin](https://x.com/araskin) | — | [andyraskin.com](https://andyraskin.com/) |
+| David Meerman Scott | [davidmeermanscott](https://www.linkedin.com/in/davidmeermanscott/) | [@dmscott](https://x.com/dmscott) | — | [davidmeermanscott.com](https://www.davidmeermanscott.com/) |
+| Ann Handley | [annhandley](https://www.linkedin.com/in/annhandley/) | [@MarketingProfs](https://x.com/MarketingProfs) | — | [annhandley.com](https://annhandley.com/) |
+| Peep Laja | [peeplaja](https://www.linkedin.com/in/peeplaja/) | [@peeplaja](https://x.com/peeplaja) | [CXL](https://www.youtube.com/@CXL) | [wynter.com](https://wynter.com/) · [cxl.com](https://cxl.com/) |
+| Emily Kramer | [emilykramer](https://www.linkedin.com/in/emilykramer/) | [@emilykramer](https://x.com/emilykramer) | — | [mkt1.co](https://www.mkt1.co/) |
+| Anthony Pierri & Rob Kaminski | [anthonypierri](https://www.linkedin.com/in/anthonypierri/) | — | — | [fletchpmm.com](https://www.fletchpmm.com/) |
+| Joanna Wiebe | [joannawiebe](https://www.linkedin.com/in/joannawiebe/) | — | [Copyhackers](https://www.youtube.com/@Copyhackers) | [copyhackers.com](https://copyhackers.com/) |
+| Byron Sharp | — | — | — | [marketingscience.info](https://www.marketingscience.info/) |
+| Les Binet & Peter Field | — | — | — | [ipa.co.uk](https://ipa.co.uk/) |
+| Jon Lombardo & Peter Weinberg | [jonlombardo](https://www.linkedin.com/in/jonlombardo/) | — | — | [business.linkedin.com/marketing-solutions/b2b-institute](https://business.linkedin.com/marketing-solutions/b2b-institute) |
+| Jenni Romaniuk | [jenni-romaniuk](https://www.linkedin.com/in/jenni-romaniuk/) | — | — | [marketingscience.info](https://www.marketingscience.info/) |
+| Jay Nathan & Jeff Breunsbach | [jaynathan](https://www.linkedin.com/in/jaynathan/) | — | — | [chiefcustomerofficer.io](https://www.chiefcustomerofficer.io/) |
+| Jan Young | [janyoungcs](https://www.linkedin.com/in/janyoungcs/) | — | — | [thesuccessleague.io](https://www.thesuccessleague.io/) |
+| Kristi Faltorusso | [kristifaltorusso](https://www.linkedin.com/in/kristifaltorusso/) | — | — | [clientsuccess.com](https://www.clientsuccess.com/) |
+| Donna Weber | [donnaweber](https://www.linkedin.com/in/donnaweber/) | — | — | [donnaweber.com](https://www.donnaweber.com/) |
+| Dan Steinman | [dansteinman](https://www.linkedin.com/in/dansteinman/) | — | — | [gainsight.com](https://www.gainsight.com/) |
+| Tessa Kriesel | [tessakriesel](https://www.linkedin.com/in/tessakriesel/) | [@tessak22](https://x.com/tessak22) | — | [tessakriesel.com](https://www.tessakriesel.com/) |
+| Mary Thengvall | [marythengvall](https://www.linkedin.com/in/marythengvall/) | [@mary_grace](https://x.com/mary_grace) | — | [marythengvall.com](https://www.marythengvall.com/) |
+| Shawn 'swyx' Wang | [shawnswyxwang](https://www.linkedin.com/in/shawnswyxwang/) | [@swyx](https://x.com/swyx) | [Latent Space](https://www.youtube.com/@LatentSpaceTV) | [swyx.io](https://www.swyx.io/) · [latent.space](https://www.latent.space/) |
+| Marty Cagan | [cagan](https://www.linkedin.com/in/cagan/) | [@cagan](https://x.com/cagan) | — | [svpg.com](https://www.svpg.com/) |
+| Teresa Torres | [teresatorres](https://www.linkedin.com/in/teresatorres/) | [@ttorres](https://x.com/ttorres) | — | [producttalk.org](https://www.producttalk.org/) |
+| Shreyas Doshi | [shreyasdoshi](https://www.linkedin.com/in/shreyasdoshi/) | [@shreyas](https://x.com/shreyas) | — | [shreyasdoshi.com](https://shreyasdoshi.com/) |
+| Melissa Perri & Denise Tilles | [melissajeanperri](https://www.linkedin.com/in/melissajeanperri/) | [@lissijean](https://x.com/lissijean) | — | [productinstitute.com](https://productinstitute.com/) |
+| Matt Mochary | [mattmochary](https://www.linkedin.com/in/mattmochary/) | — | — | [mocharymethod.com](https://www.mocharymethod.com/) |
+| Jeff Ignacio | [jeffbethechange](https://www.linkedin.com/in/jeffbethechange/) | — | — | [revopsimpact.substack.com](https://revopsimpact.substack.com/) |
+| Stephen G. Diorio & Chris Hummel | [sdiorio](https://www.linkedin.com/in/sdiorio/) | — | — | [revenueenablement.com](https://revenueenablement.com/) |
+| Rosalyn Santa Elena | [rosalynsantaelena](https://www.linkedin.com/in/rosalynsantaelena/) | — | — | [revops.co](https://www.revops.co/) |
 
 **LinkedIn GTM stack (read order):** `linkedin-algorithm` (van der Blom — feed reach) → `linkedin-live-strategy` (Lizak — weekly Live engine) → `sales-navigator-prospecting` (Ingram — Sales Nav ops) · Hub skill: `social-selling` · Founder channel: `founder-brand` (Robinson).
 
@@ -2267,10 +2302,545 @@ Founder-specific comp (payroll % ARR, offer walkthrough, negotiation scripts) �
 
 ---
 
+## Enterprise Sales Engineering, AI Monetization, Category & PR
+
+### John Care — Mastering Technical Sales
+
+**Role:** Managing Director, Mastering Technical Sales; author *Mastering Technical Sales* (Artech House)
+**Domain:** Presales leadership, POC/POV governance, technical-win criteria, and SE/AE partnership
+
+**Public Channels**
+- 🔗 [masteringtechnicalsales.com](https://www.masteringtechnicalsales.com/)
+
+**Key Frameworks:** Technical evaluation lifecycle · Pre-agreed pass/fail POV criteria · Technical Win gate
+
+**Skills:** `solutions-engineering-pov`
+
+---
+
+### Madhavan Ramanujam — Monetizing Innovation
+
+**Role:** Managing Partner, Simon-Kucher (emeritus) / author *Monetizing Innovation* & *Scaling Innovation*
+**Domain:** Willingness-to-pay research, AI/SaaS monetization architecture, and value-metric design
+
+**Public Channels**
+- 🔗 [simon-kucher.com](https://www.simon-kucher.com/)
+
+**Key Frameworks:** Willingness-to-pay before build · Charge-metric selection · Hybrid commit pricing
+
+**Skills:** `usage-based-ai-pricing`, `pricing-strategy`
+
+---
+
+### Patrick Campbell — ProfitWell / Paddle
+
+**Role:** Founder, ProfitWell (acquired by Paddle); SaaS monetization researcher
+**Domain:** Value-metric pricing, willingness-to-pay benchmarks, and retention-driven monetization
+
+**Public Channels**
+- 🔗 [paddle.com](https://www.paddle.com/)
+
+**Key Frameworks:** Value-metric alignment · Price-sensitivity research · Expansion-led NDR
+
+**Skills:** `usage-based-ai-pricing`, `pricing-strategy`
+
+---
+
+### Carter Lusher — SageCircle
+
+**Role:** Chief Analyst Relations Strategist, SageCircle; former Gartner Research Fellow
+**Domain:** B2B industry analyst relations, analyst tiering, and Magic Quadrant / Wave briefing prep
+
+**Public Channels**
+- 🔗 [sagecircle.com](https://www.sagecircle.com/)
+
+**Key Frameworks:** Deal-influence analyst tiering · Briefing vs. Inquiry separation · Analyst feedback loops
+
+**Skills:** `analyst-relations`
+
+---
+
+### Play Bigger — Category Design
+
+**Role:** Al Ramadan, Dave Peterson, Christopher Lochhead, Kevin Maney — authors *Play Bigger*
+**Domain:** Market category creation, category POV framing, and 90-day lightning strikes
+
+**Public Channels**
+- 🔗 [playbigger.com](https://www.playbigger.com/)
+
+**Key Frameworks:** Category POV · Category naming · Lightning-strike mobilization
+
+**Skills:** `category-design-narrative`, `analyst-relations`
+
+---
+
+### Geoffrey Moore — Crossing the Chasm
+
+**Role:** Author *Crossing the Chasm* and *Zone to Win*
+**Domain:** Technology adoption lifecycle, beachhead segment selection, and bowling-alley expansion
+
+**Public Channels**
+- 🔗 [geoffreyamoore.com](https://www.geoffreyamoore.com/)
+
+**Key Frameworks:** Technology adoption chasm · Whole product · Beachhead segment
+
+**Skills:** `category-design-narrative`, `positioning-messaging`
+
+---
+
+### Andy Raskin — Strategic Narrative
+
+**Role:** Strategic Narrative advisor to B2B CEOs
+**Domain:** Executive positioning, Old Game vs. New Game framing, and category storytelling
+
+**Public Channels**
+- 🔗 [andyraskin.com](https://andyraskin.com/)
+
+**Key Frameworks:** Five-step Strategic Narrative · Old Game vs. New Game · Promised Land
+
+**Skills:** `category-design-narrative`
+
+---
+
+### David Meerman Scott — The New Rules of Marketing & PR
+
+**Role:** Author *The New Rules of Marketing & PR* and *Newsjacking*
+**Domain:** Real-time earned media, newsjacking, and buyer-centric PR
+
+**Public Channels**
+- 🔗 [davidmeermanscott.com](https://www.davidmeermanscott.com/)
+
+**Key Frameworks:** Newsjacking · Real-time media engagement · Earned media storytelling
+
+**Skills:** `earned-media-pr`
+
+---
+
+### Ann Handley — Everybody Writes
+
+**Role:** Chief Content Officer, MarketingProfs; author *Everybody Writes*
+**Domain:** Clear, jargon-free B2B writing and earned-media clarity
+
+**Public Channels**
+- 🔗 [annhandley.com](https://annhandley.com/)
+
+**Key Frameworks:** Concrete proof over hype · Audience-first editing · Concise pitch prose
+
+**Skills:** `earned-media-pr`, `content-marketing`
+
+---
+
+### Nate Nasralla — Fluint
+
+**Role:** Founder, Fluint; author *Selling With*
+**Domain:** Buyer enablement, internal business cases, and champion-led mutual action plans
+
+**Public Channels**
+- 🔗 [fluint.io](https://www.fluint.io/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/natenasralla/)
+
+**Key Frameworks:** Buyer-authored business cases · Selling With vs. Selling To · Champion enablement
+
+**Skills:** `mutual-action-plans`, `meddpicc-qualification`
+
+---
+
+### Chris White — Six Habits of Highly Effective Sales Engineers
+
+**Role:** Founder, Tech Sales Advisors; author *The Six Habits of Highly Effective Sales Engineers*
+**Domain:** Presales discovery, POV scoping, demo discipline, and SE-AE partnership
+
+**Public Channels**
+- 🔗 [techsalesadvisors.com](https://www.techsalesadvisors.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/chriswhite-techsales/)
+
+**Key Frameworks:** Six Habits of Technical Sales · Technical Win qualification · POV scope control
+
+**Skills:** `solutions-engineering-pov`, `demo-scripts`
+
+---
+
+### Peep Laja — CXL & Wynter
+
+**Role:** Founder, CXL & Wynter
+**Domain:** B2B ICP message testing, conversion research, and positioning validation
+
+**Public Channels**
+- 🔗 [wynter.com](https://wynter.com/) · [cxl.com](https://cxl.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/peeplaja/)
+- 𝕏 [@peeplaja](https://x.com/peeplaja)
+
+**Key Frameworks:** 5-Second Clarity Test · ICP Buyer Panel Message Testing · Clarity / Relevance / Value / Differentiation scoring
+
+**Skills:** `message-testing`, `positioning-messaging`, `landing-pages`
+
+---
+
+### Emily Kramer — MKT1
+
+**Role:** Co-founder, MKT1; former VP Marketing at Carta, Asana, and Astro
+**Domain:** B2B SaaS positioning process, Story Stack, and marketing operating models
+
+**Public Channels**
+- 🔗 [mkt1.co](https://www.mkt1.co/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/emilykramer/)
+- 𝕏 [@emilykramer](https://x.com/emilykramer)
+
+**Key Frameworks:** Positioning Process · Story Stack · Fuel & Engine marketing system
+
+**Skills:** `message-testing`, `positioning-messaging`, `marketing-strategy`
+
+---
+
+### Anthony Pierri & Rob Kaminski — FletchPMM
+
+**Role:** Co-founders, FletchPMM
+**Domain:** B2B SaaS homepage positioning, segment framing, and value-proposition clarity
+
+**Public Channels**
+- 🔗 [fletchpmm.com](https://www.fletchpmm.com/)
+- 💼 [LinkedIn — Anthony Pierri](https://www.linkedin.com/in/anthonypierri/)
+
+**Key Frameworks:** Product Positioning Formula · Homepage Above-the-Fold Hierarchy · Segment-first messaging
+
+**Skills:** `message-testing`, `positioning-messaging`, `landing-pages`
+
+---
+
+### Joanna Wiebe — Copyhackers
+
+**Role:** Founder, Copyhackers
+**Domain:** Conversion copywriting and voice-of-customer message mining
+
+**Public Channels**
+- 🔗 [copyhackers.com](https://copyhackers.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/joannawiebe/)
+- ▶ [YouTube — Copyhackers](https://www.youtube.com/@Copyhackers)
+
+**Key Frameworks:** Voice-of-Customer Message Mining · Swiping verbatim buyer phrases · Conversion copy testing
+
+**Skills:** `message-testing`, `landing-pages`, `cold-email-copywriting`
+
+---
+
+### Byron Sharp — Ehrenberg-Bass Institute
+
+**Role:** Director, Ehrenberg-Bass Institute for Marketing Science; author *How Brands Grow*
+**Domain:** Evidence-based marketing laws, mental & physical availability, and light-buyer reach
+
+**Public Channels**
+- 🔗 [marketingscience.info](https://www.marketingscience.info/)
+
+**Key Frameworks:** Mental & Physical Availability · Double Jeopardy Law · Light-Buyer Penetration
+
+**Skills:** `brand-demand-allocation`, `marketing-strategy`
+
+---
+
+### Les Binet & Peter Field — IPA Effectiveness
+
+**Role:** Authors *The Long and the Short of It* and *Effectiveness in Context* (IPA)
+**Domain:** Empirical long-term brand building vs. short-term sales activation budget allocation
+
+**Public Channels**
+- 🔗 [ipa.co.uk](https://ipa.co.uk/)
+
+**Key Frameworks:** Long & Short brand-to-activation ratio · Share of Voice vs. Share of Market (ESOV) · Multi-quarter brand compounding
+
+**Skills:** `brand-demand-allocation`, `marketing-strategy`, `attribution`
+
+---
+
+### Jon Lombardo & Peter Weinberg — LinkedIn B2B Institute
+
+**Role:** Co-founders, LinkedIn B2B Institute
+**Domain:** B2B brand growth, out-of-market buyer reach, and category-entry memory structures
+
+**Public Channels**
+- 🔗 [LinkedIn B2B Institute](https://business.linkedin.com/marketing-solutions/b2b-institute)
+- 💼 [LinkedIn — Jon Lombardo](https://www.linkedin.com/in/jonlombardo/)
+
+**Key Frameworks:** The 95-5 Rule · Future Demand Creation · Cash-Flow Brand Valuation
+
+**Skills:** `brand-demand-allocation`, `demand-gen`
+
+---
+
+### Jenni Romaniuk — Ehrenberg-Bass Institute
+
+**Role:** Research Professor & Associate Director, Ehrenberg-Bass Institute; author *Building Distinctive Brand Assets* and *Better Brand Health*
+**Domain:** Category Entry Points (CEPs), mental market share, and distinctive brand asset measurement
+
+**Public Channels**
+- 🔗 [marketingscience.info](https://www.marketingscience.info/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jenni-romaniuk/)
+
+**Key Frameworks:** Category Entry Points (CEPs) · Mental Market Share · Distinctive Brand Assets
+
+**Skills:** `brand-demand-allocation`, `positioning-messaging`
+
+---
+
+### Jay Nathan & Jeff Breunsbach — ChiefCustomerOfficer.io
+
+**Role:** Co-founders, Gain Grow Retain & ChiefCustomerOfficer.io
+**Domain:** Customer Success operating models, 7 CS capabilities, and executive CS governance
+
+**Public Channels**
+- 🔗 [chiefcustomerofficer.io](https://www.chiefcustomerofficer.io/)
+- 💼 [LinkedIn — Jay Nathan](https://www.linkedin.com/in/jaynathan/)
+
+**Key Frameworks:** 7 CS Capabilities Model · ABC²AI Execution Loop · Anti-Concierge Escalation Design
+
+**Skills:** `cs-capability-model`, `cs-playbooks`, `renewal-and-ndr-management`
+
+---
+
+### Jan Young — The Success League
+
+**Role:** Customer Success strategist & founder, JanYoungCX / contributor to repeatable customer revenue systems
+**Domain:** Cost-to-Serve unit economics, CS capacity modeling, and customer revenue architecture
+
+**Public Channels**
+- 🔗 [thesuccessleague.io](https://www.thesuccessleague.io/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/janyoungcs/)
+
+**Key Frameworks:** Repeatable Customer Revenue System · Cost-to-Serve as % of ARR · CS Capacity Ratios
+
+**Skills:** `cs-capability-model`, `renewal-and-ndr-management`
+
+---
+
+### Kristi Faltorusso — ClientSuccess
+
+**Role:** Chief Customer Officer, ClientSuccess
+**Domain:** Enterprise renewal forecasting, NDR/GRR governance, and executive QBR systems
+
+**Public Channels**
+- 🔗 [clientsuccess.com](https://www.clientsuccess.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/kristifaltorusso/)
+
+**Key Frameworks:** T-180 to T-0 Renewal Playbook · Executive Value Reviews · Save-Play Triggering
+
+**Skills:** `renewal-and-ndr-management`, `qbr-planning`, `churn-prevention`
+
+---
+
+### Donna Weber — Springboard Solutions
+
+**Role:** Founder, Springboard Solutions; author *Onboarding Matters*
+**Domain:** Customer onboarding architecture, time-to-first-value, and orchestrated post-sale handoffs
+
+**Public Channels**
+- 🔗 [donnaweber.com](https://www.donnaweber.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/donnaweber/)
+
+**Key Frameworks:** Orchestrated Onboarding Framework · First-Value Milestones · Sales-to-CS Handoff Discipline
+
+**Skills:** `renewal-and-ndr-management`, `customer-onboarding`
+
+---
+
+### Dan Steinman — Gainsight
+
+**Role:** Chief Evangelist, Gainsight; co-author *Customer Success*
+**Domain:** Customer Success maturity, health-score governance, and tiered service delivery
+
+**Public Channels**
+- 🔗 [gainsight.com](https://www.gainsight.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/dansteinman/)
+
+**Key Frameworks:** CS Maturity Model · Tiered Digital vs. High-Touch Segmentation · Outcome-driven Health Scoring
+
+**Skills:** `cs-capability-model`, `cs-playbooks`
+
+---
+
+### Tessa Kriesel — DevRel as a Growth Function
+
+**Role:** Developer Relations leader & advisor; author *DevRel as a Growth Function*
+**Domain:** Developer experience funnels, DevRel North Star metrics, and 5-stage developer journeys
+
+**Public Channels**
+- 🔗 [tessakriesel.com](https://www.tessakriesel.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/tessakriesel/)
+- 𝕏 [@tessak22](https://x.com/tessak22)
+
+**Key Frameworks:** 3 DevRel North Stars · 5-Stage Developer Journey (Discover → Evaluate → Learn → Build → Scale) · Vanity-Metric Firewall
+
+**Skills:** `devrel-strategy`, `developer-gtm`
+
+---
+
+### Mary Thengvall — The Business Value of Developer Relations
+
+**Role:** DevRel executive & author *The Business Value of Developer Relations* (Apress)
+**Domain:** DevRel organizational reporting, community-to-product feedback loops, and developer advocacy ROI
+
+**Public Channels**
+- 🔗 [marythengvall.com](https://www.marythengvall.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/marythengvall/)
+- 𝕏 [@mary_grace](https://x.com/mary_grace)
+
+**Key Frameworks:** DevRel Qualified Leads (DRQLs) · Advocate / Community / Evangelist pillars · Internal feedback routing
+
+**Skills:** `devrel-strategy`, `developer-gtm`
+
+---
+
+### Shawn 'swyx' Wang — Latent Space & AI Engineer
+
+**Role:** Founder, smol.ai & AI Engineer Summit; co-host Latent Space; author *The Coding Career Handbook*
+**Domain:** Developer-first GTM, AI engineer ecosystems, documentation-as-marketing, and Learn in Public
+
+**Public Channels**
+- 🔗 [swyx.io](https://www.swyx.io/) · [latent.space](https://www.latent.space/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/shawnswyxwang/)
+- 𝕏 [@swyx](https://x.com/swyx)
+- ▶ [YouTube — Latent Space](https://www.youtube.com/@LatentSpaceTV)
+
+**Key Frameworks:** Learn in Public · High-Agency DevRel · AI Engineer Ecosystem Playbooks
+
+**Skills:** `devrel-strategy`, `developer-gtm`, `content-led-growth`
+
+---
+
+### Marty Cagan — Silicon Valley Product Group
+
+**Role:** Founder, Silicon Valley Product Group (SVPG); author *Inspired*, *Empowered*, and *Transformed*
+**Domain:** Empowered product teams, dual-track discovery, and the four big product risks
+
+**Public Channels**
+- 🔗 [svpg.com](https://www.svpg.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/cagan/)
+- 𝕏 [@cagan](https://x.com/cagan)
+
+**Key Frameworks:** Four Product Risks (Value, Usability, Feasibility, Business Viability) · Empowered Product Teams · Dual-Track Discovery
+
+**Skills:** `product-discovery`, `product-operations`
+
+---
+
+### Teresa Torres — Product Talk
+
+**Role:** Product Discovery Coach; author *Continuous Discovery Habits*
+**Domain:** Weekly customer interviewing, Opportunity Solution Trees, and rapid assumption testing
+
+**Public Channels**
+- 🔗 [producttalk.org](https://www.producttalk.org/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/teresatorres/)
+- 𝕏 [@ttorres](https://x.com/ttorres)
+
+**Key Frameworks:** Opportunity Solution Trees (OST) · Continuous Customer Interviewing · Assumption-First Experimentation
+
+**Skills:** `product-discovery`, `customer-research`
+
+---
+
+### Shreyas Doshi — Product Leadership
+
+**Role:** Product leadership advisor; former product leader at Stripe, Twitter, Google, and Yahoo
+**Domain:** High-leverage product prioritization, written decision reviews, and pre-mortems
+
+**Public Channels**
+- 🔗 [shreyasdoshi.com](https://shreyasdoshi.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/shreyasdoshi/)
+- 𝕏 [@shreyas](https://x.com/shreyas)
+
+**Key Frameworks:** LNO Framework (Leverage, Neutral, Overhead) · Pre-Mortems (Tigers, Paper Tigers, Elephants) · High-Agency Product Reviews
+
+**Skills:** `product-discovery`, `product-operations`
+
+---
+
+### Melissa Perri & Denise Tilles — Product Institute
+
+**Role:** Authors *Product Operations* (O'Reilly); Melissa Perri also authored *Escaping the Build Trap*
+**Domain:** Product Operations three pillars, Product Kata, and outcome-driven product strategy
+
+**Public Channels**
+- 🔗 [productinstitute.com](https://productinstitute.com/)
+- 💼 [LinkedIn — Melissa Perri](https://www.linkedin.com/in/melissajeanperri/)
+- 𝕏 [@lissijean](https://x.com/lissijean)
+
+**Key Frameworks:** 3 Pillars of Product Operations (Business Data & Insights, Customer & Market Insights, Process & Practices) · Product Kata · Outcome over Output
+
+**Skills:** `product-operations`, `product-discovery`
+
+---
+
+### Matt Mochary — Mochary Method
+
+**Role:** Executive coach to SaaS CEOs; author *The Great CEO Within*
+**Domain:** Operating cadence, Areas of Responsibility (AORs), written decision logs, and company scaling
+
+**Public Channels**
+- 🔗 [mocharymethod.com](https://www.mocharymethod.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/mattmochary/)
+
+**Key Frameworks:** Areas of Responsibility (Primary + Backup + SOP) · RAPID / Decision Logs · Written Issue-Resolution Memos
+
+**Skills:** `product-operations`, `gtm-leadership`
+
+---
+
+### Jeff Ignacio — RevOps Impact
+
+**Role:** Head of GTM & Revenue Operations leader; author *RevOps Impact*
+**Domain:** Revenue capacity modeling, PEAS RevOps architecture, and FAST data governance
+
+**Public Channels**
+- 🔗 [revopsimpact.substack.com](https://revopsimpact.substack.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jeffbethechange/)
+
+**Key Frameworks:** PEAS (Process, Enablement, Advisory, Systems) · FAST Governance · Bottom-Up Capacity Planning
+
+**Skills:** `revenue-capacity-planning`, `gtm-operations`, `revenue-forecasting`
+
+---
+
+### Stephen G. Diorio & Chris Hummel — Revenue Enablement Institute
+
+**Role:** Authors *Revenue Operations: A New Way to Align Sales & Marketing, Monetize Data, and Ignite Growth* (Wiley)
+**Domain:** Enterprise RevOps operating systems, commercial data architecture, and sales capacity alignment
+
+**Public Channels**
+- 🔗 [revenueenablement.com](https://revenueenablement.com/)
+- 💼 [LinkedIn — Stephen Diorio](https://www.linkedin.com/in/sdiorio/)
+
+**Key Frameworks:** Revenue Operations Operating System · Commercial Asset Monetization · Cross-Functional Pipeline Alignment
+
+**Skills:** `revenue-capacity-planning`, `gtm-operations`
+
+---
+
+### Rosalyn Santa Elena — RevOps Collective
+
+**Role:** Founder, The RevOps Collective; host *The Revenue Engine Podcast*
+**Domain:** Territory design, quota-capacity alignment, and RevOps executive partnership
+
+**Public Channels**
+- 🔗 [revops.co](https://www.revops.co/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/rosalynsantaelena/)
+
+**Key Frameworks:** RevOps-to-CRO Operating Cadence · Quota & Territory Capacity Alignment · Pipeline Coverage Bridges
+
+**Skills:** `revenue-capacity-planning`, `gtm-operations`, `pipeline-management`
+
+---
+
 ## Index by Skill Cluster
 
 | Cluster | Lead experts |
 |---|---|
+| Enterprise deals / MEDDPICC / MAP / POV | Andy Whyte, Todd Caponi, Nate Nasralla, John Care, Chris White, Peter Cohan |
+| Renewals / NDR / CS operating model | Lincoln Murphy, Nick Mehta, Jay Nathan & Jeff Breunsbach, Jan Young, Kristi Faltorusso, Donna Weber, Dan Steinman |
+| Pricing / usage-based & AI monetization | Madhavan Ramanujam, Kyle Poyar, Patrick Campbell |
+| Category design / AR / earned media | Play Bigger, Geoffrey Moore, Andy Raskin, Carter Lusher, David Meerman Scott, Ann Handley |
+| Message testing / brand vs. demand | Peep Laja, Emily Kramer, Anthony Pierri & Rob Kaminski, Joanna Wiebe, Byron Sharp, Les Binet & Peter Field, Jon Lombardo & Peter Weinberg, Jenni Romaniuk |
+| DevRel & developer growth | Tessa Kriesel, Mary Thengvall, Shawn 'swyx' Wang, Guillermo Rauch, Lee Robinson |
+| Product discovery & product ops | Marty Cagan, Teresa Torres, Shreyas Doshi, Melissa Perri & Denise Tilles, Matt Mochary |
+| Revenue capacity planning / RevOps | Jeff Ignacio, Stephen G. Diorio & Chris Hummel, Rosalyn Santa Elena, Mark Roberge, Dave Kellogg |
 | Founder comp / offers | Lemkin, Roberge, Skok, Betts, `founder-comp-playbook` |
 | Sales coaching | Jacco (REKS), Dorsey, Barrows, Bay, Whyte, Dixon/McKenna (JOLT), Adamson (Challenger), Iannarino, Rosen, Seidl (relationship) |
 | Relationship / enterprise trust | Randy Seidl (Sales Community), Benioff |

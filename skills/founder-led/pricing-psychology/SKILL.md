@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [pricing, psychology, monetization, tiers, packaging, anchoring, discounting]
   related_skills: [pricing-strategy, roi-calculator, deal-desk, sales-enablement]

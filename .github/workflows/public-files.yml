@@ -2,8 +2,15 @@ name: Public file safety
 on:
   push:
   pull_request:
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
 permissions:
   contents: read
+concurrency:
+  group: public-files-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   public-files:
     runs-on: ubuntu-latest

@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [equity, cap-table, 409a, options, iso, nso, dilution, stock-options]
   related_skills: [co-founder-dynamics, fundraising-strategy, first-hires-playbook, legal-for-founders, financial-modeling]

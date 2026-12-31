@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: foundation
   tags: [positioning, messaging, narrative, category-design, pitch, value-proposition]
   related_skills: [gtm-context, icp-scoring, competitive-intel, pitch-deck-builder]

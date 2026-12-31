@@ -32,7 +32,7 @@ metadata:
 
 ## Overview
 
-211 skills. 25 categories. Every GTM discipline. This is the master key.
+226 skills. 25 categories. Every GTM discipline. This is the master key.
 The mistake: cloning the repo and not knowing where to start — loading random
 skills, missing dependencies, or treating skills as documentation instead of
 executable playbooks. This skill covers the complete usage guide: installation,
@@ -160,13 +160,13 @@ Use `./install.sh` (wraps `scripts/install-tui.py`). Full per-system guide: `doc
 | # | System | Installer key | Project install path / method |
 |---|---|---|---|
 | 1 | Claude Code | `claude` | Native plugin; `.claude/skills/<skill-name>/` fallback |
-| 2 | GitHub Copilot / VS Code | `copilot` / `vscode` | `.github/skills/<skill-name>/` via `gh skill` |
+| 2 | GitHub Copilot / VS Code | `copilot` / `vscode` | `.agents/skills/<skill-name>/` via `gh skill` (`.agents/skills` at project scope) |
 | 3 | Codex | `codex` | `.agents/skills/<skill-name>/` via `gh skill` |
 | 4 | Cursor | `cursor` | `.agents/skills/<skill-name>/` via `gh skill` |
 | 5 | Gemini CLI | `gemini` | `.agents/skills/<skill-name>/` via `gh skill` |
 | 6 | OpenCode | `opencode` | `.agents/skills/<skill-name>/` via `gh skill` |
-| 7 | Windsurf | `windsurf` | `.agents/skills/<skill-name>/` via `gh skill` |
-| 8 | Goose | `goose` | `.agents/skills/<skill-name>/` via `gh skill` |
+| 7 | Windsurf | `windsurf` | `.agents/skills/<skill-name>/` via `gh skill --agent universal` (`windsurf` is not a `gh skill` agent) |
+| 8 | Goose | `goose` | `.goose/skills/<skill-name>/` via `gh skill` |
 | 9 | Hermes | `hermes` | `.agents/skills/<skill-name>/` via universal Agent Skills |
 
 ### Quick install

@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: product-led-growth
   tags: [plg, freemium, self-serve, growth, product]
   frameworks:
@@ -98,7 +98,7 @@ Activation rate benchmarks: 20-40% normal. Single-player products aim for
 ### Phase 4: PLG Metrics
 
 Natural Rate of Growth: % of ARR from organic, product-driven channels.
-NDR: 130-150% for best-in-class PLG. CAC payback replaced by net new ARR
+NDR: 130-150% for top-quartile PLG. CAC payback replaced by net new ARR
 vs cash burned ratio.
 
 ## Output Format

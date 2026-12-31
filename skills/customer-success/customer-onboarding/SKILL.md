@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: customer-success
   tags: [onboarding, time-to-value, activation, customer-success, kickoff, handoff, ttv]
   related_skills: [cs-playbooks, sla-management, cs-analytics-dashboards, support-tool-stack, churn-prevention, deal-desk, revops-tech-stack, revenue-team-onboarding, data-privacy-compliance]

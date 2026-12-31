@@ -13,7 +13,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.2.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [solo-founder, bootstrapper, lean, startup, gtm, tools]
   related_skills: [founder-comp-playbook, sales-team-building, founder-brand, tool-selection-stack, saas-metrics-calculator, gtm-tool-cost-model, gtm-spend-management, saas-outcomes, financial-modeling]

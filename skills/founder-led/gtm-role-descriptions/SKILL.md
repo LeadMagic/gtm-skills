@@ -14,7 +14,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.5.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [hiring, job-description, compensation, org-design, revenue, gtm-roles, betts]
   related_skills: [founder-comp-playbook, gtm-recruiting, executive-compensation, job-posting-strategy, hiring-by-role, sales-team-building, gtm-leadership, first-hires-playbook, revops-tech-stack, employment-compliance, clay-toolkit, n8n-automation, hiring-agencies, revenue-team-onboarding]

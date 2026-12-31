@@ -428,9 +428,27 @@ fs.writeFileSync(
   buildSkillIndexMaster(total, categories, byCategory, expertCount),
 );
 
-let claude = `# GTM Skills\n\n${total} production go-to-market skills for Claude-compatible agents. Skills are self-contained folders with instructions, scripts, references, templates, assets, and metadata that agents load through progressive disclosure.\n\n`;
-claude += `## Install\n\n\`/plugin marketplace add LeadMagic/gtm-skills\` then \`/plugin install gtm-skills@gtm-skills\`. Portable Agent Skills install: \`gh skill install LeadMagic/gtm-skills --all --agent claude-code --scope user\`.\n\n`;
-claude += `## Operating Model\n\n- Discovery loads skill name + description.\n- Activation loads SKILL.md.\n- Execution loads references/, templates/, scripts/, and assets/ on demand.\n- Use the narrowest skill that matches the task; chain skills for full GTM workflows.\n- Verify integrity with \`skills.lock\` when installing from source.\n\n## Top Authority Signals\n\n`;
+let claude = `# GTM Skills
+
+${total} production go-to-market skills for Claude-compatible agents. Skills are self-contained folders with instructions, scripts, references, templates, assets, and metadata that agents load through progressive disclosure.
+
+## Install
+
+\`/plugin marketplace add LeadMagic/gtm-skills\` then \`/plugin install gtm-skills@gtm-skills\`. Portable Agent Skills install: \`gh skill install LeadMagic/gtm-skills --all --agent claude-code --scope user\`.
+
+## Operating Model
+
+- Discovery loads skill name + description.
+- Activation loads SKILL.md.
+- Execution loads references/, templates/, scripts/, and assets/ on demand.
+- Use the narrowest skill that matches the task; chain skills for full GTM workflows.
+- Verify integrity with \`skills.lock\` when installing from source.
+- Apply docs/SOURCE_STANDARDS.md: named public authorities, primary docs, and no placeholder framework labels.
+- Use docs/QUALITY_BAR.md to understand the quality bar every skill in this repo must meet.
+
+## Top Authority Signals
+
+`;
 for (const [authority, count] of topAuthorities.slice(0, 12))
   claude += `- ${authority} (${count} skills)\n`;
 claude += `\n## Skills Index\n\n`;
@@ -440,10 +458,6 @@ for (const cat of categories) {
     claude += `- **${s.slug}** — ${truncate(s.description, 180)}\n`;
   claude += "\n";
 }
-claude = claude.replace(
-  "- Verify integrity with `skills.lock` when installing from source.\n\n## Top Authority Signals",
-  "- Verify integrity with `skills.lock` when installing from source.\n- Apply docs/SOURCE_STANDARDS.md: named public authorities, primary docs, and no placeholder framework labels.\n- Use docs/QUALITY_BAR.md to understand the quality bar every skill in this repo must meet.\n\n## Top Authority Signals",
-);
 fs.writeFileSync(path.join(ROOT, "CLAUDE.md"), claude);
 
 let agents = `# gtm-skills — Agent Skills Index\n\n${total} production GTM skills for AI agents. This repository follows the Agent Skills open specification: portable skill folders with SKILL.md plus optional scripts/, references/, templates/, and assets/.\n\n`;
@@ -453,6 +467,41 @@ for (const cat of categories)
   agents += `- **${cat}** — ${byCategory[cat].length} skills\n`;
 agents += `\n## Quality Standard\n\nEvery skill must be tactical, artifact-first, source-backed, marketplace-discoverable, and clean for a public repository. See docs/SKILL_AUTHORING.md and docs/SOURCE_STANDARDS.md. The public quality bar is tracked in docs/QUALITY_BAR.md.\n`;
 fs.writeFileSync(path.join(ROOT, "AGENTS.md"), agents);
+
+function parseInstallerMetadata() {
+  const tuiPath = path.join(ROOT, "scripts", "install-tui.py");
+  const tuiText = fs.readFileSync(tuiPath, "utf8");
+
+  const bundles = [];
+  const bundlesMatch = tuiText.match(/BUNDLES:\s*dict\[str,\s*tuple\[str,\s*\.\.\.\]\]\s*=\s*\{([\s\S]*?)\n\}/);
+  if (bundlesMatch) {
+    for (const m of bundlesMatch[1].matchAll(/"([a-z0-9-]+)":\s*\(([^)]+)\)/g)) {
+      const skillsList = [...m[2].matchAll(/"([a-z0-9-]+)"/g)].map((x) => x[1]);
+      bundles.push({ name: m[1], skills: skillsList });
+    }
+  }
+
+  const targets = [];
+  const targetsMatch = tuiText.match(/TARGETS:\s*tuple\[Target,\s*\.\.\.\]\s*=\s*\(([\s\S]*?)\n\)/);
+  if (targetsMatch) {
+    for (const m of targetsMatch[1].matchAll(
+      /Target\("([^"]+)",\s*"([^"]+)",\s*(?:"([^"]+)"|None),\s*"([^"]+)",\s*"([^"]+)",\s*"([^"]+)"/g,
+    )) {
+      targets.push({
+        key: m[1],
+        label: m[2],
+        ghAgent: m[3] || "universal",
+        projectPath: m[4],
+        userPath: m[5],
+        notes: m[6],
+      });
+    }
+  }
+
+  return { bundles, targets };
+}
+
+const { bundles: installerBundles, targets: installerTargets } = parseInstallerMetadata();
 
 const categoryRows = categories
   .map(
@@ -472,52 +521,209 @@ const authorityRows = authorityCatalog
   )
   .join("\n");
 
+const targetRows = installerTargets
+  .map(
+    (t) =>
+      `| ${t.label} | \`${t.key}\` | \`${t.projectPath}\` | \`${t.userPath}\` |`,
+  )
+  .join("\n");
+
+const BUNDLE_DESCRIPTIONS = {
+  "startup-essentials": "Context bootstrap, ICP, research, positioning, pricing, founder sales, SaaS metrics",
+  "buyer-insight": "Customer research, win/loss analysis, competitive intel, positioning",
+  "outbound-stack": "Cold email strategy & copy, domain infra, deliverability, inboxes, platforms, replies",
+  "prospecting-stack": "Lead finding, enrichment, email finding, verification, list building, signals",
+  "sales-revops-stack": "Pipeline, forecasting, meeting prep, deal desk, enablement, demos, objections",
+  "founder-gtm": "Founder sales, solo GTM, pricing, positioning, pitch deck, fundraising, financial model",
+  "inbound-stack": "Content marketing, triage, landing pages, SEO, social selling, LinkedIn algorithm",
+  "customer-success": "Onboarding, CS playbooks, SLAs, headless support, QBR planning",
+  "analytics-stack": "GTM metrics, attribution, campaign analytics, tracking plan, A/B testing",
+  "automation-stack": "Clay, n8n, CRM integration, API & waterfall enrichment, MCP setup",
+  "abm-stack": "ABM strategy, account selection, multi-thread orchestration, strategic gifting",
+  "enterprise-deals": "MEDDPICC qualification, Mutual Action Plans, SE/POV charters, deal desk, objections, pipeline",
+  "category-and-pmm": "Positioning, ICP message testing, category design, analyst relations, earned media PR, launches",
+  "saas-company-builder": "Product discovery & ops, message testing, AI/usage pricing, brand/demand, capacity, CS model, NDR, DevRel",
+};
+
+const bundleRows = installerBundles
+  .map((b) => {
+    const summary = BUNDLE_DESCRIPTIONS[b.name] || b.skills.join(", ");
+    return `| \`${b.name}\` | ${b.skills.length} | ${summary} | \`./install.sh --bundle ${b.name}\` |`;
+  })
+  .join("\n");
+
 const startHere = `## Start Here
 
-| Goal | Skill |
-|---|---|
-| Route any GTM task | [using-gtm-skills](skills/foundation/using-gtm-skills/SKILL.md) |
-| Bootstrap reusable GTM context | [gtm-context-bootstrap](skills/foundation/gtm-context-bootstrap/SKILL.md) |
-| Audit technical SEO and crawlability | [technical-seo-audit](skills/content-seo/technical-seo-audit/SKILL.md) |
-| LinkedIn feed reach (van der Blom) | [linkedin-algorithm](skills/inbound/linkedin-algorithm/SKILL.md) |
-| LinkedIn Live / weekly show (Jessie Lizak / Reveting) | [linkedin-live-strategy](skills/inbound/linkedin-live-strategy/SKILL.md) |
-| Sales Navigator prospecting (Morgan Ingram / AMP) | [sales-navigator-prospecting](skills/inbound/sales-navigator-prospecting/SKILL.md) |
-| Cold outbound architecture | [cold-email-strategy](skills/outbound/cold-email-strategy/SKILL.md) |
-| Named expert lookup | [references/experts.md](references/experts.md) |
-
-## LinkedIn Inbound Stack
-
-The **inbound** category (${byCategory.inbound?.length ?? 0} skills) covers LinkedIn GTM end-to-end: **van der Blom** feed mechanics (\`linkedin-algorithm\`), **Jessie Lizak** Live engine (\`linkedin-live-strategy\`), **Morgan Ingram** Sales Nav prospecting (\`sales-navigator-prospecting\`), plus \`social-selling\`, \`founder-brand\`, and \`website-visitor-identification\`. Release history: [CHANGELOG.md](CHANGELOG.md).
+| Domain / Goal | Start With | Category / Resource |
+|---|---|---|
+| Route any GTM task | [using-gtm-skills](skills/foundation/using-gtm-skills/SKILL.md) | \`foundation/\` |
+| Bootstrap reusable GTM context | [gtm-context-bootstrap](skills/foundation/gtm-context-bootstrap/SKILL.md) | \`foundation/\` |
+| Sales & RevOps execution | [pipeline-management](skills/sales-revops/pipeline-management/SKILL.md) · [meddpicc-qualification](skills/sales-revops/meddpicc-qualification/SKILL.md) | \`sales-revops/\` |
+| Marketing & demand generation | [positioning-messaging](skills/foundation/positioning-messaging/SKILL.md) · [webinar-strategy](skills/demand-gen/webinar-strategy/SKILL.md) | \`foundation/\`, \`demand-gen/\` |
+| Customer success & retention | [customer-onboarding](skills/customer-success/customer-onboarding/SKILL.md) · [renewal-and-ndr-management](skills/customer-success/renewal-and-ndr-management/SKILL.md) | \`customer-success/\` |
+| Outbound & deliverability | [cold-email-strategy](skills/outbound/cold-email-strategy/SKILL.md) · [email-deliverability](skills/outbound/email-deliverability/SKILL.md) | \`outbound/\` |
+| Pricing & positioning | [pricing-strategy](skills/foundation/pricing-strategy/SKILL.md) · [usage-based-ai-pricing](skills/foundation/usage-based-ai-pricing/SKILL.md) | \`foundation/\` |
+| SEO & AI search (AEO) | [technical-seo-audit](skills/content-seo/technical-seo-audit/SKILL.md) · [aeo-strategy](skills/content-seo/aeo-strategy/SKILL.md) | \`content-seo/\` |
+| SaaS building & PLG | [plg-strategy](skills/product-led-growth/plg-strategy/SKILL.md) · [vibe-coding](skills/creative/vibe-coding/SKILL.md) | \`product-led-growth/\`, \`creative/\` |
+| LinkedIn inbound engine | [linkedin-algorithm](skills/inbound/linkedin-algorithm/SKILL.md) · [linkedin-live-strategy](skills/inbound/linkedin-live-strategy/SKILL.md) · [sales-navigator-prospecting](skills/inbound/sales-navigator-prospecting/SKILL.md) | \`inbound/\` (${byCategory.inbound?.length ?? 0} skills) |
+| Named experts & frameworks | [references/experts.md](references/experts.md) | ${expertCount} practitioner entries |
 
 `;
 
-let readme = `# GTM Agent Skills for Claude Code, Codex & GitHub Copilot\n\n[![Skills](https://img.shields.io/badge/skills-${total}-blue)](skills/) [![Categories](https://img.shields.io/badge/categories-${categories.length}-green)](skills/) [![Release](https://img.shields.io/github/v/release/LeadMagic/gtm-skills)](https://github.com/LeadMagic/gtm-skills/releases) [![CI](https://github.com/LeadMagic/gtm-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/LeadMagic/gtm-skills/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE) [![Stars](https://img.shields.io/github/stars/LeadMagic/gtm-skills?style=social)](https://github.com/LeadMagic/gtm-skills)\n\n**${total} production go-to-market (GTM) Agent Skills across ${categories.length} categories.** Install source-backed sales, marketing, outbound, RevOps, SEO, ABM, product-led growth, customer-success, analytics, and automation workflows in Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, and other Agent Skills-compatible runtimes.\n\nThis is an artifact-first skill library, not a prompt pack. Every skill ships a \`SKILL.md\`, framework notes, an output template, and an executable deliverable checker. The current catalog contains exactly **${packageFiles.length} packaged skill files**, **${frameworkAssignments} framework/source assignments**, and **${expertCount} named expert entries**. Counts and catalogs are generated from the skill folders on disk.\n\n## Install Agent Skills\n\n### Preview first, then install one skill\n\n\`\`\`bash\ngh skill preview LeadMagic/gtm-skills foundation/gtm-context-bootstrap\ngh skill install LeadMagic/gtm-skills foundation/gtm-context-bootstrap --agent codex --scope project\n\`\`\`\n\n### Install the complete catalog\n\n\`\`\`bash\n# Replace codex with github-copilot, claude-code, cursor, gemini-cli, opencode, or goose.\ngh skill install LeadMagic/gtm-skills --all --agent codex --scope user\n\n# Pin reproducible installations to a published release or commit.\ngh skill install LeadMagic/gtm-skills --all --agent codex --scope user --pin <release-tag-or-commit>\n\`\`\`\n\n### Claude Code plugin\n\n\`\`\`text\n/plugin marketplace add LeadMagic/gtm-skills\n/plugin install gtm-skills@gtm-skills\n\`\`\`\n\n### Audited local checkout\n\n\`\`\`bash\ngh repo clone LeadMagic/gtm-skills\ncd gtm-skills\n./install.sh --target codex --scope project\n./install.sh --target all --dry-run\n\`\`\`\n\nUse project scope for repository-specific work, user scope for skills you intentionally trust everywhere, and \`gh skill update --all\` to refresh tracked installs. Skills can contain executable scripts, so review before installing. See the [complete install and verification guide](docs/INSTALL.md).\n\n## Exact Catalog Value\n\n| Inventory | Exact value |\n|---|---:|\n| Marketplace-discoverable skills | ${total} |\n| Categories | ${categories.length} |\n| Skill entrypoint files | ${packageFileCounts.entrypoints} |\n| Reference files | ${packageFileCounts.references} |\n| Template files | ${packageFileCounts.templates} |\n| Script files | ${packageFileCounts.scripts} |\n| Asset files | ${packageFileCounts.assets} |\n| Other packaged files | ${packageFileCounts.other} |\n| Total packaged skill files | ${packageFiles.length} |\n| Generated shared-reference copies | ${generatedSharedReferences} |\n| Minimum required skill files | ${total * 4} |\n| Framework/source assignments | ${frameworkAssignments} |\n| Named expert index entries | ${expertCount} |\n\n## Why GTM Skills\n\n- **Concrete outputs.** Plans, scorecards, briefs, runbooks, dashboards, workflows, templates, and QA checks.\n- **Named sources.** Public operators, platform documentation, research, and standards shape the work.\n- **Progressive disclosure.** Metadata supports discovery; \`SKILL.md\` loads on activation; resources load when needed.\n- **Portable installation.** The repository follows the [Agent Skills specification](https://agentskills.io/specification) and validates with \`gh skill publish --dry-run\`.\n- **Reproducible integrity.** \`skills.lock\` inventories and hashes every packaged skill file.\n- **No telemetry.** Static content and local validation scripts only.\n\n${startHere}## Category Map\n\n| Category | Skills | Examples |\n|---|---:|---|\n${categoryRows}\n\n## Authority Catalog\n\n| Authority / Framework | Skills |\n|---|---:|\n${authorityRows}\n\nBrowse the [expert catalog](references/experts.md), [master skill index](references/skill-index-master.md), and [pitfalls index](references/pitfalls-index.md).\n\n## Validate the Repository\n\n\`\`\`bash\nnpm run regenerate\nnpm run verify\ngh skill publish --dry-run\n\`\`\`\n\nExpected result: ${total} skills checked, 0 errors, 0 warnings; ${total} checkers reject unfilled templates; generated catalogs and \`skills.lock\` are current; installer dry-runs succeed.\n\n## Skills Catalog\n\n`;
-readme = readme
-  .replace(
-    "Install source-backed sales, marketing, outbound, RevOps, SEO, ABM, product-led growth, customer-success, analytics, and automation workflows",
-    "Install source-backed buyer research, product marketing, sales, outbound, RevOps, SEO, ABM, product-led growth, customer-success, analytics, and automation workflows",
-  )
-  .replace(
-    "## Install Agent Skills\n\n",
-    "## Install Agent Skills\n\n### Interactive, preview-first installer\n\n```bash\ngh repo clone LeadMagic/gtm-skills && cd gtm-skills\n./install.sh\n```\n\nThe zero-dependency wizard lets you check off agent targets, choose project or user scope, and select curated bundles, full categories, individual skills, or the complete catalog. It shows exact destinations and collision counts, asks before writing, and skips existing skill folders unless `--force` is explicit.\n\n",
-  )
-  .replace(
-    "```bash\ngh repo clone LeadMagic/gtm-skills\ncd gtm-skills\n./install.sh --target codex --scope project\n./install.sh --target all --dry-run\n```",
-    "```bash\n./install.sh --target claude --scope project --bundle buyer-insight --dry-run\n./install.sh --target claude --scope project --bundle buyer-insight --yes\n```",
-  );
+const leadMagicLinks = "[LeadMagic B2B enrichment](https://leadmagic.io?utm_source=github&utm_medium=readme&utm_campaign=gtm-skills&utm_content=readme-intro) · [API documentation](https://leadmagic.io/docs?utm_source=github&utm_medium=readme&utm_campaign=gtm-skills&utm_content=readme-intro) · [Pricing and credits](https://leadmagic.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=gtm-skills&utm_content=readme-intro)";
+let readme = `# GTM Agent Skills for Claude Code, Codex, Cursor & GitHub Copilot
+
+<img src="assets/leadmagic.svg" width="64" height="64" alt="LeadMagic logo">
+
+[![Skills](https://img.shields.io/badge/skills-${total}-blue)](skills/) [![Categories](https://img.shields.io/badge/categories-${categories.length}-green)](skills/) [![Release](https://img.shields.io/github/v/release/LeadMagic/gtm-skills)](https://github.com/LeadMagic/gtm-skills/releases) [![CI](https://github.com/LeadMagic/gtm-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/LeadMagic/gtm-skills/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE) [![Stars](https://img.shields.io/github/stars/LeadMagic/gtm-skills?style=social)](https://github.com/LeadMagic/gtm-skills)
+
+**${total} go-to-market (GTM) agent skills across ${categories.length} categories.** Artifact-first GTM playbooks across sales, marketing, customer success, RevOps, SEO, PLG, outbound, and SaaS building for Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Windsurf, Goose, and other Agent Skills-compatible runtimes.
+
+Every skill ships a \`SKILL.md\`, source-backed \`references/framework-notes.md\`, a fillable \`templates/output-template.md\`, and an executable \`scripts/check-output.py\` deliverable validator. The catalog contains **${packageFiles.length} packaged skill files**, **${frameworkAssignments} framework/source assignments**, and **${expertCount} named expert entries** — all generated and verified directly from disk.
+
+${leadMagicLinks}
+
+## Quick Start / Install
+
+### 1. Interactive preview-first wizard (zero dependencies)
+
+\`\`\`bash
+gh repo clone LeadMagic/gtm-skills && cd gtm-skills
+./install.sh
+\`\`\`
+
+The wizard lets you select agent targets, project vs. user scope, and curated bundles, categories, or individual skills. It previews exact destination paths and collision counts before writing, and skips existing folders unless \`--force\` is passed.
+
+### 2. Scripted & config-driven install
+
+\`\`\`bash
+# Install a curated bundle to Cursor and Claude Code without prompts
+./install.sh --target cursor,claude --bundle startup-essentials --yes
+
+# Generate or apply a declarative gtm-skills.json team config
+./install.sh --init-config > gtm-skills.json
+./install.sh --config gtm-skills.json --yes
+
+# Install to a custom directory, inspect installed skills, or uninstall cleanly
+./install.sh --target claude --bundle buyer-insight --dir /custom/path --yes
+./install.sh --status --scope project
+./install.sh --uninstall --target cursor --bundle startup-essentials
+\`\`\`
+
+### 3. \`gh skill\` CLI (single skill, full catalog, or pinned)
+
+\`\`\`bash
+# Preview before installing
+gh skill preview LeadMagic/gtm-skills foundation/gtm-context-bootstrap
+gh skill install LeadMagic/gtm-skills foundation/gtm-context-bootstrap --agent codex --scope project
+
+# Install the full catalog (replace codex with claude-code, github-copilot, cursor, gemini-cli, opencode, goose)
+gh skill install LeadMagic/gtm-skills --all --agent codex --scope user
+
+# Pin reproducible installations to a release tag or commit SHA
+gh skill install LeadMagic/gtm-skills --all --agent codex --scope user --pin <release-tag-or-commit>
+\`\`\`
+
+### 4. Claude Code native plugin
+
+\`\`\`text
+/plugin marketplace add LeadMagic/gtm-skills
+/plugin install gtm-skills@gtm-skills
+\`\`\`
+
+See the [complete install and verification guide](docs/INSTALL.md) for all flags, scopes, and update workflows.
+
+## Supported Coding Agents & Tools
+
+All **${installerTargets.length} targets** supported by \`./install.sh\` (plus custom \`--dir /custom/path\`):
+
+| Agent / Tool | \`--target\` key | Project path | User path |
+|---|---|---|---|
+${targetRows}
+
+## Curated Starter Bundles
+
+Install task-focused skill packs in one command via \`./install.sh --bundle <name>\`:
+
+| Bundle | Skills | Focus | Command |
+|---|---:|---|---|
+${bundleRows}
+
+${startHere}## Exact Catalog Value
+
+| Inventory | Exact value |
+|---|---:|
+| Marketplace-discoverable skills | ${total} |
+| Categories | ${categories.length} |
+| Skill entrypoint files | ${packageFileCounts.entrypoints} |
+| Reference files | ${packageFileCounts.references} |
+| Template files | ${packageFileCounts.templates} |
+| Script files | ${packageFileCounts.scripts} |
+| Asset files | ${packageFileCounts.assets} |
+| Other packaged files | ${packageFileCounts.other} |
+| Total packaged skill files | ${packageFiles.length} |
+| Generated shared-reference copies | ${generatedSharedReferences} |
+| Minimum required skill files | ${total * 4} |
+| Framework/source assignments | ${frameworkAssignments} |
+| Named expert index entries | ${expertCount} |
+
+## Category Map
+
+| Category | Skills | Examples |
+|---|---:|---|
+${categoryRows}
+
+## Top Authority Catalog
+
+| Authority / Framework | Skills |
+|---|---:|
+${authorityRows}
+
+Browse the [expert catalog](references/experts.md), [master skill index](references/skill-index-master.md), and [pitfalls index](references/pitfalls-index.md).
+
+## Security, Integrity & Verification
+
+- **Zero runtime dependencies & zero telemetry:** Static markdown playbooks, templates, and Python/Node stdlib scripts only.
+- **SHA-256 lockfile integrity:** \`skills.lock\` inventories and hashes every packaged file across all ${total} skills.
+- **Read-only, SHA-pinned CI:** All GitHub Actions workflows enforce \`contents: read\`, \`persist-credentials: false\`, and full 40-char commit SHA action pins.
+- **Local verification:**
+
+\`\`\`bash
+npm run regenerate
+npm run verify
+gh skill publish --dry-run
+\`\`\`
+
+Expected result: ${total} skills checked, 0 errors, 0 warnings; all ${total} deliverable checkers reject usage errors, unfilled templates, and headings-only skeletons; generated catalogs and \`skills.lock\` are current; installer dry-runs succeed.
+
+## Full Skills Catalog
+
+Expand any category below to browse all **${total} skills** with direct links and descriptions:
+
+`;
 for (const cat of categories) {
-  readme += `### ${cat} (${byCategory[cat].length})\n\n`;
+  readme += `<details>\n<summary><strong>${cat}</strong> (${byCategory[cat].length} skills)</summary>\n\n`;
   for (const s of byCategory[cat])
     readme += `- [${s.slug}](${s.path}) — ${truncate(s.description, 220)}\n`;
-  readme += "\n";
+  readme += `\n</details>\n\n`;
 }
-readme += `## Contributing\n\nSee [CONTRIBUTING.md](CONTRIBUTING.md). New skills must cite named authorities, produce concrete artifacts, pass validation, and avoid private/internal details.\n`;
-readme = readme.replace("production go-to-market (GTM) Agent Skills", "go-to-market (GTM) agent skills")
-  .replace("This is an artifact-first skill library, not a prompt pack.", "Use these playbooks to produce research briefs, sales plans, marketing assets, and workflow checks.")
-  .replace("## Install Agent Skills", "[LeadMagic B2B enrichment](https://leadmagic.io?utm_source=github&utm_medium=readme&utm_campaign=gtm-skills&utm_content=readme-intro) \u00b7 [API documentation](https://leadmagic.io/docs?utm_source=github&utm_medium=readme&utm_campaign=gtm-skills&utm_content=readme-intro) \u00b7 [Pricing and credits](https://leadmagic.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=gtm-skills&utm_content=readme-intro)" + "\n\n## Install Agent Skills");
-readme += "\n## LeadMagic enrichment integrations\n\nUse [LeadMagic product skills](https://github.com/LeadMagic/leadmagic-skills) for API and enrichment guidance, [n8n workflows](https://github.com/LeadMagic/leadmagic-n8n) for automation, and the [public OpenAPI specification](https://github.com/LeadMagic/leadmagic-openapi) for REST clients.\n";
-readme += "\n## License and contributions\n\n[MIT license](LICENSE) · [Third-party materials and contribution policy](LICENSE-NOTES.md). Reuse is allowed under the license; changes to this repository require maintainer review.\n";
-readme = readme.replace(/^(# [^\n]+)\n/, "$1\n\n" + "<img src=\"assets/leadmagic.svg\" width=\"64\" height=\"64\" alt=\"LeadMagic logo\">" + "\n");
+readme += `## Contributing & Governance
+
+- [CONTRIBUTING.md](CONTRIBUTING.md) — Pull request workflow, skill review checklist, and attribution rules
+- [SECURITY.md](SECURITY.md) — Vulnerability reporting and security posture
+- [docs/SKILL_AUTHORING.md](docs/SKILL_AUTHORING.md) — Authoring standards, structure, and deliverable requirements
+- [docs/SOURCE_STANDARDS.md](docs/SOURCE_STANDARDS.md) — Named authority and primary-source citation rules
+- [docs/QUALITY_BAR.md](docs/QUALITY_BAR.md) — Public quality bar across all ${total} skills
+- [docs/INSTALL.md](docs/INSTALL.md) — Full installation, bundle, config, and verification reference
+
+## LeadMagic Enrichment Integrations
+
+Use [LeadMagic product skills](https://github.com/LeadMagic/leadmagic-skills) for API and enrichment guidance, [n8n workflows](https://github.com/LeadMagic/leadmagic-n8n) for automation, and the [public OpenAPI specification](https://github.com/LeadMagic/leadmagic-openapi) for REST clients.
+
+## License
+
+[MIT license](LICENSE) · [Third-party materials and contribution policy](LICENSE-NOTES.md). Reuse is allowed under the license; changes to this repository require maintainer review.
+`;
 fs.writeFileSync(path.join(ROOT, "README.md"), readme);
 
 fs.mkdirSync(PLUGIN_DIR, { recursive: true });
@@ -526,7 +732,7 @@ const plugin = {
   displayName: "GTM Skills",
   version: VERSION,
   description: `${total} production go-to-market skills for AI agents across ${categories.length} categories.`,
-  author: { name: "LeadMagic", url: "https://leadmagic.io" },
+  author: { name: "jesse" },
   license: "MIT",
   homepage: "https://github.com/LeadMagic/gtm-skills",
   repository: "https://github.com/LeadMagic/gtm-skills",
@@ -540,9 +746,7 @@ fs.writeFileSync(
 const marketplace = {
   name: "gtm-skills",
   owner: {
-    name: "LeadMagic",
-    email: "team@leadmagic.io",
-    url: "https://leadmagic.io",
+    name: "jesse",
   },
   description: `${total} production go-to-market skills for AI agents. Artifact-first GTM playbooks across ${categories.length} categories.`,
   plugins: [
@@ -551,7 +755,7 @@ const marketplace = {
       source: "./",
       description: `${total} production go-to-market skills for AI agents across ${categories.length} categories.`,
       version: VERSION,
-      author: { name: "LeadMagic", url: "https://leadmagic.io" },
+      author: { name: "jesse" },
       homepage: "https://github.com/LeadMagic/gtm-skills",
       license: "MIT",
       keywords: [

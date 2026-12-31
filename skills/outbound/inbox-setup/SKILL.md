@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.1"
-  author: LeadMagic
+  author: jesse
   category: outbound
   tags: [inbox-setup, infrastructure, deliverability, google, microsoft, domains]
   related_skills: [email-deliverability, domain-infrastructure, sending-platforms]

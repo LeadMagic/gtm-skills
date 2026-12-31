@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: design
   tags: [battlecards, competitive, sales-enablement, objection-handling]
   related_skills: [competitive-intel, objection-handling, sales-enablement, pitch-deck-builder]

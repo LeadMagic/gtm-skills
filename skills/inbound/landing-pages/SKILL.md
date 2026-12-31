@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: inbound
   tags: [cro, landing-pages, conversion, optimization, ux]
   related_skills: [a-b-testing, ui-ux-gtm, content-marketing, lead-magnets]

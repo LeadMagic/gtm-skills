@@ -15,7 +15,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: prospecting
   tags: [signals, social-listening, intent, outbound, trigify, agentic]
   related_skills: [signal-scoring, lead-enrichment, hiring-signal-play, multi-channel-outreach]

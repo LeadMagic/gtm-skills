@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [vibe-coding, ai-development, v0, cursor, claude-code, lovable, bolt, replit, karpathy, building-with-ai]
   related_skills: [vibe-marketing, v0-lander, ai-content-creation, ui-ux-gtm, landing-pages, design-system-gtm]

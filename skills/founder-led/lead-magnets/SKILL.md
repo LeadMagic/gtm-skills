@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [lead-magnets, content, conversion, gated-content, lead-gen, free-tools]
   related_skills: [content-marketing, landing-pages, copywriting, roi-calculator, founder-brand]
@@ -54,7 +54,7 @@ use it within 5 minutes of downloading — you have a winner.
 | 1 | **Free Tool / Calculator** | 15-30% | 20-80 hrs | Bottom-funnel, high-intent | ROI calculator, email score grader |
 | 2 | **Template / Swipe File** | 10-20% | 5-15 hrs | Practitioners who need to execute | Cold email templates, pitch deck template |
 | 3 | **Assessment / Quiz** | 8-15% | 10-30 hrs | Self-discovery, personalization | "What's your GTM maturity score?" |
-| 4 | **Benchmark Report** | 5-12% | 20-40 hrs | Data-driven buyers, PR | "SaaS GTM Benchmarks 2026" |
+| 4 | **Benchmark Report** | 5-12% | 20-40 hrs | Analytical buyers, PR | "SaaS GTM Benchmarks 2026" |
 | 5 | **Checklist / Playbook** | 5-10% | 5-10 hrs | Action-oriented, time-pressed | "Pre-Launch Checklist (52 items)" |
 | 6 | **Mini-Course (email)** | 3-8% | 10-20 hrs | Education, trust-building | "5-Day Cold Email Mastery" |
 | 7 | **Ebook / Whitepaper** | 1-3% | 20-60 hrs | Legacy format — avoid unless uniquely valuable | |

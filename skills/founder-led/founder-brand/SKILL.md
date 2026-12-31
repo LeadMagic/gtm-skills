@@ -13,7 +13,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.2.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [personal-brand, linkedin, content, founder, thought-leadership]
   related_skills:
@@ -148,7 +148,7 @@ Podcast guesting is inbound (they ask you). Media features start appearing.
 Pitch yourself to publications your ICP reads:
 
 - What unique data do you have? "We analyzed X thousand [data points] and
-  found Y." Data-driven pitches get picked up.
+  found Y." Original-research pitches get picked up.
 - What contrarian opinion do you hold? "Everyone says X. Our data shows Y."
 - What story can only you tell? Your specific experience building in your
   specific market.

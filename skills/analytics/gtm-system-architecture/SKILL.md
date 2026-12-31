@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [gtm, system-design, revenue-architecture, operating-model]
   related_skills: [gtm-metrics, pipeline-management, marketing-strategy, sales-team-building]

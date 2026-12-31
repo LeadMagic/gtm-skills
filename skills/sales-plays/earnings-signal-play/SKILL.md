@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: sales-plays
   tags: [sales-plays, earnings, public-companies, trigger-based, enterprise]
   related_skills: [cold-email-strategy, meeting-prep, pipeline-management, account-selection, competitive-intel]

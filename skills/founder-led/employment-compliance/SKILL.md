@@ -13,7 +13,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [employment, hr, contractor, compliance, offer-letter, handbook, termination]
   related_skills: [first-hires-playbook, hiring-contractors, legal-for-founders, equity-management, business-insurance]

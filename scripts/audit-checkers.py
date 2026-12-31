@@ -3,13 +3,31 @@
 
 from __future__ import annotations
 
+import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 TIMEOUT_SECONDS = 5
+
+
+def headings_only_skeleton(template: Path) -> str:
+    """Extract H1/H2 headings outside code fences to build a hollow skeleton."""
+    lines = template.read_text(encoding="utf-8", errors="replace").splitlines()
+    in_code = False
+    headings: list[str] = []
+    for line in lines:
+        if line.strip().startswith("```"):
+            in_code = not in_code
+            continue
+        if not in_code and re.match(r"^#{1,2}\s+\S", line):
+            headings.append(line.strip())
+    if not headings:
+        headings = ["## Context", "## Summary", "## Quality Check"]
+    return "\n\n".join(headings) + "\n"
 
 
 def main() -> int:
@@ -54,6 +72,27 @@ def main() -> int:
                 failures.append(
                     f"{rel}: unfilled output-template exit was {blank.returncode}, expected 1"
                 )
+
+            with tempfile.NamedTemporaryFile(
+                "w", encoding="utf-8", suffix=".md", delete=False
+            ) as tmp:
+                tmp.write(headings_only_skeleton(template))
+                skeleton_path = Path(tmp.name)
+            try:
+                hollow = subprocess.run(
+                    [sys.executable, str(checker), str(skeleton_path)],
+                    cwd=skill_dir,
+                    capture_output=True,
+                    text=True,
+                    timeout=TIMEOUT_SECONDS,
+                    check=False,
+                )
+            finally:
+                skeleton_path.unlink(missing_ok=True)
+            if hollow.returncode != 1:
+                failures.append(
+                    f"{rel}: headings-only skeleton exit was {hollow.returncode}, expected 1"
+                )
         except subprocess.TimeoutExpired:
             failures.append(f"{rel}: exceeded {TIMEOUT_SECONDS}s timeout")
 
@@ -63,7 +102,10 @@ def main() -> int:
             print(f"FAIL: {failure}")
         return 1
 
-    print(f"Checker audit passed: {len(checkers)} executable checkers reject usage errors and unfilled templates.")
+    print(
+        f"Checker audit passed: {len(checkers)} executable checkers reject usage errors, "
+        "unfilled templates, and headings-only skeletons."
+    )
     return 0
 
 

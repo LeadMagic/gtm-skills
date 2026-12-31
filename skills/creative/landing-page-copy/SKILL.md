@@ -13,14 +13,14 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.1"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [landing-page, copywriting, conversion, hero-copy, cta, social-proof, a-b-testing]
   related_skills: [copywriting, landing-pages, v0-lander, vibe-marketing, a-b-testing, design-system-gtm, ui-ux-gtm]
   frameworks:
     - "Joanna Wiebe (Copyhackers) — Conversion copywriting, 'Start with the problem, not the product'"
     - "Oli Gardner (Unbounce) — Attention-driven design, conversion-centered design"
-    - "Peep Laja (CXL/Wynter) — Data-driven copy, message testing"
+    - "Peep Laja (CXL/Wynter) — Evidence-backed copy, message testing"
     - "Harry Dry (Marketing Examples) — Show, don't tell. Visual proof over claims."
     - "Claude Hopkins — Scientific Advertising (1923). 'The only purpose of advertising is to make sales.'"
     - "Eugene Schwartz — Breakthrough Advertising. 'Copy cannot create desire. It can only channel it.'"
@@ -96,7 +96,7 @@ never scroll past the hero. You have 3-5 seconds before they leave.
 
 **Headline rules (Wiebe + Gardner):**
 - Under 12 words. 6-8 is the sweet spot.
-- No jargon. No "revolutionary," "advanced," "best-in-class."
+- No jargon. No "revolutionary," "advanced," "industry-leading."
 - Specific over clever. "47% reply rate" > "Unlock email potential"
 - The visitor should know what you do AND why they should care in one read
 

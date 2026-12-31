@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [ab-testing, experimentation, statistical-significance, copy-testing, optimization, ice, pie]
   related_skills: [campaign-analytics, cold-email-copywriting, landing-pages, cold-email-strategy]

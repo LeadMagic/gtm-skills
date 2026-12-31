@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [paid-ads, advertising, linkedin, google, meta, acquisition]
   related_skills: [ad-creative-strategy, a-b-testing, attribution, gtm-metrics]

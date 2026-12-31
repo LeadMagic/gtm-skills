@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [attribution, multi-touch, utm, roi, channel, marketing-analytics, campaign-roi]
   related_skills: [campaign-analytics, gtm-metrics, pipeline-management, crm-integration]
@@ -47,7 +47,7 @@ This skill draws from the following established methodologies:
 
 - **Full Circle Insights (Salesforce-native)** — Attribution built inside the CRM rather than appended to it. The implicit criticism of marketing-platform-first attribution is that it misses sales touches. Full Circle captures both marketing and sales activity within the CRM.
 
-- **Google Analytics — Attribution Models** — The most accessible attribution implementation, now with data-driven attribution as the default in GA4. Google's shift from rules-based to machine-learning-based attribution reflects the industry trend toward algorithmic models.
+- **Google Analytics — Attribution Models** — The most accessible attribution implementation, now with algorithmic attribution as the default in GA4. Google's shift from rules-based to machine-learning-based attribution reflects the industry trend toward algorithmic models.
 
 - **DreamData — B2B Attribution** — Account-based attribution for companies where multiple stakeholders influence a deal. Critical distinction: person-level attribution credits the individual who converted; account-level attribution distributes credit across the buying group.
 
@@ -182,7 +182,7 @@ Build and compare multiple attribution models:
 **Model 7 (Advanced): Custom Weighted / Algorithmic Attribution**
 - Use machine learning (Shapley values, Markov chains) to determine touch weights from historical data.
 - Best for: companies with 500+ closed-won deals and reliable touch data.
-- Available in: Google Analytics 4 (data-driven attribution), Bizible, DreamData, CaliberMind.
+- Available in: Google Analytics 4 (algorithmic attribution), Bizible, DreamData, CaliberMind.
 - If implementing custom: use logistic regression with conversion as the dependent variable and touch channel counts as independent variables to estimate channel coefficients.
 
 ### Phase 5: Model Comparison and Selection

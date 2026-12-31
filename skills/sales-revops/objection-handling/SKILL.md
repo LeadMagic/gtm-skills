@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: sales-revops
   tags: [objections, sales, handling, playbooks]
   related_skills: [buyer-indecision, battlecard-builder, competitive-intel, cold-email-copywriting, demo-scripts, pipeline-management]

@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: foundation
   tags: [buyer-psychology, decision-science, transparency, trust, Cialdini]
   related_skills: [positioning-messaging, pitch-deck-builder, competitive-intel, transparency-selling, pricing-strategy]

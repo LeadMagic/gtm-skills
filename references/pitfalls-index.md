@@ -1,6 +1,6 @@
 # GTM Skills — Common Pitfalls Index
 
-Auto-generated from skill `## Common Pitfalls` sections. **1079 pitfalls** across **211** skills (211 total). Regenerate: `npm run build`.
+Auto-generated from skill `## Common Pitfalls` sections. **1135 pitfalls** across **226** skills (226 total). Regenerate: `npm run build`.
 
 Agents: load the source skill for full context, fixes, and quality checks — this index is for discovery and cross-skill pattern matching.
 
@@ -429,6 +429,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Measuring activity instead of outcomes.** — "# of QBRs completed" is an activity metric. "% of QBRs that uncovered expansion opportunities" is an outcome metric. Fix: Every CS metric should tie to revenue or retention.
 - **Champion churn undetected.** — Your champion leaves the company and you find out 3 months later when the contract doesn't renew. Fix: Automated job change monitoring (LinkedIn alerts, LeadMagic Job Change, manual LinkedIn check quarterly).
 
+### cs-capability-model (`cs-capability-model`)
+
+- **Assigning two Accountable owners in RACI.** — "Shared accountability" means nobody owns the outcome. *Fix:* Lock exactly one `A` per capability per segment.
+- **Omitting Onboarding and Engineering Assist from Cost-to-Serve.** — Counting only CSM salary hides 30–50% of true post-sale COGS. *Fix:* Include all four labor buckets as % of ARR.
+- **Letting Enterprise CSMs act as Concierge Support.** — High-paid strategic CSMs answering password/API tickets destroy capacity. *Fix:* Enforce ticket deflection and Support SLA routing.
+- **Skipping the Commit step in ABC²AI.** — Success plans written only by the CSM without customer executive sign-off sit unused. *Fix:* Require explicit customer sponsor commitment before execution.
+
 ### cs-playbooks (`cs-playbooks`)
 
 - **Measuring activity, not outcomes** — — logins are not value. Map customer Desired Outcomes and measure progress toward them.
@@ -461,6 +468,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Your metrics, not theirs** — — "you logged in 50 times" means nothing. "Your team reduced time-to-close by 40%" means everything.
 - **No action items** — — a QBR without mutual commitments is a meeting, not a milestone.
 
+### renewal-and-ndr-management (`renewal-and-ndr-management`)
+
+- **Polluting NDR with new-logo ARR** — Counting new customers in Expansion inflates NDR and masks cohort decay.
+- **Missing auto-renewal notice deadlines** — Losing track of a 60-day opt-out window damages buyer trust or forces emergency discounting.
+- **Single-threaded renewals** — If your only contact left 4 months ago, T-30 outreach is already too late; verify multi-threading at T-120.
+- **Confusing GRR (>100% impossible) with NDR** — GRR is capped at 100.0% because it excludes expansion.
+
 ### sla-management (`sla-management`)
 
 - **Overpromising SLAs.** — "We respond in 15 minutes to everyone" with a 2-person team = broken promise within 24 hours. Fix: Set SLAs your team can meet 95%+ of the time. Underpromise, overdeliver.
@@ -480,6 +494,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Ignoring the knowledge base.** — Most support volume comes from the same 20 questions. If they're all documented, ticket volume drops 30-60%. Fix: Write articles from actual tickets. Every ticket that gets the same answer 3x becomes a help center article.
 
 ## demand-gen
+
+### brand-demand-allocation (`brand-demand-allocation`)
+
+- **Judging brand spend on 30-day MQL CPA.** — Memory links take quarters to convert into in-market pipeline. *Fix:* Lock a 3–4 quarter review horizon for brand metrics while reviewing activation monthly.
+- **Confusing "gated whitepaper ads" with brand building.** — Gated lead-gen forms optimize for cheap CPLs among non-buyers, not mental availability. *Fix:* Put high-value brand creative in-feed without gates.
+- **Hyper-targeting only 5% in-market accounts.** — Narrow audience lists drive CPMs up and miss future buyers. *Fix:* Reach the full ICP category buying group with light-buyer frequency caps.
+- **Inconsistent creative assets.** — Changing colors, taglines, and formats every campaign prevents memory encoding. *Fix:* Lock 3–5 distinctive assets across every channel.
 
 ### content-syndication (`content-syndication`)
 
@@ -520,7 +541,7 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 ### case-study-builder (`case-study-builder`)
 
 - **No metrics.** — "They love our product" is a testimonial, not a case study. Every case study needs specific, named numbers.
-- **Marketing language in quotes.** — "We leveraged their best-in-class solution" — no human talks like this. Use their actual words.
+- **Marketing language in quotes.** — "We leveraged their industry-leading solution" — no human talks like this. Use their actual words.
 - **Too many results.** — 3-4 metrics max. Pick the strongest ones. More metrics dilute the impact of each.
 - **No customer approval.** — Never publish a case study without written permission. Include the approval step in your process.
 - **One format for everything.** — Sales needs a 1-pager. Marketing needs a story. Website needs both. Build both formats.
@@ -539,7 +560,7 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Two pages pretending to be one.** — If it takes 5 minutes to read, it's a brochure. Cut ruthlessly. Every sentence must earn its space.
 - **Feature list, not benefit list.** — "10GB storage" → "Store 50,000 files without worrying about space."
 - **No CTA.** — What should they do after reading? Visit a URL? Book a call? Email someone? Make it specific.
-- **Generic differentiators.** — "Best-in-class" means nothing. "Only solution that verifies emails in real-time at 99%+ accuracy" means something.
+- **Generic differentiators.** — "Industry-leading" means nothing. "Only solution that verifies emails in real-time at 99%+ accuracy" means something.
 - **person@example.com as contact.** — A one-pager with a generic email address signals "we don't actually want you to reach out."
 
 ### pitch-deck-builder (`pitch-deck-builder`)
@@ -665,6 +686,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Enterprise tier that's just "contact us."** — "Contact us for pricing" without any anchor or range drives away qualified enterprise buyers who need to budget before engaging. Provide a "starting at" price or a range. The actual price can be negotiated up from the starting point.
 - **Pricing that doesn't account for expansion revenue.** — If your model is per-seat, the path to higher NRR is seat expansion. If your model is usage-based, it's consumption growth. If your model is tiered, it's upgrades. Design the tier structure so that expansion is a natural path, not a forced upsell.
 - **Treating pricing as fixed once set.** — Pricing should be reviewed quarterly in early-stage companies and at least annually in scaled companies. Market conditions change, competitors move, and value perception evolves. The pricing strategy document should include a review cadence and triggers for revisiting (e.g., "revisit if win rate drops below X%").
+
+### usage-based-ai-pricing (`usage-based-ai-pricing`)
+
+- **Pricing on raw tokens for business buyers** — Buyers cannot budget around "1M output tokens"; abstract compute into workflow credits or outcomes.
+- **Modeling margin only on P50 average cost** — Heavy agent loops at P95/P99 can turn "unlimited" tiers negative-margin overnight.
+- **Silent overage shock** — Always pair usage meters with Stripe/Metronome 80%/100% threshold alerts and soft caps.
+- **Unreconciled commit math** — Giving 120% bonus credits without updating the effective credit rate breaks overage anchoring.
 
 ### using-gtm-skills (`using-gtm-skills`)
 
@@ -943,6 +971,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Founder discount reflex.** — "They asked for a discount, so I gave them 20%." This trains customers to ask and destroys your pricing integrity. Fix: Concession menu, not straight discounts. "I can't reduce the price, but I can..."
 - **No annual option.** — Monthly billing = monthly churn risk. Annual billing = 12 months of committed revenue, lower churn, better cash flow. Fix: Always offer annual with 10-20% discount. Default to annual on pricing page.
 
+### product-discovery (`product-discovery`)
+
+- **Writing solutions disguised as opportunities.** — *"Users need a bulk CSV importer"* is a solution; *"Ops leads spend 3 hours re-keying account lists"* is an opportunity. *Fix:* Phrase every opportunity as a customer pain or unmet need.
+- **Testing only Usability and skipping Value.** — Users can click through a clean Figma prototype and still never pay for or use the feature. *Fix:* Test Value (willingness to commit time, data, or budget) before writing production code.
+- **Vague test criteria ("see if users like it").** — Qualitative enthusiasm without a threshold creates confirmation bias. *Fix:* Lock numeric pass/fail gates before running the test.
+
 ### saas-metrics-calculator (`saas-metrics-calculator`)
 
 - **Raw-revenue LTV.** — Using total revenue instead of contribution margin. If your gross margin is 70%, raw LTV overstates by 43%. Fix: Always use ARPA × Gross Margin % ÷ Monthly Churn Rate.
@@ -1101,6 +1135,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Ignoring implementation.** — SF $50K year 1 missing from budget.
 - **No allocation to CS/marketing.** — Shared tools need cost split.
 
+### revenue-capacity-planning (`revenue-capacity-planning`)
+
+- **Multiplying street headcount by street quota.** — Ignoring ramp, attainment, and attrition overstates capacity by 25–40%. *Fix:* Always apply ramp curves and P50 attainment + attrition haircuts.
+- **Hiring AEs without funding Marketing/SDR pipeline lead time.** — Adding 5 AEs without 3.5x pipeline coverage produces idle reps and missed quarters. *Fix:* Model the pipeline bridge 1–2 sales cycles ahead of AE start dates.
+- **Carving territories by headcount/geography instead of ICP potential.** — Unequal territories cause top reps to miss while others sandbag. *Fix:* Balance by scored ICP account potential.
+
 ### revops-tech-stack (`revops-tech-stack`)
 
 - **Adding tools before auditing existing ones.** — With 15,000+ vendors (Brinker 2025), the default GTM motion is "there's a tool for that." Fix: run the Phase 1 audit before evaluating any new vendor; close a tool before opening one.
@@ -1117,6 +1157,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Volume over strategy.** — 50 average posts lose to 10 excellent ones that build topical authority. Quality clusters > volume.
 - **No content updates.** — Stale content loses rankings. Refresh top performers quarterly with new data, examples, and links.
 - **Writing for everyone.** — Content that targets "business leaders" targets no one. Write for your specific ICP — their title, their problems, their reading habits.
+
+### earned-media-pr (`earned-media-pr`)
+
+- **Spray-and-pray personal email blasts** — Scraping personal emails destroys domain reputation and alienates reporters; use public newsroom/masthead channels or opt-in media databases.
+- **Confusing an embargo with an exclusive** — Promising "exclusive" access to three reporters simultaneously permanently burns trust.
+- **Hype-adjective soup** — Promotional adjectives like *revolutionary* or *groundbreaking* signal zero substance and trigger instant deletion.
+- **Pitching without a spokesperson ready** — Never send a pitch unless your executive spokesperson has calendar blocks held for interviews that week.
 
 ### inbound-triage (`inbound-triage`)
 
@@ -1285,6 +1332,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Comp plans that reward bad revenue.** — Bookings without NRR. Fix: clawbacks, CRO gates at scale.
 - **Backchannel skip on leader hires.** — Supervisors lie. Fix: 2+ direct report refs.
 
+### product-operations (`product-operations`)
+
+- **Turning Product Ops into "Process Police."** — Heavy templates that slow PMs down get bypassed. *Fix:* Automate telemetry pulls and keep pre-reads to 2 pages.
+- **Listing "Product Team" as AOR owner.** — Group ownership equals zero ownership. *Fix:* Enforce 1 Primary DRI + 1 Backup per Mochary's rule.
+- **Reviewing sprint velocity instead of Product Kata outcomes.** — Shipping 40 tickets that do not move activation is the Build Trap. *Fix:* Open every review with outcome metric movement.
+
 ### revenue-team-onboarding (`revenue-team-onboarding`)
 
 - **Tools day 5.** — Rep sits idle. Fix: RevOps SLA day 0–1.
@@ -1448,6 +1501,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Treating DevRel as lead gen.** — A DevRel team on an SDR quota loses credibility with developers. DevRel earns trust; sales closes.
 - **Confusing the user with the buyer.** — The developer recommends; the economic buyer signs. Enable the champion, sell the buyer (Verna/Bush hybrid).
 
+### devrel-strategy (`devrel-strategy`)
+
+- **Treating DevRel as "developer marketing with stickers."** — Optimizing for booth traffic and swag burns budget without moving Active Dev Users. *Fix:* Enforce the vanity-metric firewall and measure TTV and Revenue Influence.
+- **Sending traffic to broken quickstarts.** — Driving Discover traffic into a 40-minute broken onboarding flow wastes every campaign. *Fix:* Fix Learn → Build friction in Days 1–30 before scaling outreach.
+- **Writing high-level thought leadership instead of runnable code.** — Developers evaluate tools by copying snippets and checking edge cases. *Fix:* Pair every narrative with a working repo or executable quickstart.
+
 ### freemium-optimization (`freemium-optimization`)
 
 - **Optimizing conversion rate instead of full-funnel customers-per-visit.** — A CC-gated trial shows 50%+ conversion but suppresses signup volume 4-6×; end-to-end customer count can be lower than freemium. Fix: always run the full-funnel math before declaring a model "better."
@@ -1463,6 +1522,20 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 
 ## product-marketing
 
+### analyst-relations (`analyst-relations`)
+
+- **Pitching vaporware as GA** — Analysts penalize credibility severely if a "live" feature turns out to be 6 months from beta.
+- **Using a 35-slide sales deck for a 30-minute briefing** — Analysts want dense architecture, customer proof, and roadmap clarity in <=10 slides.
+- **Treating an Inquiry like a Briefing** — Wasting a paid 30-minute Inquiry slot reading slides forfeits the analyst's candid market feedback.
+- **Implying analyst endorsement** — Never claim Gartner, Forrester, or IDC "recommends" or "endorses" your product.
+
+### category-design-narrative (`category-design-narrative`)
+
+- **8-word mouthful category names** — If a buyer cannot say it in one breath on an earnings call or RFP, shorten it to 2–4 words.
+- **Naming a competitor as the Category Enemy** — Attack the legacy *way of working*, not a single vendor — otherwise you validate their category.
+- **Skipping trademark clearance until after launch** — Rebranding a category name 6 months post-launch destroys SEO and analyst momentum.
+- **Spreading launch budget evenly over 12 months** — Concentrate energy into a 90-day lightning strike anchored by one flagship POV asset.
+
 ### customer-research (`customer-research`)
 
 - **Interviewing only happy power users.** — This hides switching friction and lost demand. Fix: sample distinct outcome cohorts.
@@ -1470,6 +1543,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Leading with the product.** — The interview becomes validation theater. Fix: begin with the struggling moment and current alternative.
 - **Producing a research deck nobody uses.** — Insight decays without operational ownership. Fix: attach every finding to a decision, owner, and downstream artifact.
 - **Quote laundering.** — Removing source context makes evidence look more universal than it is. Fix: retain cohort, date, situation, and permission metadata.
+
+### message-testing (`message-testing`)
+
+- **Testing multi-variable rewrites at once.** — Changing headline, layout, pricing, and CTA simultaneously makes it impossible to know what moved the score. *Fix:* Lock design and CTA; test one narrative axis per variant.
+- **Polling internal teams or generic crowds.** — Colleagues know your internal jargon; consumer panels do not feel the B2B pain. *Fix:* Enforce role, company-size, and workflow screener gates.
+- **Collapsing clarity and persuasion into one score.** — A headline can be crystal clear yet irrelevant, or exciting yet unbelievable. *Fix:* Score Comprehension, Relevance, and Believability independently.
+- **Shipping clever slogans over buyer vocabulary.** — Abstract metaphors fail the 5-Second Test. *Fix:* Pull exact nouns and verbs from VoC message mining.
 
 ### win-loss-analysis (`win-loss-analysis`)
 
@@ -1618,6 +1698,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Pitching to one persona in a room of five.** — The CTO and the VP Sales care about different things. Acknowledge all stakeholders.
 - **No clear differentiator moment.** — If the prospect can't name one thing only you do after the demo, you failed to differentiate.
 
+### meddpicc-qualification (`meddpicc-qualification`)
+
+- **Confusing a Coach with a Champion** — A friendly user who likes the demo but cannot get you in front of the Economic Buyer is a Coach, not a Champion.
+- **Empty Paper Process until week of close** — Legal, InfoSec, and Procurement routinely add 3–6 weeks; map them before Proposal.
+- **Rep-invented ROI metrics** — Never mark Metrics `Confirmed` using vendor benchmark math the buyer has not validated.
+- **Advancing stages on activity** — "Demo completed" is an activity, not buyer-evidenced Decision Criteria confirmation.
+
 ### meeting-prep (`meeting-prep`)
 
 - **MEDDICC as a discovery script.** — Running all seven dimensions on a first call feels like an audit. Fix: SPICED first; MEDDICC scores build over calls.
@@ -1625,6 +1712,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Vendor-defined Metrics.** — "You'll save 30%" is not M=2. Fix: buyer must name the KPI and baseline.
 - **Ignoring status quo as Competition.** — "No competitors" still has a competitor: do nothing. Fix: always assess status quo.
 - **SPICED and MEDDICC in separate silos.** — Reps capture Impact in SPICED notes but leave Metrics blank. Fix: Impact field populates Metrics in CRM.
+
+### mutual-action-plans (`mutual-action-plans`)
+
+- **One-sided "Seller Action Plan"** — Listing only rep tasks turns the MAP into a nag list; buyers must co-own every approval step.
+- **Sequential legal + security when they can run in parallel** — Launch InfoSec and Legal redlines concurrently to save 2–3 weeks.
+- **Signature date before PO issuance** — Enterprise procurement often requires an approved PO before DocuSign signature; model PO issuance explicitly.
+- **Stale MAPs** — A MAP not confirmed with the buyer in the last 14 days is fiction; always stamp `Last Confirmed Date`.
 
 ### objection-handling (`objection-handling`)
 
@@ -1658,6 +1752,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **No talk tracks in battlecards.** — A feature comparison table without language the rep can actually say in a call isn't a battlecard — it's a reference doc.
 - **Assets nobody can find.** — PDFs buried in a Drive folder. Build a single access point (Notion, SharePoint, dedicated Slack channel).
 - **Static assets.** — Enablement degrades monthly. Schedule quarterly reviews to update metrics, add new competitors, and retire stale decks.
+
+### solutions-engineering-pov (`solutions-engineering-pov`)
+
+- **Provisioning before criteria are signed** — Never spin up a trial tenant until the Buyer Technical Owner agrees in writing to the Pass/Fail rules.
+- **Missing non-goals** — Without explicit exclusions, buyers treat the POV as free custom implementation.
+- **Testing production PII in a trial** — Always mandate synthetic or masked datasets unless full InfoSec clearance is complete.
+- **No Decision Meeting on the calendar at kickoff** — If the readout isn't booked on Day 1, the POV drifts past End Date.
 
 ### transparency-selling (`transparency-selling`)
 
