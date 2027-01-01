@@ -27,10 +27,7 @@ metadata:
 
 ## Overview
 
-Third-party cookies are dead. Apple ITP, Firefox ETP, and Chrome's phase-out
-have made browser-based tracking unreliable. The future is first-party data
-and server-side measurement — data your customers intentionally share with you
-that survives ad blockers, cookie restrictions, and platform changes.
+Third-party cookies are increasingly unreliable. While Chrome retained third-party cookies with user choice controls, Apple ITP, Firefox ETP, ad blockers, and strict consent laws have degraded browser-based tracking. The durable foundation is first-party data and server-side measurement — data your customers intentionally share with you that survives ad blockers, browser restrictions, and platform changes.
 
 This skill covers the complete measurement stack: 1P vs 3P strategy, pixel
 implementation, UTM architecture, server-side tagging, consent management,
@@ -198,7 +195,7 @@ setup, and conversion event map.
 ## Quality Check
 
 - [ ] All four major pixels installed (LinkedIn, Meta, Google, TikTok)
-- [ ] GA4 configured with conversion events
+- [ ] GA4 configured with key events (and ad platform conversions)
 - [ ] UTM taxonomy documented and enforced
 - [ ] Server-side tagging implemented (or roadmap with timeline)
 - [ ] Consent management active for EU traffic
@@ -222,6 +219,12 @@ setup, and conversion event map.
 
 5. **3P dependency without 1P transition.** 3P data is dying. 1P data is the
    future. Run both now, actively build 1P infrastructure.
+
+## ⚠️ Disclaimer
+
+This skill provides general informational guidance based on publicly available frameworks and operator experience. It is NOT legal advice, privacy counsel, or regulatory compliance certification.
+
+Consult qualified legal and privacy professionals regarding GDPR, ePrivacy, CCPA/CPRA, Global Privacy Control (GPC), and consent requirements before deploying tracking or pixels. This skill does not create a professional-client relationship. See `docs/LEGAL_AND_COMPLIANCE.md`.
 
 ## Execution Artifacts
 

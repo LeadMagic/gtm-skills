@@ -1,8 +1,16 @@
 # Install GTM Agent Skills
 
-GTM Skills follows the [Agent Skills specification](https://agentskills.io/specification). The generated README and `skills.lock` contain the exact current catalog count; installation commands discover skills from the folders on disk. Repository-level reference sources are materialized into the skills that use them, so an installed skill does not depend on the rest of the checkout.
+GTM Skills follows the [Agent Skills specification](https://agentskills.io/specification). The generated README and `skills.lock` contain the exact current catalog count; installation commands discover skills from the folders on disk. Curated role bundles live in `scripts/bundles.json` as the single source of truth. Repository-level reference sources are materialized into the skills that use them, so an installed skill does not depend on the rest of the checkout.
 
-GitHub CLI skill commands are in public preview and require GitHub CLI 2.90.0 or later (verified against `gh` v2.103.3). Check with `gh --version`, preview skills before installing, and review executable scripts before granting a skill user-wide scope.
+## Universal `npx skills` (fastest install)
+
+```bash
+# Interactive install from skills.sh
+npx skills add LeadMagic/gtm-skills
+
+# Install specific skills to specific coding agents
+npx skills add LeadMagic/gtm-skills -s gtm-context-bootstrap,ai-visibility-audit -a claude-code,cursor
+```
 
 ## Interactive wizard (local checkout)
 
@@ -14,16 +22,22 @@ cd gtm-skills
 ./install.sh
 ```
 
-The wizard walks through agent targets, `project` vs `user` scope, and curated bundles, categories, individual skills, or the full catalog. It prints an exact plan with collision counts, asks before writing, and skips existing folders unless `--force` is passed. When `gh skill` is available (`gh skill --help` succeeds) and `--no-gh` is not set, it uses `gh skill install`; otherwise (or with `--no-gh`) it uses a built-in copy path.
+The wizard walks through **29 agent targets**, `project` vs `user` scope, and curated role/bundles (`scripts/bundles.json`), categories, keyword search, individual skills, or the full catalog. It prints an exact plan with collision counts, asks before writing, and skips existing folders unless `--force` is passed. When `gh skill` is available (`gh skill --help` succeeds) and `--no-gh` is not set, it uses `gh skill install`; otherwise (or with `--no-gh`) it uses a built-in copy path that preserves executable `scripts/` permissions.
 
 ## Scriptable CLI flags
 
 Every wizard choice has a flag, so `./install.sh` (or `python3 scripts/install-tui.py`) works non-interactively with `--yes`:
 
 ```bash
-# Dry-run preview of a bundle into a project
-./install.sh --target claude --scope project --bundle buyer-insight \
+# Dry-run preview of a role bundle into a project
+./install.sh --target claude --scope project --bundle essential \
   --project /path/to/project --dry-run
+
+# Use --role alias for --bundle
+./install.sh --target cursor,droid --role sdr-outbound --yes
+
+# Search skills by keyword
+./install.sh --search seo
 
 # Apply a selection across two targets (comma-separated or repeatable flags)
 ./install.sh --target claude,cursor --category foundation,outbound \
@@ -39,7 +53,7 @@ Every wizard choice has a flag, so `./install.sh` (or `python3 scripts/install-t
 Selection and safety flags:
 
 - `--target` (repeatable or comma-separated; accepts keys and aliases, or `all`), `--scope project|user`, `--project <path>`.
-- `--bundle`, `--category`, `--skill`, and `--all` select skills. Repeat or comma-separate any of them.
+- `--bundle` / `--role`, `--category`, `--skill`, and `--all` select skills. Repeat or comma-separate any of them.
 - `--exclude <name,...>` removes specific skill names from the selection (also useful with `--all`).
 - `--dir <path>` installs into an exact directory for every selected target (passes `--dir` to `gh skill` or copies directly). Overrides `--scope` placement.
 - `--no-gh` forces the built-in dependency-free copy mode. Older `gh` binaries without `gh skill` automatically fall back to copy mode.
@@ -49,10 +63,11 @@ Discovery and inspection flags (all exit 0 without installing):
 
 | Flag | Output |
 |---|---|
-| `--list-targets` | All target keys, aliases, `gh_agent` mapping, and project/user paths |
+| `--list-targets` | All 29 target keys, aliases, `gh_agent` mapping, and project/user paths |
 | `--list-categories` | All 25 categories with skill counts |
 | `--list-skills` | Every skill as `category/name` |
-| `--list-bundles` | Curated bundles and their member skills |
+| `--list-bundles` | Curated role bundles from `scripts/bundles.json` and their member skills |
+| `--search <keyword>` | Keyword search across skill slug, category, and description |
 | `--json` | Machine-readable JSON installation plan; prints and exits without changing files |
 | `--status` | Per-target installed GTM skill counts for the selected scope/`--dir` (also works with `--json`) |
 
@@ -121,6 +136,18 @@ Project discovery roots match `gh skill install` on `gh` v2.103.3:
 | `grok` | `.grok/skills/` | `grok` |
 | `warp` | `.agents/skills/` | `warp` |
 | `pi` | `.pi/skills/` | `pi` |
+| `droid` (`factory`, `factory-droid`) | `.factory/skills/` | `universal` |
+| `kiro-cli` (`kiro`) | `.kiro/skills/` | `universal` |
+| `kilo` (`kilocode`) | `.kilocode/skills/` | `universal` |
+| `augment` (`auggie`) | `.augment/skills/` | `universal` |
+| `trae` | `.trae/skills/` | `universal` |
+| `antigravity` | `.agent/skills/` | `universal` |
+| `continue` | `.continue/skills/` | `universal` |
+| `qwen-code` (`qwen`) | `.qwen/skills/` | `universal` |
+| `kimi-cli` (`kimi`) | `.agents/skills/` | `universal` |
+| `devin` | `.devin/skills/` | `universal` |
+| `junie` | `.junie/skills/` | `universal` |
+| `openhands` | `.openhands/skills/` | `universal` |
 
 Run `./install.sh --list-targets` or `gh skill install --help` for the authoritative list in your environment. Multiple targets that share `.agents/skills` reuse the same destination; the installer deduplicates per target and skips folders that already exist unless `--force` is given.
 

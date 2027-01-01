@@ -3,9 +3,9 @@
 # Lifecycle Skill Index
 
 Router for the **lifecycle** skill cluster and cross-category lifecycle work.
-**Canonical stage definitions:** `references/gtm-lifecycle-stages.md` (do not duplicate).
+**Canonical stage definitions:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-lifecycle-stages.md` (do not duplicate).
 
-**Master router:** `foundation/using-gtm-skills` (Pattern 18) · **Category index:** `references/skill-index-master.md` · **Metrics ref:** `references/saas-metrics-reference.md`
+**Master router:** `foundation/using-gtm-skills` (Pattern 18) · **Category index:** `references/skill-index-master.md` · **Metrics ref:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/saas-metrics-reference.md`
 
 ---
 
@@ -14,7 +14,7 @@ Router for the **lifecycle** skill cluster and cross-category lifecycle work.
 | Skill | Lifecycle stage(s) | Use when | Key artifacts |
 |---|---|---|---|
 | `mql-nurture` | Acquisition | MQL scoring, nurture tracks, MQL→SQL | `lifecycle/mql-nurture/templates/output-template.md` |
-| `onboarding-sequences` | Activation | Email/in-app sequences, TTV, aha moment | Skill body + **`references/activation-playbook.md`** |
+| `onboarding-sequences` | Activation | Email/in-app sequences, TTV, aha moment | Skill body + **`https://github.com/LeadMagic/gtm-skills/blob/main/references/activation-playbook.md`** |
 | `lifecycle-drips` | Activation → Referral | Trigger-based lifecycle emails | `lifecycle/lifecycle-drips/templates/output-template.md` |
 | `churn-prediction` | Retention | Risk scoring, early warning | `lifecycle/churn-prediction/templates/output-template.md` |
 | `re-engagement` | Engagement, Retention | Win-back, dormant leads/customers | `lifecycle/re-engagement/templates/output-template.md` |
@@ -37,14 +37,14 @@ Router for the **lifecycle** skill cluster and cross-category lifecycle work.
 
 | Skill | Lifecycle stage(s) | Use when | Key artifacts |
 |---|---|---|---|
-| `churn-prevention` | Retention | Save plays, contraction | `references/gtm-lifecycle-stages.md` (Retention) |
-| `expansion-selling` | Revenue | Upsell, cross-sell | `references/lifecycle-metrics-by-stage.md` (Revenue) |
-| `referral-programs` | Referral | Advocacy mechanics | `references/gtm-lifecycle-stages.md` (Referral) |
+| `churn-prevention` | Retention | Save plays, contraction | `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-lifecycle-stages.md` (Retention) |
+| `expansion-selling` | Revenue | Upsell, cross-sell | `https://github.com/LeadMagic/gtm-skills/blob/main/references/lifecycle-metrics-by-stage.md` (Revenue) |
+| `referral-programs` | Referral | Advocacy mechanics | `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-lifecycle-stages.md` (Referral) |
 | `customer-marketing` | Referral, Awareness | Case studies, community | |
-| `gtm-metrics` | All (board stack) | NRR, CAC, GTM Index | `references/lifecycle-metrics-by-stage.md` · `references/meritech-saas-benchmarks.md` |
+| `gtm-metrics` | All (board stack) | NRR, CAC, GTM Index | `https://github.com/LeadMagic/gtm-skills/blob/main/references/lifecycle-metrics-by-stage.md` · `https://github.com/LeadMagic/gtm-skills/blob/main/references/meritech-saas-benchmarks.md` |
 | `saas-metrics-calculator` | Revenue, Retention | Formulas, scenarios | |
 | `event-analytics` | Activation, Engagement | Product event instrumentation | |
-| `freemium-optimization` | Acquisition, Activation | PLG funnel, PQL | `references/activation-playbook.md` |
+| `freemium-optimization` | Acquisition, Activation | PLG funnel, PQL | `https://github.com/LeadMagic/gtm-skills/blob/main/references/activation-playbook.md` |
 
 ---
 
@@ -66,9 +66,11 @@ Router for the **lifecycle** skill cluster and cross-category lifecycle work.
 | `solo-founder-gtm` | PMF → Activation definition; scale gates |
 | `engineer-to-founder` | PMF tests + scale gates via `solo-founder-gtm/references/pmf-testing-playbook.md`, `pmf-signal-checklist.md`, `scale-readiness-gates.md` |
 | `saas-outcomes` | `journey-stage-gates.md` ↔ lifecycle stage health |
-| `pmf-signal-checklist` | Pre-activation: prove retention pull (`solo-founder-gtm/references/pmf-signal-checklist.md`) |
-| `scale-readiness-gates` | Require green Activation + Acquisition before scale (`solo-founder-gtm/references/scale-readiness-gates.md`) |
 | `gtm-spend-management` | ARR-stage spend guardrails → `gtm-spend-management/references/spend-by-stage.md` |
+
+*Reference playbooks (under `skills/founder-led/solo-founder-gtm/references/`, not standalone skills):*
+- `solo-founder-gtm/references/pmf-signal-checklist.md` — Pre-activation retention-pull checklist
+- `solo-founder-gtm/references/scale-readiness-gates.md` — Green Activation + Acquisition gates before scale
 
 ---
 
@@ -86,9 +88,9 @@ Router for the **lifecycle** skill cluster and cross-category lifecycle work.
 
 | Artifact | Purpose |
 |---|---|
-| `references/gtm-lifecycle-stages.md` | Stage definitions, owners, skill routing |
-| `references/activation-playbook.md` | Activation deep-dive + audit |
-| `references/lifecycle-metrics-by-stage.md` | Formulas + R/Y/G thresholds |
+| `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-lifecycle-stages.md` | Stage definitions, owners, skill routing |
+| `https://github.com/LeadMagic/gtm-skills/blob/main/references/activation-playbook.md` | Activation deep-dive + audit |
+| `https://github.com/LeadMagic/gtm-skills/blob/main/references/lifecycle-metrics-by-stage.md` | Formulas + R/Y/G thresholds |
 | `skills/analytics/gtm-metrics/templates/lifecycle-monitoring-dashboard.md` | Weekly/monthly review template |
 | `skills/analytics/gtm-metrics/templates/stage-health-scorecard.md` | Stage rollup R/Y/G |
 
@@ -98,13 +100,13 @@ Router for the **lifecycle** skill cluster and cross-category lifecycle work.
 
 **Build activation program:**
 ```
-references/activation-playbook.md → customer-onboarding → onboarding-sequences
+https://github.com/LeadMagic/gtm-skills/blob/main/references/activation-playbook.md → customer-onboarding → onboarding-sequences
 → cs-analytics-dashboards → lifecycle-drips (post-activation triggers)
 ```
 
 **Lifecycle metrics system:**
 ```
-references/gtm-lifecycle-stages.md → references/lifecycle-metrics-by-stage.md
+https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-lifecycle-stages.md → https://github.com/LeadMagic/gtm-skills/blob/main/references/lifecycle-metrics-by-stage.md
 → gtm-metrics → skills/analytics/gtm-metrics/templates/lifecycle-monitoring-dashboard.md
 ```
 
@@ -123,7 +125,7 @@ using-gtm-skills (Pattern 18) → references/lifecycle-skill-index.md → skills
 ## Cross-refs
 
 - Master router → `foundation/using-gtm-skills`
-- WbD Bowtie → `references/gtm-lifecycle-stages.md` (Bowtie section)
+- WbD Bowtie → `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-lifecycle-stages.md` (Bowtie section)
 - Experts → `references/experts.md` (WbD, Skok, Lincoln Murphy, Nick Mehta/Gainsight)
-- CS playbook → `references/lincoln-murphy-customer-success.md`
+- CS playbook → `https://github.com/LeadMagic/gtm-skills/blob/main/references/lincoln-murphy-customer-success.md`
 - Pitfalls → `references/pitfalls-index.md`

@@ -51,7 +51,7 @@ Do NOT use for:
 
 - **Upstream skills:** lead-finding (provides the lead list to enrich). gtm-context (provides the ICP that determines what enrichment fields matter). icp-scoring (provides the dimensions to enrich against).
 - **Required inputs:** A lead list with at minimum: company name, company domain, and (for person enrichment) person name and/or LinkedIn URL.
-- **Optional:** API keys for enrichment providers (Apollo, ZoomInfo, PDL, Clearbit, LeadMagic). Clay account for workflow automation.
+- **Optional:** API keys for enrichment providers (Apollo, ZoomInfo, PDL, HubSpot Breeze Intelligence, LeadMagic). Clay account for workflow automation.
 - **Optional tools:** LeadMagic Company Search and People Search APIs for enrichment with high-accuracy firmographic and contact data. LeadMagic Technographics API for technology stack enrichment.
 
 ## Step-by-Step Process
@@ -61,7 +61,7 @@ Do NOT use for:
 Ask all questions at once:
 
 1. Provide the lead list to enrich. What fields are already populated? What fields are missing?
-2. What enrichment providers do you have access to? (Apollo, ZoomInfo, People Data Labs, Clearbit, Cognism, Lusha, Clay, LeadMagic, other.)
+2. What enrichment providers do you have access to? (Apollo, ZoomInfo, People Data Labs, HubSpot Breeze Intelligence, Cognism, Lusha, Clay, LeadMagic, other. Note: Clearbit's standalone free tools were sunset April 30, 2025, with enrichment moved to HubSpot Breeze Intelligence.)
 3. What is your budget per enriched record? (This determines how many waterfall layers to use.)
 4. What enrichment fields are required vs nice-to-have? (Company: employees, revenue, industry, tech stack, funding. Person: email, phone, title, LinkedIn, seniority.)
 5. Are you enriching companies, people, or both?
@@ -149,7 +149,7 @@ Layer 1: Seed Data (no cost)
 └── Trigger: Always runs first
 
 Layer 2: Public/Free Sources (no cost)
-├── Clearbit Reveal (free tier) or similar
+├── Domain WHOIS/DNS/website metadata parsing (Clearbit's free tools were sunset April 30, 2025)
 ├── Extract: basic firmographics from domain
 └── Trigger: Always runs after seed data
 
@@ -160,7 +160,7 @@ Layer 3: Broad-Coverage Provider (cost per record)
 └── Cost: $0.01-$0.05 per record
 
 Layer 4: Specialist Provider (higher cost)
-├── LeadMagic Company Search OR Clearbit Pro
+├── LeadMagic Company Search OR HubSpot Breeze Intelligence
 ├── Extract: fill remaining Tier 1 gaps, add technographics
 └── Trigger: ENRICH when employee_count IS NULL OR industry IS NULL
 └── Cost: $0.02-$0.10 per record
@@ -240,7 +240,7 @@ When multiple providers return data for the same field, resolve conflicts:
 - Use the most recent data point (check enriched_date per source)
 - If providers disagree by <20%, use the average
 - If providers disagree by >20%, flag for review and use the more reputable provider
-- Provider reputation ranking: LeadMagic/ZoomInfo > Apollo > Clearbit > PDL
+- Provider reputation ranking: LeadMagic/ZoomInfo > Apollo > HubSpot Breeze Intelligence > PDL
 
 **Industry Normalization:**
 - Map all provider industry taxonomies to a standard taxonomy (NAICS or custom)
@@ -293,7 +293,7 @@ Deliver the enriched data as two structured tables (Company and Person) with:
 | Layer | Provider | Trigger Condition | Fields Populated | Cost/Record | Records Processed |
 |-------|----------|-------------------|-----------------|-------------|-------------------|
 | 1 | Seed Data | Always | domain, name | $0.00 | [#] |
-| 2 | Clearbit Free | Always | basic firmographics | $0.00 | [#] |
+| 2 | Public/Free Domain Sources | Always | basic firmographics | $0.00 | [#] |
 | 3 | Apollo | employee_count IS NULL | employees, revenue, industry | $0.03 | [#] |
 | 4 | LeadMagic | employee_count IS NULL | employees, tech stack | $0.05 | [#] |
 | 5 | Claude | industry IS NULL | description, norm | $0.02 | [#] |

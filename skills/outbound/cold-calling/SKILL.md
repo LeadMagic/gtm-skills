@@ -164,8 +164,7 @@ Meeting Scheduled · Activated · Not Now · Not Me · Referred · Not Intereste
   context. Parallel dialers create dead-air pauses that trigger spam flags.
 - **Channel match to reachability.** High phone-intent → phone-heavy cadence.
   Low phone-intent → email and LinkedIn. Bad data → nurture, not rep time.
-- **Protect caller reputation.** Rotate caller IDs, monitor spam labels, stay
-  TCPA-compliant.
+- **Protect caller reputation & call-recording consent.** Rotate caller IDs, monitor spam labels, stay TCPA-compliant, and gate any call recording behind counsel-approved disclosures—many US states (e.g., CA, CT, DE, FL, IL, MD, MA, MI, MT, NH, PA, WA) require all-party consent. See `docs/LEGAL_AND_COMPLIANCE.md` (informational only; not legal advice).
 
 ### Phase 6: The Call Structure (Reisert + Pessar + Slocum)
 

@@ -295,7 +295,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Contrast:** **Mark Roberge** = HubSpot sales machine. **Chris Walker** = demand creation / dark social (ungated education) — pair with inbound flywheel, don't conflate (`using-gtm-skills` Pattern 27 + 26).
 
-**Artifacts:** `references/dharmesh-shah-hubspot-inbound.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/dharmesh-shah-hubspot-inbound.md` (canonical)
 
 **Skills:** `content-marketing`, `inbound-triage`, `landing-pages`, `customer-marketing`, `freemium-optimization`, `hubspot-setup`, `gtm-metrics`, `referral-programs`, `website-visitor-identification`, `mql-nurture`
 
@@ -316,9 +316,9 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Skills:** `founder-sales`, `sales-team-building`, `gtm-leadership`, `solo-founder-gtm`, `saas-outcomes`, `gtm-spend-management`, `fundraising-strategy`, `exiting-company`, `board-meeting-prep`, `deal-desk`, `soc2-compliance`, `investor-updates`, Pattern 33
 
-**Crisis comms framing:** Never skip investor updates in bad months; explain stumbles before MRR shows it; own mistakes fast. Source: [Handling Bad News](https://www.saastr.com/handling-bad-news/) · `references/crisis-management-playbook.md`
+**Crisis comms framing:** Never skip investor updates in bad months; explain stumbles before MRR shows it; own mistakes fast. Source: [Handling Bad News](https://www.saastr.com/handling-bad-news/) · `https://github.com/LeadMagic/gtm-skills/blob/main/references/crisis-management-playbook.md`
 
-**GTM security framing:** Treat SOC 2 as a **sales unblock** — most B2B buyers require security assessment before purchase; doing compliance early avoids late-stage procurement stalls. GTM playbooks → `references/security-questionnaire-deal-guide.md`, `references/gtm-data-exchange-playbook.md`. Source: [Just Do The SOC-2](https://www.saastr.com/just-do-the-soc-2/)
+**GTM security framing:** Treat SOC 2 as a **sales unblock** — most B2B buyers require security assessment before purchase; doing compliance early avoids late-stage procurement stalls. GTM playbooks → `https://github.com/LeadMagic/gtm-skills/blob/main/references/security-questionnaire-deal-guide.md`, `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-data-exchange-playbook.md`. Source: [Just Do The SOC-2](https://www.saastr.com/just-do-the-soc-2/)
 
 ---
 
@@ -486,7 +486,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Command of the Message® (Value Messaging Framework) · MEDDICC/MEDDPICC · Competitive Displacement · Manager span of control (6–8 ICs) · Alignment cadence (weekly/monthly/quarterly)
 
-**Artifacts:** `references/force-management-playbook.md` — alignment cadence, reporting structures by ARR, pod economics worksheet, unit economics linkage
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/force-management-playbook.md` — alignment cadence, reporting structures by ARR, pod economics worksheet, unit economics linkage
 
 **Skills:** `sales-enablement`, `sales-team-building`, `pipeline-management`, `meeting-prep`, `sales-coaching`, `objection-handling`, `gtm-leadership`, `gtm-metrics`, `financial-modeling`
 
@@ -677,7 +677,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Teach-Tailor-Take Control · Commercial Teaching Insight · Challenger rep profile · Mobilizer vs Talker stakeholder map
 
-**Artifacts:** `references/brent-adamson-challenger.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/brent-adamson-challenger.md` (canonical)
 
 **Contrast:** **Matthew Dixon** = JOLT + shared Challenger heritage. **Keenan** = gap diagnosis before teaching. **Force Management** = operationalize into Command of the Message.
 
@@ -697,7 +697,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Mindset / Skill set / Tool set · Eat Their Lunch leveling · Self-discipline + accountability · Competitive teaching without hacks
 
-**Artifacts:** `references/anthony-iannarino-sales-discipline.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/anthony-iannarino-sales-discipline.md` (canonical)
 
 **Contrast:** **Jon Barrows** = tactical call drills. **Iannarino** = daily discipline + competitive leveling. **Randy Seidl** = enterprise relationship depth.
 
@@ -716,7 +716,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Great Demo flow · Do Something / Do Again · Cohan **reverse demo** (incumbent walkthrough in discovery) · Discovery-first demo ratio
 
-**Artifacts:** `references/peter-cohan-great-demo.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/peter-cohan-great-demo.md` (canonical)
 
 **Naming:** **Varun Anand / Clay reverse demo** = prospect-led product session. **Cohan reverse demo** = buyer shows incumbent pain first. Cite both contexts.
 
@@ -736,7 +736,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Law of Replacement · Golden Hours (blocked prospecting time) · Five-channel prospecting · Fanatical follow-up cadence
 
-**Artifacts:** `references/jeb-blount-prospecting.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/jeb-blount-prospecting.md` (canonical)
 
 **Contrast:** **Gilkey/Reisert/Pessar/Slocum** = phone mechanics + CRM workflow. **Blount** = daily prospecting **discipline** across channels.
 
@@ -981,11 +981,11 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Must-have basics → Performance boosters → Delighters · Data before AI · RevOps as product (roadmap/intake) · Automate backstage, careful frontstage · Orchestration over tool sprawl
 
-**Artifacts:** `references/gtm-automation-expert-playbook.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-automation-expert-playbook.md` (canonical)
 
 **Skills:** `gtm-operations`, `revops-tech-stack`, `tool-selection-stack`, `clay-automation`, `n8n-automation`, `crm-integration`, `ai-sdr-setup`
 
-**Stack position:** Complements Justin Michael (Sales Borg outbound — Pattern 23), Eric Nowoslawski (email infra — Pattern 15c), Pat Spielmann (copy — Pattern 17). Router → `references/automation-playbook-index.md` + Pattern 30.
+**Stack position:** Complements Justin Michael (Sales Borg outbound — Pattern 23), Eric Nowoslawski (email infra — Pattern 15c), Pat Spielmann (copy — Pattern 17). Router → `https://github.com/LeadMagic/gtm-skills/blob/main/references/automation-playbook-index.md` + Pattern 30.
 
 **Pair with:** Matthew Volm / RevOps Co-op (PM intake) · Cargo.io (orchestration platform category) when evaluating Clay+n8n sprawl.
 
@@ -1306,7 +1306,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Skills:** `domain-infrastructure`, `email-deliverability`, `inbox-setup`, `cold-email-strategy`, `cold-email-copywriting`, `clay-automation`, `sending-platforms`, `smartlead-workflows`, `tool-selection-stack`
 
-**Stack position:** Complements Pat Spielmann / Jordan Crawford / Becc Holland / Guillaume (message + segment) — Eric owns infra, economics gate, and offer-led scale campaigns. Router → `references/gtm-experts-outbound-index.md`.
+**Stack position:** Complements Pat Spielmann / Jordan Crawford / Becc Holland / Guillaume (message + segment) — Eric owns infra, economics gate, and offer-led scale campaigns. Router → `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-experts-outbound-index.md`.
 
 ---
 
@@ -1348,7 +1348,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 ## Phone-First Outbound & Cold Calling
 
-**Router:** `references/cold-calling-experts-index.md` — two bucketing systems (Gilkey dispositions vs Reisert CRM stages). Do not cite phone experts in email-only skills without cross-linking `cold-calling`.
+**Router:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/cold-calling-experts-index.md` — two bucketing systems (Gilkey dispositions vs Reisert CRM stages). Do not cite phone experts in email-only skills without cross-linking `cold-calling`.
 
 ### Joey Gilkey — TitanX (Disposition Science & Phone Intent)
 
@@ -1453,7 +1453,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Desired Outcome (Required Outcome = Desired Outcome + Appropriate Experience) · Success Gap segmentation · CSQL · Time-to-first-value
 
-**Artifacts:** `references/lincoln-murphy-customer-success.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/lincoln-murphy-customer-success.md` (canonical)
 
 **Skills:** `customer-onboarding`, `cs-playbooks`, `churn-prevention`, `qbr-planning`, `expansion-selling`, `onboarding-sequences`
 
@@ -1471,7 +1471,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Health score · Customer lifecycle stages · CS as revenue function · Pulse/community model
 
-**Artifacts:** `references/lincoln-murphy-customer-success.md` (Mehta operational section)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/lincoln-murphy-customer-success.md` (Mehta operational section)
 
 **Contrast:** **Murphy** = outcome strategy. **Mehta/Gainsight** = CS platform + ops playbook. **Benioff** = CS as revenue (enterprise CRM lens).
 
@@ -1508,7 +1508,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Growth loops vs funnels · PQL definition + routing · Sales-assist triggers · Activation event design
 
-**Artifacts:** `references/elena-verna-plg-growth.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/elena-verna-plg-growth.md` (canonical)
 
 **Skills:** `plg-strategy`, `freemium-optimization`, `tracking-plan`, `growth-hacking-tactics`, `gtm-metrics`
 
@@ -1526,7 +1526,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Free-to-Paid Conversion Report (with ChartMogul + ProductLed) · OpenView PLG Index heritage · PLG pricing patterns
 
-**Artifacts:** `references/kyle-poyar-growth-unhinged.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/kyle-poyar-growth-unhinged.md` (canonical)
 
 **Skills:** `plg-strategy`, `freemium-optimization`, `pricing-strategy`, `gtm-metrics`, `saas-metrics-calculator`
 
@@ -1646,7 +1646,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 - ▶ [YouTube @TheSaaSCFO](https://www.youtube.com/@TheSaaSCFO)
 - 🎙 The SaaS CFO Podcast
 
-**Artifacts:** `references/gtm-budget-playbook.md` · `gtm-spend-management`
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-budget-playbook.md` · `gtm-spend-management`
 
 **Skills:** `financial-modeling`, `gtm-tool-cost-model`, `gtm-spend-management`
 
@@ -1664,7 +1664,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Implied ARR (Q revenue × 4) · **Meritech Rule of 40** (growth weighted 3× vs FCF) · Public Magic Number / payback on reported S&M · ~120 public SaaS index cohort
 
-**Artifacts:** `references/meritech-saas-benchmarks.md` (canonical) · `references/benchmark-reconciliation.md` (conflict resolution vs KeyBanc, OpenView, SaaS Capital)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/meritech-saas-benchmarks.md` (canonical) · `https://github.com/LeadMagic/gtm-skills/blob/main/references/benchmark-reconciliation.md` (conflict resolution vs KeyBanc, OpenView, SaaS Capital)
 
 **Skills:** `gtm-metrics`, `saas-metrics-calculator`, `saas-outcomes`, `financial-modeling`, `public-company-gtm-metrics` (Henry Schuck pairing), `fundraising-strategy`, `board-meeting-prep`
 
@@ -1685,7 +1685,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** **Burn Multiple** (net burn ÷ net new ARR) · Efficiency-first scaling · Rule of 40 board lens
 
-**Artifacts:** `references/david-sacks-saas-metrics.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/david-sacks-saas-metrics.md` (canonical)
 
 **Contrast:** **David Skok** = LTV/CAC/payback formulas. **Sacks** = burn multiple + investor efficiency narrative. **Jason Lemkin** = when to hire/spend.
 
@@ -1704,7 +1704,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Rule of 40 (growth + margin) · Cloud index comps · Atlas stage playbooks (PLG, vertical, consumption)
 
-**Artifacts:** `references/bessemer-cloud-atlas.md` (canonical) · `references/benchmark-reconciliation.md`
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/bessemer-cloud-atlas.md` (canonical) · `https://github.com/LeadMagic/gtm-skills/blob/main/references/benchmark-reconciliation.md`
 
 **Contrast:** Bessemer = **VC-stage** benchmarks + essays. Meritech = **public** comps table. Skok = formula definitions.
 
@@ -1740,7 +1740,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Investor-grade books · QBO → NetSuite migration path · SaaS-specific KPI reporting
 
-**Artifacts:** `references/saas-tax-founder-awareness.md` · `references/saas-mrr-accounting-nuances.md` (handoff)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/saas-tax-founder-awareness.md` · `https://github.com/LeadMagic/gtm-skills/blob/main/references/saas-mrr-accounting-nuances.md` (handoff)
 
 **Skills:** `financial-modeling`, `saas-metrics-calculator`, `fundraising-strategy`, `exiting-company`, `founder-comp-playbook`
 
@@ -1810,7 +1810,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 **Public Channels**
 - 🔗 [Accounting and tax services for startups](https://a16z.com/accounting-and-tax-services-for-startups/)
 
-**Skills:** `references/saas-tax-founder-awareness.md`, `fundraising-strategy`
+**Skills:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/saas-tax-founder-awareness.md`, `fundraising-strategy`
 
 ---
 
@@ -1829,7 +1829,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** B2B marketing that feels human · Community-as-product · Drift conversational marketing · Opinionated POV content
 
-**Artifacts:** `references/dave-gerhardt-exit-five.md` (canonical)
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/dave-gerhardt-exit-five.md` (canonical)
 
 **Contrast:** **Chris Walker** = demand creation + dark social measurement. **Gerhardt** = brand voice + marketer community. **Dharmesh Shah** = inbound flywheel capture.
 
@@ -1871,7 +1871,7 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Demand creation > lead capture · Dark social (unmeasurable influence) · Frequency & consistency · Paid social as education · 90-day program evaluation · **Contrast:** visitor ID = measurable site intent; dark social = unmeasurable influence — pair both (`using-gtm-skills` Pattern 26 + 20) · **Contrast:** HubSpot inbound flywheel (Dharmesh Shah) = permission + lifecycle — Pattern 27
 
-**Artifacts:** `references/chris-walker-mental-models.md`
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/chris-walker-mental-models.md`
 
 **Skills:** `content-marketing`, `paid-social-strategy`, `podcast-gtm`, `attribution`, `gtm-metrics`, `gtm-leadership`, `seo-strategy`, `website-visitor-identification`
 
@@ -1894,11 +1894,11 @@ Each entry: role, domain, key frameworks, **public channels** (LinkedIn, X, YouT
 
 **Key Frameworks:** Awareness → Education → Conversion · ICP audience over vanity followers · Multi-channel creator bundles (LinkedIn + newsletter + podcast + co-authored assets) · Problem-first software hooks · Per-creator landing pages + Clay engagement scrape + CRM lookback · Agency-as-mediator · 90-day campaign evaluation · Bi-weekly brand reviews
 
-**Artifacts:** `references/aneesh-wishly-b2b-influencer.md` (canonical) · `references/b2b-influencer-strategy.md` · `references/b2b-influencer-measurement.md` · `skills/growth/customer-marketing/templates/b2b-influencer-program-brief.md` · `skills/growth/customer-marketing/templates/influencer-partnership-scorecard.md`
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/aneesh-wishly-b2b-influencer.md` (canonical) · `https://github.com/LeadMagic/gtm-skills/blob/main/references/b2b-influencer-strategy.md` · `https://github.com/LeadMagic/gtm-skills/blob/main/references/b2b-influencer-measurement.md` · `skills/growth/customer-marketing/templates/b2b-influencer-program-brief.md` · `skills/growth/customer-marketing/templates/influencer-partnership-scorecard.md`
 
 **Skills:** `customer-marketing`, `social-selling`, `gtm-metrics`, `campaign-governance`, `content-marketing`
 
-**Cross-links:** Chris Walker (dark social) · Varun Anand (creator flywheel) · Morgan J. Ingram (Wishly roster + `sales-navigator-prospecting`) · `strategic-gifting` · `references/gtm-lifecycle-stages.md` (Awareness)
+**Cross-links:** Chris Walker (dark social) · Varun Anand (creator flywheel) · Morgan J. Ingram (Wishly roster + `sales-navigator-prospecting`) · `strategic-gifting` · `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-lifecycle-stages.md` (Awareness)
 
 ---
 
@@ -2076,7 +2076,7 @@ Organic reach, Live content engines, and Sales Navigator prospecting — three l
 
 **Key Frameworks:** Keyword difficulty + traffic potential · Content clusters · Skyscraper technique · Technical SEO audits
 
-**Artifacts:** `references/seo-strategy-playbook.md`
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/seo-strategy-playbook.md`
 
 **Skills:** `seo-strategy`, `pillar-pages`, `pseo-strategy`, `faq-seo`, `aeo-strategy`
 
@@ -2196,7 +2196,7 @@ Organic reach, Live content engines, and Sales Navigator prospecting — three l
 
 ---
 
-**Router:** `references/saas-pr-crisis-experts.md` · **Playbook:** `references/crisis-management-playbook.md`
+**Router:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/saas-pr-crisis-experts.md` · **Playbook:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/crisis-management-playbook.md`
 
 **Not crisis-PR canonical:** Greg Head (Practical Founders — marketing/growth) · Brendan Gahan (creator economy)
 
@@ -2216,7 +2216,7 @@ Organic reach, Live content engines, and Sales Navigator prospecting — three l
 
 **Key Frameworks:** Trust Center as default security response · Trust Collaborator role for sales · Proactive sales partnership (don't be the blocker)
 
-**Artifacts:** `references/security-questionnaire-deal-guide.md` · `deal-desk` enterprise security phase
+**Artifacts:** `https://github.com/LeadMagic/gtm-skills/blob/main/references/security-questionnaire-deal-guide.md` · `deal-desk` enterprise security phase
 
 **Skills:** `deal-desk`, `security-assessments`, `soc2-compliance`, `customer-onboarding`
 
@@ -2831,6 +2831,380 @@ Founder-specific comp (payroll % ARR, offer walkthrough, negotiation scripts) �
 
 ---
 
+### Brian Balfour — Reforge
+
+**Role:** Founder & CEO, Reforge; former VP Growth, HubSpot
+**Domain:** Retention curves, PMF flattening, growth loops, and acquisition-retention fit
+
+**Public Channels**
+- 🔗 [brianbalfour.com](https://brianbalfour.com/) · [reforge.com](https://www.reforge.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/bbalfour/)
+
+**Key Frameworks:** Retention Curve Flattening · Four Fits Framework · Growth Loops
+
+**Skills:** `cohort-retention-analysis`, `plg-strategy`
+
+---
+
+### Lenny Rachitsky — Lenny's Newsletter & Podcast
+
+**Role:** Author, *Lenny's Newsletter*; host, *Lenny's Podcast*; former Product Lead, Airbnb
+**Domain:** B2B SaaS retention benchmarks, PLG activation, and product-growth operating benchmarks
+
+**Public Channels**
+- 🔗 [lennysnewsletter.com](https://www.lennysnewsletter.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/lennyrachitsky/)
+
+**Key Frameworks:** B2B SaaS Good-vs-Great Retention Benchmarks · PLG Activation & Conversion Benchmarks
+
+**Skills:** `cohort-retention-analysis`
+
+---
+
+### Michael Kaminsky — Recast
+
+**Role:** Co-founder & CEO, Recast; author *Locally Optimistic*
+**Domain:** Bayesian Marketing Mix Modeling (MMM), incrementality-first measurement, and geo-experiments
+
+**Public Channels**
+- 🔗 [getrecast.com](https://getrecast.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/michael-kaminsky/)
+
+**Key Frameworks:** Incrementality-First Measurement · MMM + Geo-Lift Calibration Loop · Adstock & Diminishing Returns
+
+**Skills:** `incrementality-mmm`
+
+---
+
+### Eric Seufert — Mobile Dev Memo
+
+**Role:** Founder, Heracles Capital; author *Mobile Dev Memo* and *Freemium Economics*
+**Domain:** Causal marketing measurement, incrementality testing, and paid acquisition unit economics
+
+**Public Channels**
+- 🔗 [mobiledevmemo.com](https://mobiledevmemo.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/ericseufert/)
+
+**Key Frameworks:** Incrementality vs. Attribution Triangulation · Media Mix Marginal ROI · Post-ATT Measurement
+
+**Skills:** `incrementality-mmm`
+
+---
+
+### Benn Stancil — Benn's Substack / Mode
+
+**Role:** Co-founder & CTO, Mode Analytics; author *benn.substack.com*
+**Domain:** Modern data stack, operational analytics, and warehouse-native Reverse-ETL activation
+
+**Public Channels**
+- 🔗 [benn.substack.com](https://benn.substack.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/benn-stancil/)
+
+**Key Frameworks:** Operational Analytics · Warehouse-as-Source-of-Truth · Metrics Layer
+
+**Skills:** `reverse-etl-activation`
+
+---
+
+### Amanda Natividad — SparkToro
+
+**Role:** VP of Marketing, SparkToro
+**Domain:** Zero-click marketing, AI search brand visibility, and audience research
+
+**Public Channels**
+- 🔗 [sparktoro.com](https://sparktoro.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/amandanat/)
+
+**Key Frameworks:** Zero-Click Content · AI Visibility & Brand Mention Research
+
+**Skills:** `ai-visibility-audit`
+
+---
+
+### Kevin Indig — Growth Memo
+
+**Role:** Growth Advisor; author *Growth Memo*; former VP SEO, Shopify
+**Domain:** AI search citation studies, organic content decay, and enterprise SEO strategy
+
+**Public Channels**
+- 🔗 [kevin-indig.com](https://www.kevin-indig.com/) · [growth-memo.com](https://www.growth-memo.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/kevinindig/)
+
+**Key Frameworks:** AI Search Citation & Traffic Studies · Content Decay & Pruning Thresholds · Growth Memo SEO Audits
+
+**Skills:** `ai-visibility-audit`, `content-decay-pruning`
+
+---
+
+### Michael King — iPullRank
+
+**Role:** Founder & CEO, iPullRank
+**Domain:** Relevance engineering, query fan-out, and generative AI search optimization
+
+**Public Channels**
+- 🔗 [ipullrank.com](https://ipullrank.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/michaelkingphilly/)
+
+**Key Frameworks:** Query Fan-Out · Relevance Engineering · Passage-Level Retrieval Optimization
+
+**Skills:** `ai-visibility-audit`
+
+---
+
+### Aleyda Solis — Orainti
+
+**Role:** International SEO Consultant & Founder, Orainti; author *SEOFOMO*
+**Domain:** Large-scale technical SEO, faceted/pSEO architecture, and content consolidation
+
+**Public Channels**
+- 🔗 [aleydasolis.com](https://www.aleydasolis.com/) · [seofomo.co](https://www.seofomo.co/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/aleyda/)
+
+**Key Frameworks:** SEO Content Consolidation & Pruning Matrix · Large-Scale & Faceted SEO Architecture
+
+**Skills:** `content-decay-pruning`, `pseo-indexation-scaling`
+
+---
+
+### Patrick Stox — Ahrefs
+
+**Role:** Product Advisor, Technical SEO & Brand Ambassador, Ahrefs
+**Domain:** Technical SEO, crawl budget management, and large-scale indexation diagnostics
+
+**Public Channels**
+- 🔗 [ahrefs.com/blog/author/patrick-stox](https://ahrefs.com/blog/author/patrick-stox/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/patrickstox/)
+
+**Key Frameworks:** Crawl Budget Optimization · Indexation Control & Canonicalization
+
+**Skills:** `pseo-indexation-scaling`
+
+---
+
+### Jamie Indigo — Not a Robot
+
+**Role:** Senior Technical SEO Consultant & Founder, Not a Robot
+**Domain:** Crawl budget, server log-file analysis, and rendering diagnostics for large sites
+
+**Public Channels**
+- 🔗 [notarobot.com](https://www.notarobot.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jamieindigo/)
+
+**Key Frameworks:** Log-File Crawl Diagnostics · Bot Budget & Facet Governance
+
+**Skills:** `pseo-indexation-scaling`
+
+---
+
+### Jarno van Driel — Structured Data & Entity SEO
+
+**Role:** Structured Data & Semantic Search Specialist
+**Domain:** Schema.org entity graphs, `@id` linking, and JSON-LD implementation patterns
+
+**Public Channels**
+- 🔗 [schema.org](https://schema.org/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jarnovandriel/)
+
+**Key Frameworks:** Connected Schema.org Entity Graph · `@id` Cross-Page Entity Linking
+
+**Skills:** `schema-markup`
+
+---
+
+### Martha van Berkel — Schema App
+
+**Role:** Co-founder & CEO, Schema App
+**Domain:** Enterprise connected entity graphs, semantic SEO, and structured data ROI
+
+**Public Channels**
+- 🔗 [schemaapp.com](https://www.schemaapp.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/marthavanberkel/)
+
+**Key Frameworks:** Connected Entity Graph Architecture · Enterprise Schema Governance
+
+**Skills:** `schema-markup`
+
+---
+
+### Matt Fisher — LeanData
+
+**Role:** RevOps & Routing Architecture Leader (LeanData ecosystem)
+**Domain:** Lead-to-account matching, routing graphs, and SLA orchestration
+
+**Public Channels**
+- 🔗 [leandata.com](https://www.leandata.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/mattfisherleandata/)
+
+**Key Frameworks:** Fuzzy Lead-to-Account Matching · Decision-Tree Routing Graphs
+
+**Skills:** `lead-to-account-routing`
+
+---
+
+### Alina Vandenberghe — Chili Piper
+
+**Role:** Co-founder & Co-CEO, Chili Piper
+**Domain:** Speed-to-lead, instant inbound scheduling, and fair round-robin distribution
+
+**Public Channels**
+- 🔗 [chilipiper.com](https://www.chilipiper.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/alinav/)
+
+**Key Frameworks:** Speed-to-Lead <5 Minute SLA · Weighted Round-Robin & Instant Handoff
+
+**Skills:** `lead-to-account-routing`
+
+---
+
+### John Doerr — Kleiner Perkins
+
+**Role:** Chair, Kleiner Perkins; author *Measure What Matters*
+**Domain:** Objectives and Key Results (OKRs), vertical alignment, and CFRs
+
+**Public Channels**
+- 🔗 [whatmatters.com](https://www.whatmatters.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/johndoerr/)
+
+**Key Frameworks:** OKRs (Committed vs. Aspirational) · CFRs (Conversations, Feedback, Recognition)
+
+**Skills:** `annual-gtm-okr-planning`
+
+---
+
+### Christina Wodtke — Radical Focus
+
+**Role:** Author *Radical Focus*; Stanford University Lecturer
+**Domain:** Weekly OKR execution cadence, four-square tracking, and team focus
+
+**Public Channels**
+- 🔗 [eleganthack.com](https://eleganthack.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/christinawodtke/)
+
+**Key Frameworks:** Radical Focus Four-Square · Weekly Monday/Friday OKR Cadence
+
+**Skills:** `annual-gtm-okr-planning`
+
+---
+
+### Geoff Smart & Randy Street — ghSMART
+
+**Role:** Chairman & Managing Partner, ghSMART; co-authors *Who: The A Method for Hiring*
+**Domain:** Executive hiring scorecards, structured career interviews, and A-player selection
+
+**Public Channels**
+- 🔗 [ghsmart.com](https://ghsmart.com/)
+- 💼 [LinkedIn — Geoff Smart](https://www.linkedin.com/in/geoffsmart/)
+
+**Key Frameworks:** The A Method (Scorecard, Source, Select, Sell) · Mission / Outcomes / Competencies Scorecard
+
+**Skills:** `executive-hiring-scorecards`
+
+---
+
+### Brad Smart — Topgrading
+
+**Role:** Founder, Topgrading; author *Topgrading*
+**Domain:** Chronological career interviews and TORC (Threat of Reference Check) triangulation
+
+**Public Channels**
+- 🔗 [topgrading.com](https://topgrading.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/bradsmart/)
+
+**Key Frameworks:** Chronological Topgrading Interview · TORC Reference Triangulation
+
+**Skills:** `executive-hiring-scorecards`
+
+---
+
+### Colin Bryar & Bill Carr — Working Backwards
+
+**Role:** Former Amazon VPs; co-authors *Working Backwards*
+**Domain:** Amazon Weekly Business Reviews (WBRs), 6-page narrative memos, and single-threaded leaders
+
+**Public Channels**
+- 🔗 [workingbackwards.com](https://www.workingbackwards.com/)
+- 💼 [LinkedIn — Colin Bryar](https://www.linkedin.com/in/colinbryar/)
+
+**Key Frameworks:** Weekly Business Review (WBR) · 6-Page Narrative Memo · Input vs. Output Metrics
+
+**Skills:** `executive-operating-cadence`
+
+---
+
+### Andy Grove — Intel / High Output Management
+
+**Role:** Former CEO, Intel; author *High Output Management*
+**Domain:** Managerial leverage, leading indicators, and operational review cadences
+
+**Public Channels**
+- 🔗 [intel.com](https://www.intel.com/)
+
+**Key Frameworks:** Managerial Leverage · Leading vs. Coincident Indicators · 1:1 & Staff Meeting Cadence
+
+**Skills:** `executive-operating-cadence`
+
+---
+
+### Brian Halligan — HubSpot
+
+**Role:** Co-founder & Executive Chair, HubSpot
+**Domain:** Inbound marketing flywheels and free-tool acquisition engines
+
+**Public Channels**
+- 🔗 [hubspot.com](https://www.hubspot.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/brianhalligan/)
+
+**Key Frameworks:** Inbound Flywheel · Free-Tool Acquisition Loop (Website Grader)
+
+**Skills:** `free-tool-growth`
+
+---
+
+### Oli Gardner — Unbounce
+
+**Role:** Co-founder, Unbounce
+**Domain:** Conversion-centered design, attention ratio, and message match for signup flows
+
+**Public Channels**
+- 🔗 [unbounce.com](https://unbounce.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/oligardner/)
+
+**Key Frameworks:** Attention Ratio (1:1) · Message Match · Conversion-Centered Design
+
+**Skills:** `signup-flow-cro`
+
+---
+
+### Jimmy Daly — Superpath
+
+**Role:** Co-founder & CEO, Superpath
+**Domain:** Bottom-of-funnel (BOFU) comparison content strategy and B2B content economics
+
+**Public Channels**
+- 🔗 [superpath.co](https://www.superpath.co/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jimmydaly/)
+
+**Key Frameworks:** BOFU Comparison Content Strategy · Pain-Point SEO & Commercial Intent
+
+**Skills:** `comparison-pages`
+
+---
+
+### Ryan Law — Ahrefs
+
+**Role:** Director of Content Marketing, Ahrefs
+**Domain:** Commercial-intent BOFU content, product-led comparison pages, and editorial differentiation
+
+**Public Channels**
+- 🔗 [ahrefs.com/blog/author/ryan-law](https://ahrefs.com/blog/author/ryan-law/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/thinkingslow/)
+
+**Key Frameworks:** Commercial-Intent BOFU Content Playbook · Product-Led Comparison Differentiation
+
+**Skills:** `comparison-pages`
+
+---
+
 ## Index by Skill Cluster
 
 | Cluster | Lead experts |
@@ -2885,7 +3259,7 @@ Founder-specific comp (payroll % ARR, offer walkthrough, negotiation scripts) �
 | HR GTM / People Ops | Stacey Nordwall, Pavilion (Sam Jacobs), Bridge Group, Roberge |
 | Legal GTM / commercial | Eunice Buhler (G2), Ironclad CLM, a16z commercial counsel, Lemkin/Vanta security timing |
 | RevOps automation | Jen Igartua (Go Nimbly), Matthew Volm (RevOps Co-op) — `gtm-automation-expert-playbook.md` |
-| Automation playbooks | `references/automation-playbook-index.md` (38 playbooks) |
+| Automation playbooks | `https://github.com/LeadMagic/gtm-skills/blob/main/references/automation-playbook-index.md` (38 playbooks) |
 
 ---
 

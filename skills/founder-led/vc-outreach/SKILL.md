@@ -402,6 +402,12 @@ Before delivering, verify:
    1,000 times. Fix: Real urgency is traction and competing term sheets, not
    fabricated deadlines.
 
+## ⚠️ Disclaimer
+
+This skill provides general informational guidance based on publicly available frameworks and operator experience. It is NOT legal advice, accounting advice, tax advice, financial advice, securities advice, or professional services advice.
+
+Consult qualified professionals for your specific situation — securities attorneys for fundraising/disclosures, CPAs for tax and accounting, and licensed advisors where required. This skill does not create a professional-client relationship. See `docs/LEGAL_AND_COMPLIANCE.md`.
+
 ## Execution Artifacts
 
 - `references/framework-notes.md` — Named frameworks and reference tables

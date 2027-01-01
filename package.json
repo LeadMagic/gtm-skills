@@ -1,7 +1,7 @@
 {
   "name": "gtm-skills",
   "version": "0.29.0",
-  "description": "226 production GTM Agent Skills for Claude Code, Codex, GitHub Copilot, and other AI agents\u2014buyer research, sales, outbound, RevOps, SEO, ABM, PLG, customer success, and automation with source-backed playbooks, templates, and QA scripts.",
+  "description": "244 production GTM Agent Skills for Claude Code, Codex, GitHub Copilot, and other AI agents\u2014buyer research, sales, outbound, RevOps, SEO, ABM, PLG, customer success, and automation with source-backed playbooks, templates, and QA scripts.",
   "keywords": [
     "abm",
     "agent-skills",
@@ -41,7 +41,7 @@
     "win-loss-analysis"
   ],
   "license": "MIT",
-  "author": "jesse",
+  "author": "Lead Magic Corporation",
   "repository": {
     "type": "git",
     "url": "https://github.com/LeadMagic/gtm-skills.git"

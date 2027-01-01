@@ -22,7 +22,7 @@ metadata:
     - "Amplitude — Product analytics and behavioral cohorts"
     - "PostHog — Open-source product analytics"
     - "Mixpanel — Event-based analytics"
-    - "Google Analytics 4 (GA4) — Web analytics and conversions"
+    - "Google Analytics 4 (GA4) — Web analytics and key events"
     - "Elena Verna (Reforge/Amplitude) — PLG analytics models"
     - "Brian Balfour (Reforge) — Growth models and tracking"
     - "OpenView — PLG benchmarks and metrics"
@@ -47,7 +47,7 @@ and the analytics stack that makes it all work together.
 - **Amplitude** — Product analytics and behavioral cohorts
 - **PostHog** — Open-source product analytics
 - **Mixpanel** — Event-based analytics
-- **Google Analytics 4 (GA4)** — Web analytics and conversions
+- **Google Analytics 4 (GA4)** — Web analytics and key events
 - **Elena Verna (Reforge/Amplitude)** — PLG analytics models
 - **Brian Balfour (Reforge) — Growth models and tracking** — Growth loops — acquisition/retention loops, not funnel-only thinking.
 - **OpenView — PLG benchmarks and metrics** — Expansion SaaS benchmarks — PLG, sales-assist, and GTM efficiency.
@@ -117,7 +117,7 @@ SHEET 3: DESTINATIONS
 | Destination | Purpose | Events Routed | Owner |
 |---|---|---|---|
 | Amplitude | Product analytics — retention, funnels, cohorts | All usage + account events | Product |
-| GA4 | Web analytics — traffic, conversions, ad attribution | Page views, signups, conversions | Marketing |
+| GA4 | Web analytics — traffic, key events, ad attribution | Page views, signups, key events | Marketing |
 | HubSpot | CRM — lead scoring, lifecycle stages | Account events, email events | RevOps |
 | Intercom | Event-triggered messaging | All usage + milestone events | CS |
 | Data Warehouse | BI — cross-functional reporting | All events | Data |
@@ -211,7 +211,7 @@ Server-side GTM (sGTM) — ADVANCED:
 □ All pixels documented: what fires when, what data it sends
 □ Regular audit: remove unused pixels (they slow down the page)
 □ GDPR: marketing pixels only fire with consent
-□ CCPA: "Do Not Sell" respected — data sharing pixels disabled
+□ CCPA/CPRA: "Do Not Sell or Share" & Global Privacy Control (GPC) signals respected — data sharing pixels disabled
 ```
 
 ### Phase 4: Attribution Architecture

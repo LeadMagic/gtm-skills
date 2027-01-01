@@ -2,7 +2,7 @@
 
 # GTM Skills — Master Skill Index
 
-One-page map of **226 skills** across **25 categories**. Load `foundation/using-gtm-skills` first for patterns and workflows.
+One-page map of **244 skills** across **25 categories**. Load `foundation/using-gtm-skills` first for patterns and workflows.
 
 **Master router:** `skills/foundation/using-gtm-skills/SKILL.md`
 
@@ -10,17 +10,17 @@ One-page map of **226 skills** across **25 categories**. Load `foundation/using-
 
 | Index | Path | Use when |
 |---|---|---|
-| Expert catalog | `references/experts.md` | Named practitioner lookup (156 entries) |
-| Outbound experts | `references/gtm-experts-outbound-index.md` | Cold email + discovery routing |
-| Cold calling experts | `references/cold-calling-experts-index.md` | Phone-first outbound |
-| Automation playbooks | `references/automation-playbook-index.md` | Clay, n8n, sequencing, LeadMagic (38 playbooks) |
+| Expert catalog | `references/experts.md` | Named practitioner lookup (181 entries) |
+| Outbound experts | `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-experts-outbound-index.md` | Cold email + discovery routing |
+| Cold calling experts | `https://github.com/LeadMagic/gtm-skills/blob/main/references/cold-calling-experts-index.md` | Phone-first outbound |
+| Automation playbooks | `https://github.com/LeadMagic/gtm-skills/blob/main/references/automation-playbook-index.md` | Clay, n8n, sequencing, LeadMagic (38 playbooks) |
 | Lifecycle router | `references/lifecycle-skill-index.md` | Stage-based skill selection |
-| Lifecycle stages | `references/gtm-lifecycle-stages.md` | Canonical 7-stage definitions |
+| Lifecycle stages | `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-lifecycle-stages.md` | Canonical 7-stage definitions |
 | GTM ops router | `skills/gtm-ops/gtm-operations/references/gtm-ops-skill-index.md` | RevOps + spend cluster |
 | Pitfalls catalog | `references/pitfalls-index.md` | Cross-skill mistake patterns |
-| GTM glossary | `references/gtm-glossary.md` | Shared terminology |
-| SaaS metrics ref | `references/saas-metrics-reference.md` | Benchmark formulas |
-| SEO playbook | `references/seo-strategy-playbook.md` | Product-led SEO stack |
+| GTM glossary | `https://github.com/LeadMagic/gtm-skills/blob/main/references/gtm-glossary.md` | Shared terminology |
+| SaaS metrics ref | `https://github.com/LeadMagic/gtm-skills/blob/main/references/saas-metrics-reference.md` | Benchmark formulas |
+| SEO playbook | `https://github.com/LeadMagic/gtm-skills/blob/main/references/seo-strategy-playbook.md` | Product-led SEO stack |
 
 ## Categories (25)
 
@@ -38,7 +38,7 @@ Tiered ABM plays, gifting, multi-thread orchestration. **Start skill:** `abm-str
 | `multi-thread-orchestration` | Orchestrates multi-threaded engagement across a buying committee: stakeholder maps, paral… |
 | `strategic-gifting` | Strategic B2B gifting — John Ruhlin Giftology, Sendoso/Alyce/Reachdesk platforms, buyer g… |
 
-### Analytics & Measurement (`analytics/`) — 13 skills
+### Analytics & Measurement (`analytics/`) — 11 skills
 
 Attribution, experiments, GTM metrics, tracking plans. **Start skill:** `gtm-metrics`
 
@@ -48,17 +48,15 @@ Attribution, experiments, GTM metrics, tracking plans. **Start skill:** `gtm-met
 | `a-b-testing` | Design statistically sound GTM experiments for copy, channels, landing pages, sequencing,… |
 | `attribution` | Build practical B2B attribution models across first touch, lead creation, opportunity cre… |
 | `campaign-analytics` | Analyze campaign performance from deliverability through revenue: delivery, engagement, r… |
-| `deliverability-monitoring` | Monitor outbound deliverability health across domains, inboxes, DNS, bounces, spam placem… |
+| `cohort-retention-analysis` | Use when building warehouse-native SQL cohort retention analyses, logo vs. NRR/GRR matric… |
 | `event-analytics` | Customer event analytics across every GTM system — Intercom, Zendesk, Salesforce, HubSpot… |
-| `growth-experimentation` | Build a growth experimentation system — ICE scoring, growth sprints, experiment design, s… |
 | `gtm-metrics` | Build a GTM metrics system for SaaS: funnel conversion, pipeline velocity, win rates, CAC… |
 | `gtm-system-architecture` | Design a complete GTM operating system — revenue model, data model, operating model, grow… |
-| `marketing-strategy` | Build complete B2B marketing strategies — channel mix, budget allocation, content strateg… |
-| `paid-advertising` | Build and manage paid advertising campaigns across B2B platforms — LinkedIn Ads, Google A… |
+| `incrementality-mmm` | Use when designing causal marketing measurement beyond last-click attribution, including… |
 | `proactive-alerts` | Set up proactive GTM alert systems — CRM pipeline alerts, buying signal notifications, Sl… |
 | `tracking-plan` | Master analytics tracking plan for PLG and B2B SaaS — unified event taxonomy, pixel strat… |
 
-### Automation & Integrations (`automation/`) — 12 skills
+### Automation & Integrations (`automation/`) — 13 skills
 
 Clay, n8n, CRM setup, enrichment waterfalls. **Start skill:** `clay-automation`
 
@@ -72,26 +70,32 @@ Clay, n8n, CRM setup, enrichment waterfalls. **Start skill:** `clay-automation`
 | `hubspot-setup` | Set up HubSpot for B2B SaaS GTM — CRM configuration, deal pipelines, lifecycle stages, ma… |
 | `mcp-setup` | Configure Model Context Protocol servers for GTM workflows — server selection, tool scope… |
 | `n8n-automation` | Build n8n workflows for GTM automation — triggers, webhook-to-enrichment-to-CRM pipelines… |
+| `reverse-etl-activation` | Use when syncing warehouse-computed PQLs, PQAs, usage thresholds, or churn-risk scores fr… |
 | `salesforce-setup` | Set up Salesforce for B2B SaaS GTM — object model, opportunity pipelines, lead management… |
 | `skills-lock` | Generate and verify a deterministic SHA-256 inventory for every packaged file in an Agent… |
 | `tool-selection-stack` | Build the right GTM tool stack for any stage — solo founder ($100/mo), small team ($500/m… |
 | `waterfall-enrichment` | Design multi-provider enrichment waterfalls — provider ordering by cost-per-hit, 3 separa… |
 
-### Content & SEO (`content-seo/`) — 7 skills
+### Content & SEO (`content-seo/`) — 12 skills
 
 SEO strategy, technical audits, pillars, pSEO, AEO, citations. **Start skill:** `seo-strategy`
 
 | Skill | One-line |
 |---|---|
 | `aeo-strategy` | Builds an answer engine optimization (AEO/GEO) plan so content gets cited by ChatGPT, Per… |
+| `ai-visibility-audit` | Use when auditing brand visibility, citations, and Share-of-Model across ChatGPT, Perplex… |
 | `citation-harvesting` | Builds backlinks and brand citations through digital PR: expert-source platforms (Qwoted,… |
+| `content-decay-pruning` | Use when diagnosing organic traffic decay, keyword cannibalization, or thin content from… |
+| `content-led-growth` | Content-led growth strategy for B2B SaaS founders. Use when building a founder-led conten… |
 | `faq-seo` | Builds question-driven FAQ content that wins featured snippets and People Also Ask placem… |
 | `pillar-pages` | Designs pillar pages and topic clusters: hub page outlines, cluster keyword maps, and int… |
+| `pseo-indexation-scaling` | Use when scaling programmatic SEO from 1,000 to 1,000,000+ pages. Produces an XML sitemap… |
 | `pseo-strategy` | Plans programmatic SEO: template-driven pages for long-tail keyword patterns, data source… |
+| `schema-markup` | Use when designing B2B SaaS JSON-LD structured data, entity @id graphs, or page-type sche… |
 | `seo-strategy` | Builds a B2B SEO strategy: keyword research by funnel stage, content architecture, techni… |
 | `technical-seo-audit` | Audit a website's technical SEO across crawl access, indexing controls, canonicalization,… |
 
-### Creative & AI Content (`creative/`) — 12 skills
+### Creative & AI Content (`creative/`) — 11 skills
 
 Vibe marketing, AI content/video, copywriting, growth hacks. **Start skill:** `vibe-marketing`
 
@@ -103,7 +107,6 @@ Vibe marketing, AI content/video, copywriting, growth hacks. **Start skill:** `v
 | `content-distribution` | Distribute content across channels for maximum reach — multi-platform repurposing, syndic… |
 | `copywriting` | Write marketing copy that converts — landing pages, ads, emails, social, headlines, and b… |
 | `graphic-design-gtm` | Create GTM visual assets — social graphics, ad creatives, pitch deck design, one-pager la… |
-| `growth-hacking-tactics` | Tactical growth hacking playbook — rapid experimentation, growth loops, viral mechanics,… |
 | `landing-page-copy` | Landing page copywriting strategy — conversion copy frameworks, hero headline patterns, v… |
 | `social-media-strategy` | Build and execute social media strategy for B2B — LinkedIn, X/Twitter, posting cadence, e… |
 | `v0-lander` | Step-by-step guide to building GTM landing pages with v0 by Vercel — the AI generative UI… |
@@ -126,7 +129,7 @@ Onboarding, CS playbooks, SLAs, headless support. **Start skill:** `customer-onb
 | `sla-management` | Design and manage customer support SLAs — service level agreements, ticket priority matri… |
 | `support-tool-stack` | Customer support platform selection, setup, and optimization — Intercom, Zendesk, Front,… |
 
-### Demand Generation (`demand-gen/`) — 5 skills
+### Demand Generation (`demand-gen/`) — 8 skills
 
 Webinars, podcasts, paid social, syndication. **Start skill:** `webinar-strategy`
 
@@ -134,17 +137,21 @@ Webinars, podcasts, paid social, syndication. **Start skill:** `webinar-strategy
 |---|---|
 | `brand-demand-allocation` | Allocate B2B SaaS marketing budget between brand building and demand activation using the… |
 | `content-syndication` | Plans content syndication across paid and organic channels: content atomization with Ross… |
+| `lead-magnets` | Create lead magnets that convert qualified buyers: calculators, checklists, teardown offe… |
+| `marketing-strategy` | Build complete B2B marketing strategies — channel mix, budget allocation, content strateg… |
+| `paid-advertising` | Build and manage paid advertising campaigns across B2B platforms — LinkedIn Ads, Google A… |
 | `paid-social-strategy` | Builds a B2B paid social plan across LinkedIn, Meta, and TikTok: platform selection, audi… |
 | `podcast-gtm` | Turns podcast guesting into a GTM channel: show targeting, booking pitches, interview pre… |
 | `webinar-strategy` | Plans demand-gen webinars: topic selection, speaker sourcing, promotion cadence, run-of-s… |
 
-### Design & Collateral (`design/`) — 7 skills
+### Design & Collateral (`design/`) — 8 skills
 
 Pitch decks, battlecards, ROI calculators, brand systems. **Start skill:** `pitch-deck-builder`
 
 | Skill | One-line |
 |---|---|
 | `battlecard-builder` | Create competitive battlecards — FIA Framework (Fact → Impact → Act), Why We Win/Why We L… |
+| `brand-kit` | Build a complete brand kit for B2B SaaS — logo design and usage, color palette, typograph… |
 | `case-study-builder` | Create customer case studies in sales-ready format — Challenge→Solution→Results structure… |
 | `design-system-gtm` | Define brand-context for AI agents — visual identity systems, voice/tone guides, color pa… |
 | `one-pager-builder` | Create one-page sales documents — product overviews, meeting leave-behinds, champion enab… |
@@ -152,7 +159,7 @@ Pitch decks, battlecards, ROI calculators, brand systems. **Start skill:** `pitc
 | `roi-calculator` | Build ROI calculators and business cases — 3-scenario projections (conservative, moderate… |
 | `ui-ux-gtm` | Design GTM UI/UX patterns — landing pages (hero, proof, CTA), forms (progressive disclosu… |
 
-### Events & Field (`events/`) — 3 skills
+### Events & Field (`events/`) — 4 skills
 
 Conferences, field marketing, event-driven outreach. **Start skill:** `conference-strategy`
 
@@ -160,9 +167,10 @@ Conferences, field marketing, event-driven outreach. **Start skill:** `conferenc
 |---|---|
 | `conference-strategy` | Plans a conference program: event selection, sponsorship ROI, speaking (CFP) submissions,… |
 | `event-driven-outreach` | Builds outbound sequences around conference and event attendance: pre-event research and… |
+| `events-planning` | Plan and execute B2B events — conferences, webinars, dinners, happy hours, trade shows, a… |
 | `field-marketing` | Plans field marketing: regional events, executive dinners, roadshows, and customer adviso… |
 
-### Foundation & ICP (`foundation/`) — 10 skills
+### Foundation & ICP (`foundation/`) — 11 skills
 
 Context bootstrap, ICP, positioning, pricing, master router. **Start skill:** `using-gtm-skills`
 
@@ -175,11 +183,12 @@ Context bootstrap, ICP, positioning, pricing, master router. **Start skill:** `u
 | `icp-scoring` | Score and tier ICP-fit accounts using firmographic, technographic, intent, pain, and timi… |
 | `icp-targeting-tiers` | Define ICP differences across small business, mid-market, and enterprise — buying process… |
 | `positioning-messaging` | Build positioning and messaging from category, ICP, alternatives, differentiated value, p… |
+| `pricing-psychology` | SaaS pricing psychology and tactics for B2B founders. Use when designing pricing tiers, t… |
 | `pricing-strategy` | Design SaaS pricing strategy using willingness-to-pay research, packaging, value metrics,… |
 | `usage-based-ai-pricing` | Use when designing AI usage-based, credit-based, or hybrid commit pricing, modeling LLM/i… |
 | `using-gtm-skills` | Route a go-to-market request to the right GTM Skills, install or verify the catalog, and… |
 
-### Founder-Led GTM (`founder-led/`) — 42 skills
+### Founder-Led GTM (`founder-led/`) — 28 skills
 
 Fundraising, hiring, legal, founder sales, solo GTM. **Start skill:** `solo-founder-gtm`
 
@@ -187,16 +196,13 @@ Fundraising, hiring, legal, founder sales, solo GTM. **Start skill:** `solo-foun
 |---|---|
 | `advisor-recruitment` | Strategic advisor recruitment for B2B SaaS founders. Use when building advisory board, re… |
 | `board-meeting-prep` | Board meeting preparation for B2B SaaS founders. Use when preparing quarterly board meeti… |
-| `brand-kit` | Build a complete brand kit for B2B SaaS — logo design and usage, color palette, typograph… |
 | `building-saas` | Build a SaaS company from idea to scale — product development, architecture decisions, pr… |
 | `business-insurance` | Maps the business insurance a SaaS company needs by stage: Tech E&O, cyber liability, D&O… |
 | `co-founder-dynamics` | Complete co-founder playbook for technical founders — finding co-founders, equity splits… |
-| `content-led-growth` | Content-led growth strategy for B2B SaaS founders. Use when building a founder-led conten… |
 | `data-privacy-compliance` | Data privacy compliance for B2B SaaS — GDPR, CCPA/CPRA, ePrivacy Directive, cookie consen… |
 | `employment-compliance` | Employment law and compliance for B2B SaaS founders — contractor vs employee classificati… |
 | `engineer-to-founder` | Translate engineering strengths into founder-led GTM: customer discovery, positioning, de… |
 | `equity-management` | Complete equity management for SaaS founders — cap tables, 409A valuations, option pools… |
-| `events-planning` | Plan and execute B2B events — conferences, webinars, dinners, happy hours, trade shows, a… |
 | `exiting-company` | Prepare a SaaS company for acquisition or exit — valuation drivers by buyer type (strateg… |
 | `financial-modeling` | SaaS financial modeling for founders — operating model, runway, headcount, DCF valuation,… |
 | `first-hires-playbook` | Complete playbook for founder's first 10 hires beyond sales. Use when hiring first engine… |
@@ -204,54 +210,51 @@ Fundraising, hiring, legal, founder sales, solo GTM. **Start skill:** `solo-foun
 | `founder-comp-playbook` | Founder guide to GTM compensation — what you can afford, how to set OTE and equity, budge… |
 | `founder-sales` | Founder-led sales playbook for $0-5M ARR stages. Use when founder is primary seller, buil… |
 | `fundraising-strategy` | Complete fundraising strategy for B2B SaaS founders. Use when preparing to raise seed/Ser… |
-| `gtm-recruiting` | GTM recruiting playbook — active sourcing, passive candidate outreach, offer negotiation,… |
-| `gtm-role-descriptions` | GTM job descriptions, org structure, and compensation — role-by-role JD templates, revenu… |
 | `hiring-agencies` | Evaluate, hire, and manage GTM agencies — outbound, RevOps/Clay, demand gen, design, and… |
-| `hiring-by-role` | Role-specific hiring guides for B2B SaaS — interview questions, evaluation criteria, scor… |
 | `hiring-contractors` | Hire and manage contractors for SaaS startups — where to find them, how to structure enga… |
 | `investor-updates` | Write investor updates that build confidence and surface help — monthly format, board dec… |
-| `job-posting-strategy` | Complete job posting and distribution strategy for B2B SaaS companies — where to post by… |
-| `launch-planning` | Plan product and feature launches across owned, earned, community, partner, and outbound… |
-| `lead-magnets` | Create lead magnets that convert qualified buyers: calculators, checklists, teardown offe… |
 | `legal-for-founders` | Covers founder legal basics with step-by-step checklists: incorporation (Delaware C-Corp… |
-| `partner-programs` | Design partner programs for startups: partner ICP, co-marketing offers, referral mechanic… |
-| `pricing-psychology` | SaaS pricing psychology and tactics for B2B founders. Use when designing pricing tiers, t… |
-| `product-discovery` | Run continuous SaaS product discovery using Teresa Torres Opportunity Solution Trees, Mar… |
 | `saas-metrics-calculator` | Calculate and interpret SaaS metrics for founders: MRR, ARR, NRR, GRR, churn, CAC payback… |
 | `saas-outcomes` | SaaS company outcomes — valuation methods, bootstrap vs VC paths, end-goal decision frame… |
-| `sales-team-building` | Build a B2B sales team from first hire to scale — hiring sequence by ARR stage, WbD POD s… |
 | `security-assessments` | Security assessment and vendor risk management for B2B SaaS — penetration testing, vulner… |
 | `soc2-compliance` | Achieve SOC2 Type II compliance for SaaS companies — readiness assessment, control implem… |
 | `solo-founder-gtm` | Build lean GTM as a solo founder or bootstrapper — tool stacks by revenue stage, AI agent… |
 | `startup-communities` | Use startup communities as a GTM channel without spamming: community selection, trust-bui… |
 | `vc-outreach` | Plan investor outreach for startups: target investor list, warm intro paths, cold email,… |
-| `vendor-contracts` | Vendor contracts, MSAs, DPAs, and procurement for B2B SaaS — master service agreements, s… |
 | `yc-ecosystem` | Navigate the public YC ecosystem for founder GTM: company research, batch mapping, outrea… |
 
-### Growth & Expansion (`growth/`) — 5 skills
+### Growth & Expansion (`growth/`) — 8 skills
 
 Referrals, expansion, churn prevention, reviews. **Start skill:** `expansion-selling`
 
 | Skill | One-line |
 |---|---|
+| `cancel-save-dunning` | Use when building or fixing self-serve SaaS cancellation save flows and failed-payment du… |
 | `churn-prevention` | Build churn prevention systems — early warning signal detection, customer health scoring,… |
 | `customer-marketing` | Customer marketing and advocacy programs — case studies, testimonials, customer reference… |
 | `expansion-selling` | Complete expansion and upsell playbook for B2B SaaS — consumption-based upsell triggers,… |
+| `growth-experimentation` | Build a growth experimentation system — ICE scoring, growth sprints, experiment design, s… |
+| `growth-hacking-tactics` | Tactical growth hacking playbook — rapid experimentation, growth loops, viral mechanics,… |
 | `referral-programs` | Design customer and partner referral programs — 3-tier comp structure, double-sided incen… |
 | `review-platforms` | B2B review site strategy — G2, Capterra, TrustRadius, Gartner Peer Insights, and Product… |
 
-### GTM Operations (`gtm-ops/`) — 6 skills
+### GTM Operations (`gtm-ops/`) — 11 skills
 
 RevOps stack, spend, PM/RACI, campaign governance. **Start skill:** `gtm-operations`
 
 | Skill | One-line |
 |---|---|
 | `campaign-governance` | Sets campaign governance: naming conventions, UTM standards, campaign hierarchy, launch R… |
+| `crm-data-hygiene` | Use when cleaning duplicate CRM records, standardizing picklists, or setting up field-lev… |
+| `crm-lifecycle-architecture` | Use when designing a platform-agnostic B2B CRM data model, canonical object ERD, or reven… |
+| `crm-migration-playbook` | Use when migrating B2B CRM data between HubSpot, Salesforce, or Attio, consolidating mult… |
 | `gtm-operations` | Build a GTM operations / RevOps function — tech stack architecture, process design, data… |
 | `gtm-spend-management` | GTM spend management — Ramp corporate cards, virtual cards per vendor, SaaS vendor roster… |
 | `gtm-tool-cost-model` | GTM tool cost modeling — per-seat licensing, usage-based fees, cloud infra, enrichment cr… |
+| `lead-to-account-routing` | Use when designing or fixing enterprise CRM lead-to-account (L2A) matching and ownership… |
 | `revenue-capacity-planning` | Build a bottom-up SaaS revenue capacity plan using rep ramp curves, P50 attainment and at… |
 | `revops-tech-stack` | Design, audit, and consolidate the RevOps technology stack — CRM, enrichment, sequencing,… |
+| `vendor-contracts` | Vendor contracts, MSAs, DPAs, and procurement for B2B SaaS — master service agreements, s… |
 
 ### Inbound & PLG-adjacent (`inbound/`) — 9 skills
 
@@ -294,20 +297,29 @@ MQL nurture, onboarding drips, churn, re-engagement. **Start skill:** `mql-nurtu
 | `onboarding-sequences` | Designs customer onboarding sequences: time-to-first-value targets, activation milestones… |
 | `re-engagement` | Designs re-engagement for dormant leads and inactive customers: win-back sequences, react… |
 
-### Leadership & Coaching (`management-leadership/`) — 6 skills
+### Leadership & Coaching (`management-leadership/`) — 15 skills
 
 GTM leadership, coaching, onboarding, exec comp. **Start skill:** `gtm-leadership`
 
 | Skill | One-line |
 |---|---|
+| `annual-gtm-okr-planning` | Use when running company-wide annual GTM strategy and OKR planning, translating ARR and N… |
 | `executive-compensation` | Canonical GTM compensation strategy — philosophy, role-by-role plans, stage- appropriate… |
+| `executive-hiring-scorecards` | Use when hiring a VP Sales, CMO, CCO, VP RevOps, or CRO and building an outcome-based exe… |
+| `executive-operating-cadence` | Use when designing an internal GTM executive operating rhythm across WBR, MBR, and intern… |
 | `gtm-leadership` | GTM leadership playbook for revenue leaders — how to hire and fire sales talent, run diff… |
+| `gtm-recruiting` | GTM recruiting playbook — active sourcing, passive candidate outreach, offer negotiation,… |
+| `gtm-role-descriptions` | GTM job descriptions, org structure, and compensation — role-by-role JD templates, revenu… |
+| `hiring-by-role` | Role-specific hiring guides for B2B SaaS — interview questions, evaluation criteria, scor… |
+| `job-posting-strategy` | Complete job posting and distribution strategy for B2B SaaS companies — where to post by… |
+| `product-discovery` | Run continuous SaaS product discovery using Teresa Torres Opportunity Solution Trees, Mar… |
 | `product-operations` | Build a Product Operations function using Melissa Perri & Denise Tilles's 3 Pillars (Data… |
 | `revenue-team-onboarding` | Revenue team onboarding — security access provisioning, ramp schedules, 30-60-90 plans, S… |
 | `sales-coaching` | Sales coaching system — REKS diagnosis (Jacco van der Kooij / Winning by Design), MEDDICC… |
+| `sales-team-building` | Build a B2B sales team from first hire to scale — hiring sequence by ARR stage, WbD POD s… |
 | `team-management` | Team management for startup leaders — 1:1s, performance reviews, goal setting (OKRs), del… |
 
-### Outbound (`outbound/`) — 10 skills
+### Outbound (`outbound/`) — 11 skills
 
 Cold email, calling, deliverability, domains, replies. **Start skill:** `cold-email-strategy`
 
@@ -316,6 +328,7 @@ Cold email, calling, deliverability, domains, replies. **Start skill:** `cold-em
 | `cold-calling` | Build and execute B2B cold calling programs — phone intent scoring, disposition bucketing… |
 | `cold-email-copywriting` | Writes high-converting cold email copy using the 3-line framework, proven subject line pa… |
 | `cold-email-strategy` | Design or audit a cold-email sequence architecture: audience and trigger, offer, touch ca… |
+| `deliverability-monitoring` | Monitor outbound deliverability health across domains, inboxes, DNS, bounces, spam placem… |
 | `domain-infrastructure` | Designs and provisions the domain and mailbox infrastructure for cold email outreach: sec… |
 | `email-deliverability` | Sets up and monitors email deliverability infrastructure including SPF, DKIM, DMARC confi… |
 | `inbox-setup` | Set up cold email inbox infrastructure from scratch — Google Workspace, Microsoft 365, an… |
@@ -324,7 +337,7 @@ Cold email, calling, deliverability, domains, replies. **Start skill:** `cold-em
 | `reply-handling` | Classifies and automates responses to cold email replies using an 8-category taxonomy, au… |
 | `sending-platforms` | Compares, selects, and configures cold email sending platforms: Smartlead, Instantly, Sal… |
 
-### Partnerships (`partnerships/`) — 3 skills
+### Partnerships (`partnerships/`) — 4 skills
 
 Co-marketing, integrations, partner strategy. **Start skill:** `partnership-strategy`
 
@@ -332,9 +345,10 @@ Co-marketing, integrations, partner strategy. **Start skill:** `partnership-stra
 |---|---|
 | `co-marketing` | Plans co-marketing campaigns with partners: joint webinars, co-branded content, audience… |
 | `integration-partnerships` | Builds go-to-market for technology integration partnerships: partner selection, integrati… |
+| `partner-programs` | Design partner programs for startups: partner ICP, co-marketing offers, referral mechanic… |
 | `partnership-strategy` | Designs a partner program: partner types, recruitment, enablement, co-marketing, and reve… |
 
-### Product-Led Growth (`product-led-growth/`) — 4 skills
+### Product-Led Growth (`product-led-growth/`) — 6 skills
 
 PLG strategy, freemium optimization, developer GTM. **Start skill:** `plg-strategy`
 
@@ -342,10 +356,12 @@ PLG strategy, freemium optimization, developer GTM. **Start skill:** `plg-strate
 |---|---|
 | `developer-gtm` | Build a developer go-to-market motion the way Vercel, Stripe, and Twilio do — open-source… |
 | `devrel-strategy` | Build a developer relations (DevRel) growth strategy with 3 North Star metrics (Active De… |
+| `free-tool-growth` | Use when designing an engineering-as-marketing free interactive web tool (calculator, gra… |
 | `freemium-optimization` | Freemium and free trial conversion optimization — model selection with full-funnel math,… |
 | `plg-strategy` | Design product-led growth motions — freemium vs free trial, PQL scoring, self-serve conve… |
+| `signup-flow-cro` | Use when optimizing self-serve B2B SaaS registration and signup conversion rates. Produce… |
 
-### Product Marketing & Buyer Insight (`product-marketing/`) — 5 skills
+### Product Marketing & Buyer Insight (`product-marketing/`) — 7 skills
 
 Customer research, buying journeys, and win/loss learning. **Start skill:** `customer-research`
 
@@ -353,7 +369,9 @@ Customer research, buying journeys, and win/loss learning. **Start skill:** `cus
 |---|---|
 | `analyst-relations` | Use when planning B2B industry analyst relations, preparing Gartner Magic Quadrant, Forre… |
 | `category-design-narrative` | Use when defining a new market category, crafting a Strategic Narrative or Category POV,… |
+| `comparison-pages` | Use when creating high-intent bottom-of-funnel SEO comparison pages ("Us vs. Competitor"… |
 | `customer-research` | Run evidence-led B2B customer and buyer research that produces a recruiting plan, intervi… |
+| `launch-planning` | Plan product and feature launches across owned, earned, community, partner, and outbound… |
 | `message-testing` | Design and execute B2B SaaS message testing using 5-Second tests, ICP panel screening, si… |
 | `win-loss-analysis` | Build a neutral B2B win-loss program that interviews recent buyers, codes decision driver… |
 

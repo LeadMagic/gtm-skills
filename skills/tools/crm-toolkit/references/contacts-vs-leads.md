@@ -120,7 +120,7 @@ No Lead object. Qualification is **attributes + lists**, not object conversion.
 | PLG signups | Contact + Account API | Contact + Company | Person + Company |
 | High inbound junk | Lead object | Lifecycle + scoring | Lists + status field |
 | SDR → AE handoff | Lead convert + Opp | Lifecycle SQL → Deal | List + Deal create |
-| Marketing automation | Pardot/MC (complex) | Native Marketing Hub | Webhooks + external |
+| Marketing automation | Marketing Cloud Account Engagement (Pardot) | Native Marketing Hub | Webhooks + external |
 | Founder-led <$2M ARR | Overkill | ✓ Starter/Pro | ✓ |
 
 ## Implementation Rules (All Platforms)

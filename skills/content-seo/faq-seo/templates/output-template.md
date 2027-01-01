@@ -42,7 +42,7 @@
 
 ## Schema Implementation
 
-- [ ] FAQPage JSON-LD on each FAQ page
+- [ ] Optional `FAQPage` JSON-LD matching visible Q&A (rich results restricted to gov/health since Aug 2023)
 - [ ] Validate with Google Rich Results Test
 - [ ] FAQ blocks embedded on pillar pages (AEO overlap)
 

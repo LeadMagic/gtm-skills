@@ -15,7 +15,7 @@
 
 v0 LANDING PAGE BUILD — [Page Name]
 
-v0 Project URL: [v0.dev link]
+v0 Project URL: [v0.app link]
 
 Deployed URL: [production URL]
 

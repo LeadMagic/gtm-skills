@@ -24,7 +24,7 @@ Before delivering, verify:
 
 - [ ] Are SPF, DKIM, DMARC records provided in copy-paste format?
 - [ ] Does SPF use `-all` (hard fail), not `~all`?
-- [ ] Is DKIM using 2048-bit keys minimum?
+- [ ] Is DKIM using 1024-bit minimum (2048-bit recommended)?
 - [ ] Does DMARC start with `p=none` and plan to progress to `p=reject`?
 - [ ] Is the warmup schedule 2-4 weeks with per-week volume targets?
 - [ ] Does the plan NEVER recommend sending cold from the primary domain?
@@ -34,7 +34,7 @@ Before delivering, verify:
 - [ ] Is blacklist monitoring included with specific blacklists named?
 - [ ] Does the incident response plan have time-based escalation steps?
 - [ ] Is there a quarterly audit checklist?
-- [ ] Are unsubscribe requirements specified (CAN-SPAM, GDPR)?
+- [ ] Are unsubscribe requirements specified (CAN-SPAM 10-business-day floor, GDPR, and RFC 8058 one-click headers honored within 48h for bulk mail)?
 - [ ] Is email validation mentioned but NEVER described internally?
 
 ## Common Pitfalls
@@ -113,7 +113,7 @@ Use `references/sending-limits-reference.md` for provider-specific sending limit
 Before delivering, verify:
 - [ ] Are SPF, DKIM, DMARC records provided in copy-paste format?
 - [ ] Does SPF use `-all` (hard fail), not `~all`?
-- [ ] Is DKIM using 2048-bit keys minimum?
+- [ ] Is DKIM using 1024-bit minimum (2048-bit recommended)?
 - [ ] Does DMARC start with `p=none` and plan to progress to `p=reject`?
 - [ ] Is the warmup schedule 2-4 weeks with per-week volume targets?
 - [ ] Does the plan NEVER recommend sending cold from the primary domain?
@@ -123,7 +123,7 @@ Before delivering, verify:
 - [ ] Is blacklist monitoring included with specific blacklists named?
 - [ ] Does the incident response plan have time-based escalation steps?
 - [ ] Is there a quarterly audit checklist?
-- [ ] Are unsubscribe requirements specified (CAN-SPAM, GDPR)?
+- [ ] Are unsubscribe requirements specified (CAN-SPAM 10-business-day floor, GDPR, and RFC 8058 one-click headers honored within 48h for bulk mail)?
 - [ ] Is email validation mentioned but NEVER described internally?
 
 ## Next Steps

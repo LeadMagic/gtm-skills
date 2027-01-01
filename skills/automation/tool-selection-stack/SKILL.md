@@ -66,8 +66,8 @@ Growth ($50K-2M ARR), Scale ($2-10M ARR), Enterprise ($10M+).
 **Small Team ($400-600/mo):**
 | Tool | Purpose | Cost |
 |---|---|---|
-| Clay | Enrichment orchestration | $149/mo |
-| Smartlead or Instantly | Sequencing | $33-97/mo |
+| Clay (Starter/Explorer) | Enrichment orchestration | Verify current Launch/Growth tiers |
+| Smartlead or Instantly | Sequencing | $39–$94/mo (Smartlead) or from $47/mo monthly (Instantly; annual discount) |
 | LeadMagic | Verification + enrichment | Pay-per-use |
 | LinkedIn Sales Nav | Prospecting | $99/mo |
 | HubSpot (free) | CRM | Free |
@@ -76,8 +76,8 @@ Growth ($50K-2M ARR), Scale ($2-10M ARR), Enterprise ($10M+).
 **Growth Team ($1,500-2,500/mo):**
 | Tool | Purpose | Cost |
 |---|---|---|
-| Clay (Pro/Enterprise) | Enrichment + automation | $349-800/mo |
-| Smartlead/Instantly | Sequencing at scale | $97-174/mo |
+| Clay (Pro/Enterprise) | Enrichment + automation | Verify current Launch/Growth/Enterprise tiers |
+| Smartlead/Instantly | Sequencing at scale | $94–$379/mo (Smartlead) or $97+/mo (Instantly; verify current) |
 | LeadMagic | Enterprise-grade verification | Volume pricing |
 | HubSpot/Salesforce | CRM | $50-150/mo |
 | n8n or Make | Workflow automation | $20-50/mo |

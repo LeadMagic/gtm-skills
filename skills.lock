@@ -1,14 +1,14 @@
 {
   "version": "2.0.0",
   "repository": "LeadMagic/gtm-skills",
-  "generated_at": "2026-12-31T21:39:18+00:00",
-  "total_skills": 226,
-  "total_files": 1506,
+  "generated_at": "2027-01-01T02:35:08+00:00",
+  "total_skills": 244,
+  "total_files": 1535,
   "file_counts": {
-    "entrypoints": 226,
-    "references": 731,
-    "templates": 323,
-    "scripts": 226,
+    "entrypoints": 244,
+    "references": 706,
+    "templates": 341,
+    "scripts": 244,
     "assets": 0,
     "other": 0
   },
@@ -82,8 +82,8 @@
         "1p-tagging-pixels",
         "SKILL.md"
       ],
-      "sha256": "6e255ef46dd3ebe0797c94d7687bff91a5cd51f8f4d6419a4ebe6dfe4ad7d073",
-      "size_bytes": 10615
+      "sha256": "b89ef48ad3ed24ed92bd25431ef1e0188240b1b623aedf63ebd5a7f3b9a26c73",
+      "size_bytes": 11244
     },
     "analytics/a-b-testing": {
       "path": [
@@ -100,8 +100,8 @@
         "attribution",
         "SKILL.md"
       ],
-      "sha256": "be6a863d23881bd854c4e4656ea75c67e7883f84525deed448b65b34445b7991",
-      "size_bytes": 25796
+      "sha256": "5e3ed4e64b676fcfe765ddb46401dd29ab29187e53fddb9eed5fabba2e51f693",
+      "size_bytes": 25854
     },
     "analytics/campaign-analytics": {
       "path": [
@@ -112,14 +112,14 @@
       "sha256": "380f2a302945d5544ade18f47bb59ccbeefc59ee23d8a3aac403bea7f1640c07",
       "size_bytes": 28134
     },
-    "analytics/deliverability-monitoring": {
+    "analytics/cohort-retention-analysis": {
       "path": [
         "analytics",
-        "deliverability-monitoring",
+        "cohort-retention-analysis",
         "SKILL.md"
       ],
-      "sha256": "cbb7a1e5f98fb45c6a5f182e3a02b7df2d825e0c0186d96b74a4acd23c679330",
-      "size_bytes": 25150
+      "sha256": "4d1a8b59f51eef8d5697d933054b43fb2dd26bc2500f8aeef702b5a8afb282e3",
+      "size_bytes": 6746
     },
     "analytics/event-analytics": {
       "path": [
@@ -129,15 +129,6 @@
       ],
       "sha256": "a5abd0f41c06b48cca16dcc15855ac482a4b0c9296696bf62dae04da9c1fe69b",
       "size_bytes": 12213
-    },
-    "analytics/growth-experimentation": {
-      "path": [
-        "analytics",
-        "growth-experimentation",
-        "SKILL.md"
-      ],
-      "sha256": "8cff24132d3497b91b8852e8bcf7059661f44c65f08d3de11d1253fb9f31b203",
-      "size_bytes": 6842
     },
     "analytics/gtm-metrics": {
       "path": [
@@ -157,23 +148,14 @@
       "sha256": "b2d83fb1ee68e16a981ebd47b24ec29c501fdcd8225a980cc1e7778507d7cce1",
       "size_bytes": 7669
     },
-    "analytics/marketing-strategy": {
+    "analytics/incrementality-mmm": {
       "path": [
         "analytics",
-        "marketing-strategy",
+        "incrementality-mmm",
         "SKILL.md"
       ],
-      "sha256": "2ce5f43752fa19392e6c6168708687ecd97744616b8002633c55cddf78af0280",
-      "size_bytes": 7626
-    },
-    "analytics/paid-advertising": {
-      "path": [
-        "analytics",
-        "paid-advertising",
-        "SKILL.md"
-      ],
-      "sha256": "6e590ff6c39c275c302895e3f572a09c3c248a008a1581707445a34f67756863",
-      "size_bytes": 8218
+      "sha256": "e91d1e58f195a31d35fb7325603f0f6a0833a54037d67b210b7c5a9229111406",
+      "size_bytes": 6927
     },
     "analytics/proactive-alerts": {
       "path": [
@@ -190,8 +172,8 @@
         "tracking-plan",
         "SKILL.md"
       ],
-      "sha256": "3b26f911d7628a2a356a105afc54ca4f93b9db2d6e24b661052999bb20474c45",
-      "size_bytes": 20136
+      "sha256": "17ab24fe0a58636b3aa4d093577ed914daf76d4b9d343e5d0dab36edafba8bcc",
+      "size_bytes": 20185
     },
     "automation/ai-sdr-setup": {
       "path": [
@@ -265,6 +247,15 @@
       "sha256": "4067b6c3f7677fa92c7cffbba24743e3ff80e2cdf462f6da2b0252cfd11c59b5",
       "size_bytes": 7394
     },
+    "automation/reverse-etl-activation": {
+      "path": [
+        "automation",
+        "reverse-etl-activation",
+        "SKILL.md"
+      ],
+      "sha256": "772b1121a96af72370544cac68c85b986472266826cd390f78aea5cd27e3e1c5",
+      "size_bytes": 6834
+    },
     "automation/salesforce-setup": {
       "path": [
         "automation",
@@ -289,8 +280,8 @@
         "tool-selection-stack",
         "SKILL.md"
       ],
-      "sha256": "72580f394c9425badcf99a9986decc2737f4610180f2496bff8e27748e4f022f",
-      "size_bytes": 6476
+      "sha256": "ec7c60b060c6a44856ec09bea09b4e4f1370ef2920bc5521353fb4f66e1eea83",
+      "size_bytes": 6677
     },
     "automation/waterfall-enrichment": {
       "path": [
@@ -307,8 +298,17 @@
         "aeo-strategy",
         "SKILL.md"
       ],
-      "sha256": "bd23696ae4216b46c51610c497054756977d4ed233390febb9a7b2f9359eb7f7",
-      "size_bytes": 8526
+      "sha256": "a3b410450016a9357dab83720af05a2ad144f34f16f82146d1d6f516732d62c3",
+      "size_bytes": 8742
+    },
+    "content-seo/ai-visibility-audit": {
+      "path": [
+        "content-seo",
+        "ai-visibility-audit",
+        "SKILL.md"
+      ],
+      "sha256": "dfd6b392dd1210151df2854bef01588b6293d3106fa81a9af3bdf34a8d4d562e",
+      "size_bytes": 7814
     },
     "content-seo/citation-harvesting": {
       "path": [
@@ -319,14 +319,32 @@
       "sha256": "d3cb0bd6ec0b70f2473961fa971359b6f728414192a75d0b655674f59bfda927",
       "size_bytes": 6900
     },
+    "content-seo/content-decay-pruning": {
+      "path": [
+        "content-seo",
+        "content-decay-pruning",
+        "SKILL.md"
+      ],
+      "sha256": "a2640df0af7d29cba793e818ed94709790b75e596f9eb56d2e2e6af5ac608718",
+      "size_bytes": 6790
+    },
+    "content-seo/content-led-growth": {
+      "path": [
+        "content-seo",
+        "content-led-growth",
+        "SKILL.md"
+      ],
+      "sha256": "eff55cfabca170ba33c534f4debe6a72f1fca0f7360b077496e9a32693d5baab",
+      "size_bytes": 13244
+    },
     "content-seo/faq-seo": {
       "path": [
         "content-seo",
         "faq-seo",
         "SKILL.md"
       ],
-      "sha256": "f55b743454f8f7ccb84feff8b17c4a02421322e384af81ca6bfbed393570c1d1",
-      "size_bytes": 6323
+      "sha256": "5e1ee61c66a4e10ea5cd0df97ff9417c6c09802f28f029e4cebfd55ac3281517",
+      "size_bytes": 6380
     },
     "content-seo/pillar-pages": {
       "path": [
@@ -337,6 +355,15 @@
       "sha256": "92bd6e96f3ce49c9ac9cbaec56f8b4aff8013216f90e5023234ba65a4e962d7b",
       "size_bytes": 8039
     },
+    "content-seo/pseo-indexation-scaling": {
+      "path": [
+        "content-seo",
+        "pseo-indexation-scaling",
+        "SKILL.md"
+      ],
+      "sha256": "b19e7220db85b8593ccb29b79175dc650ea56db4a9ec56ff263a943f5ddd86d3",
+      "size_bytes": 6680
+    },
     "content-seo/pseo-strategy": {
       "path": [
         "content-seo",
@@ -345,6 +372,15 @@
       ],
       "sha256": "7f1eae0912645d1f8e77f41f904cf35205231815697e509555e81ad6c5cf7ddc",
       "size_bytes": 7813
+    },
+    "content-seo/schema-markup": {
+      "path": [
+        "content-seo",
+        "schema-markup",
+        "SKILL.md"
+      ],
+      "sha256": "26aa7a7b840ae98ff6133a712cf356e1510967e4e87802d4d4c493e1bfcd278a",
+      "size_bytes": 7147
     },
     "content-seo/seo-strategy": {
       "path": [
@@ -418,15 +454,6 @@
       "sha256": "5ad19582776e204598991c745a7d5858c23f7a05061b9313edcac9c1f9a4c054",
       "size_bytes": 7596
     },
-    "creative/growth-hacking-tactics": {
-      "path": [
-        "creative",
-        "growth-hacking-tactics",
-        "SKILL.md"
-      ],
-      "sha256": "619163d2938c94f997898897c0e93647abfe0c14b57e557df02c02d566c90426",
-      "size_bytes": 13518
-    },
     "creative/landing-page-copy": {
       "path": [
         "creative",
@@ -451,8 +478,8 @@
         "v0-lander",
         "SKILL.md"
       ],
-      "sha256": "bd00407af992a30d8f0e3ca7ee2f3323863b2249f0eb9c93302603a09098d691",
-      "size_bytes": 15106
+      "sha256": "60fc5484bc8292ec8d15702837bc1984591a60fb413fd10ce4531c55a4c2e8cb",
+      "size_bytes": 15136
     },
     "creative/vibe-coding": {
       "path": [
@@ -460,8 +487,8 @@
         "vibe-coding",
         "SKILL.md"
       ],
-      "sha256": "d4851561f61bb9a80496ec09685ae638961ae88137dcbc490cc20dddfb151503",
-      "size_bytes": 16121
+      "sha256": "0059b69a2baf4518247400660e4fac5918e2ddecaa4ad4b670ee18357a7862be",
+      "size_bytes": 16277
     },
     "creative/vibe-marketing": {
       "path": [
@@ -469,8 +496,8 @@
         "vibe-marketing",
         "SKILL.md"
       ],
-      "sha256": "ba2d08dfcb2a8a842668d7c2338eb3a7162974a8296eaf66ceb314ffb34d08e2",
-      "size_bytes": 15007
+      "sha256": "1f2e642c9cc97724d415ee4ec83b116596593c9040875d42374fa78633e0df6e",
+      "size_bytes": 15022
     },
     "customer-success/cs-analytics-dashboards": {
       "path": [
@@ -571,6 +598,33 @@
       "sha256": "19773a44343ed5c34c5e232c33f99fb1f251d27358d5ea5925c41dc878fad881",
       "size_bytes": 14182
     },
+    "demand-gen/lead-magnets": {
+      "path": [
+        "demand-gen",
+        "lead-magnets",
+        "SKILL.md"
+      ],
+      "sha256": "81e23b150d22471703ff74d6f889fda142dff46ea189aca9864adeb01f2955d9",
+      "size_bytes": 10808
+    },
+    "demand-gen/marketing-strategy": {
+      "path": [
+        "demand-gen",
+        "marketing-strategy",
+        "SKILL.md"
+      ],
+      "sha256": "3aa9530dcf4aca237e37bc9792e919bfd8345486038a36f28b27490abd8508f9",
+      "size_bytes": 7627
+    },
+    "demand-gen/paid-advertising": {
+      "path": [
+        "demand-gen",
+        "paid-advertising",
+        "SKILL.md"
+      ],
+      "sha256": "db1953a25d70467e2069205cf1b82c009166a33cec7f770a9daabf987f365306",
+      "size_bytes": 8219
+    },
     "demand-gen/paid-social-strategy": {
       "path": [
         "demand-gen",
@@ -606,6 +660,15 @@
       ],
       "sha256": "eafe06f67d6b229e91ed5f72120d58ba25a93ae101fa84fa92b050f3cccb6776",
       "size_bytes": 7783
+    },
+    "design/brand-kit": {
+      "path": [
+        "design",
+        "brand-kit",
+        "SKILL.md"
+      ],
+      "sha256": "46df6db05ff85874db1520a39e3292ac621903c41d4b8b59bf346b882229d704",
+      "size_bytes": 7688
     },
     "design/case-study-builder": {
       "path": [
@@ -679,6 +742,15 @@
       "sha256": "48fb422a29c8feea3745b6fe49d8983272588f11a94de970ec45ba064cc2132f",
       "size_bytes": 7321
     },
+    "events/events-planning": {
+      "path": [
+        "events",
+        "events-planning",
+        "SKILL.md"
+      ],
+      "sha256": "1e17a9a8490e007faa117d5c7e461078961b24927a8fc0cbc43c69ecf3e3ec39",
+      "size_bytes": 6806
+    },
     "events/field-marketing": {
       "path": [
         "events",
@@ -751,6 +823,15 @@
       "sha256": "2997d6f4472d8e0fc3282d8d08edf615ab3cf2da83e871cbfe7398a128019b98",
       "size_bytes": 21735
     },
+    "foundation/pricing-psychology": {
+      "path": [
+        "foundation",
+        "pricing-psychology",
+        "SKILL.md"
+      ],
+      "sha256": "e43d31871df02fedd6fb477e76765a01a36c403f7fc6fc86a15ac5fdfb45046e",
+      "size_bytes": 13760
+    },
     "foundation/pricing-strategy": {
       "path": [
         "foundation",
@@ -775,7 +856,7 @@
         "using-gtm-skills",
         "SKILL.md"
       ],
-      "sha256": "dc80476da6af06f4bd872507dab1904f90a34f4bef29a2408c2e80fb1e2fc70e",
+      "sha256": "398f86c0bad608fd8ace42ddd6c6f4e1480775a5798b35117844bf249a98dc35",
       "size_bytes": 8110
     },
     "founder-led/advisor-recruitment": {
@@ -795,15 +876,6 @@
       ],
       "sha256": "b337c50b8d75299d4ab3b3ee3af4833a4c44977f990809e16b6a91aba1c0403d",
       "size_bytes": 14527
-    },
-    "founder-led/brand-kit": {
-      "path": [
-        "founder-led",
-        "brand-kit",
-        "SKILL.md"
-      ],
-      "sha256": "d32dd9c793c3790f8564156c3b70ad23425a6c17e2bdd5413da162d0f3d65fe1",
-      "size_bytes": 7693
     },
     "founder-led/building-saas": {
       "path": [
@@ -832,23 +904,14 @@
       "sha256": "3bcd0ef6096ebbd31ae57aad4cb238ccca3a34b379e8cf07f688b250e682c4ae",
       "size_bytes": 17831
     },
-    "founder-led/content-led-growth": {
-      "path": [
-        "founder-led",
-        "content-led-growth",
-        "SKILL.md"
-      ],
-      "sha256": "ea4fbc4b8d76f19316621349b61bfa38946ddcacf9e1ed15a066ba51b1befc2b",
-      "size_bytes": 13244
-    },
     "founder-led/data-privacy-compliance": {
       "path": [
         "founder-led",
         "data-privacy-compliance",
         "SKILL.md"
       ],
-      "sha256": "9c0b6192d8f301a29243864fa7fd742e04d4e9af55d2f1e4448a899b331e3c01",
-      "size_bytes": 13123
+      "sha256": "0977e8053f1b6c6d0aa3155d52fa2f1dac27577f985ba464421019f88e83e4a3",
+      "size_bytes": 13420
     },
     "founder-led/employment-compliance": {
       "path": [
@@ -876,15 +939,6 @@
       ],
       "sha256": "45e2008768ab8326781ccd214a757fb5be013d317e284f61494bfbfc05ed2842",
       "size_bytes": 10764
-    },
-    "founder-led/events-planning": {
-      "path": [
-        "founder-led",
-        "events-planning",
-        "SKILL.md"
-      ],
-      "sha256": "440017e921d2b4ffde763df2e420f028e031e2ca6242ec474e23e8bed3a7ad81",
-      "size_bytes": 6811
     },
     "founder-led/exiting-company": {
       "path": [
@@ -949,24 +1003,6 @@
       "sha256": "92a0bd425592651cef20ce9b0983f1203d24aa37b2d031b5b35eaaad5bd277c5",
       "size_bytes": 15172
     },
-    "founder-led/gtm-recruiting": {
-      "path": [
-        "founder-led",
-        "gtm-recruiting",
-        "SKILL.md"
-      ],
-      "sha256": "e7eaef60f894d7c20e013541fc97ad9e3a6a8f03c0d724a08efab1cae466865d",
-      "size_bytes": 11805
-    },
-    "founder-led/gtm-role-descriptions": {
-      "path": [
-        "founder-led",
-        "gtm-role-descriptions",
-        "SKILL.md"
-      ],
-      "sha256": "0ac8de9f55c2f081dd651ce2d1b7947ba37d2468d164805365a5cc05354bcd9b",
-      "size_bytes": 14251
-    },
     "founder-led/hiring-agencies": {
       "path": [
         "founder-led",
@@ -976,23 +1012,14 @@
       "sha256": "3a597cd49790ad05fbd8d44c6d29f2acbf199c18957ca1f613e7a67a78628bc2",
       "size_bytes": 9603
     },
-    "founder-led/hiring-by-role": {
-      "path": [
-        "founder-led",
-        "hiring-by-role",
-        "SKILL.md"
-      ],
-      "sha256": "f1c4d77b2f61133b05a5c110910b418d3cb0ec80092617914dc770e24a464bbf",
-      "size_bytes": 19851
-    },
     "founder-led/hiring-contractors": {
       "path": [
         "founder-led",
         "hiring-contractors",
         "SKILL.md"
       ],
-      "sha256": "afceac0b3c02f25800c9359ea2b33e6f49d552e8e329b98e4bb8b34fce9fad15",
-      "size_bytes": 7133
+      "sha256": "575be24d271cf352a780b065071fe64777d0d305dad93b051a7885ae8a2c4c2c",
+      "size_bytes": 7727
     },
     "founder-led/investor-updates": {
       "path": [
@@ -1003,33 +1030,6 @@
       "sha256": "3a40d9de04604e93b9143d2db74dda701c16c6c0ffde998d7fabb460dd937cb7",
       "size_bytes": 7689
     },
-    "founder-led/job-posting-strategy": {
-      "path": [
-        "founder-led",
-        "job-posting-strategy",
-        "SKILL.md"
-      ],
-      "sha256": "e13c004496346a0c46039baf99efcf14ea561cbeb9f4ee92452c64373fc5b2b5",
-      "size_bytes": 15081
-    },
-    "founder-led/launch-planning": {
-      "path": [
-        "founder-led",
-        "launch-planning",
-        "SKILL.md"
-      ],
-      "sha256": "9ededb1f7d1a884d23bffc02e67dbd1f3355878b305865cfe76721079536a50b",
-      "size_bytes": 12202
-    },
-    "founder-led/lead-magnets": {
-      "path": [
-        "founder-led",
-        "lead-magnets",
-        "SKILL.md"
-      ],
-      "sha256": "1ff2d2b38b7de9da8d444725af2665c903b1895b072ce0e2958adbbe4557386e",
-      "size_bytes": 10809
-    },
     "founder-led/legal-for-founders": {
       "path": [
         "founder-led",
@@ -1038,33 +1038,6 @@
       ],
       "sha256": "ea0fd97ac53962fc9e67b7d22635279a5c8a0b1f802c9fef02a0cc9e8e527f99",
       "size_bytes": 16826
-    },
-    "founder-led/partner-programs": {
-      "path": [
-        "founder-led",
-        "partner-programs",
-        "SKILL.md"
-      ],
-      "sha256": "8ccca70eac0355cbaa574152586ec6abb43f859005d95fa5c61321ac9cd1dcdf",
-      "size_bytes": 11198
-    },
-    "founder-led/pricing-psychology": {
-      "path": [
-        "founder-led",
-        "pricing-psychology",
-        "SKILL.md"
-      ],
-      "sha256": "0534dd11e0bacd604e3de67fb3ad6a0db245b73d3a651cc2e6f4cb50c48bfe9e",
-      "size_bytes": 13761
-    },
-    "founder-led/product-discovery": {
-      "path": [
-        "founder-led",
-        "product-discovery",
-        "SKILL.md"
-      ],
-      "sha256": "a8db4360645f215dcb3a8a5e13e7bd249d1ba841a88a4c33b880c12e6d7ec7da",
-      "size_bytes": 8077
     },
     "founder-led/saas-metrics-calculator": {
       "path": [
@@ -1083,15 +1056,6 @@
       ],
       "sha256": "c9c03bbc52c05f258d195aa1ff3ec9539c5f87e3d7d4eb89eaf764553b88f3b5",
       "size_bytes": 14954
-    },
-    "founder-led/sales-team-building": {
-      "path": [
-        "founder-led",
-        "sales-team-building",
-        "SKILL.md"
-      ],
-      "sha256": "5fdf95780611ff032359d5386c6204469242d58814d595d7878307b3387eb0c8",
-      "size_bytes": 16508
     },
     "founder-led/security-assessments": {
       "path": [
@@ -1117,8 +1081,8 @@
         "solo-founder-gtm",
         "SKILL.md"
       ],
-      "sha256": "9372ad71772635cd9f5f89e7d19db32f3520d6b0ca5ab739e7f5b107cdf22282",
-      "size_bytes": 10571
+      "sha256": "da3a72e6f41cacbbd979b0de87133ad6266cb6e676d7e826a3b859309fa6e8bb",
+      "size_bytes": 10664
     },
     "founder-led/startup-communities": {
       "path": [
@@ -1135,17 +1099,8 @@
         "vc-outreach",
         "SKILL.md"
       ],
-      "sha256": "04a48b3250743230dac1a304012b8c29a979ad80328c4b0213ba04b920f1f51d",
-      "size_bytes": 15209
-    },
-    "founder-led/vendor-contracts": {
-      "path": [
-        "founder-led",
-        "vendor-contracts",
-        "SKILL.md"
-      ],
-      "sha256": "e093d1fada41e8d19ebe6a57aa67ec739a07f0b17452fe64e5e740be989a9063",
-      "size_bytes": 13033
+      "sha256": "79272bd4c309535834f2a7bc686c915cbbd24f8faf16b1661005077d3f390978",
+      "size_bytes": 15753
     },
     "founder-led/yc-ecosystem": {
       "path": [
@@ -1153,8 +1108,17 @@
         "yc-ecosystem",
         "SKILL.md"
       ],
-      "sha256": "970b20af831d8049c8a64e7e57c431fe89b65a202a489574746fa21e0b8d1c1a",
-      "size_bytes": 16179
+      "sha256": "a41062cea5be24e765d35d040ec6aff72339edffb7436cf6d33c14a90f07102e",
+      "size_bytes": 16206
+    },
+    "growth/cancel-save-dunning": {
+      "path": [
+        "growth",
+        "cancel-save-dunning",
+        "SKILL.md"
+      ],
+      "sha256": "086f9db7bf5fbb88e041ca17c097feaddb0c5a069c6501e549001a3818451457",
+      "size_bytes": 7482
     },
     "growth/churn-prevention": {
       "path": [
@@ -1183,6 +1147,24 @@
       "sha256": "875e31bea732df097b8feba173c98a45f07df0875662ffd0002ea347ac88f754",
       "size_bytes": 10229
     },
+    "growth/growth-experimentation": {
+      "path": [
+        "growth",
+        "growth-experimentation",
+        "SKILL.md"
+      ],
+      "sha256": "bdb6cc33c27d53fb75614f01dbdaba96d0ebd02565481be85a686262a935052a",
+      "size_bytes": 6839
+    },
+    "growth/growth-hacking-tactics": {
+      "path": [
+        "growth",
+        "growth-hacking-tactics",
+        "SKILL.md"
+      ],
+      "sha256": "8326c3393f4db0e65eb4f29179d78bf2c32bcfef29845db6dbde4f63e9812267",
+      "size_bytes": 13516
+    },
     "growth/referral-programs": {
       "path": [
         "growth",
@@ -1209,6 +1191,33 @@
       ],
       "sha256": "9946bb58213115188880335b298d3f0ddae1d1337d8b584f62e62ad3a325d398",
       "size_bytes": 9995
+    },
+    "gtm-ops/crm-data-hygiene": {
+      "path": [
+        "gtm-ops",
+        "crm-data-hygiene",
+        "SKILL.md"
+      ],
+      "sha256": "b74f323ac3aebac2367288f7bdd60b310df02ad8e7a70c2a29db6b6cf42763a1",
+      "size_bytes": 6724
+    },
+    "gtm-ops/crm-lifecycle-architecture": {
+      "path": [
+        "gtm-ops",
+        "crm-lifecycle-architecture",
+        "SKILL.md"
+      ],
+      "sha256": "e23b561a816db614a2d0ec836ed0cbe5c3462b5e735cd9e6fbf33d0b9569c88d",
+      "size_bytes": 6706
+    },
+    "gtm-ops/crm-migration-playbook": {
+      "path": [
+        "gtm-ops",
+        "crm-migration-playbook",
+        "SKILL.md"
+      ],
+      "sha256": "1b61638460f661d4da092061071f628487182b8037e3d88586cb1ee27d94e1e3",
+      "size_bytes": 8580
     },
     "gtm-ops/gtm-operations": {
       "path": [
@@ -1237,6 +1246,15 @@
       "sha256": "6640bc7e2555684d40482f762b8a112f5773dc1d4c67d14f4117def21adfc5ab",
       "size_bytes": 6528
     },
+    "gtm-ops/lead-to-account-routing": {
+      "path": [
+        "gtm-ops",
+        "lead-to-account-routing",
+        "SKILL.md"
+      ],
+      "sha256": "c230a79cf1409012bc381aa447f037024fb86ab1533e00bb083485d8a6c02357",
+      "size_bytes": 7406
+    },
     "gtm-ops/revenue-capacity-planning": {
       "path": [
         "gtm-ops",
@@ -1254,6 +1272,15 @@
       ],
       "sha256": "ab83b81d37f3bcf508526144fcdddddd0be47456530e9f208a6a51c1c3434b2d",
       "size_bytes": 14321
+    },
+    "gtm-ops/vendor-contracts": {
+      "path": [
+        "gtm-ops",
+        "vendor-contracts",
+        "SKILL.md"
+      ],
+      "sha256": "79ea014c6024962d67bc8afcb601d937b09e566afc53fec0a1fe9abce9dda383",
+      "size_bytes": 13029
     },
     "inbound/content-marketing": {
       "path": [
@@ -1435,6 +1462,15 @@
       "sha256": "fd01f5bcb10d0f4f5fc9e225928b4c102abcc394728180deb0dac432f1924491",
       "size_bytes": 8225
     },
+    "management-leadership/annual-gtm-okr-planning": {
+      "path": [
+        "management-leadership",
+        "annual-gtm-okr-planning",
+        "SKILL.md"
+      ],
+      "sha256": "8a72b9feefbb908837785de7c44902c6fdc15f11e42f188d2f031b2eec9cf0d9",
+      "size_bytes": 7102
+    },
     "management-leadership/executive-compensation": {
       "path": [
         "management-leadership",
@@ -1444,6 +1480,24 @@
       "sha256": "7d50b003b943ea1d96d3312b3a48f39ef17ecf1ef8d16db4b8833b07cdcd6b75",
       "size_bytes": 11005
     },
+    "management-leadership/executive-hiring-scorecards": {
+      "path": [
+        "management-leadership",
+        "executive-hiring-scorecards",
+        "SKILL.md"
+      ],
+      "sha256": "f6e1128db5787fc3c7171a782dbce8a32a243f5917202294fcd7d1f7e177a933",
+      "size_bytes": 7273
+    },
+    "management-leadership/executive-operating-cadence": {
+      "path": [
+        "management-leadership",
+        "executive-operating-cadence",
+        "SKILL.md"
+      ],
+      "sha256": "e8b4c6aa870e9ba6309a6e52d69727b1078d85179e7ca9ea569919ebc9418b4f",
+      "size_bytes": 6921
+    },
     "management-leadership/gtm-leadership": {
       "path": [
         "management-leadership",
@@ -1452,6 +1506,51 @@
       ],
       "sha256": "9dd90c7c9f3b43367072df011f1ce2cd5118812645232dcd66102be78e1c0fa8",
       "size_bytes": 20262
+    },
+    "management-leadership/gtm-recruiting": {
+      "path": [
+        "management-leadership",
+        "gtm-recruiting",
+        "SKILL.md"
+      ],
+      "sha256": "0d9cf48192977cca1ed013e5fd8e828b97205614d1f53dad71d5557375c876f4",
+      "size_bytes": 11815
+    },
+    "management-leadership/gtm-role-descriptions": {
+      "path": [
+        "management-leadership",
+        "gtm-role-descriptions",
+        "SKILL.md"
+      ],
+      "sha256": "04f49e09c5562bbc98ad15bf4b4fc566972c0f6cefbb6497cda3fdf7a391b22c",
+      "size_bytes": 14261
+    },
+    "management-leadership/hiring-by-role": {
+      "path": [
+        "management-leadership",
+        "hiring-by-role",
+        "SKILL.md"
+      ],
+      "sha256": "e5dff7619264b1e92eeefc29a74168fcb6f54ce6cbf78d51a1fdd2be8bfebd42",
+      "size_bytes": 19861
+    },
+    "management-leadership/job-posting-strategy": {
+      "path": [
+        "management-leadership",
+        "job-posting-strategy",
+        "SKILL.md"
+      ],
+      "sha256": "951b1b3713ba834d93e571c7cedb040c9106ccecce797e1af13973f3c3841d6b",
+      "size_bytes": 15091
+    },
+    "management-leadership/product-discovery": {
+      "path": [
+        "management-leadership",
+        "product-discovery",
+        "SKILL.md"
+      ],
+      "sha256": "aed8ac513d356886c1615b4642c145c42adcfe4fb0e1bbb0e88049ca0a4a793c",
+      "size_bytes": 8087
     },
     "management-leadership/product-operations": {
       "path": [
@@ -1480,6 +1579,15 @@
       "sha256": "a7c003b22b4b1a9302dd8fb410242d0de19e3b6ac8e391682a04d817542c7f45",
       "size_bytes": 13176
     },
+    "management-leadership/sales-team-building": {
+      "path": [
+        "management-leadership",
+        "sales-team-building",
+        "SKILL.md"
+      ],
+      "sha256": "92e21bdda6f86c219ee2c9a878ff22c495ad7fdddee7bfe4b89173ed203a5bf2",
+      "size_bytes": 16518
+    },
     "management-leadership/team-management": {
       "path": [
         "management-leadership",
@@ -1495,8 +1603,8 @@
         "cold-calling",
         "SKILL.md"
       ],
-      "sha256": "dd52abb0a6185389b7326b62c97a3ebe0f18f57411e5176989c50906983ef341",
-      "size_bytes": 13579
+      "sha256": "d2136c42cf05bda95e72c721565a939ef8afa524317197fe3f7b482ecae992f5",
+      "size_bytes": 13840
     },
     "outbound/cold-email-copywriting": {
       "path": [
@@ -1513,8 +1621,17 @@
         "cold-email-strategy",
         "SKILL.md"
       ],
-      "sha256": "ac78b640994f3a3bb84622881b6f10d16e3d1a58d1d953d499891b0cfb9091c3",
-      "size_bytes": 9799
+      "sha256": "2009a8ceab017504718507008ff3a947a29404dc8c9aed8de3ecd5b90ddb8ae7",
+      "size_bytes": 10081
+    },
+    "outbound/deliverability-monitoring": {
+      "path": [
+        "outbound",
+        "deliverability-monitoring",
+        "SKILL.md"
+      ],
+      "sha256": "8383819072da89a21fcbe9b1c889c578e427789c250471c4fbc417b43d864cf7",
+      "size_bytes": 25877
     },
     "outbound/domain-infrastructure": {
       "path": [
@@ -1522,8 +1639,8 @@
         "domain-infrastructure",
         "SKILL.md"
       ],
-      "sha256": "97d3dd3a763db62e95d617af76c965674a733cb27db56d57e944981b44e33f0b",
-      "size_bytes": 22334
+      "sha256": "b20a368aafad512ce15f41db1f42f863b3f7124a6568c049d111bdb1d61a6bff",
+      "size_bytes": 22639
     },
     "outbound/email-deliverability": {
       "path": [
@@ -1531,8 +1648,8 @@
         "email-deliverability",
         "SKILL.md"
       ],
-      "sha256": "394d643635a1a9e9192330134add10d1bedf686801b52038c7af16d874daf91a",
-      "size_bytes": 22349
+      "sha256": "db433d068f70cb52f55cba5cd33ac13b8d82180e10f0074e1b16a2d37613fc76",
+      "size_bytes": 22734
     },
     "outbound/inbox-setup": {
       "path": [
@@ -1540,8 +1657,8 @@
         "inbox-setup",
         "SKILL.md"
       ],
-      "sha256": "c787befa2d4fde4753c45fd158a30c854ec6bee35e326750536ef858677d550e",
-      "size_bytes": 8570
+      "sha256": "2675188e0d105f4c5045411b2bdfdef3d275dd3e9350ad99e218058c4d4738f5",
+      "size_bytes": 9018
     },
     "outbound/multi-channel-outreach": {
       "path": [
@@ -1576,8 +1693,8 @@
         "sending-platforms",
         "SKILL.md"
       ],
-      "sha256": "7d84a937e19742db2071e518bf7f53026a127cbb6204b09dba6d4ad388e5df9e",
-      "size_bytes": 18428
+      "sha256": "780ae7a16afa48d69a30d89b0bf6dc6b89340121af6538f3ba4b6e2374f7bcc8",
+      "size_bytes": 18755
     },
     "partnerships/co-marketing": {
       "path": [
@@ -1596,6 +1713,15 @@
       ],
       "sha256": "fd18121102967b95dfdd550b4232924b84e2c113068c5cb0ab1e23cf60462595",
       "size_bytes": 8126
+    },
+    "partnerships/partner-programs": {
+      "path": [
+        "partnerships",
+        "partner-programs",
+        "SKILL.md"
+      ],
+      "sha256": "9737369d6ac0f15a8cce98063a787802aa178c3d32218f1c6cd16c10e1508f03",
+      "size_bytes": 11199
     },
     "partnerships/partnership-strategy": {
       "path": [
@@ -1624,6 +1750,15 @@
       "sha256": "309966072d52ee611776722a9c9dff8ffca67a981b1496fe8f3c27438de849d2",
       "size_bytes": 8863
     },
+    "product-led-growth/free-tool-growth": {
+      "path": [
+        "product-led-growth",
+        "free-tool-growth",
+        "SKILL.md"
+      ],
+      "sha256": "0ac4763df1fcb5db6a5815bacd3bca761403fecae594dbba63317b62ce76a2dd",
+      "size_bytes": 7139
+    },
     "product-led-growth/freemium-optimization": {
       "path": [
         "product-led-growth",
@@ -1641,6 +1776,15 @@
       ],
       "sha256": "66d210adc573ee6c31dbd6fa5d11bd7e82cdc7acc25899312c6263555b6a0247",
       "size_bytes": 7811
+    },
+    "product-led-growth/signup-flow-cro": {
+      "path": [
+        "product-led-growth",
+        "signup-flow-cro",
+        "SKILL.md"
+      ],
+      "sha256": "b5e24e28e62c39546804491161362162be9842efc41ae32351719b24a8d3c278",
+      "size_bytes": 7203
     },
     "product-marketing/analyst-relations": {
       "path": [
@@ -1660,6 +1804,15 @@
       "sha256": "d9ac2a12ed807dd63e05a4794d0fc62e82085dbd6582b3f8b017967834db571b",
       "size_bytes": 7278
     },
+    "product-marketing/comparison-pages": {
+      "path": [
+        "product-marketing",
+        "comparison-pages",
+        "SKILL.md"
+      ],
+      "sha256": "8b6119800dbc230ae1a2822ae1ce54fdf34d1b841b501f4c41b64a90de995fe4",
+      "size_bytes": 7245
+    },
     "product-marketing/customer-research": {
       "path": [
         "product-marketing",
@@ -1668,6 +1821,15 @@
       ],
       "sha256": "9609f9ff9616a84cc41b0c5d0cb817f21efbc52102896d2c3502a8944596dfcb",
       "size_bytes": 7317
+    },
+    "product-marketing/launch-planning": {
+      "path": [
+        "product-marketing",
+        "launch-planning",
+        "SKILL.md"
+      ],
+      "sha256": "89c76c414839d9fc22f89d264e1299960d1eb1587576ebad55462c5bfca810fa",
+      "size_bytes": 12208
     },
     "product-marketing/message-testing": {
       "path": [
@@ -1720,8 +1882,8 @@
         "lead-enrichment",
         "SKILL.md"
       ],
-      "sha256": "4b4ab985cfdc6fa81e6b184067dd84100bf39d96e45c43bfe3afbc373b31efe2",
-      "size_bytes": 21733
+      "sha256": "6ded8f936112b58b5fc0128676da45740938267fc1dbcd833e45aa1655a858c9",
+      "size_bytes": 21993
     },
     "prospecting/lead-finding": {
       "path": [
@@ -1927,8 +2089,8 @@
         "analytics-toolkit",
         "SKILL.md"
       ],
-      "sha256": "8aff3ba68c6e5b03ee30f1e2a5c6452b73ae446e77d310c912df41808b11df8b",
-      "size_bytes": 5872
+      "sha256": "c29b4f45aa1dea6c34e046204fb8ea5e8b64b9a81ead149423ebd534728aa3bb",
+      "size_bytes": 5920
     },
     "tools/clay-loops-toolkit": {
       "path": [
@@ -1945,8 +2107,8 @@
         "clay-toolkit",
         "SKILL.md"
       ],
-      "sha256": "54b9c25fc261c571a9af68a1601f82a9b4b598ce01d1733ec37eede9ac87d184",
-      "size_bytes": 10722
+      "sha256": "e783f02ddc6c085a9e5fe859f050323d1feabd80c3883dd23e03e9e31d293066",
+      "size_bytes": 10801
     },
     "tools/crm-toolkit": {
       "path": [
@@ -2026,8 +2188,8 @@
         "sequencing-toolkit",
         "SKILL.md"
       ],
-      "sha256": "acb9ced96cd3f3f9e03e827c807e45edf6acdbf7948eb36c3f33171ede353bfb",
-      "size_bytes": 7497
+      "sha256": "87b0285a8c1c6e12f0603245cf7f08d8e604ffb12909fe6b7e5697676827b937",
+      "size_bytes": 7578
     },
     "tools/smartlead-workflows": {
       "path": [
@@ -2245,8 +2407,8 @@
       "kind": "templates"
     },
     "skills/analytics/1p-tagging-pixels/SKILL.md": {
-      "sha256": "6e255ef46dd3ebe0797c94d7687bff91a5cd51f8f4d6419a4ebe6dfe4ad7d073",
-      "size_bytes": 10615,
+      "sha256": "b89ef48ad3ed24ed92bd25431ef1e0188240b1b623aedf63ebd5a7f3b9a26c73",
+      "size_bytes": 11244,
       "kind": "entrypoints"
     },
     "skills/analytics/1p-tagging-pixels/references/framework-notes.md": {
@@ -2285,8 +2447,8 @@
       "kind": "templates"
     },
     "skills/analytics/attribution/SKILL.md": {
-      "sha256": "be6a863d23881bd854c4e4656ea75c67e7883f84525deed448b65b34445b7991",
-      "size_bytes": 25796,
+      "sha256": "5e3ed4e64b676fcfe765ddb46401dd29ab29187e53fddb9eed5fabba2e51f693",
+      "size_bytes": 25854,
       "kind": "entrypoints"
     },
     "skills/analytics/attribution/references/framework-notes.md": {
@@ -2324,24 +2486,24 @@
       "size_bytes": 3320,
       "kind": "templates"
     },
-    "skills/analytics/deliverability-monitoring/SKILL.md": {
-      "sha256": "cbb7a1e5f98fb45c6a5f182e3a02b7df2d825e0c0186d96b74a4acd23c679330",
-      "size_bytes": 25150,
+    "skills/analytics/cohort-retention-analysis/SKILL.md": {
+      "sha256": "4d1a8b59f51eef8d5697d933054b43fb2dd26bc2500f8aeef702b5a8afb282e3",
+      "size_bytes": 6746,
       "kind": "entrypoints"
     },
-    "skills/analytics/deliverability-monitoring/references/framework-notes.md": {
-      "sha256": "59175ad42f787184616580bc407a01893976d79bb40bd8ae37263d3a37adfe8c",
-      "size_bytes": 6334,
+    "skills/analytics/cohort-retention-analysis/references/framework-notes.md": {
+      "sha256": "3617a0944f57b18a95ac42b46fc08a0a570df7f999b90ba3143bc85c0542bab4",
+      "size_bytes": 3476,
       "kind": "references"
     },
-    "skills/analytics/deliverability-monitoring/scripts/check-output.py": {
-      "sha256": "7a688fb2d11bd4bd202808c4514fecfdbe093a9589fdb75da7ee26eaa4c79e2a",
-      "size_bytes": 3822,
+    "skills/analytics/cohort-retention-analysis/scripts/check-output.py": {
+      "sha256": "d1783098e82c0b991e3e779df26e50933c9aac21028bdee28cbd42ebb6404990",
+      "size_bytes": 4879,
       "kind": "scripts"
     },
-    "skills/analytics/deliverability-monitoring/templates/output-template.md": {
-      "sha256": "e7306defcddfbf6334c9d180626912162c46263679b4e985f676980dc1e9bbd6",
-      "size_bytes": 3148,
+    "skills/analytics/cohort-retention-analysis/templates/output-template.md": {
+      "sha256": "3f28b3af2de20255d35cb086fbe43df3b52c3512f8661f5b035ffe701fe6d0cc",
+      "size_bytes": 3440,
       "kind": "templates"
     },
     "skills/analytics/event-analytics/SKILL.md": {
@@ -2362,26 +2524,6 @@
     "skills/analytics/event-analytics/templates/output-template.md": {
       "sha256": "503ccbc03dfeadca771f3f7929efd63452af2996aba4e376748c3ab2eabce61e",
       "size_bytes": 1942,
-      "kind": "templates"
-    },
-    "skills/analytics/growth-experimentation/SKILL.md": {
-      "sha256": "8cff24132d3497b91b8852e8bcf7059661f44c65f08d3de11d1253fb9f31b203",
-      "size_bytes": 6842,
-      "kind": "entrypoints"
-    },
-    "skills/analytics/growth-experimentation/references/framework-notes.md": {
-      "sha256": "db319bc8beddac7c7f094b853d477aa482ca2c48469b270cf7c3bcec1ef4204a",
-      "size_bytes": 2589,
-      "kind": "references"
-    },
-    "skills/analytics/growth-experimentation/scripts/check-output.py": {
-      "sha256": "50ea424cc814bf328a7a469afcf94a7c225a34e25cdae7b92eff8adb2dec606f",
-      "size_bytes": 3786,
-      "kind": "scripts"
-    },
-    "skills/analytics/growth-experimentation/templates/output-template.md": {
-      "sha256": "68f82f5de37e7545f0e691649f807683cc4871f6d79e565baad179d8dc185eb0",
-      "size_bytes": 1902,
       "kind": "templates"
     },
     "skills/analytics/gtm-metrics/SKILL.md": {
@@ -2504,44 +2646,24 @@
       "size_bytes": 966,
       "kind": "templates"
     },
-    "skills/analytics/marketing-strategy/SKILL.md": {
-      "sha256": "2ce5f43752fa19392e6c6168708687ecd97744616b8002633c55cddf78af0280",
-      "size_bytes": 7626,
+    "skills/analytics/incrementality-mmm/SKILL.md": {
+      "sha256": "e91d1e58f195a31d35fb7325603f0f6a0833a54037d67b210b7c5a9229111406",
+      "size_bytes": 6927,
       "kind": "entrypoints"
     },
-    "skills/analytics/marketing-strategy/references/framework-notes.md": {
-      "sha256": "099678282d9dce2cef6d499b3408c69a9ae713c5da59bbb1437f379409306284",
-      "size_bytes": 2405,
+    "skills/analytics/incrementality-mmm/references/framework-notes.md": {
+      "sha256": "dbe86cb83f5e311b7d9ff42c13de489ebc0f00ca898dab8201938fee52002c74",
+      "size_bytes": 3194,
       "kind": "references"
     },
-    "skills/analytics/marketing-strategy/scripts/check-output.py": {
-      "sha256": "b0abef51188418fca748eea5bca84b712fde5c2ad0f5d63e481372fb509834e4",
-      "size_bytes": 3790,
+    "skills/analytics/incrementality-mmm/scripts/check-output.py": {
+      "sha256": "a28d3229845b40c854d858d0390cfd28dddc3a5487251ce130a7bd5290fb1418",
+      "size_bytes": 5101,
       "kind": "scripts"
     },
-    "skills/analytics/marketing-strategy/templates/output-template.md": {
-      "sha256": "72179fd89ba76bc12adcf9927c9e6082dfcc9e4cb520ca89ba369751bf86a520",
-      "size_bytes": 2138,
-      "kind": "templates"
-    },
-    "skills/analytics/paid-advertising/SKILL.md": {
-      "sha256": "6e590ff6c39c275c302895e3f572a09c3c248a008a1581707445a34f67756863",
-      "size_bytes": 8218,
-      "kind": "entrypoints"
-    },
-    "skills/analytics/paid-advertising/references/framework-notes.md": {
-      "sha256": "315d30f9739c5a1c9a686d28eac8aac8fa244db12ddf6a22957a1967d9511751",
-      "size_bytes": 2667,
-      "kind": "references"
-    },
-    "skills/analytics/paid-advertising/scripts/check-output.py": {
-      "sha256": "f206066bbdf6d79804d381df0dfb96ebcc362b05159ca2578e6d9be0aa476533",
-      "size_bytes": 3796,
-      "kind": "scripts"
-    },
-    "skills/analytics/paid-advertising/templates/output-template.md": {
-      "sha256": "9941e794be1c378ee2e0a396bb1d0f84f317b33b3405a91259f92e36879ddb1a",
-      "size_bytes": 958,
+    "skills/analytics/incrementality-mmm/templates/output-template.md": {
+      "sha256": "f562d4f9725adfda9964d20924c58ae27e3da55319b5c713db18b262d5e655e3",
+      "size_bytes": 2396,
       "kind": "templates"
     },
     "skills/analytics/proactive-alerts/SKILL.md": {
@@ -2565,8 +2687,8 @@
       "kind": "templates"
     },
     "skills/analytics/tracking-plan/SKILL.md": {
-      "sha256": "3b26f911d7628a2a356a105afc54ca4f93b9db2d6e24b661052999bb20474c45",
-      "size_bytes": 20136,
+      "sha256": "17ab24fe0a58636b3aa4d093577ed914daf76d4b9d343e5d0dab36edafba8bcc",
+      "size_bytes": 20185,
       "kind": "entrypoints"
     },
     "skills/analytics/tracking-plan/references/cdp-implementation.md": {
@@ -2794,6 +2916,26 @@
       "size_bytes": 1544,
       "kind": "templates"
     },
+    "skills/automation/reverse-etl-activation/SKILL.md": {
+      "sha256": "772b1121a96af72370544cac68c85b986472266826cd390f78aea5cd27e3e1c5",
+      "size_bytes": 6834,
+      "kind": "entrypoints"
+    },
+    "skills/automation/reverse-etl-activation/references/framework-notes.md": {
+      "sha256": "026dfd7239873f676219928efdd4524457a1d1200d2bdd4a77fce203dc2b93a5",
+      "size_bytes": 3051,
+      "kind": "references"
+    },
+    "skills/automation/reverse-etl-activation/scripts/check-output.py": {
+      "sha256": "8cdfedbe6d383e21d03df124b25df4415096c1e21c89ff3fa3e5e90ece999265",
+      "size_bytes": 5017,
+      "kind": "scripts"
+    },
+    "skills/automation/reverse-etl-activation/templates/output-template.md": {
+      "sha256": "c8aa2ef371db2e85ff4ed159fb44144c9666dcfb575159fa52531700c0a966fb",
+      "size_bytes": 2878,
+      "kind": "templates"
+    },
     "skills/automation/salesforce-setup/SKILL.md": {
       "sha256": "30346b93d0ed52537f515837cf3487acf6f83c699c3446bc3a6af42870f09fd6",
       "size_bytes": 7393,
@@ -2835,8 +2977,8 @@
       "kind": "templates"
     },
     "skills/automation/tool-selection-stack/SKILL.md": {
-      "sha256": "72580f394c9425badcf99a9986decc2737f4610180f2496bff8e27748e4f022f",
-      "size_bytes": 6476,
+      "sha256": "ec7c60b060c6a44856ec09bea09b4e4f1370ef2920bc5521353fb4f66e1eea83",
+      "size_bytes": 6677,
       "kind": "entrypoints"
     },
     "skills/automation/tool-selection-stack/references/framework-notes.md": {
@@ -2880,8 +3022,8 @@
       "kind": "templates"
     },
     "skills/content-seo/aeo-strategy/SKILL.md": {
-      "sha256": "bd23696ae4216b46c51610c497054756977d4ed233390febb9a7b2f9359eb7f7",
-      "size_bytes": 8526,
+      "sha256": "a3b410450016a9357dab83720af05a2ad144f34f16f82146d1d6f516732d62c3",
+      "size_bytes": 8742,
       "kind": "entrypoints"
     },
     "skills/content-seo/aeo-strategy/references/chris-walker-mental-models.md": {
@@ -2909,6 +3051,26 @@
       "size_bytes": 2342,
       "kind": "templates"
     },
+    "skills/content-seo/ai-visibility-audit/SKILL.md": {
+      "sha256": "dfd6b392dd1210151df2854bef01588b6293d3106fa81a9af3bdf34a8d4d562e",
+      "size_bytes": 7814,
+      "kind": "entrypoints"
+    },
+    "skills/content-seo/ai-visibility-audit/references/framework-notes.md": {
+      "sha256": "925e12e56aa4d03c6df3cc5b96899ead5a228b5ea67bc452dc185b999495c0a8",
+      "size_bytes": 4390,
+      "kind": "references"
+    },
+    "skills/content-seo/ai-visibility-audit/scripts/check-output.py": {
+      "sha256": "872853c497d63bb3e113540c0658fad7fa69a43169bc78a41fd65d365eeb9bed",
+      "size_bytes": 5328,
+      "kind": "scripts"
+    },
+    "skills/content-seo/ai-visibility-audit/templates/output-template.md": {
+      "sha256": "357160ac589354cecdc00cfa03c75227f0ae529aa81bb76e9baa6f75448c6174",
+      "size_bytes": 3830,
+      "kind": "templates"
+    },
     "skills/content-seo/citation-harvesting/SKILL.md": {
       "sha256": "d3cb0bd6ec0b70f2473961fa971359b6f728414192a75d0b655674f59bfda927",
       "size_bytes": 6900,
@@ -2934,9 +3096,64 @@
       "size_bytes": 2336,
       "kind": "templates"
     },
+    "skills/content-seo/content-decay-pruning/SKILL.md": {
+      "sha256": "a2640df0af7d29cba793e818ed94709790b75e596f9eb56d2e2e6af5ac608718",
+      "size_bytes": 6790,
+      "kind": "entrypoints"
+    },
+    "skills/content-seo/content-decay-pruning/references/framework-notes.md": {
+      "sha256": "7ee430544cca7532f431402eeb967dea1714ca8e54b309aa89dbc61224a6805d",
+      "size_bytes": 3625,
+      "kind": "references"
+    },
+    "skills/content-seo/content-decay-pruning/scripts/check-output.py": {
+      "sha256": "e185ca5f1ae91e1c912a841b7a8233c52a40ef8b54d05980e6e3187a1451d821",
+      "size_bytes": 5019,
+      "kind": "scripts"
+    },
+    "skills/content-seo/content-decay-pruning/templates/output-template.md": {
+      "sha256": "bd22986b92499457b0816a080a1647b7f8dfea2729330bea4942694eb416966d",
+      "size_bytes": 2518,
+      "kind": "templates"
+    },
+    "skills/content-seo/content-led-growth/SKILL.md": {
+      "sha256": "eff55cfabca170ba33c534f4debe6a72f1fca0f7360b077496e9a32693d5baab",
+      "size_bytes": 13244,
+      "kind": "entrypoints"
+    },
+    "skills/content-seo/content-led-growth/references/chris-walker-mental-models.md": {
+      "sha256": "3d95b72af8461afdec90ba68e623b6e2f9e2cb75e6a2e5edd09c96ab391f212e",
+      "size_bytes": 5285,
+      "kind": "references"
+    },
+    "skills/content-seo/content-led-growth/references/dave-gerhardt-exit-five.md": {
+      "sha256": "7483067e396bbcd51690d8fff1162f67bc49f46a1c09185ffd272968ab4396ac",
+      "size_bytes": 2917,
+      "kind": "references"
+    },
+    "skills/content-seo/content-led-growth/references/dharmesh-shah-hubspot-inbound.md": {
+      "sha256": "b04eb261d5df7a98aa44be14baaaf66bee08c6bd2b9274cd77507ba8db76b68d",
+      "size_bytes": 8048,
+      "kind": "references"
+    },
+    "skills/content-seo/content-led-growth/references/framework-notes.md": {
+      "sha256": "8a4f294052a697a7c35416d0fe7825d88818ee539d4ab6fbfa0c962939870fd7",
+      "size_bytes": 1459,
+      "kind": "references"
+    },
+    "skills/content-seo/content-led-growth/scripts/check-output.py": {
+      "sha256": "680ca671cfd525dd7b4a7feb3e5b8a3dc0889e5a1eb89844f13cbb64b3329bfb",
+      "size_bytes": 861,
+      "kind": "scripts"
+    },
+    "skills/content-seo/content-led-growth/templates/output-template.md": {
+      "sha256": "12f2a0059bce1db003c7217ed866675826a2315c193b01d71dcf2065c0182dec",
+      "size_bytes": 2502,
+      "kind": "templates"
+    },
     "skills/content-seo/faq-seo/SKILL.md": {
-      "sha256": "f55b743454f8f7ccb84feff8b17c4a02421322e384af81ca6bfbed393570c1d1",
-      "size_bytes": 6323,
+      "sha256": "5e1ee61c66a4e10ea5cd0df97ff9417c6c09802f28f029e4cebfd55ac3281517",
+      "size_bytes": 6380,
       "kind": "entrypoints"
     },
     "skills/content-seo/faq-seo/references/framework-notes.md": {
@@ -2955,8 +3172,8 @@
       "kind": "scripts"
     },
     "skills/content-seo/faq-seo/templates/output-template.md": {
-      "sha256": "2b2bed7e349b45d33d0d1e55253d9aa17b37fb5b8461a563bfd27dd03f542143",
-      "size_bytes": 1920,
+      "sha256": "94e062d7c74c3646d792b09b313b6c2321a81c24665d8db78792f68b7c16f2da",
+      "size_bytes": 1990,
       "kind": "templates"
     },
     "skills/content-seo/pillar-pages/SKILL.md": {
@@ -2984,6 +3201,26 @@
       "size_bytes": 2353,
       "kind": "templates"
     },
+    "skills/content-seo/pseo-indexation-scaling/SKILL.md": {
+      "sha256": "b19e7220db85b8593ccb29b79175dc650ea56db4a9ec56ff263a943f5ddd86d3",
+      "size_bytes": 6680,
+      "kind": "entrypoints"
+    },
+    "skills/content-seo/pseo-indexation-scaling/references/framework-notes.md": {
+      "sha256": "d1b61862272c7a510398323d69f7fb08a103e2d415c1a4ce690b7aafa457a412",
+      "size_bytes": 3283,
+      "kind": "references"
+    },
+    "skills/content-seo/pseo-indexation-scaling/scripts/check-output.py": {
+      "sha256": "c49c1af9227a13b90a52c949d1d01bab75b616238dbaa194fe4c4cd2deb3250b",
+      "size_bytes": 4925,
+      "kind": "scripts"
+    },
+    "skills/content-seo/pseo-indexation-scaling/templates/output-template.md": {
+      "sha256": "e62d521424743ce3e405ca4f381ccd79f8258690320088800810752bcf86cc2c",
+      "size_bytes": 2803,
+      "kind": "templates"
+    },
     "skills/content-seo/pseo-strategy/SKILL.md": {
       "sha256": "7f1eae0912645d1f8e77f41f904cf35205231815697e509555e81ad6c5cf7ddc",
       "size_bytes": 7813,
@@ -3007,6 +3244,26 @@
     "skills/content-seo/pseo-strategy/templates/output-template.md": {
       "sha256": "d4fce7906c197007bdb9785b46d2ab81f5ed503cd47a93f8262045728680785f",
       "size_bytes": 2460,
+      "kind": "templates"
+    },
+    "skills/content-seo/schema-markup/SKILL.md": {
+      "sha256": "26aa7a7b840ae98ff6133a712cf356e1510967e4e87802d4d4c493e1bfcd278a",
+      "size_bytes": 7147,
+      "kind": "entrypoints"
+    },
+    "skills/content-seo/schema-markup/references/framework-notes.md": {
+      "sha256": "b1002afb11a6218e95cd390241ed02b714eb33ad3704afcc766a70b215514071",
+      "size_bytes": 3397,
+      "kind": "references"
+    },
+    "skills/content-seo/schema-markup/scripts/check-output.py": {
+      "sha256": "c04cd18a5d4a300fe732dd8a74802c73ea05c098801bd8f2e74579d5fb50e009",
+      "size_bytes": 5592,
+      "kind": "scripts"
+    },
+    "skills/content-seo/schema-markup/templates/output-template.md": {
+      "sha256": "1f55364e6929924efe276647c50ea23e5b5a7e0e6e9b7bc4dcf62d9b5393ec4a",
+      "size_bytes": 3752,
       "kind": "templates"
     },
     "skills/content-seo/seo-strategy/SKILL.md": {
@@ -3179,26 +3436,6 @@
       "size_bytes": 1469,
       "kind": "templates"
     },
-    "skills/creative/growth-hacking-tactics/SKILL.md": {
-      "sha256": "619163d2938c94f997898897c0e93647abfe0c14b57e557df02c02d566c90426",
-      "size_bytes": 13518,
-      "kind": "entrypoints"
-    },
-    "skills/creative/growth-hacking-tactics/references/framework-notes.md": {
-      "sha256": "e7f0238cd32338a8c83ce7a2bea4a6869db56a06eed25cb42f7f04ad79f1621f",
-      "size_bytes": 2968,
-      "kind": "references"
-    },
-    "skills/creative/growth-hacking-tactics/scripts/check-output.py": {
-      "sha256": "35bec77148323ad173b9e4f8e2318fb022a2ff9caf17ddc3ac9f1bc5d7fea9d8",
-      "size_bytes": 878,
-      "kind": "scripts"
-    },
-    "skills/creative/growth-hacking-tactics/templates/output-template.md": {
-      "sha256": "e5fb6676c97d080f4ec219c19efb0c10d8a76a384757043732a4d8996a798279",
-      "size_bytes": 1766,
-      "kind": "templates"
-    },
     "skills/creative/landing-page-copy/SKILL.md": {
       "sha256": "5b4eb92b3590278b114f58ca40ecf8d6c57af82af2ce9676bd7747eed6ac7c5c",
       "size_bytes": 17312,
@@ -3240,8 +3477,8 @@
       "kind": "templates"
     },
     "skills/creative/v0-lander/SKILL.md": {
-      "sha256": "bd00407af992a30d8f0e3ca7ee2f3323863b2249f0eb9c93302603a09098d691",
-      "size_bytes": 15106,
+      "sha256": "60fc5484bc8292ec8d15702837bc1984591a60fb413fd10ce4531c55a4c2e8cb",
+      "size_bytes": 15136,
       "kind": "entrypoints"
     },
     "skills/creative/v0-lander/references/framework-notes.md": {
@@ -3255,13 +3492,13 @@
       "kind": "scripts"
     },
     "skills/creative/v0-lander/templates/output-template.md": {
-      "sha256": "16b1f28d22ab511d2a7b893620d01f19f84b63be1313623fd12c52fcde0df564",
+      "sha256": "028246be1b4f55f80fa466fa86219bb15734f4a171f8880d76ce559dee51ea0a",
       "size_bytes": 1627,
       "kind": "templates"
     },
     "skills/creative/vibe-coding/SKILL.md": {
-      "sha256": "d4851561f61bb9a80496ec09685ae638961ae88137dcbc490cc20dddfb151503",
-      "size_bytes": 16121,
+      "sha256": "0059b69a2baf4518247400660e4fac5918e2ddecaa4ad4b670ee18357a7862be",
+      "size_bytes": 16277,
       "kind": "entrypoints"
     },
     "skills/creative/vibe-coding/references/framework-notes.md": {
@@ -3280,8 +3517,8 @@
       "kind": "templates"
     },
     "skills/creative/vibe-marketing/SKILL.md": {
-      "sha256": "ba2d08dfcb2a8a842668d7c2338eb3a7162974a8296eaf66ceb314ffb34d08e2",
-      "size_bytes": 15007,
+      "sha256": "1f2e642c9cc97724d415ee4ec83b116596593c9040875d42374fa78633e0df6e",
+      "size_bytes": 15022,
       "kind": "entrypoints"
     },
     "skills/creative/vibe-marketing/references/framework-notes.md": {
@@ -3599,6 +3836,66 @@
       "size_bytes": 1773,
       "kind": "templates"
     },
+    "skills/demand-gen/lead-magnets/SKILL.md": {
+      "sha256": "81e23b150d22471703ff74d6f889fda142dff46ea189aca9864adeb01f2955d9",
+      "size_bytes": 10808,
+      "kind": "entrypoints"
+    },
+    "skills/demand-gen/lead-magnets/references/framework-notes.md": {
+      "sha256": "ca155e1ff7b2a512c49f2fd95c02c6159fb56e5a4851e641283623832118a43c",
+      "size_bytes": 2565,
+      "kind": "references"
+    },
+    "skills/demand-gen/lead-magnets/scripts/check-output.py": {
+      "sha256": "b7083127ad7ac0cb5b6b066233b09964761b0cdc6ea3fcffcaf7415156f9fead",
+      "size_bytes": 836,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/lead-magnets/templates/output-template.md": {
+      "sha256": "63556277803b8fcd97b33ee1ac1de29d7624357fe5fe2fb262919d56f2a1f5ac",
+      "size_bytes": 2185,
+      "kind": "templates"
+    },
+    "skills/demand-gen/marketing-strategy/SKILL.md": {
+      "sha256": "3aa9530dcf4aca237e37bc9792e919bfd8345486038a36f28b27490abd8508f9",
+      "size_bytes": 7627,
+      "kind": "entrypoints"
+    },
+    "skills/demand-gen/marketing-strategy/references/framework-notes.md": {
+      "sha256": "099678282d9dce2cef6d499b3408c69a9ae713c5da59bbb1437f379409306284",
+      "size_bytes": 2405,
+      "kind": "references"
+    },
+    "skills/demand-gen/marketing-strategy/scripts/check-output.py": {
+      "sha256": "b0abef51188418fca748eea5bca84b712fde5c2ad0f5d63e481372fb509834e4",
+      "size_bytes": 3790,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/marketing-strategy/templates/output-template.md": {
+      "sha256": "72179fd89ba76bc12adcf9927c9e6082dfcc9e4cb520ca89ba369751bf86a520",
+      "size_bytes": 2138,
+      "kind": "templates"
+    },
+    "skills/demand-gen/paid-advertising/SKILL.md": {
+      "sha256": "db1953a25d70467e2069205cf1b82c009166a33cec7f770a9daabf987f365306",
+      "size_bytes": 8219,
+      "kind": "entrypoints"
+    },
+    "skills/demand-gen/paid-advertising/references/framework-notes.md": {
+      "sha256": "315d30f9739c5a1c9a686d28eac8aac8fa244db12ddf6a22957a1967d9511751",
+      "size_bytes": 2667,
+      "kind": "references"
+    },
+    "skills/demand-gen/paid-advertising/scripts/check-output.py": {
+      "sha256": "f206066bbdf6d79804d381df0dfb96ebcc362b05159ca2578e6d9be0aa476533",
+      "size_bytes": 3796,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/paid-advertising/templates/output-template.md": {
+      "sha256": "9941e794be1c378ee2e0a396bb1d0f84f317b33b3405a91259f92e36879ddb1a",
+      "size_bytes": 958,
+      "kind": "templates"
+    },
     "skills/demand-gen/paid-social-strategy/SKILL.md": {
       "sha256": "b19fc2ebe617a4955dc4a3c6a13390f11e66025c2598acb56c219aaf2866b2a0",
       "size_bytes": 7837,
@@ -3697,6 +3994,26 @@
     "skills/design/battlecard-builder/templates/output-template.md": {
       "sha256": "00c484e89289ab15a7372dbbcee1884300dcb43adeaabdd09eeed2340fd281e3",
       "size_bytes": 2214,
+      "kind": "templates"
+    },
+    "skills/design/brand-kit/SKILL.md": {
+      "sha256": "46df6db05ff85874db1520a39e3292ac621903c41d4b8b59bf346b882229d704",
+      "size_bytes": 7688,
+      "kind": "entrypoints"
+    },
+    "skills/design/brand-kit/references/framework-notes.md": {
+      "sha256": "68f901b1c4b214ea5b3da277a51123ca4c678d415d5b9c632eeab426c29f6d8b",
+      "size_bytes": 2315,
+      "kind": "references"
+    },
+    "skills/design/brand-kit/scripts/check-output.py": {
+      "sha256": "85be80edf6d48d7f71f69c36e7a3280b78b8c42beddf3e5795147028c48a3cf4",
+      "size_bytes": 821,
+      "kind": "scripts"
+    },
+    "skills/design/brand-kit/templates/output-template.md": {
+      "sha256": "a45065312196d8fd006aa6fdd273c9cde22cd5a26d9d254882723ea06459e8e5",
+      "size_bytes": 917,
       "kind": "templates"
     },
     "skills/design/case-study-builder/SKILL.md": {
@@ -3857,6 +4174,26 @@
     "skills/events/event-driven-outreach/templates/output-template.md": {
       "sha256": "e79495ff95c1d8b8b0d5eb1db3f2246b18742c1ff47b5a55a1a6e40dc66fe158",
       "size_bytes": 2094,
+      "kind": "templates"
+    },
+    "skills/events/events-planning/SKILL.md": {
+      "sha256": "1e17a9a8490e007faa117d5c7e461078961b24927a8fc0cbc43c69ecf3e3ec39",
+      "size_bytes": 6806,
+      "kind": "entrypoints"
+    },
+    "skills/events/events-planning/references/framework-notes.md": {
+      "sha256": "3361dc8ca2ac4eb94033dcf7d44ce83e148fda4752674f1127a553da2868af08",
+      "size_bytes": 2360,
+      "kind": "references"
+    },
+    "skills/events/events-planning/scripts/check-output.py": {
+      "sha256": "01f1db15ca9f2ad9db78bb3a64875597db3f1872c1c071cc23869f74f06aa92b",
+      "size_bytes": 850,
+      "kind": "scripts"
+    },
+    "skills/events/events-planning/templates/output-template.md": {
+      "sha256": "8a9b08594c3a634d0b3b46d23c23c088b89583d3db722024a0a192fed64c06fa",
+      "size_bytes": 2114,
       "kind": "templates"
     },
     "skills/events/field-marketing/SKILL.md": {
@@ -4024,6 +4361,26 @@
       "size_bytes": 4133,
       "kind": "templates"
     },
+    "skills/foundation/pricing-psychology/SKILL.md": {
+      "sha256": "e43d31871df02fedd6fb477e76765a01a36c403f7fc6fc86a15ac5fdfb45046e",
+      "size_bytes": 13760,
+      "kind": "entrypoints"
+    },
+    "skills/foundation/pricing-psychology/references/framework-notes.md": {
+      "sha256": "1f09aeeac792fdfc606134949659465293837bb5e599ebe5493d0a45c4592dc1",
+      "size_bytes": 2837,
+      "kind": "references"
+    },
+    "skills/foundation/pricing-psychology/scripts/check-output.py": {
+      "sha256": "e5ce67104e9c72c427c740e96c9adbe2c0c1cfd75af2519f90a81b4d1b81db32",
+      "size_bytes": 857,
+      "kind": "scripts"
+    },
+    "skills/foundation/pricing-psychology/templates/output-template.md": {
+      "sha256": "e32df78eaa92f0d31dc7c915643ec9ecdce5e338051d43cf84e6417b67eee1a5",
+      "size_bytes": 2353,
+      "kind": "templates"
+    },
     "skills/foundation/pricing-strategy/SKILL.md": {
       "sha256": "22ba081797b0feb0a29d4a46272e7012ade83b0549807dd058bb05498304a14b",
       "size_bytes": 22680,
@@ -4065,123 +4422,18 @@
       "kind": "templates"
     },
     "skills/foundation/using-gtm-skills/SKILL.md": {
-      "sha256": "dc80476da6af06f4bd872507dab1904f90a34f4bef29a2408c2e80fb1e2fc70e",
+      "sha256": "398f86c0bad608fd8ace42ddd6c6f4e1480775a5798b35117844bf249a98dc35",
       "size_bytes": 8110,
       "kind": "entrypoints"
     },
-    "skills/foundation/using-gtm-skills/references/activation-playbook.md": {
-      "sha256": "93c813a1b6921e10c3bf28dd6858ff64075304a175f114b8387ad51046a64855",
-      "size_bytes": 6837,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/aneesh-wishly-b2b-influencer.md": {
-      "sha256": "decbb8e9c6bc54ee95bf550390b9269f85dc41141bcc10d4bc97ce4cf63f9ced",
-      "size_bytes": 9773,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/anthony-iannarino-sales-discipline.md": {
-      "sha256": "d4fe9c649fa70556961c4c1737d04c348c39e4020a4dc582a2bb1f025740c150",
-      "size_bytes": 2661,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/automation-playbook-index.md": {
-      "sha256": "2f9447f1408f0f2941708a8c798b1bf244617df06cbd57ed7eb028245d0ae166",
-      "size_bytes": 11567,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/b2b-influencer-measurement.md": {
-      "sha256": "d68cd27dc85a81985e86869f0e77dcaa217b186d9718c5b9dcf2d585666c778f",
-      "size_bytes": 6469,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/b2b-influencer-strategy.md": {
-      "sha256": "bfa9622256667694321d1f9c311b700464330e7d85da5b0ccc4931e9aa00433b",
-      "size_bytes": 7373,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/benchmark-reconciliation.md": {
-      "sha256": "a7b06553ce2d28fb3dc7494d1702cae87c615117450611189f6642b722d97bc8",
-      "size_bytes": 23470,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/bessemer-cloud-atlas.md": {
-      "sha256": "1a825a3dbb87ba02740b3a2644dbc9b252c572dca6a660b5e44c2f27da59c264",
-      "size_bytes": 3048,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/bookings-billings-revenue-matrix.md": {
-      "sha256": "7a1cad59876180c23f9d71c80255b6ce41144097296e0b06398775423269a001",
-      "size_bytes": 5234,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/brent-adamson-challenger.md": {
-      "sha256": "b6e6d0bacc98b9299dd2aefe6f1bc04a109fd6adeed530a53ad3d551f4d883e8",
-      "size_bytes": 3309,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/chris-walker-mental-models.md": {
-      "sha256": "0fbfc1e366e3355361184e2c207caa57b9091e47279bfa08d1286d1b08d45257",
-      "size_bytes": 5235,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/cold-calling-experts-index.md": {
-      "sha256": "2c431b29473c7b021709e85565147546f72235ab202bca0bd6d2195afa3460d5",
-      "size_bytes": 3267,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/community-selling-varun.md": {
-      "sha256": "5247728b6879a5eff779cce7084d274b45c56980108d3664fb9c2bcc60a551f2",
-      "size_bytes": 6265,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/comp-benchmarks.md": {
-      "sha256": "7ee5a7342c574f3249252431cbc513e6b38852f7d9841c070413859f5f3a653e",
-      "size_bytes": 4397,
-      "kind": "references"
-    },
     "skills/foundation/using-gtm-skills/references/complete-usage-guide.md": {
-      "sha256": "cb2f26885adbf11512b8acae0ffd5f7cecc7e01f7299fc0c400994b88f8e17e5",
-      "size_bytes": 93277,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/crisis-management-playbook.md": {
-      "sha256": "d7fb5df22f4a0b7c4754bb3a9e6ad25e7517c5f7216787007785a007fc59dac7",
-      "size_bytes": 10335,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/crisis-preparedness-checklist.md": {
-      "sha256": "a60acc00f199cb6f090323811e5eff8e788ed3b65e6fafdb90cee39d05b35b6c",
-      "size_bytes": 4761,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/dave-gerhardt-exit-five.md": {
-      "sha256": "8e8e8602170e50cbf2809ef3a97612c76f7996c740d55bd629f4e28f6e4e1922",
-      "size_bytes": 2867,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/david-sacks-saas-metrics.md": {
-      "sha256": "3944ef2388492fcfe00c27731749b04cfba8afa0b80a3324d0351e78d8295347",
-      "size_bytes": 2506,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/dharmesh-shah-hubspot-inbound.md": {
-      "sha256": "eab06b6163cf828d17564c841a51089014faa28c6b8784c02a5c6a33ef302d99",
-      "size_bytes": 7648,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/elena-verna-plg-growth.md": {
-      "sha256": "7a9faca2457b7c92f33a3334c4773b3129dfbe88d4d186bfe48747eabd990be8",
-      "size_bytes": 2929,
+      "sha256": "bf731a3cac7d432345eeb9e7bc6a7d9cbc5c5e112b9e0c74d110a111fc603d25",
+      "size_bytes": 3737,
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/references/experts.md": {
-      "sha256": "33e86af33a45fca857191e2a68447122a860d2857b0bc815c27f80bdfeeb26e8",
-      "size_bytes": 163919,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/force-management-playbook.md": {
-      "sha256": "58c085e19574c0732a856dddf6034727c97702822d8b901517ccc2be05807c25",
-      "size_bytes": 6722,
+      "sha256": "30a4517206f50f16202a2c554f6046b5370c7787895550f05403cf1a698024c5",
+      "size_bytes": 177501,
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/references/framework-notes.md": {
@@ -4189,129 +4441,19 @@
       "size_bytes": 5858,
       "kind": "references"
     },
-    "skills/foundation/using-gtm-skills/references/gtm-automation-expert-playbook.md": {
-      "sha256": "585d74aef19b415e361a14fa85614c7c085861f09a9b141394a40813695f34ed",
-      "size_bytes": 5709,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/gtm-budget-playbook.md": {
-      "sha256": "483de1af088f88601b61c40b36c22a8ed5594b081d64ca76c8f8553c57844430",
-      "size_bytes": 6902,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/gtm-data-exchange-playbook.md": {
-      "sha256": "b85633587bc8a78ee3370def359e978af7f070d6b3237f7cd4b15c77c048f198",
-      "size_bytes": 7354,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/gtm-experts-outbound-index.md": {
-      "sha256": "7664b22f3360f430d488d3b12ecce409144a3c7fcc3aac61e6c0ce1d13e68740",
-      "size_bytes": 6553,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/gtm-glossary.md": {
-      "sha256": "a8228d0852c01c9f684659470ad049734236f71cc380129c9b18b910049d8409",
-      "size_bytes": 4430,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/gtm-lifecycle-stages.md": {
-      "sha256": "90e7ad6154de71b815279871a31e9147335fd80fec74de9e3f587e165ac220e7",
-      "size_bytes": 8105,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/gtm-ops-skill-index.md": {
-      "sha256": "cfff0cc459aa524abc470e1e447b309f0393eca640b1e0d9220dec71a479b9f9",
-      "size_bytes": 3211,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/gtm-security-hygiene-basics.md": {
-      "sha256": "9d32696d8bced31e146a333897ac64e8570318344d4fd7d1a32a6e9e8a708c20",
-      "size_bytes": 4436,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/henry-schuck-sdr-model.md": {
-      "sha256": "e662aa3447a426f6dab2937fa3775c6dd49e6003552a720d031c4d2b6fe7cd77",
-      "size_bytes": 7264,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/jeb-blount-prospecting.md": {
-      "sha256": "2a901aa3acb241211b8b45431abcf7b360c5d26bb422f7fd26c9959b3f366b50",
-      "size_bytes": 3369,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/kyle-poyar-growth-unhinged.md": {
-      "sha256": "6a8f8c54d9908ff7bd5511e8dd4d0e2c2346f8861b6a1abbe599e4026f331839",
-      "size_bytes": 2852,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/lifecycle-metrics-by-stage.md": {
-      "sha256": "ea921678e048df1136a3915ff6a5d1533c59244fe34254ffd926aaa25b996e56",
-      "size_bytes": 7989,
-      "kind": "references"
-    },
     "skills/foundation/using-gtm-skills/references/lifecycle-skill-index.md": {
-      "sha256": "50a0c901e212fd433bd52b0c42b900cb50c3e462411ab433aa7ecbf1b7e61176",
-      "size_bytes": 5571,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/lincoln-murphy-customer-success.md": {
-      "sha256": "c4a5c3ccc0ad911e0a45d116285e2ad8e4c51d2c400f6c1deffbd18f1302a21d",
-      "size_bytes": 3255,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/meritech-saas-benchmarks.md": {
-      "sha256": "c79d924ed4e1f95bade210139bd0b688548d76cf9a1d5bbc9fc824bc23111439",
-      "size_bytes": 7345,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/peter-cohan-great-demo.md": {
-      "sha256": "7a89d831d455834590376b2a7ee2325ea0132ab78fd2134b70989e4cd84defd8",
-      "size_bytes": 2736,
+      "sha256": "0ffd0cdc3416b5d1b3a2a5389c9c5f8a06496de1aabc2f9ba4c210c1c054e3f7",
+      "size_bytes": 6476,
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/references/pitfalls-index.md": {
-      "sha256": "7a45e90c3a0adc6f69fadced3c941785e39f65299a1dfc484ac086cd1f091355",
-      "size_bytes": 219489,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/reverse-demo-varun.md": {
-      "sha256": "361067e2f296aee37fd047cd4218bc725fc45d603dc08cb9b39db50bc14ee519",
-      "size_bytes": 6037,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/saas-metrics-reference.md": {
-      "sha256": "eda07f8e775b8fc176a39e0d56ab73645054dbe02dcca45a4af7c34a9e246199",
-      "size_bytes": 3337,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/saas-mrr-accounting-nuances.md": {
-      "sha256": "cfabcd3e2eb20ed03312e8e9e42b8f34080a673f1f9da3ff5e519c2c8166c32c",
-      "size_bytes": 9355,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/saas-pr-crisis-experts.md": {
-      "sha256": "206f900f805a4b0dd38d622dafd053021cafb46b0429222df60a928f3aac5d20",
-      "size_bytes": 5282,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/saas-tax-founder-awareness.md": {
-      "sha256": "b0e5b841a70d9e035b59f1b3f3068b740592fd0fb20bad337b06ed61da2660c2",
-      "size_bytes": 2271,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/security-questionnaire-deal-guide.md": {
-      "sha256": "990f8641bad3920f6ac005a04d6a252beff6e80d333fe5c303a5c0db242b3e73",
-      "size_bytes": 5196,
-      "kind": "references"
-    },
-    "skills/foundation/using-gtm-skills/references/seo-strategy-playbook.md": {
-      "sha256": "2804a01211a2c747f237bb3dfb1b9c638b4eebd743e5c901863039d9ea4cb75b",
-      "size_bytes": 5337,
+      "sha256": "32bc6bf94534368158ab301b957756aadf76d92cf9fdae8a0a42636556d2bf62",
+      "size_bytes": 231556,
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/references/skill-index-master.md": {
-      "sha256": "95d9ebbcfe440d1dffc4734bb507d318bda90a6003326b26479306bcfe1d70ea",
-      "size_bytes": 33031,
+      "sha256": "07e4a3972e01ea9017adaa03cec6abd68afc23d4b86f789c994a0ce2ae8fb981",
+      "size_bytes": 35587,
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/scripts/check-output.py": {
@@ -4362,26 +4504,6 @@
     "skills/founder-led/board-meeting-prep/templates/output-template.md": {
       "sha256": "9a65ed9e859f78629ab89294458dced3227ffe2d9c07543fd450349ed21a734b",
       "size_bytes": 2003,
-      "kind": "templates"
-    },
-    "skills/founder-led/brand-kit/SKILL.md": {
-      "sha256": "d32dd9c793c3790f8564156c3b70ad23425a6c17e2bdd5413da162d0f3d65fe1",
-      "size_bytes": 7693,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/brand-kit/references/framework-notes.md": {
-      "sha256": "68f901b1c4b214ea5b3da277a51123ca4c678d415d5b9c632eeab426c29f6d8b",
-      "size_bytes": 2315,
-      "kind": "references"
-    },
-    "skills/founder-led/brand-kit/scripts/check-output.py": {
-      "sha256": "85be80edf6d48d7f71f69c36e7a3280b78b8c42beddf3e5795147028c48a3cf4",
-      "size_bytes": 821,
-      "kind": "scripts"
-    },
-    "skills/founder-led/brand-kit/templates/output-template.md": {
-      "sha256": "a45065312196d8fd006aa6fdd273c9cde22cd5a26d9d254882723ea06459e8e5",
-      "size_bytes": 917,
       "kind": "templates"
     },
     "skills/founder-led/building-saas/SKILL.md": {
@@ -4444,44 +4566,9 @@
       "size_bytes": 2694,
       "kind": "templates"
     },
-    "skills/founder-led/content-led-growth/SKILL.md": {
-      "sha256": "ea4fbc4b8d76f19316621349b61bfa38946ddcacf9e1ed15a066ba51b1befc2b",
-      "size_bytes": 13244,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/content-led-growth/references/chris-walker-mental-models.md": {
-      "sha256": "3d95b72af8461afdec90ba68e623b6e2f9e2cb75e6a2e5edd09c96ab391f212e",
-      "size_bytes": 5285,
-      "kind": "references"
-    },
-    "skills/founder-led/content-led-growth/references/dave-gerhardt-exit-five.md": {
-      "sha256": "7483067e396bbcd51690d8fff1162f67bc49f46a1c09185ffd272968ab4396ac",
-      "size_bytes": 2917,
-      "kind": "references"
-    },
-    "skills/founder-led/content-led-growth/references/dharmesh-shah-hubspot-inbound.md": {
-      "sha256": "b04eb261d5df7a98aa44be14baaaf66bee08c6bd2b9274cd77507ba8db76b68d",
-      "size_bytes": 8048,
-      "kind": "references"
-    },
-    "skills/founder-led/content-led-growth/references/framework-notes.md": {
-      "sha256": "8a4f294052a697a7c35416d0fe7825d88818ee539d4ab6fbfa0c962939870fd7",
-      "size_bytes": 1459,
-      "kind": "references"
-    },
-    "skills/founder-led/content-led-growth/scripts/check-output.py": {
-      "sha256": "680ca671cfd525dd7b4a7feb3e5b8a3dc0889e5a1eb89844f13cbb64b3329bfb",
-      "size_bytes": 861,
-      "kind": "scripts"
-    },
-    "skills/founder-led/content-led-growth/templates/output-template.md": {
-      "sha256": "12f2a0059bce1db003c7217ed866675826a2315c193b01d71dcf2065c0182dec",
-      "size_bytes": 2502,
-      "kind": "templates"
-    },
     "skills/founder-led/data-privacy-compliance/SKILL.md": {
-      "sha256": "9c0b6192d8f301a29243864fa7fd742e04d4e9af55d2f1e4448a899b331e3c01",
-      "size_bytes": 13123,
+      "sha256": "0977e8053f1b6c6d0aa3155d52fa2f1dac27577f985ba464421019f88e83e4a3",
+      "size_bytes": 13420,
       "kind": "entrypoints"
     },
     "skills/founder-led/data-privacy-compliance/references/framework-notes.md": {
@@ -4535,8 +4622,8 @@
       "kind": "references"
     },
     "skills/founder-led/engineer-to-founder/references/lifecycle-skill-index.md": {
-      "sha256": "73bd7cd697610c108e0351b81dba2fd7d41fd9fedf2a3e153e59fe31392af2ba",
-      "size_bytes": 6571,
+      "sha256": "28ea66eb76f29ba032469fe48a9efa6e4b8f717365a6e588ddec5f7f6177f8f5",
+      "size_bytes": 6626,
       "kind": "references"
     },
     "skills/founder-led/engineer-to-founder/scripts/check-output.py": {
@@ -4569,26 +4656,6 @@
       "size_bytes": 1503,
       "kind": "templates"
     },
-    "skills/founder-led/events-planning/SKILL.md": {
-      "sha256": "440017e921d2b4ffde763df2e420f028e031e2ca6242ec474e23e8bed3a7ad81",
-      "size_bytes": 6811,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/events-planning/references/framework-notes.md": {
-      "sha256": "3361dc8ca2ac4eb94033dcf7d44ce83e148fda4752674f1127a553da2868af08",
-      "size_bytes": 2360,
-      "kind": "references"
-    },
-    "skills/founder-led/events-planning/scripts/check-output.py": {
-      "sha256": "01f1db15ca9f2ad9db78bb3a64875597db3f1872c1c071cc23869f74f06aa92b",
-      "size_bytes": 850,
-      "kind": "scripts"
-    },
-    "skills/founder-led/events-planning/templates/output-template.md": {
-      "sha256": "8a9b08594c3a634d0b3b46d23c23c088b89583d3db722024a0a192fed64c06fa",
-      "size_bytes": 2114,
-      "kind": "templates"
-    },
     "skills/founder-led/exiting-company/SKILL.md": {
       "sha256": "49dc59b1b59ad2c1c88db08dda26c57a86a77f39b75c7ca41c0c84bb0c01e1c9",
       "size_bytes": 10170,
@@ -4610,8 +4677,8 @@
       "kind": "references"
     },
     "skills/founder-led/exiting-company/references/experts.md": {
-      "sha256": "1182800fe2149c8c14f792eb03f9c2d3ca3a89ca8c479be88c21d01619539bf2",
-      "size_bytes": 165719,
+      "sha256": "dc3a81d75447c6da61b015b687ab7c50d5b626f9180d85dadd965a63c287cfb3",
+      "size_bytes": 177451,
       "kind": "references"
     },
     "skills/founder-led/exiting-company/references/framework-notes.md": {
@@ -4894,166 +4961,6 @@
       "size_bytes": 2425,
       "kind": "templates"
     },
-    "skills/founder-led/gtm-recruiting/SKILL.md": {
-      "sha256": "e7eaef60f894d7c20e013541fc97ad9e3a6a8f03c0d724a08efab1cae466865d",
-      "size_bytes": 11805,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/gtm-recruiting/references/framework-notes.md": {
-      "sha256": "8a3e453a637151ef51dbb4ac10a59abf4865dff7d7f9c3f2499543f0aa2d9304",
-      "size_bytes": 1623,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-recruiting/references/inclusive-recruiting.md": {
-      "sha256": "6c682f32ca529173e168fc9439838f44b49307dc49fb773da859a79dc9953113",
-      "size_bytes": 2829,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-recruiting/references/offer-negotiation.md": {
-      "sha256": "b5ca5c5dc59b566ff7bcb8605191e09a212b8b1bc1d7247aaa900f7c1fe757b0",
-      "size_bytes": 4121,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-recruiting/references/recruiter-partners.md": {
-      "sha256": "ad4924aba3edd7d2068340e9cd95712e1325446537edda27c79be9faf4dae6c3",
-      "size_bytes": 2968,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-recruiting/scripts/check-output.py": {
-      "sha256": "ae23332d7db0f9112a86a4aefa8563cd344e7ed14610b439c7a52ff9921cc698",
-      "size_bytes": 1224,
-      "kind": "scripts"
-    },
-    "skills/founder-led/gtm-recruiting/templates/candidate-negotiation-script.md": {
-      "sha256": "c47ecf47a8262c537f86725d595e91edfb272a5ffd872595459a215d36d845b3",
-      "size_bytes": 1870,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-recruiting/templates/inclusive-interview-scorecard.md": {
-      "sha256": "22db5d87df04aee717273ada93d3917b755e3c73ebfdad8974263f906578d284",
-      "size_bytes": 1556,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-recruiting/templates/offer-package-checklist.md": {
-      "sha256": "32bf2d7fb93dcd353ded97a2c945bf11be8a75387915365cb59efb04c0be4298",
-      "size_bytes": 1086,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-recruiting/templates/output-template.md": {
-      "sha256": "c28cfc783736142c8e96cfc0e25902bea8eab0cdbe0d976c204b068ff3e78a79",
-      "size_bytes": 1361,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-recruiting/templates/sourcing-outreach.md": {
-      "sha256": "b4888db98848a49e9b71808b72825a3004f1ef1c9f36fe59bc44cd6f16aca9b5",
-      "size_bytes": 1274,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/SKILL.md": {
-      "sha256": "0ac8de9f55c2f081dd651ce2d1b7947ba37d2468d164805365a5cc05354bcd9b",
-      "size_bytes": 14251,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/gtm-role-descriptions/references/benchmark-reconciliation.md": {
-      "sha256": "802b2798da993d22ffd07256c4b314711eb0bdff66448bdaf91f2829ef5a9eb2",
-      "size_bytes": 24520,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-role-descriptions/references/comp-benchmarks.md": {
-      "sha256": "7ee5a7342c574f3249252431cbc513e6b38852f7d9841c070413859f5f3a653e",
-      "size_bytes": 4397,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-role-descriptions/references/framework-notes.md": {
-      "sha256": "ca91185de853bbbbb8e3e30bb0f1c72e9bae0e991cdeb45c31a6f5e51ab4ea43",
-      "size_bytes": 2347,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-role-descriptions/references/gtm-engineer-hiring.md": {
-      "sha256": "700d26bc27f73e92fc624fc3112fc266a4e7b8056a607456d05924f0b487a114",
-      "size_bytes": 9877,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-role-descriptions/references/hr-gtm-playbook.md": {
-      "sha256": "0c6fe0ac0639e1cedba12062ee80caa73776a3090680d215d95169a2e8d63dd3",
-      "size_bytes": 6999,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-role-descriptions/references/org-by-stage.md": {
-      "sha256": "4400ca39e03e2e61bd88e95086dddac1e937d84d5ab6096822b6b371cacec4bd",
-      "size_bytes": 3443,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-role-descriptions/references/role-catalog.md": {
-      "sha256": "ad68e493bfa5852dfe0cca67b7342811f805945ed5e7fa875b23994e7f898ad2",
-      "size_bytes": 9817,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-role-descriptions/references/saas-comp-strategies.md": {
-      "sha256": "60557e7334864bd243f44f0f8f0170244b5df61c1c879cb2a5425f8ce083b0b0",
-      "size_bytes": 3730,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-role-descriptions/references/tito-bohrt-sdr-science.md": {
-      "sha256": "d6b611b136e2b1913adeec236d7b19417182a593584d5651d136c124d0da0213",
-      "size_bytes": 15995,
-      "kind": "references"
-    },
-    "skills/founder-led/gtm-role-descriptions/scripts/check-output.py": {
-      "sha256": "27e1cbb1a8cb65bf50c82fb1fff6790660a223739d0c9fd87f36a7468c99e3f2",
-      "size_bytes": 2468,
-      "kind": "scripts"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/comp-plan-ae.md": {
-      "sha256": "d4668507409c0e3590e33d91cc66cbe7fb55ebd2e0603b44c41468125c6d6eab",
-      "size_bytes": 1170,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/comp-plan-manager.md": {
-      "sha256": "a623bece01820d90a0abcf1249f3851a1561bcddc2c3d2cc4a9be692c9240ccd",
-      "size_bytes": 903,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/comp-plan-sdr.md": {
-      "sha256": "7426c455436d3f5b97f409383e9da19592320a555738e632f6ad8b6ff67ea900",
-      "size_bytes": 1215,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/comp-plan-spiff.md": {
-      "sha256": "b3791c40f5541411274fca3c62faf4940917d3b3fe040ad87e07f125ff37e47a",
-      "size_bytes": 981,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/comp-plan-vp-cro.md": {
-      "sha256": "edeef179699c502d40aeb14646cbd55ed939e81a4f109ae5dcb1f73f7d9d4fec",
-      "size_bytes": 1329,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/comp-plan.md": {
-      "sha256": "420826c3c2f0c7e03feee5f0aa1f9f6bc04b4e984112078dd26568d70314e8b6",
-      "size_bytes": 2106,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/gtm-engineer-jd.md": {
-      "sha256": "9e8fd369b401aa32b323aa7d20526f62a10423dc9513be1a9723d8f5c41a08a7",
-      "size_bytes": 4119,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/job-description.md": {
-      "sha256": "26f93e4614cde5b48d1c2638a8d4c9f570dc3d7000634f134b5c0e5e6347090c",
-      "size_bytes": 2248,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/org-chart.md": {
-      "sha256": "68d323b783673e5fc494594adef2f3ed0ff3320da25717dd7d63c4b407f6b3e3",
-      "size_bytes": 1655,
-      "kind": "templates"
-    },
-    "skills/founder-led/gtm-role-descriptions/templates/output-template.md": {
-      "sha256": "0915d20890cb17feedf4e1117edc53d6092c49f06535fa5403640fcf804ccc2b",
-      "size_bytes": 1712,
-      "kind": "templates"
-    },
     "skills/founder-led/hiring-agencies/SKILL.md": {
       "sha256": "3a597cd49790ad05fbd8d44c6d29f2acbf199c18957ca1f613e7a67a78628bc2",
       "size_bytes": 9603,
@@ -5074,69 +4981,9 @@
       "size_bytes": 1310,
       "kind": "templates"
     },
-    "skills/founder-led/hiring-by-role/SKILL.md": {
-      "sha256": "f1c4d77b2f61133b05a5c110910b418d3cb0ec80092617914dc770e24a464bbf",
-      "size_bytes": 19851,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/hiring-by-role/references/experts.md": {
-      "sha256": "b7fbe36318e69b9a407bb673001ac78878a6f5321842e16f7a3052675b67c86e",
-      "size_bytes": 165769,
-      "kind": "references"
-    },
-    "skills/founder-led/hiring-by-role/references/framework-notes.md": {
-      "sha256": "1377dd80f6724e1aed496d491fc7746cf24cfe8900909c40ad23bc868e3d91fb",
-      "size_bytes": 1449,
-      "kind": "references"
-    },
-    "skills/founder-led/hiring-by-role/references/gtm-engineer-hiring.md": {
-      "sha256": "700d26bc27f73e92fc624fc3112fc266a4e7b8056a607456d05924f0b487a114",
-      "size_bytes": 9877,
-      "kind": "references"
-    },
-    "skills/founder-led/hiring-by-role/references/hr-gtm-playbook.md": {
-      "sha256": "e9064c7f53b42a0a3d518dacac649f2e6be9149321d1a4ba8011c0013e1170f5",
-      "size_bytes": 7049,
-      "kind": "references"
-    },
-    "skills/founder-led/hiring-by-role/references/interview-experts.md": {
-      "sha256": "b5088b12d3b0c9f3d435bdca73ca57ffd6cff368dc1bd75d1f15fb0a24ced59f",
-      "size_bytes": 4504,
-      "kind": "references"
-    },
-    "skills/founder-led/hiring-by-role/references/pitfalls-index.md": {
-      "sha256": "7a45e90c3a0adc6f69fadced3c941785e39f65299a1dfc484ac086cd1f091355",
-      "size_bytes": 219489,
-      "kind": "references"
-    },
-    "skills/founder-led/hiring-by-role/scripts/check-output.py": {
-      "sha256": "fb85c04a9fa6e573ac6dbf0ccc720187ea75a07ca101f186661774a5b59e550e",
-      "size_bytes": 636,
-      "kind": "scripts"
-    },
-    "skills/founder-led/hiring-by-role/templates/candidate-questions-to-ask.md": {
-      "sha256": "4f0cbe5fa831eedeace9f4774fe54042aa976b9d40b5d1b3d423d16c3a93ff64",
-      "size_bytes": 3576,
-      "kind": "templates"
-    },
-    "skills/founder-led/hiring-by-role/templates/gtm-engineer-scorecard.md": {
-      "sha256": "df7d25083738c0dcd949ba4b267185845de77cd04fdec2c0f3b3a014b1573cee",
-      "size_bytes": 5492,
-      "kind": "templates"
-    },
-    "skills/founder-led/hiring-by-role/templates/interviewer-questions-gtm.md": {
-      "sha256": "629c849626068d46ca5cccfb8261dba0107e89b7a42d4e3e8eb0d9cbf85add08",
-      "size_bytes": 5140,
-      "kind": "templates"
-    },
-    "skills/founder-led/hiring-by-role/templates/output-template.md": {
-      "sha256": "5291f052d64da04d928dc5c9ac489b20ec33cb48aaef68a46d40c8c1efad706c",
-      "size_bytes": 2006,
-      "kind": "templates"
-    },
     "skills/founder-led/hiring-contractors/SKILL.md": {
-      "sha256": "afceac0b3c02f25800c9359ea2b33e6f49d552e8e329b98e4bb8b34fce9fad15",
-      "size_bytes": 7133,
+      "sha256": "575be24d271cf352a780b065071fe64777d0d305dad93b051a7885ae8a2c4c2c",
+      "size_bytes": 7727,
       "kind": "entrypoints"
     },
     "skills/founder-led/hiring-contractors/references/framework-notes.md": {
@@ -5184,66 +5031,6 @@
       "size_bytes": 1491,
       "kind": "templates"
     },
-    "skills/founder-led/job-posting-strategy/SKILL.md": {
-      "sha256": "e13c004496346a0c46039baf99efcf14ea561cbeb9f4ee92452c64373fc5b2b5",
-      "size_bytes": 15081,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/job-posting-strategy/references/framework-notes.md": {
-      "sha256": "6ab0c833a40e47593df3b860da6ecbd8fff5ceb4058d0bca856e0ee0fe88d251",
-      "size_bytes": 4077,
-      "kind": "references"
-    },
-    "skills/founder-led/job-posting-strategy/scripts/check-output.py": {
-      "sha256": "f1e08add3d281b22ca43267ae378ab84a677046452504d22081654345fac99aa",
-      "size_bytes": 866,
-      "kind": "scripts"
-    },
-    "skills/founder-led/job-posting-strategy/templates/output-template.md": {
-      "sha256": "e179a6b97030104229407f2e6975f37198081c0e91cdb5effeef9579f12e3bf7",
-      "size_bytes": 1805,
-      "kind": "templates"
-    },
-    "skills/founder-led/launch-planning/SKILL.md": {
-      "sha256": "9ededb1f7d1a884d23bffc02e67dbd1f3355878b305865cfe76721079536a50b",
-      "size_bytes": 12202,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/launch-planning/references/framework-notes.md": {
-      "sha256": "81338cb99f75d5030bd7d9a1ae2f6faebdd2c0d972d263cf94f00612ba5bae94",
-      "size_bytes": 2380,
-      "kind": "references"
-    },
-    "skills/founder-led/launch-planning/scripts/check-output.py": {
-      "sha256": "17558143da02c7ee8e580a541fd58bd239b29f27752b8499178527457acbfe54",
-      "size_bytes": 840,
-      "kind": "scripts"
-    },
-    "skills/founder-led/launch-planning/templates/output-template.md": {
-      "sha256": "33c8c949d064da600946d9f6bcb127836594050667214cfc75c1be0dc1630450",
-      "size_bytes": 2026,
-      "kind": "templates"
-    },
-    "skills/founder-led/lead-magnets/SKILL.md": {
-      "sha256": "1ff2d2b38b7de9da8d444725af2665c903b1895b072ce0e2958adbbe4557386e",
-      "size_bytes": 10809,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/lead-magnets/references/framework-notes.md": {
-      "sha256": "ca155e1ff7b2a512c49f2fd95c02c6159fb56e5a4851e641283623832118a43c",
-      "size_bytes": 2565,
-      "kind": "references"
-    },
-    "skills/founder-led/lead-magnets/scripts/check-output.py": {
-      "sha256": "b7083127ad7ac0cb5b6b066233b09964761b0cdc6ea3fcffcaf7415156f9fead",
-      "size_bytes": 836,
-      "kind": "scripts"
-    },
-    "skills/founder-led/lead-magnets/templates/output-template.md": {
-      "sha256": "63556277803b8fcd97b33ee1ac1de29d7624357fe5fe2fb262919d56f2a1f5ac",
-      "size_bytes": 2185,
-      "kind": "templates"
-    },
     "skills/founder-led/legal-for-founders/SKILL.md": {
       "sha256": "ea0fd97ac53962fc9e67b7d22635279a5c8a0b1f802c9fef02a0cc9e8e527f99",
       "size_bytes": 16826,
@@ -5262,66 +5049,6 @@
     "skills/founder-led/legal-for-founders/templates/output-template.md": {
       "sha256": "b48c1e763cf9160a3ed79fe108345a45e01714053cb24667a09c4cb352e35660",
       "size_bytes": 3014,
-      "kind": "templates"
-    },
-    "skills/founder-led/partner-programs/SKILL.md": {
-      "sha256": "8ccca70eac0355cbaa574152586ec6abb43f859005d95fa5c61321ac9cd1dcdf",
-      "size_bytes": 11198,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/partner-programs/references/framework-notes.md": {
-      "sha256": "fb3a67a58134967e6766c9af2a444d82a875dbc8540ce7e57ca55fe93f320428",
-      "size_bytes": 2736,
-      "kind": "references"
-    },
-    "skills/founder-led/partner-programs/scripts/check-output.py": {
-      "sha256": "90f82e79288591f312ef527fff982044f3172f7b2cbdceb5276821f23059a211",
-      "size_bytes": 856,
-      "kind": "scripts"
-    },
-    "skills/founder-led/partner-programs/templates/output-template.md": {
-      "sha256": "23f2e41bb3c0bdf6d2d1d95176c7107fbcf0f000f36b89fbf2b7ee7acf5f0e3f",
-      "size_bytes": 2634,
-      "kind": "templates"
-    },
-    "skills/founder-led/pricing-psychology/SKILL.md": {
-      "sha256": "0534dd11e0bacd604e3de67fb3ad6a0db245b73d3a651cc2e6f4cb50c48bfe9e",
-      "size_bytes": 13761,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/pricing-psychology/references/framework-notes.md": {
-      "sha256": "1f09aeeac792fdfc606134949659465293837bb5e599ebe5493d0a45c4592dc1",
-      "size_bytes": 2837,
-      "kind": "references"
-    },
-    "skills/founder-led/pricing-psychology/scripts/check-output.py": {
-      "sha256": "e5ce67104e9c72c427c740e96c9adbe2c0c1cfd75af2519f90a81b4d1b81db32",
-      "size_bytes": 857,
-      "kind": "scripts"
-    },
-    "skills/founder-led/pricing-psychology/templates/output-template.md": {
-      "sha256": "e32df78eaa92f0d31dc7c915643ec9ecdce5e338051d43cf84e6417b67eee1a5",
-      "size_bytes": 2353,
-      "kind": "templates"
-    },
-    "skills/founder-led/product-discovery/SKILL.md": {
-      "sha256": "a8db4360645f215dcb3a8a5e13e7bd249d1ba841a88a4c33b880c12e6d7ec7da",
-      "size_bytes": 8077,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/product-discovery/references/framework-notes.md": {
-      "sha256": "7d90c3e47e747fd050cdbe050bd9e2202f53998d01417cc73a50fc3bd35f083f",
-      "size_bytes": 2275,
-      "kind": "references"
-    },
-    "skills/founder-led/product-discovery/scripts/check-output.py": {
-      "sha256": "010f7ff3dcb8cc98ccb22763b565a99a892fbed22c54a222de53ba306138afcb",
-      "size_bytes": 4307,
-      "kind": "scripts"
-    },
-    "skills/founder-led/product-discovery/templates/output-template.md": {
-      "sha256": "9a5f845a82f82bd08dee2c37fc58fd2874614320a287d8002013dbfaa15d8650",
-      "size_bytes": 2691,
       "kind": "templates"
     },
     "skills/founder-led/saas-metrics-calculator/SKILL.md": {
@@ -5440,8 +5167,8 @@
       "kind": "references"
     },
     "skills/founder-led/saas-outcomes/references/experts.md": {
-      "sha256": "3c718c9c7f70d80bfba50b662a008e99aef9c79031cc3ecaffe15715ae489f78",
-      "size_bytes": 165469,
+      "sha256": "af4bf8090226a83fbf04a0a734cd6c78d59c170db133dfda08dcee382ac7b433",
+      "size_bytes": 177201,
       "kind": "references"
     },
     "skills/founder-led/saas-outcomes/references/framework-notes.md": {
@@ -5509,71 +5236,6 @@
       "size_bytes": 1717,
       "kind": "templates"
     },
-    "skills/founder-led/sales-team-building/SKILL.md": {
-      "sha256": "5fdf95780611ff032359d5386c6204469242d58814d595d7878307b3387eb0c8",
-      "size_bytes": 16508,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/sales-team-building/references/benchmark-reconciliation.md": {
-      "sha256": "802b2798da993d22ffd07256c4b314711eb0bdff66448bdaf91f2829ef5a9eb2",
-      "size_bytes": 24520,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/references/cro-enterprise-strategy.md": {
-      "sha256": "703a77b3127ef70945797f2b659bbcec943b9edfb042286f1b5a5fdfef0fcd3c",
-      "size_bytes": 13820,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/references/force-management-playbook.md": {
-      "sha256": "58c085e19574c0732a856dddf6034727c97702822d8b901517ccc2be05807c25",
-      "size_bytes": 6722,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/references/framework-notes.md": {
-      "sha256": "aa7d06077b64fdd236a6d149fec4adfc68dff907e35fcb7ebe9c6b1d432c56e6",
-      "size_bytes": 1368,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/references/henry-schuck-sdr-model.md": {
-      "sha256": "e662aa3447a426f6dab2937fa3775c6dd49e6003552a720d031c4d2b6fe7cd77",
-      "size_bytes": 7264,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/references/justin-michael-sales-borg.md": {
-      "sha256": "40aca522433f73c1739550a57ccd3f5373c9bfb26c2682df1c8afdaaf28c7fab",
-      "size_bytes": 13044,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/references/ronen-pessar-cold-calling.md": {
-      "sha256": "18de689bafe42f4842969088da800c947e6e92a489229869f8c248f94a7ec121",
-      "size_bytes": 5657,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/references/ryan-reisert-cold-calling.md": {
-      "sha256": "89c07c387f528b2184336fb499e44c61166f37357d7717938945caffea405b53",
-      "size_bytes": 6361,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/references/tito-bohrt-sdr-science.md": {
-      "sha256": "ab3fcf25361e9942b3771c0053e03d0327d777dcbbaebcb3a85fd6ff4abe65a4",
-      "size_bytes": 15945,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/references/tom-slocum-cold-calling.md": {
-      "sha256": "8b76fce052c3e86b04d2b97b98244d8a9429d6bae73c3e69f9e333fa1edb575f",
-      "size_bytes": 5535,
-      "kind": "references"
-    },
-    "skills/founder-led/sales-team-building/scripts/check-output.py": {
-      "sha256": "6bb9103fa44a0a64be213347709267e0ed9b20c76099791e2e1e480c1469c839",
-      "size_bytes": 1135,
-      "kind": "scripts"
-    },
-    "skills/founder-led/sales-team-building/templates/output-template.md": {
-      "sha256": "17e490a37d85da4744efffc85710c5f8234ce0e00fc5930a99053a5a52c87eba",
-      "size_bytes": 1191,
-      "kind": "templates"
-    },
     "skills/founder-led/security-assessments/SKILL.md": {
       "sha256": "766c784c19652797adbc7741c6cc386d0ae3b3e5a551da38d2ca98d9b155861f",
       "size_bytes": 14535,
@@ -5615,8 +5277,8 @@
       "kind": "templates"
     },
     "skills/founder-led/solo-founder-gtm/SKILL.md": {
-      "sha256": "9372ad71772635cd9f5f89e7d19db32f3520d6b0ca5ab739e7f5b107cdf22282",
-      "size_bytes": 10571,
+      "sha256": "da3a72e6f41cacbbd979b0de87133ad6266cb6e676d7e826a3b859309fa6e8bb",
+      "size_bytes": 10664,
       "kind": "entrypoints"
     },
     "skills/founder-led/solo-founder-gtm/references/activation-playbook.md": {
@@ -5690,8 +5352,8 @@
       "kind": "templates"
     },
     "skills/founder-led/vc-outreach/SKILL.md": {
-      "sha256": "04a48b3250743230dac1a304012b8c29a979ad80328c4b0213ba04b920f1f51d",
-      "size_bytes": 15209,
+      "sha256": "79272bd4c309535834f2a7bc686c915cbbd24f8faf16b1661005077d3f390978",
+      "size_bytes": 15753,
       "kind": "entrypoints"
     },
     "skills/founder-led/vc-outreach/references/framework-notes.md": {
@@ -5709,29 +5371,9 @@
       "size_bytes": 2009,
       "kind": "templates"
     },
-    "skills/founder-led/vendor-contracts/SKILL.md": {
-      "sha256": "e093d1fada41e8d19ebe6a57aa67ec739a07f0b17452fe64e5e740be989a9063",
-      "size_bytes": 13033,
-      "kind": "entrypoints"
-    },
-    "skills/founder-led/vendor-contracts/references/framework-notes.md": {
-      "sha256": "e7303a5af692b6ebc7022023f700a3b507f9b891a4aba242d2a27e9d46c8ee42",
-      "size_bytes": 1308,
-      "kind": "references"
-    },
-    "skills/founder-led/vendor-contracts/scripts/check-output.py": {
-      "sha256": "2c3d3c15fb44234da37c3ac87fbc62f9f6cc3dfa00fcc84f29ab3d073db65172",
-      "size_bytes": 839,
-      "kind": "scripts"
-    },
-    "skills/founder-led/vendor-contracts/templates/output-template.md": {
-      "sha256": "eb5042fcf1bac3ab20d806c217014023a18d026b33e2875b91a2c77cc65aa1c1",
-      "size_bytes": 1955,
-      "kind": "templates"
-    },
     "skills/founder-led/yc-ecosystem/SKILL.md": {
-      "sha256": "970b20af831d8049c8a64e7e57c431fe89b65a202a489574746fa21e0b8d1c1a",
-      "size_bytes": 16179,
+      "sha256": "a41062cea5be24e765d35d040ec6aff72339edffb7436cf6d33c14a90f07102e",
+      "size_bytes": 16206,
       "kind": "entrypoints"
     },
     "skills/founder-led/yc-ecosystem/references/framework-notes.md": {
@@ -5747,6 +5389,26 @@
     "skills/founder-led/yc-ecosystem/templates/output-template.md": {
       "sha256": "72ce795cabcd25a633e37ca6a019153cfed7790bd254c5015e1e6e3d5582a73b",
       "size_bytes": 2703,
+      "kind": "templates"
+    },
+    "skills/growth/cancel-save-dunning/SKILL.md": {
+      "sha256": "086f9db7bf5fbb88e041ca17c097feaddb0c5a069c6501e549001a3818451457",
+      "size_bytes": 7482,
+      "kind": "entrypoints"
+    },
+    "skills/growth/cancel-save-dunning/references/framework-notes.md": {
+      "sha256": "177186e3beb28d2688d84d9398bd12b7503e65410a579abc63f6c73d905ad88e",
+      "size_bytes": 2455,
+      "kind": "references"
+    },
+    "skills/growth/cancel-save-dunning/scripts/check-output.py": {
+      "sha256": "2a84f2201b3772886e7b64f440215fa3d1c3312d72924032caa12e1fe26856ec",
+      "size_bytes": 4575,
+      "kind": "scripts"
+    },
+    "skills/growth/cancel-save-dunning/templates/output-template.md": {
+      "sha256": "4c1c70a55d2fa1cd91d235d74d95e31e1ef7ba8f50f3fa90a93132bfcbeab0d0",
+      "size_bytes": 3760,
       "kind": "templates"
     },
     "skills/growth/churn-prevention/SKILL.md": {
@@ -5900,8 +5562,8 @@
       "kind": "references"
     },
     "skills/growth/expansion-selling/references/lifecycle-skill-index.md": {
-      "sha256": "94590062d79b0d0bf70b45a9c90572f9dfe78b2fc0cd2c3474319dc4cab2d7bf",
-      "size_bytes": 6021,
+      "sha256": "f71b0b6ecfaec9d4b5c14ca6169160e53e51569f64daa849811d5f7ea3f8dda5",
+      "size_bytes": 6076,
       "kind": "references"
     },
     "skills/growth/expansion-selling/references/randy-seidl-relationship-selling.md": {
@@ -5922,6 +5584,46 @@
     "skills/growth/expansion-selling/templates/output-template.md": {
       "sha256": "1528c5df33e67c1ed7e56bb90127aedaadb53fd743a95fae039e68aa3614d6d2",
       "size_bytes": 1811,
+      "kind": "templates"
+    },
+    "skills/growth/growth-experimentation/SKILL.md": {
+      "sha256": "bdb6cc33c27d53fb75614f01dbdaba96d0ebd02565481be85a686262a935052a",
+      "size_bytes": 6839,
+      "kind": "entrypoints"
+    },
+    "skills/growth/growth-experimentation/references/framework-notes.md": {
+      "sha256": "db319bc8beddac7c7f094b853d477aa482ca2c48469b270cf7c3bcec1ef4204a",
+      "size_bytes": 2589,
+      "kind": "references"
+    },
+    "skills/growth/growth-experimentation/scripts/check-output.py": {
+      "sha256": "50ea424cc814bf328a7a469afcf94a7c225a34e25cdae7b92eff8adb2dec606f",
+      "size_bytes": 3786,
+      "kind": "scripts"
+    },
+    "skills/growth/growth-experimentation/templates/output-template.md": {
+      "sha256": "68f82f5de37e7545f0e691649f807683cc4871f6d79e565baad179d8dc185eb0",
+      "size_bytes": 1902,
+      "kind": "templates"
+    },
+    "skills/growth/growth-hacking-tactics/SKILL.md": {
+      "sha256": "8326c3393f4db0e65eb4f29179d78bf2c32bcfef29845db6dbde4f63e9812267",
+      "size_bytes": 13516,
+      "kind": "entrypoints"
+    },
+    "skills/growth/growth-hacking-tactics/references/framework-notes.md": {
+      "sha256": "e7f0238cd32338a8c83ce7a2bea4a6869db56a06eed25cb42f7f04ad79f1621f",
+      "size_bytes": 2968,
+      "kind": "references"
+    },
+    "skills/growth/growth-hacking-tactics/scripts/check-output.py": {
+      "sha256": "35bec77148323ad173b9e4f8e2318fb022a2ff9caf17ddc3ac9f1bc5d7fea9d8",
+      "size_bytes": 878,
+      "kind": "scripts"
+    },
+    "skills/growth/growth-hacking-tactics/templates/output-template.md": {
+      "sha256": "e5fb6676c97d080f4ec219c19efb0c10d8a76a384757043732a4d8996a798279",
+      "size_bytes": 1766,
       "kind": "templates"
     },
     "skills/growth/referral-programs/SKILL.md": {
@@ -5945,8 +5647,8 @@
       "kind": "references"
     },
     "skills/growth/referral-programs/references/lifecycle-skill-index.md": {
-      "sha256": "3ec8333652645524507c5f4333ee5cecbea1c28694d35796c14e3744b94f2ced",
-      "size_bytes": 6071,
+      "sha256": "0734759c32b168c4ad84fd88cd69f2237a922535efd3a5b42af08af3b5bf0d93",
+      "size_bytes": 6126,
       "kind": "references"
     },
     "skills/growth/referral-programs/scripts/check-output.py": {
@@ -6047,6 +5749,66 @@
     "skills/gtm-ops/campaign-governance/templates/utm-parameter-sheet.md": {
       "sha256": "48d00fa6fcad12b95d0dc56fd6642e1ab886091534b35503a82ea7279f65b7e6",
       "size_bytes": 596,
+      "kind": "templates"
+    },
+    "skills/gtm-ops/crm-data-hygiene/SKILL.md": {
+      "sha256": "b74f323ac3aebac2367288f7bdd60b310df02ad8e7a70c2a29db6b6cf42763a1",
+      "size_bytes": 6724,
+      "kind": "entrypoints"
+    },
+    "skills/gtm-ops/crm-data-hygiene/references/framework-notes.md": {
+      "sha256": "f4e48c1c5e9ece0457a2823d6a6271f9ecbf4a52537a29b092ae0fe58c299e3c",
+      "size_bytes": 3087,
+      "kind": "references"
+    },
+    "skills/gtm-ops/crm-data-hygiene/scripts/check-output.py": {
+      "sha256": "0e85566fde735f3f42f9bd3dc7b4515503dee4062daa25f9dfb0a698a6b653c2",
+      "size_bytes": 5386,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/crm-data-hygiene/templates/output-template.md": {
+      "sha256": "f292a60d236f72116c1c01e17a97f9c8836492d447405ad0ec48b047df7a825f",
+      "size_bytes": 3677,
+      "kind": "templates"
+    },
+    "skills/gtm-ops/crm-lifecycle-architecture/SKILL.md": {
+      "sha256": "e23b561a816db614a2d0ec836ed0cbe5c3462b5e735cd9e6fbf33d0b9569c88d",
+      "size_bytes": 6706,
+      "kind": "entrypoints"
+    },
+    "skills/gtm-ops/crm-lifecycle-architecture/references/framework-notes.md": {
+      "sha256": "2d89f6630c4ca065f227981cec61dff2e856f384f4ace360792ab1bc4b7f08f9",
+      "size_bytes": 2488,
+      "kind": "references"
+    },
+    "skills/gtm-ops/crm-lifecycle-architecture/scripts/check-output.py": {
+      "sha256": "788befd60ff5bfcb87343c8f62e4c8a247305a6b5db9f2db61ee0ae85f05dc1a",
+      "size_bytes": 5146,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/crm-lifecycle-architecture/templates/output-template.md": {
+      "sha256": "d9a02fdb8cc410f19d0e0027fa6a59ce4b53b66c5cbf8ef4abcdb486d1b3b7ce",
+      "size_bytes": 3352,
+      "kind": "templates"
+    },
+    "skills/gtm-ops/crm-migration-playbook/SKILL.md": {
+      "sha256": "1b61638460f661d4da092061071f628487182b8037e3d88586cb1ee27d94e1e3",
+      "size_bytes": 8580,
+      "kind": "entrypoints"
+    },
+    "skills/gtm-ops/crm-migration-playbook/references/framework-notes.md": {
+      "sha256": "3f817b35fb7de3d3235c14ccc2ba19d7c04c0c79f04ba2a0161d7850cd317537",
+      "size_bytes": 3980,
+      "kind": "references"
+    },
+    "skills/gtm-ops/crm-migration-playbook/scripts/check-output.py": {
+      "sha256": "3093862f7afd7475cb79353c9953dc8acb791fbf836bd8da4dab714b296d8334",
+      "size_bytes": 4772,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/crm-migration-playbook/templates/output-template.md": {
+      "sha256": "027355a2c9de168b79a3e647bc7d3273ce28a5df4468f0daeaa77b0dfab161bf",
+      "size_bytes": 4569,
       "kind": "templates"
     },
     "skills/gtm-ops/gtm-operations/SKILL.md": {
@@ -6239,6 +6001,26 @@
       "size_bytes": 2246,
       "kind": "templates"
     },
+    "skills/gtm-ops/lead-to-account-routing/SKILL.md": {
+      "sha256": "c230a79cf1409012bc381aa447f037024fb86ab1533e00bb083485d8a6c02357",
+      "size_bytes": 7406,
+      "kind": "entrypoints"
+    },
+    "skills/gtm-ops/lead-to-account-routing/references/framework-notes.md": {
+      "sha256": "528ab2d83f599f4a8ec200c1cb59d2546a85bedafc9ed6594273a0e66a58f424",
+      "size_bytes": 2946,
+      "kind": "references"
+    },
+    "skills/gtm-ops/lead-to-account-routing/scripts/check-output.py": {
+      "sha256": "6250906a8cd209d5fef62b1f426f3b637b0e2e8f3e29eb3e678fdb5cd1ac410c",
+      "size_bytes": 4240,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/lead-to-account-routing/templates/output-template.md": {
+      "sha256": "2ee4222369a281a82909721518cbbfb860f2782071d09cf906537db3413d9a56",
+      "size_bytes": 3257,
+      "kind": "templates"
+    },
     "skills/gtm-ops/revenue-capacity-planning/SKILL.md": {
       "sha256": "2a52b642748b8b39bb5dcea7a8888610f44ec5f98b8eca64445b8688353afc3b",
       "size_bytes": 7991,
@@ -6297,6 +6079,26 @@
     "skills/gtm-ops/revops-tech-stack/templates/target-state-architecture.md": {
       "sha256": "1d51af536890a64ab8f1c8df561280e9dfd23e8584f98c453a3897035352325c",
       "size_bytes": 821,
+      "kind": "templates"
+    },
+    "skills/gtm-ops/vendor-contracts/SKILL.md": {
+      "sha256": "79ea014c6024962d67bc8afcb601d937b09e566afc53fec0a1fe9abce9dda383",
+      "size_bytes": 13029,
+      "kind": "entrypoints"
+    },
+    "skills/gtm-ops/vendor-contracts/references/framework-notes.md": {
+      "sha256": "e7303a5af692b6ebc7022023f700a3b507f9b891a4aba242d2a27e9d46c8ee42",
+      "size_bytes": 1308,
+      "kind": "references"
+    },
+    "skills/gtm-ops/vendor-contracts/scripts/check-output.py": {
+      "sha256": "2c3d3c15fb44234da37c3ac87fbc62f9f6cc3dfa00fcc84f29ab3d073db65172",
+      "size_bytes": 839,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/vendor-contracts/templates/output-template.md": {
+      "sha256": "eb5042fcf1bac3ab20d806c217014023a18d026b33e2875b91a2c77cc65aa1c1",
+      "size_bytes": 1955,
       "kind": "templates"
     },
     "skills/inbound/content-marketing/SKILL.md": {
@@ -6400,8 +6202,8 @@
       "kind": "references"
     },
     "skills/inbound/landing-pages/references/experts.md": {
-      "sha256": "bb28b8d1abd6057d7c23e236799ac4f6eba95808660efc9ecd847191f911c15a",
-      "size_bytes": 165769,
+      "sha256": "2e288043e8831003b250bfa891cc9b2dabb0dee2f604993a289907944865a607",
+      "size_bytes": 177501,
       "kind": "references"
     },
     "skills/inbound/landing-pages/references/framework-notes.md": {
@@ -6590,8 +6392,8 @@
       "kind": "references"
     },
     "skills/inbound/website-visitor-identification/references/person-vs-business-identification.md": {
-      "sha256": "ded3f38da51ed6719ae3011441589bc3116c9348df7f79d789ce55bcc654e83e",
-      "size_bytes": 4521,
+      "sha256": "3a67518f40ae8876fc073061ee664e97878953a41d87c0298ceb5b2601dc14ca",
+      "size_bytes": 4575,
       "kind": "references"
     },
     "skills/inbound/website-visitor-identification/references/security-questionnaire-deal-guide.md": {
@@ -6935,8 +6737,8 @@
       "kind": "references"
     },
     "skills/lifecycle/lifecycle-drips/references/lifecycle-skill-index.md": {
-      "sha256": "8b42dd68dd1aabfe8b3fd3811925e3bf58667c091dc5a7fab893038026544793",
-      "size_bytes": 6071,
+      "sha256": "8f4396722cbd4cc0ae332ab72319373475dd7db113cf3fbe298371186d0d86dc",
+      "size_bytes": 6126,
       "kind": "references"
     },
     "skills/lifecycle/lifecycle-drips/scripts/check-output.py": {
@@ -6970,8 +6772,8 @@
       "kind": "references"
     },
     "skills/lifecycle/mql-nurture/references/lifecycle-skill-index.md": {
-      "sha256": "3ec8333652645524507c5f4333ee5cecbea1c28694d35796c14e3744b94f2ced",
-      "size_bytes": 6071,
+      "sha256": "0734759c32b168c4ad84fd88cd69f2237a922535efd3a5b42af08af3b5bf0d93",
+      "size_bytes": 6126,
       "kind": "references"
     },
     "skills/lifecycle/mql-nurture/scripts/check-output.py": {
@@ -7010,8 +6812,8 @@
       "kind": "references"
     },
     "skills/lifecycle/onboarding-sequences/references/lifecycle-skill-index.md": {
-      "sha256": "3d80a4a96189f54e146e022f7e7a53bafad8350b6a00e348d11628de69d8e991",
-      "size_bytes": 5871,
+      "sha256": "553bce0ab6a4267435b853f47921e26cad9410e4f3e7d958cd8603ac203993f1",
+      "size_bytes": 5926,
       "kind": "references"
     },
     "skills/lifecycle/onboarding-sequences/scripts/check-output.py": {
@@ -7052,6 +6854,26 @@
     "skills/lifecycle/re-engagement/templates/output-template.md": {
       "sha256": "bbd4ef1efaa164ca6fa1b0fe1af82e5a0c6c1a730beb11f6012b2e6a6724487a",
       "size_bytes": 1316,
+      "kind": "templates"
+    },
+    "skills/management-leadership/annual-gtm-okr-planning/SKILL.md": {
+      "sha256": "8a72b9feefbb908837785de7c44902c6fdc15f11e42f188d2f031b2eec9cf0d9",
+      "size_bytes": 7102,
+      "kind": "entrypoints"
+    },
+    "skills/management-leadership/annual-gtm-okr-planning/references/framework-notes.md": {
+      "sha256": "6ac338fda7c1ce7a68aeaa5bda5f589b51392d3bbd031e2d0dc4d1240a229760",
+      "size_bytes": 2953,
+      "kind": "references"
+    },
+    "skills/management-leadership/annual-gtm-okr-planning/scripts/check-output.py": {
+      "sha256": "35687c2df7aaa74d9d6bc4950d7cb6f7f71f84c0f2abf3d912022bb163eea1ea",
+      "size_bytes": 5125,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/annual-gtm-okr-planning/templates/output-template.md": {
+      "sha256": "6a9932503b93e254a60d0ca893599aff39230035a4a42f89fa8bc4a1d06a09ec",
+      "size_bytes": 3429,
       "kind": "templates"
     },
     "skills/management-leadership/executive-compensation/SKILL.md": {
@@ -7134,6 +6956,46 @@
       "size_bytes": 1515,
       "kind": "templates"
     },
+    "skills/management-leadership/executive-hiring-scorecards/SKILL.md": {
+      "sha256": "f6e1128db5787fc3c7171a782dbce8a32a243f5917202294fcd7d1f7e177a933",
+      "size_bytes": 7273,
+      "kind": "entrypoints"
+    },
+    "skills/management-leadership/executive-hiring-scorecards/references/framework-notes.md": {
+      "sha256": "d05aaf79688e8d3b517637ce2c7817e778d7c8a4ed028168d4a01bc1a78dd43a",
+      "size_bytes": 2988,
+      "kind": "references"
+    },
+    "skills/management-leadership/executive-hiring-scorecards/scripts/check-output.py": {
+      "sha256": "b39c3049112e8a5aaaee684cfb6634668f6190cdd1f00feb9914f10f75e5645c",
+      "size_bytes": 4915,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/executive-hiring-scorecards/templates/output-template.md": {
+      "sha256": "d358f1d47c18f6e66d343dd11969ab37e663013e66cac1427eba9478f2303981",
+      "size_bytes": 3448,
+      "kind": "templates"
+    },
+    "skills/management-leadership/executive-operating-cadence/SKILL.md": {
+      "sha256": "e8b4c6aa870e9ba6309a6e52d69727b1078d85179e7ca9ea569919ebc9418b4f",
+      "size_bytes": 6921,
+      "kind": "entrypoints"
+    },
+    "skills/management-leadership/executive-operating-cadence/references/framework-notes.md": {
+      "sha256": "d94bf05317bbb6a22e55530f2d291d2b8b15ea8fb0b27b81bd7a6314ff11edeb",
+      "size_bytes": 2835,
+      "kind": "references"
+    },
+    "skills/management-leadership/executive-operating-cadence/scripts/check-output.py": {
+      "sha256": "8bfe9f0e7da9535633847672b72fe1d9f7ffa706204c2e47a506aeae9a364f9e",
+      "size_bytes": 4501,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/executive-operating-cadence/templates/output-template.md": {
+      "sha256": "5324c7cbae81dcaaaf86fe5470a873c8f15202e543dc2f5d8da3a63bb78501ca",
+      "size_bytes": 2864,
+      "kind": "templates"
+    },
     "skills/management-leadership/gtm-leadership/SKILL.md": {
       "sha256": "9dd90c7c9f3b43367072df011f1ce2cd5118812645232dcd66102be78e1c0fa8",
       "size_bytes": 20262,
@@ -7165,8 +7027,8 @@
       "kind": "references"
     },
     "skills/management-leadership/gtm-leadership/references/experts.md": {
-      "sha256": "11feb8975a94b52cd889ebc4d6f5bd232c5bbaad101d56ed25da1f12062ab4a5",
-      "size_bytes": 165519,
+      "sha256": "c27d739b3e790c3ac8ce852c22c423a5b0e325e3df9721aa44637448994a1c94",
+      "size_bytes": 177251,
       "kind": "references"
     },
     "skills/management-leadership/gtm-leadership/references/force-management-playbook.md": {
@@ -7185,8 +7047,8 @@
       "kind": "references"
     },
     "skills/management-leadership/gtm-leadership/references/pitfalls-index.md": {
-      "sha256": "7a45e90c3a0adc6f69fadced3c941785e39f65299a1dfc484ac086cd1f091355",
-      "size_bytes": 219489,
+      "sha256": "32bc6bf94534368158ab301b957756aadf76d92cf9fdae8a0a42636556d2bf62",
+      "size_bytes": 231556,
       "kind": "references"
     },
     "skills/management-leadership/gtm-leadership/references/resignation-playbook.md": {
@@ -7272,6 +7134,266 @@
     "skills/management-leadership/gtm-leadership/templates/v2mom-gtm.md": {
       "sha256": "04818142ea43fd67deae25a6aa00cdd38f913483bddce0de64f6904c2739dd05",
       "size_bytes": 1965,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-recruiting/SKILL.md": {
+      "sha256": "0d9cf48192977cca1ed013e5fd8e828b97205614d1f53dad71d5557375c876f4",
+      "size_bytes": 11815,
+      "kind": "entrypoints"
+    },
+    "skills/management-leadership/gtm-recruiting/references/framework-notes.md": {
+      "sha256": "8a3e453a637151ef51dbb4ac10a59abf4865dff7d7f9c3f2499543f0aa2d9304",
+      "size_bytes": 1623,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-recruiting/references/inclusive-recruiting.md": {
+      "sha256": "6c682f32ca529173e168fc9439838f44b49307dc49fb773da859a79dc9953113",
+      "size_bytes": 2829,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-recruiting/references/offer-negotiation.md": {
+      "sha256": "b5ca5c5dc59b566ff7bcb8605191e09a212b8b1bc1d7247aaa900f7c1fe757b0",
+      "size_bytes": 4121,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-recruiting/references/recruiter-partners.md": {
+      "sha256": "ad4924aba3edd7d2068340e9cd95712e1325446537edda27c79be9faf4dae6c3",
+      "size_bytes": 2968,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-recruiting/scripts/check-output.py": {
+      "sha256": "ae23332d7db0f9112a86a4aefa8563cd344e7ed14610b439c7a52ff9921cc698",
+      "size_bytes": 1224,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/gtm-recruiting/templates/candidate-negotiation-script.md": {
+      "sha256": "c47ecf47a8262c537f86725d595e91edfb272a5ffd872595459a215d36d845b3",
+      "size_bytes": 1870,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-recruiting/templates/inclusive-interview-scorecard.md": {
+      "sha256": "22db5d87df04aee717273ada93d3917b755e3c73ebfdad8974263f906578d284",
+      "size_bytes": 1556,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-recruiting/templates/offer-package-checklist.md": {
+      "sha256": "32bf2d7fb93dcd353ded97a2c945bf11be8a75387915365cb59efb04c0be4298",
+      "size_bytes": 1086,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-recruiting/templates/output-template.md": {
+      "sha256": "c28cfc783736142c8e96cfc0e25902bea8eab0cdbe0d976c204b068ff3e78a79",
+      "size_bytes": 1361,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-recruiting/templates/sourcing-outreach.md": {
+      "sha256": "b4888db98848a49e9b71808b72825a3004f1ef1c9f36fe59bc44cd6f16aca9b5",
+      "size_bytes": 1274,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/SKILL.md": {
+      "sha256": "04f49e09c5562bbc98ad15bf4b4fc566972c0f6cefbb6497cda3fdf7a391b22c",
+      "size_bytes": 14261,
+      "kind": "entrypoints"
+    },
+    "skills/management-leadership/gtm-role-descriptions/references/benchmark-reconciliation.md": {
+      "sha256": "802b2798da993d22ffd07256c4b314711eb0bdff66448bdaf91f2829ef5a9eb2",
+      "size_bytes": 24520,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-role-descriptions/references/comp-benchmarks.md": {
+      "sha256": "7ee5a7342c574f3249252431cbc513e6b38852f7d9841c070413859f5f3a653e",
+      "size_bytes": 4397,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-role-descriptions/references/framework-notes.md": {
+      "sha256": "ca91185de853bbbbb8e3e30bb0f1c72e9bae0e991cdeb45c31a6f5e51ab4ea43",
+      "size_bytes": 2347,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-role-descriptions/references/gtm-engineer-hiring.md": {
+      "sha256": "700d26bc27f73e92fc624fc3112fc266a4e7b8056a607456d05924f0b487a114",
+      "size_bytes": 9877,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-role-descriptions/references/hr-gtm-playbook.md": {
+      "sha256": "0c6fe0ac0639e1cedba12062ee80caa73776a3090680d215d95169a2e8d63dd3",
+      "size_bytes": 6999,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-role-descriptions/references/org-by-stage.md": {
+      "sha256": "4400ca39e03e2e61bd88e95086dddac1e937d84d5ab6096822b6b371cacec4bd",
+      "size_bytes": 3443,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-role-descriptions/references/role-catalog.md": {
+      "sha256": "ad68e493bfa5852dfe0cca67b7342811f805945ed5e7fa875b23994e7f898ad2",
+      "size_bytes": 9817,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-role-descriptions/references/saas-comp-strategies.md": {
+      "sha256": "60557e7334864bd243f44f0f8f0170244b5df61c1c879cb2a5425f8ce083b0b0",
+      "size_bytes": 3730,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-role-descriptions/references/tito-bohrt-sdr-science.md": {
+      "sha256": "d6b611b136e2b1913adeec236d7b19417182a593584d5651d136c124d0da0213",
+      "size_bytes": 15995,
+      "kind": "references"
+    },
+    "skills/management-leadership/gtm-role-descriptions/scripts/check-output.py": {
+      "sha256": "27e1cbb1a8cb65bf50c82fb1fff6790660a223739d0c9fd87f36a7468c99e3f2",
+      "size_bytes": 2468,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/comp-plan-ae.md": {
+      "sha256": "d4668507409c0e3590e33d91cc66cbe7fb55ebd2e0603b44c41468125c6d6eab",
+      "size_bytes": 1170,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/comp-plan-manager.md": {
+      "sha256": "a623bece01820d90a0abcf1249f3851a1561bcddc2c3d2cc4a9be692c9240ccd",
+      "size_bytes": 903,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/comp-plan-sdr.md": {
+      "sha256": "7426c455436d3f5b97f409383e9da19592320a555738e632f6ad8b6ff67ea900",
+      "size_bytes": 1215,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/comp-plan-spiff.md": {
+      "sha256": "b3791c40f5541411274fca3c62faf4940917d3b3fe040ad87e07f125ff37e47a",
+      "size_bytes": 981,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/comp-plan-vp-cro.md": {
+      "sha256": "edeef179699c502d40aeb14646cbd55ed939e81a4f109ae5dcb1f73f7d9d4fec",
+      "size_bytes": 1329,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/comp-plan.md": {
+      "sha256": "420826c3c2f0c7e03feee5f0aa1f9f6bc04b4e984112078dd26568d70314e8b6",
+      "size_bytes": 2106,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/gtm-engineer-jd.md": {
+      "sha256": "9e8fd369b401aa32b323aa7d20526f62a10423dc9513be1a9723d8f5c41a08a7",
+      "size_bytes": 4119,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/job-description.md": {
+      "sha256": "26f93e4614cde5b48d1c2638a8d4c9f570dc3d7000634f134b5c0e5e6347090c",
+      "size_bytes": 2248,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/org-chart.md": {
+      "sha256": "68d323b783673e5fc494594adef2f3ed0ff3320da25717dd7d63c4b407f6b3e3",
+      "size_bytes": 1655,
+      "kind": "templates"
+    },
+    "skills/management-leadership/gtm-role-descriptions/templates/output-template.md": {
+      "sha256": "0915d20890cb17feedf4e1117edc53d6092c49f06535fa5403640fcf804ccc2b",
+      "size_bytes": 1712,
+      "kind": "templates"
+    },
+    "skills/management-leadership/hiring-by-role/SKILL.md": {
+      "sha256": "e5dff7619264b1e92eeefc29a74168fcb6f54ce6cbf78d51a1fdd2be8bfebd42",
+      "size_bytes": 19861,
+      "kind": "entrypoints"
+    },
+    "skills/management-leadership/hiring-by-role/references/experts.md": {
+      "sha256": "30a4517206f50f16202a2c554f6046b5370c7787895550f05403cf1a698024c5",
+      "size_bytes": 177501,
+      "kind": "references"
+    },
+    "skills/management-leadership/hiring-by-role/references/framework-notes.md": {
+      "sha256": "1377dd80f6724e1aed496d491fc7746cf24cfe8900909c40ad23bc868e3d91fb",
+      "size_bytes": 1449,
+      "kind": "references"
+    },
+    "skills/management-leadership/hiring-by-role/references/gtm-engineer-hiring.md": {
+      "sha256": "700d26bc27f73e92fc624fc3112fc266a4e7b8056a607456d05924f0b487a114",
+      "size_bytes": 9877,
+      "kind": "references"
+    },
+    "skills/management-leadership/hiring-by-role/references/hr-gtm-playbook.md": {
+      "sha256": "e9064c7f53b42a0a3d518dacac649f2e6be9149321d1a4ba8011c0013e1170f5",
+      "size_bytes": 7049,
+      "kind": "references"
+    },
+    "skills/management-leadership/hiring-by-role/references/interview-experts.md": {
+      "sha256": "b5088b12d3b0c9f3d435bdca73ca57ffd6cff368dc1bd75d1f15fb0a24ced59f",
+      "size_bytes": 4504,
+      "kind": "references"
+    },
+    "skills/management-leadership/hiring-by-role/references/pitfalls-index.md": {
+      "sha256": "32bc6bf94534368158ab301b957756aadf76d92cf9fdae8a0a42636556d2bf62",
+      "size_bytes": 231556,
+      "kind": "references"
+    },
+    "skills/management-leadership/hiring-by-role/scripts/check-output.py": {
+      "sha256": "fb85c04a9fa6e573ac6dbf0ccc720187ea75a07ca101f186661774a5b59e550e",
+      "size_bytes": 636,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/hiring-by-role/templates/candidate-questions-to-ask.md": {
+      "sha256": "4f0cbe5fa831eedeace9f4774fe54042aa976b9d40b5d1b3d423d16c3a93ff64",
+      "size_bytes": 3576,
+      "kind": "templates"
+    },
+    "skills/management-leadership/hiring-by-role/templates/gtm-engineer-scorecard.md": {
+      "sha256": "df7d25083738c0dcd949ba4b267185845de77cd04fdec2c0f3b3a014b1573cee",
+      "size_bytes": 5492,
+      "kind": "templates"
+    },
+    "skills/management-leadership/hiring-by-role/templates/interviewer-questions-gtm.md": {
+      "sha256": "629c849626068d46ca5cccfb8261dba0107e89b7a42d4e3e8eb0d9cbf85add08",
+      "size_bytes": 5140,
+      "kind": "templates"
+    },
+    "skills/management-leadership/hiring-by-role/templates/output-template.md": {
+      "sha256": "5291f052d64da04d928dc5c9ac489b20ec33cb48aaef68a46d40c8c1efad706c",
+      "size_bytes": 2006,
+      "kind": "templates"
+    },
+    "skills/management-leadership/job-posting-strategy/SKILL.md": {
+      "sha256": "951b1b3713ba834d93e571c7cedb040c9106ccecce797e1af13973f3c3841d6b",
+      "size_bytes": 15091,
+      "kind": "entrypoints"
+    },
+    "skills/management-leadership/job-posting-strategy/references/framework-notes.md": {
+      "sha256": "6ab0c833a40e47593df3b860da6ecbd8fff5ceb4058d0bca856e0ee0fe88d251",
+      "size_bytes": 4077,
+      "kind": "references"
+    },
+    "skills/management-leadership/job-posting-strategy/scripts/check-output.py": {
+      "sha256": "f1e08add3d281b22ca43267ae378ab84a677046452504d22081654345fac99aa",
+      "size_bytes": 866,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/job-posting-strategy/templates/output-template.md": {
+      "sha256": "e179a6b97030104229407f2e6975f37198081c0e91cdb5effeef9579f12e3bf7",
+      "size_bytes": 1805,
+      "kind": "templates"
+    },
+    "skills/management-leadership/product-discovery/SKILL.md": {
+      "sha256": "aed8ac513d356886c1615b4642c145c42adcfe4fb0e1bbb0e88049ca0a4a793c",
+      "size_bytes": 8087,
+      "kind": "entrypoints"
+    },
+    "skills/management-leadership/product-discovery/references/framework-notes.md": {
+      "sha256": "7d90c3e47e747fd050cdbe050bd9e2202f53998d01417cc73a50fc3bd35f083f",
+      "size_bytes": 2275,
+      "kind": "references"
+    },
+    "skills/management-leadership/product-discovery/scripts/check-output.py": {
+      "sha256": "010f7ff3dcb8cc98ccb22763b565a99a892fbed22c54a222de53ba306138afcb",
+      "size_bytes": 4307,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/product-discovery/templates/output-template.md": {
+      "sha256": "9a5f845a82f82bd08dee2c37fc58fd2874614320a287d8002013dbfaa15d8650",
+      "size_bytes": 2691,
       "kind": "templates"
     },
     "skills/management-leadership/product-operations/SKILL.md": {
@@ -7435,8 +7557,8 @@
       "kind": "references"
     },
     "skills/management-leadership/sales-coaching/references/experts.md": {
-      "sha256": "156d0f1baaf27a0d3b5d562510aed4bfab211a8e913d3c7aff33e58fb037113e",
-      "size_bytes": 165619,
+      "sha256": "b13d43f08cf2cb956b7cfb0b20834c4022e3f6462d0107f02539179505c125fb",
+      "size_bytes": 177351,
       "kind": "references"
     },
     "skills/management-leadership/sales-coaching/references/founder-coaching.md": {
@@ -7509,6 +7631,71 @@
       "size_bytes": 1150,
       "kind": "templates"
     },
+    "skills/management-leadership/sales-team-building/SKILL.md": {
+      "sha256": "92e21bdda6f86c219ee2c9a878ff22c495ad7fdddee7bfe4b89173ed203a5bf2",
+      "size_bytes": 16518,
+      "kind": "entrypoints"
+    },
+    "skills/management-leadership/sales-team-building/references/benchmark-reconciliation.md": {
+      "sha256": "802b2798da993d22ffd07256c4b314711eb0bdff66448bdaf91f2829ef5a9eb2",
+      "size_bytes": 24520,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/references/cro-enterprise-strategy.md": {
+      "sha256": "703a77b3127ef70945797f2b659bbcec943b9edfb042286f1b5a5fdfef0fcd3c",
+      "size_bytes": 13820,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/references/force-management-playbook.md": {
+      "sha256": "58c085e19574c0732a856dddf6034727c97702822d8b901517ccc2be05807c25",
+      "size_bytes": 6722,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/references/framework-notes.md": {
+      "sha256": "aa7d06077b64fdd236a6d149fec4adfc68dff907e35fcb7ebe9c6b1d432c56e6",
+      "size_bytes": 1368,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/references/henry-schuck-sdr-model.md": {
+      "sha256": "e662aa3447a426f6dab2937fa3775c6dd49e6003552a720d031c4d2b6fe7cd77",
+      "size_bytes": 7264,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/references/justin-michael-sales-borg.md": {
+      "sha256": "40aca522433f73c1739550a57ccd3f5373c9bfb26c2682df1c8afdaaf28c7fab",
+      "size_bytes": 13044,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/references/ronen-pessar-cold-calling.md": {
+      "sha256": "18de689bafe42f4842969088da800c947e6e92a489229869f8c248f94a7ec121",
+      "size_bytes": 5657,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/references/ryan-reisert-cold-calling.md": {
+      "sha256": "89c07c387f528b2184336fb499e44c61166f37357d7717938945caffea405b53",
+      "size_bytes": 6361,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/references/tito-bohrt-sdr-science.md": {
+      "sha256": "ab3fcf25361e9942b3771c0053e03d0327d777dcbbaebcb3a85fd6ff4abe65a4",
+      "size_bytes": 15945,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/references/tom-slocum-cold-calling.md": {
+      "sha256": "8b76fce052c3e86b04d2b97b98244d8a9429d6bae73c3e69f9e333fa1edb575f",
+      "size_bytes": 5535,
+      "kind": "references"
+    },
+    "skills/management-leadership/sales-team-building/scripts/check-output.py": {
+      "sha256": "6bb9103fa44a0a64be213347709267e0ed9b20c76099791e2e1e480c1469c839",
+      "size_bytes": 1135,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/sales-team-building/templates/output-template.md": {
+      "sha256": "17e490a37d85da4744efffc85710c5f8234ce0e00fc5930a99053a5a52c87eba",
+      "size_bytes": 1191,
+      "kind": "templates"
+    },
     "skills/management-leadership/team-management/SKILL.md": {
       "sha256": "4e392f346f2cce7d39b30a7ace3f6072ea483f23e24dfc827a8ccc1ebb19cb94",
       "size_bytes": 7269,
@@ -7530,8 +7717,8 @@
       "kind": "templates"
     },
     "skills/outbound/cold-calling/SKILL.md": {
-      "sha256": "dd52abb0a6185389b7326b62c97a3ebe0f18f57411e5176989c50906983ef341",
-      "size_bytes": 13579,
+      "sha256": "d2136c42cf05bda95e72c721565a939ef8afa524317197fe3f7b482ecae992f5",
+      "size_bytes": 13840,
       "kind": "entrypoints"
     },
     "skills/outbound/cold-calling/references/cold-calling-experts-index.md": {
@@ -7650,8 +7837,8 @@
       "kind": "templates"
     },
     "skills/outbound/cold-email-strategy/SKILL.md": {
-      "sha256": "ac78b640994f3a3bb84622881b6f10d16e3d1a58d1d953d499891b0cfb9091c3",
-      "size_bytes": 9799,
+      "sha256": "2009a8ceab017504718507008ff3a947a29404dc8c9aed8de3ecd5b90ddb8ae7",
+      "size_bytes": 10081,
       "kind": "entrypoints"
     },
     "skills/outbound/cold-email-strategy/references/becc-holland-playbook.md": {
@@ -7690,8 +7877,8 @@
       "kind": "references"
     },
     "skills/outbound/cold-email-strategy/references/experts.md": {
-      "sha256": "b9d75d92a4f28897a728523f9368c1ff3ba2be4c52af1dcb5db31cede9cbf494",
-      "size_bytes": 165569,
+      "sha256": "f644d844ae0447686cb0a4834ab82ac8394fe582887110795f12d614b5b16a80",
+      "size_bytes": 177301,
       "kind": "references"
     },
     "skills/outbound/cold-email-strategy/references/framework-notes.md": {
@@ -7764,9 +7951,29 @@
       "size_bytes": 2480,
       "kind": "templates"
     },
+    "skills/outbound/deliverability-monitoring/SKILL.md": {
+      "sha256": "8383819072da89a21fcbe9b1c889c578e427789c250471c4fbc417b43d864cf7",
+      "size_bytes": 25877,
+      "kind": "entrypoints"
+    },
+    "skills/outbound/deliverability-monitoring/references/framework-notes.md": {
+      "sha256": "59175ad42f787184616580bc407a01893976d79bb40bd8ae37263d3a37adfe8c",
+      "size_bytes": 6334,
+      "kind": "references"
+    },
+    "skills/outbound/deliverability-monitoring/scripts/check-output.py": {
+      "sha256": "7a688fb2d11bd4bd202808c4514fecfdbe093a9589fdb75da7ee26eaa4c79e2a",
+      "size_bytes": 3822,
+      "kind": "scripts"
+    },
+    "skills/outbound/deliverability-monitoring/templates/output-template.md": {
+      "sha256": "e7306defcddfbf6334c9d180626912162c46263679b4e985f676980dc1e9bbd6",
+      "size_bytes": 3148,
+      "kind": "templates"
+    },
     "skills/outbound/domain-infrastructure/SKILL.md": {
-      "sha256": "97d3dd3a763db62e95d617af76c965674a733cb27db56d57e944981b44e33f0b",
-      "size_bytes": 22334,
+      "sha256": "b20a368aafad512ce15f41db1f42f863b3f7124a6568c049d111bdb1d61a6bff",
+      "size_bytes": 22639,
       "kind": "entrypoints"
     },
     "skills/outbound/domain-infrastructure/references/deliverability-primer.md": {
@@ -7805,13 +8012,13 @@
       "kind": "templates"
     },
     "skills/outbound/email-deliverability/SKILL.md": {
-      "sha256": "394d643635a1a9e9192330134add10d1bedf686801b52038c7af16d874daf91a",
-      "size_bytes": 22349,
+      "sha256": "db433d068f70cb52f55cba5cd33ac13b8d82180e10f0074e1b16a2d37613fc76",
+      "size_bytes": 22734,
       "kind": "entrypoints"
     },
     "skills/outbound/email-deliverability/references/bounce-complaint-procedures.md": {
-      "sha256": "5ed11db4c09783328eb448d6fdb0ea6faa4d56e6f679cc44ccf4571b4c96ab13",
-      "size_bytes": 1874,
+      "sha256": "847e1ff667ac027bc7fe70aca473d0f64b5d602a297eacf5f3eb2db6ebf1a7d2",
+      "size_bytes": 2147,
       "kind": "references"
     },
     "skills/outbound/email-deliverability/references/deliverability-primer.md": {
@@ -7835,8 +8042,8 @@
       "kind": "references"
     },
     "skills/outbound/email-deliverability/references/sending-limits-reference.md": {
-      "sha256": "fe63b4ad63014fea9ea12b2b9927d7ce67fee6d93cc572afaa2cd6ada1a2ba69",
-      "size_bytes": 851,
+      "sha256": "4349a45e90fdd76ae6fb11c534cb77c77c068ca52e076d516fc9c5e67aca3482",
+      "size_bytes": 2283,
       "kind": "references"
     },
     "skills/outbound/email-deliverability/scripts/check-output.py": {
@@ -7845,13 +8052,13 @@
       "kind": "scripts"
     },
     "skills/outbound/email-deliverability/templates/output-template.md": {
-      "sha256": "11a0dcc439fbe46a76499a38d7473b0ff8cdc746174a91bebbe82a7f249e1997",
-      "size_bytes": 6317,
+      "sha256": "859e1ef710c1f5ee70fd89f8f97b004b4a799a408f866f93905e445675f66c61",
+      "size_bytes": 6527,
       "kind": "templates"
     },
     "skills/outbound/inbox-setup/SKILL.md": {
-      "sha256": "c787befa2d4fde4753c45fd158a30c854ec6bee35e326750536ef858677d550e",
-      "size_bytes": 8570,
+      "sha256": "2675188e0d105f4c5045411b2bdfdef3d275dd3e9350ad99e218058c4d4738f5",
+      "size_bytes": 9018,
       "kind": "entrypoints"
     },
     "skills/outbound/inbox-setup/references/eric-nowoslawski-outbound.md": {
@@ -7960,8 +8167,8 @@
       "kind": "templates"
     },
     "skills/outbound/sending-platforms/SKILL.md": {
-      "sha256": "7d84a937e19742db2071e518bf7f53026a127cbb6204b09dba6d4ad388e5df9e",
-      "size_bytes": 18428,
+      "sha256": "780ae7a16afa48d69a30d89b0bf6dc6b89340121af6538f3ba4b6e2374f7bcc8",
+      "size_bytes": 18755,
       "kind": "entrypoints"
     },
     "skills/outbound/sending-platforms/references/deliverability-primer.md": {
@@ -8029,6 +8236,26 @@
       "size_bytes": 1924,
       "kind": "templates"
     },
+    "skills/partnerships/partner-programs/SKILL.md": {
+      "sha256": "9737369d6ac0f15a8cce98063a787802aa178c3d32218f1c6cd16c10e1508f03",
+      "size_bytes": 11199,
+      "kind": "entrypoints"
+    },
+    "skills/partnerships/partner-programs/references/framework-notes.md": {
+      "sha256": "fb3a67a58134967e6766c9af2a444d82a875dbc8540ce7e57ca55fe93f320428",
+      "size_bytes": 2736,
+      "kind": "references"
+    },
+    "skills/partnerships/partner-programs/scripts/check-output.py": {
+      "sha256": "90f82e79288591f312ef527fff982044f3172f7b2cbdceb5276821f23059a211",
+      "size_bytes": 856,
+      "kind": "scripts"
+    },
+    "skills/partnerships/partner-programs/templates/output-template.md": {
+      "sha256": "23f2e41bb3c0bdf6d2d1d95176c7107fbcf0f000f36b89fbf2b7ee7acf5f0e3f",
+      "size_bytes": 2634,
+      "kind": "templates"
+    },
     "skills/partnerships/partnership-strategy/SKILL.md": {
       "sha256": "cf4723c398618aa9ece42f56aa8cd60e826a31dbf6570391df116d8fc2efc1b3",
       "size_bytes": 7834,
@@ -8092,6 +8319,26 @@
     "skills/product-led-growth/devrel-strategy/templates/output-template.md": {
       "sha256": "f64818885585484dc71bd3b1aab7cf075bf1291e8bb3d475c98ed25d542c0661",
       "size_bytes": 2829,
+      "kind": "templates"
+    },
+    "skills/product-led-growth/free-tool-growth/SKILL.md": {
+      "sha256": "0ac4763df1fcb5db6a5815bacd3bca761403fecae594dbba63317b62ce76a2dd",
+      "size_bytes": 7139,
+      "kind": "entrypoints"
+    },
+    "skills/product-led-growth/free-tool-growth/references/framework-notes.md": {
+      "sha256": "5b0beff03b0dfc2db03d015bb556c15ac785594fd371d373374736e7785594a3",
+      "size_bytes": 2281,
+      "kind": "references"
+    },
+    "skills/product-led-growth/free-tool-growth/scripts/check-output.py": {
+      "sha256": "9833f4d857dbe3e832c77c16da9c63f6332b9ff7f2dea545c6c68eca9c1f49ef",
+      "size_bytes": 4369,
+      "kind": "scripts"
+    },
+    "skills/product-led-growth/free-tool-growth/templates/output-template.md": {
+      "sha256": "61961301db2644e8f47b14ee3f33405dddb44b560e7f6482bcdeb8d84a2b9339",
+      "size_bytes": 2646,
       "kind": "templates"
     },
     "skills/product-led-growth/freemium-optimization/SKILL.md": {
@@ -8164,6 +8411,26 @@
       "size_bytes": 922,
       "kind": "templates"
     },
+    "skills/product-led-growth/signup-flow-cro/SKILL.md": {
+      "sha256": "b5e24e28e62c39546804491161362162be9842efc41ae32351719b24a8d3c278",
+      "size_bytes": 7203,
+      "kind": "entrypoints"
+    },
+    "skills/product-led-growth/signup-flow-cro/references/framework-notes.md": {
+      "sha256": "94a21715fdd2006153fbc16ef3166d09b47afca5a5ae85bfb8fd0eeaa8cf52b4",
+      "size_bytes": 2973,
+      "kind": "references"
+    },
+    "skills/product-led-growth/signup-flow-cro/scripts/check-output.py": {
+      "sha256": "e9c2da413e3a430bd53bfe0508bead215bd4aa8fbb3472a8163618a9366e5ae9",
+      "size_bytes": 4184,
+      "kind": "scripts"
+    },
+    "skills/product-led-growth/signup-flow-cro/templates/output-template.md": {
+      "sha256": "0545dcb0aca2cb0170d16605cd3fa7686bb2d065a73aef9b2ff6789deb81e94a",
+      "size_bytes": 3270,
+      "kind": "templates"
+    },
     "skills/product-marketing/analyst-relations/SKILL.md": {
       "sha256": "3e92f21389e02e94b1ab570190d80ed8b5102f35be167d2170796831dd7cd4b5",
       "size_bytes": 7703,
@@ -8204,6 +8471,26 @@
       "size_bytes": 1670,
       "kind": "templates"
     },
+    "skills/product-marketing/comparison-pages/SKILL.md": {
+      "sha256": "8b6119800dbc230ae1a2822ae1ce54fdf34d1b841b501f4c41b64a90de995fe4",
+      "size_bytes": 7245,
+      "kind": "entrypoints"
+    },
+    "skills/product-marketing/comparison-pages/references/framework-notes.md": {
+      "sha256": "5b4ec4cdb8c61727b967c5520929f62bdf1f5b56b515f3f1b6056066495b5871",
+      "size_bytes": 2535,
+      "kind": "references"
+    },
+    "skills/product-marketing/comparison-pages/scripts/check-output.py": {
+      "sha256": "5e862633c8cb51363402f6e252dfddc6239f1e3ea4d35bf79ae1d12ff751f444",
+      "size_bytes": 4542,
+      "kind": "scripts"
+    },
+    "skills/product-marketing/comparison-pages/templates/output-template.md": {
+      "sha256": "dae329e4e1c5bbf2b39ac4909eb18c0d32597918712ffe8d771137af2901d2b7",
+      "size_bytes": 3132,
+      "kind": "templates"
+    },
     "skills/product-marketing/customer-research/SKILL.md": {
       "sha256": "9609f9ff9616a84cc41b0c5d0cb817f21efbc52102896d2c3502a8944596dfcb",
       "size_bytes": 7317,
@@ -8232,6 +8519,26 @@
     "skills/product-marketing/customer-research/templates/research-repository.csv": {
       "sha256": "afac6ad0d7df47559cc72da69a8817d4c5fc26e68965f15933e0e143780b02a1",
       "size_bytes": 446,
+      "kind": "templates"
+    },
+    "skills/product-marketing/launch-planning/SKILL.md": {
+      "sha256": "89c76c414839d9fc22f89d264e1299960d1eb1587576ebad55462c5bfca810fa",
+      "size_bytes": 12208,
+      "kind": "entrypoints"
+    },
+    "skills/product-marketing/launch-planning/references/framework-notes.md": {
+      "sha256": "81338cb99f75d5030bd7d9a1ae2f6faebdd2c0d972d263cf94f00612ba5bae94",
+      "size_bytes": 2380,
+      "kind": "references"
+    },
+    "skills/product-marketing/launch-planning/scripts/check-output.py": {
+      "sha256": "17558143da02c7ee8e580a541fd58bd239b29f27752b8499178527457acbfe54",
+      "size_bytes": 840,
+      "kind": "scripts"
+    },
+    "skills/product-marketing/launch-planning/templates/output-template.md": {
+      "sha256": "33c8c949d064da600946d9f6bcb127836594050667214cfc75c1be0dc1630450",
+      "size_bytes": 2026,
       "kind": "templates"
     },
     "skills/product-marketing/message-testing/SKILL.md": {
@@ -8345,8 +8652,8 @@
       "kind": "templates"
     },
     "skills/prospecting/lead-enrichment/SKILL.md": {
-      "sha256": "4b4ab985cfdc6fa81e6b184067dd84100bf39d96e45c43bfe3afbc373b31efe2",
-      "size_bytes": 21733,
+      "sha256": "6ded8f936112b58b5fc0128676da45740938267fc1dbcd833e45aa1655a858c9",
+      "size_bytes": 21993,
       "kind": "entrypoints"
     },
     "skills/prospecting/lead-enrichment/references/framework-notes.md": {
@@ -8360,8 +8667,8 @@
       "kind": "scripts"
     },
     "skills/prospecting/lead-enrichment/templates/output-template.md": {
-      "sha256": "dc94d85d77a8d26a16047fd1dcaebd56b3d1b2eceab517781dd3afc04bc2afc1",
-      "size_bytes": 3488,
+      "sha256": "b37715b78aa7739ac6c13dadfd62049eb553c12cfe75a47d740858a3abd8be86",
+      "size_bytes": 3501,
       "kind": "templates"
     },
     "skills/prospecting/lead-finding/SKILL.md": {
@@ -8610,8 +8917,8 @@
       "kind": "references"
     },
     "skills/sales-revops/deal-desk/references/experts.md": {
-      "sha256": "e8acc4115259e250f967c887d8170837b95974ef7fedee1274db8f6b6a088dc2",
-      "size_bytes": 165569,
+      "sha256": "090d7aab16d374755ab4558848173f5c8e92f9f72f2a05be81dc8b3eb83d9dfe",
+      "size_bytes": 177301,
       "kind": "references"
     },
     "skills/sales-revops/deal-desk/references/framework-notes.md": {
@@ -8730,8 +9037,8 @@
       "kind": "entrypoints"
     },
     "skills/sales-revops/meeting-prep/references/experts.md": {
-      "sha256": "a7985d48259bbef285e190061d40436fc5d8099b1228cd30f6114f9593d31596",
-      "size_bytes": 165819,
+      "sha256": "19f5785a6a8d519d53fe0b061c6264f42dce0527b6307435f52bac72e58a32e3",
+      "size_bytes": 177551,
       "kind": "references"
     },
     "skills/sales-revops/meeting-prep/references/framework-notes.md": {
@@ -8885,8 +9192,8 @@
       "kind": "references"
     },
     "skills/sales-revops/sales-enablement/references/experts.md": {
-      "sha256": "2129a70026365b309551c474aa77bf0f944e5ec3dd45b9b77c512b6c05bbae61",
-      "size_bytes": 165669,
+      "sha256": "8fe4ed3eec9e67bae99c877ae55871020e1741a02cb1da920e46a0771855a5f8",
+      "size_bytes": 177401,
       "kind": "references"
     },
     "skills/sales-revops/sales-enablement/references/force-management-playbook.md": {
@@ -8995,8 +9302,8 @@
       "kind": "templates"
     },
     "skills/tools/analytics-toolkit/SKILL.md": {
-      "sha256": "8aff3ba68c6e5b03ee30f1e2a5c6452b73ae446e77d310c912df41808b11df8b",
-      "size_bytes": 5872,
+      "sha256": "c29b4f45aa1dea6c34e046204fb8ea5e8b64b9a81ead149423ebd534728aa3bb",
+      "size_bytes": 5920,
       "kind": "entrypoints"
     },
     "skills/tools/analytics-toolkit/references/analytics-stack-by-stage.md": {
@@ -9060,8 +9367,8 @@
       "kind": "templates"
     },
     "skills/tools/clay-toolkit/SKILL.md": {
-      "sha256": "54b9c25fc261c571a9af68a1601f82a9b4b598ce01d1733ec37eede9ac87d184",
-      "size_bytes": 10722,
+      "sha256": "e783f02ddc6c085a9e5fe859f050323d1feabd80c3883dd23e03e9e31d293066",
+      "size_bytes": 10801,
       "kind": "entrypoints"
     },
     "skills/tools/clay-toolkit/references/framework-notes.md": {
@@ -9115,8 +9422,8 @@
       "kind": "references"
     },
     "skills/tools/crm-toolkit/references/contacts-vs-leads.md": {
-      "sha256": "025aafc587adf4bdcfd9cb179cf6d02000bf4a107be09eaa8badec809eaab165",
-      "size_bytes": 5430,
+      "sha256": "3290f3813a7c0d070581048e3656553c02dbb5b947d784e6f6c0844061366e4f",
+      "size_bytes": 5454,
       "kind": "references"
     },
     "skills/tools/crm-toolkit/references/crm-selection.md": {
@@ -9145,8 +9452,8 @@
       "kind": "references"
     },
     "skills/tools/crm-toolkit/references/salesforce-blueprint.md": {
-      "sha256": "e7597449813f5b9d730cde1f20567d2dcc3f3257a50770992efbd54ed55e73e1",
-      "size_bytes": 3995,
+      "sha256": "2a53c547ad0d8bf189afc7958b5c20e63f9d21fbaaa41c23f32831592fbc8a2a",
+      "size_bytes": 4032,
       "kind": "references"
     },
     "skills/tools/crm-toolkit/scripts/check-output.py": {
@@ -9355,8 +9662,8 @@
       "kind": "references"
     },
     "skills/tools/n8n-toolkit/references/node-patterns.md": {
-      "sha256": "ba62180f802f3b4f100082277bb696c416ee74864e4b991108d90e28b260038c",
-      "size_bytes": 5369,
+      "sha256": "38cd5bb5775d52716ed0e3528af07afbaae9e2379733e3db9e1d4c5103d7d4b8",
+      "size_bytes": 5480,
       "kind": "references"
     },
     "skills/tools/n8n-toolkit/scripts/check-output.py": {
@@ -9465,8 +9772,8 @@
       "kind": "templates"
     },
     "skills/tools/sequencing-toolkit/SKILL.md": {
-      "sha256": "acb9ced96cd3f3f9e03e827c807e45edf6acdbf7948eb36c3f33171ede353bfb",
-      "size_bytes": 7497,
+      "sha256": "87b0285a8c1c6e12f0603245cf7f08d8e604ffb12909fe6b7e5697676827b937",
+      "size_bytes": 7578,
       "kind": "entrypoints"
     },
     "skills/tools/sequencing-toolkit/references/framework-notes.md": {

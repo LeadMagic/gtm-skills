@@ -49,7 +49,7 @@ page prompt", "v0 by Vercel for marketing", "AI landing page builder",
 
 ## v0 Basics
 
-**What it is:** v0.dev — Vercel's generative UI platform. You type. It
+**What it is:** v0.app — Vercel's generative UI platform. You type. It
 generates React components using shadcn/ui + Tailwind CSS. You can:
 - Generate full pages from a single prompt
 - Iterate on specific sections ("change the hero headline")
@@ -204,7 +204,7 @@ the improved version.
    - Footer links → actual pages
 
 4. **Forms:** If your page has a form (waitlist, contact, demo request):
-   - Connect to form backend (ConvertKit, HubSpot, Google Forms, or API)
+   - Connect to form backend (Kit (formerly ConvertKit), HubSpot, Google Forms, or API)
    - Add validation (email format, required fields)
    - Add success message ("Thanks! We'll be in touch.")
    - Add error handling
@@ -294,7 +294,7 @@ Registration form: name, email, company. 'Save my spot' CTA."
 ```
 v0 LANDING PAGE BUILD — [Page Name]
 
-v0 Project URL: [v0.dev link]
+v0 Project URL: [v0.app link]
 Deployed URL: [production URL]
 
 Prompt Used:
@@ -319,7 +319,7 @@ Post-Launch:
 - [ ] Real copy — no lorem ipsum, no AI-generated placeholder text
 - [ ] Real images — product screenshots, customer logos, actual headshots
 - [ ] All CTAs linked to actual URLs (not "#")
-- [ ] Forms connected to backend (ConvertKit, HubSpot, API)
+- [ ] Forms connected to backend (Kit (formerly ConvertKit), HubSpot, API)
 - [ ] Mobile-responsive (tested on iPhone SE + iPhone Pro Max + iPad)
 - [ ] Page load under 3 seconds (Lighthouse score 90+)
 - [ ] Analytics installed and verified (check real-time dashboard)
@@ -366,7 +366,7 @@ Before delivering, verify:
 
 - **Guillermo Rauch (@rauchg)** — v0 creator, Vercel CEO. Follow for v0
   updates, prompt techniques, and generative UI philosophy.
-- **v0 documentation:** v0.dev/docs — prompt guide, component library,
+- **v0 documentation:** v0.app/docs — prompt guide, component library,
   export/deploy instructions
 - **shadcn/ui:** ui.shadcn.com — the component library v0 generates.
   Learn it to understand what v0 is building.

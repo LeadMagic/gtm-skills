@@ -172,7 +172,7 @@ questions crisply, you're not ready to build a company.
 
 ## YC Standard Deal
 
-**Current standard deal (as of 2025):**
+**Current standard deal (verify current YC standard deal terms):**
 - $125,000 for 7% equity (uncapped SAFE, MFN clause)
 - Additional $375,000 uncapped SAFE with MFN (invested at next round terms)
 - Total: $500,000 in funding

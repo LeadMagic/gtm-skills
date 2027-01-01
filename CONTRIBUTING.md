@@ -113,6 +113,10 @@ bash scripts/setup-githooks.sh
 Hooks strip agent co-author lines from commit messages automatically. CI also
 runs `python3 scripts/check-commit-attribution.py` on every PR.
 
+## Licensing of Contributions
+
+By submitting a pull request or other contribution to this repository, you agree that your contribution is licensed to **Lead Magic Corporation** and downstream users under the same [MIT License](LICENSE) that governs this repository (inbound = outbound). You retain copyright in your original contributions and affirm that you have the right and authority to grant this license without violating any third-party rights or confidentiality obligations. Bot or AI-agent `Signed-off-by:` trailers remain blocked by repo policy.
+
 ## Pull Request Checklist
 
 - [ ] `npm run verify` passes.

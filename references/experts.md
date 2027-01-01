@@ -2829,6 +2829,380 @@ Founder-specific comp (payroll % ARR, offer walkthrough, negotiation scripts) �
 
 ---
 
+### Brian Balfour — Reforge
+
+**Role:** Founder & CEO, Reforge; former VP Growth, HubSpot
+**Domain:** Retention curves, PMF flattening, growth loops, and acquisition-retention fit
+
+**Public Channels**
+- 🔗 [brianbalfour.com](https://brianbalfour.com/) · [reforge.com](https://www.reforge.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/bbalfour/)
+
+**Key Frameworks:** Retention Curve Flattening · Four Fits Framework · Growth Loops
+
+**Skills:** `cohort-retention-analysis`, `plg-strategy`
+
+---
+
+### Lenny Rachitsky — Lenny's Newsletter & Podcast
+
+**Role:** Author, *Lenny's Newsletter*; host, *Lenny's Podcast*; former Product Lead, Airbnb
+**Domain:** B2B SaaS retention benchmarks, PLG activation, and product-growth operating benchmarks
+
+**Public Channels**
+- 🔗 [lennysnewsletter.com](https://www.lennysnewsletter.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/lennyrachitsky/)
+
+**Key Frameworks:** B2B SaaS Good-vs-Great Retention Benchmarks · PLG Activation & Conversion Benchmarks
+
+**Skills:** `cohort-retention-analysis`
+
+---
+
+### Michael Kaminsky — Recast
+
+**Role:** Co-founder & CEO, Recast; author *Locally Optimistic*
+**Domain:** Bayesian Marketing Mix Modeling (MMM), incrementality-first measurement, and geo-experiments
+
+**Public Channels**
+- 🔗 [getrecast.com](https://getrecast.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/michael-kaminsky/)
+
+**Key Frameworks:** Incrementality-First Measurement · MMM + Geo-Lift Calibration Loop · Adstock & Diminishing Returns
+
+**Skills:** `incrementality-mmm`
+
+---
+
+### Eric Seufert — Mobile Dev Memo
+
+**Role:** Founder, Heracles Capital; author *Mobile Dev Memo* and *Freemium Economics*
+**Domain:** Causal marketing measurement, incrementality testing, and paid acquisition unit economics
+
+**Public Channels**
+- 🔗 [mobiledevmemo.com](https://mobiledevmemo.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/ericseufert/)
+
+**Key Frameworks:** Incrementality vs. Attribution Triangulation · Media Mix Marginal ROI · Post-ATT Measurement
+
+**Skills:** `incrementality-mmm`
+
+---
+
+### Benn Stancil — Benn's Substack / Mode
+
+**Role:** Co-founder & CTO, Mode Analytics; author *benn.substack.com*
+**Domain:** Modern data stack, operational analytics, and warehouse-native Reverse-ETL activation
+
+**Public Channels**
+- 🔗 [benn.substack.com](https://benn.substack.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/benn-stancil/)
+
+**Key Frameworks:** Operational Analytics · Warehouse-as-Source-of-Truth · Metrics Layer
+
+**Skills:** `reverse-etl-activation`
+
+---
+
+### Amanda Natividad — SparkToro
+
+**Role:** VP of Marketing, SparkToro
+**Domain:** Zero-click marketing, AI search brand visibility, and audience research
+
+**Public Channels**
+- 🔗 [sparktoro.com](https://sparktoro.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/amandanat/)
+
+**Key Frameworks:** Zero-Click Content · AI Visibility & Brand Mention Research
+
+**Skills:** `ai-visibility-audit`
+
+---
+
+### Kevin Indig — Growth Memo
+
+**Role:** Growth Advisor; author *Growth Memo*; former VP SEO, Shopify
+**Domain:** AI search citation studies, organic content decay, and enterprise SEO strategy
+
+**Public Channels**
+- 🔗 [kevin-indig.com](https://www.kevin-indig.com/) · [growth-memo.com](https://www.growth-memo.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/kevinindig/)
+
+**Key Frameworks:** AI Search Citation & Traffic Studies · Content Decay & Pruning Thresholds · Growth Memo SEO Audits
+
+**Skills:** `ai-visibility-audit`, `content-decay-pruning`
+
+---
+
+### Michael King — iPullRank
+
+**Role:** Founder & CEO, iPullRank
+**Domain:** Relevance engineering, query fan-out, and generative AI search optimization
+
+**Public Channels**
+- 🔗 [ipullrank.com](https://ipullrank.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/michaelkingphilly/)
+
+**Key Frameworks:** Query Fan-Out · Relevance Engineering · Passage-Level Retrieval Optimization
+
+**Skills:** `ai-visibility-audit`
+
+---
+
+### Aleyda Solis — Orainti
+
+**Role:** International SEO Consultant & Founder, Orainti; author *SEOFOMO*
+**Domain:** Large-scale technical SEO, faceted/pSEO architecture, and content consolidation
+
+**Public Channels**
+- 🔗 [aleydasolis.com](https://www.aleydasolis.com/) · [seofomo.co](https://www.seofomo.co/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/aleyda/)
+
+**Key Frameworks:** SEO Content Consolidation & Pruning Matrix · Large-Scale & Faceted SEO Architecture
+
+**Skills:** `content-decay-pruning`, `pseo-indexation-scaling`
+
+---
+
+### Patrick Stox — Ahrefs
+
+**Role:** Product Advisor, Technical SEO & Brand Ambassador, Ahrefs
+**Domain:** Technical SEO, crawl budget management, and large-scale indexation diagnostics
+
+**Public Channels**
+- 🔗 [ahrefs.com/blog/author/patrick-stox](https://ahrefs.com/blog/author/patrick-stox/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/patrickstox/)
+
+**Key Frameworks:** Crawl Budget Optimization · Indexation Control & Canonicalization
+
+**Skills:** `pseo-indexation-scaling`
+
+---
+
+### Jamie Indigo — Not a Robot
+
+**Role:** Senior Technical SEO Consultant & Founder, Not a Robot
+**Domain:** Crawl budget, server log-file analysis, and rendering diagnostics for large sites
+
+**Public Channels**
+- 🔗 [notarobot.com](https://www.notarobot.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jamieindigo/)
+
+**Key Frameworks:** Log-File Crawl Diagnostics · Bot Budget & Facet Governance
+
+**Skills:** `pseo-indexation-scaling`
+
+---
+
+### Jarno van Driel — Structured Data & Entity SEO
+
+**Role:** Structured Data & Semantic Search Specialist
+**Domain:** Schema.org entity graphs, `@id` linking, and JSON-LD implementation patterns
+
+**Public Channels**
+- 🔗 [schema.org](https://schema.org/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jarnovandriel/)
+
+**Key Frameworks:** Connected Schema.org Entity Graph · `@id` Cross-Page Entity Linking
+
+**Skills:** `schema-markup`
+
+---
+
+### Martha van Berkel — Schema App
+
+**Role:** Co-founder & CEO, Schema App
+**Domain:** Enterprise connected entity graphs, semantic SEO, and structured data ROI
+
+**Public Channels**
+- 🔗 [schemaapp.com](https://www.schemaapp.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/marthavanberkel/)
+
+**Key Frameworks:** Connected Entity Graph Architecture · Enterprise Schema Governance
+
+**Skills:** `schema-markup`
+
+---
+
+### Matt Fisher — LeanData
+
+**Role:** RevOps & Routing Architecture Leader (LeanData ecosystem)
+**Domain:** Lead-to-account matching, routing graphs, and SLA orchestration
+
+**Public Channels**
+- 🔗 [leandata.com](https://www.leandata.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/mattfisherleandata/)
+
+**Key Frameworks:** Fuzzy Lead-to-Account Matching · Decision-Tree Routing Graphs
+
+**Skills:** `lead-to-account-routing`
+
+---
+
+### Alina Vandenberghe — Chili Piper
+
+**Role:** Co-founder & Co-CEO, Chili Piper
+**Domain:** Speed-to-lead, instant inbound scheduling, and fair round-robin distribution
+
+**Public Channels**
+- 🔗 [chilipiper.com](https://www.chilipiper.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/alinav/)
+
+**Key Frameworks:** Speed-to-Lead <5 Minute SLA · Weighted Round-Robin & Instant Handoff
+
+**Skills:** `lead-to-account-routing`
+
+---
+
+### John Doerr — Kleiner Perkins
+
+**Role:** Chair, Kleiner Perkins; author *Measure What Matters*
+**Domain:** Objectives and Key Results (OKRs), vertical alignment, and CFRs
+
+**Public Channels**
+- 🔗 [whatmatters.com](https://www.whatmatters.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/johndoerr/)
+
+**Key Frameworks:** OKRs (Committed vs. Aspirational) · CFRs (Conversations, Feedback, Recognition)
+
+**Skills:** `annual-gtm-okr-planning`
+
+---
+
+### Christina Wodtke — Radical Focus
+
+**Role:** Author *Radical Focus*; Stanford University Lecturer
+**Domain:** Weekly OKR execution cadence, four-square tracking, and team focus
+
+**Public Channels**
+- 🔗 [eleganthack.com](https://eleganthack.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/christinawodtke/)
+
+**Key Frameworks:** Radical Focus Four-Square · Weekly Monday/Friday OKR Cadence
+
+**Skills:** `annual-gtm-okr-planning`
+
+---
+
+### Geoff Smart & Randy Street — ghSMART
+
+**Role:** Chairman & Managing Partner, ghSMART; co-authors *Who: The A Method for Hiring*
+**Domain:** Executive hiring scorecards, structured career interviews, and A-player selection
+
+**Public Channels**
+- 🔗 [ghsmart.com](https://ghsmart.com/)
+- 💼 [LinkedIn — Geoff Smart](https://www.linkedin.com/in/geoffsmart/)
+
+**Key Frameworks:** The A Method (Scorecard, Source, Select, Sell) · Mission / Outcomes / Competencies Scorecard
+
+**Skills:** `executive-hiring-scorecards`
+
+---
+
+### Brad Smart — Topgrading
+
+**Role:** Founder, Topgrading; author *Topgrading*
+**Domain:** Chronological career interviews and TORC (Threat of Reference Check) triangulation
+
+**Public Channels**
+- 🔗 [topgrading.com](https://topgrading.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/bradsmart/)
+
+**Key Frameworks:** Chronological Topgrading Interview · TORC Reference Triangulation
+
+**Skills:** `executive-hiring-scorecards`
+
+---
+
+### Colin Bryar & Bill Carr — Working Backwards
+
+**Role:** Former Amazon VPs; co-authors *Working Backwards*
+**Domain:** Amazon Weekly Business Reviews (WBRs), 6-page narrative memos, and single-threaded leaders
+
+**Public Channels**
+- 🔗 [workingbackwards.com](https://www.workingbackwards.com/)
+- 💼 [LinkedIn — Colin Bryar](https://www.linkedin.com/in/colinbryar/)
+
+**Key Frameworks:** Weekly Business Review (WBR) · 6-Page Narrative Memo · Input vs. Output Metrics
+
+**Skills:** `executive-operating-cadence`
+
+---
+
+### Andy Grove — Intel / High Output Management
+
+**Role:** Former CEO, Intel; author *High Output Management*
+**Domain:** Managerial leverage, leading indicators, and operational review cadences
+
+**Public Channels**
+- 🔗 [intel.com](https://www.intel.com/)
+
+**Key Frameworks:** Managerial Leverage · Leading vs. Coincident Indicators · 1:1 & Staff Meeting Cadence
+
+**Skills:** `executive-operating-cadence`
+
+---
+
+### Brian Halligan — HubSpot
+
+**Role:** Co-founder & Executive Chair, HubSpot
+**Domain:** Inbound marketing flywheels and free-tool acquisition engines
+
+**Public Channels**
+- 🔗 [hubspot.com](https://www.hubspot.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/brianhalligan/)
+
+**Key Frameworks:** Inbound Flywheel · Free-Tool Acquisition Loop (Website Grader)
+
+**Skills:** `free-tool-growth`
+
+---
+
+### Oli Gardner — Unbounce
+
+**Role:** Co-founder, Unbounce
+**Domain:** Conversion-centered design, attention ratio, and message match for signup flows
+
+**Public Channels**
+- 🔗 [unbounce.com](https://unbounce.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/oligardner/)
+
+**Key Frameworks:** Attention Ratio (1:1) · Message Match · Conversion-Centered Design
+
+**Skills:** `signup-flow-cro`
+
+---
+
+### Jimmy Daly — Superpath
+
+**Role:** Co-founder & CEO, Superpath
+**Domain:** Bottom-of-funnel (BOFU) comparison content strategy and B2B content economics
+
+**Public Channels**
+- 🔗 [superpath.co](https://www.superpath.co/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jimmydaly/)
+
+**Key Frameworks:** BOFU Comparison Content Strategy · Pain-Point SEO & Commercial Intent
+
+**Skills:** `comparison-pages`
+
+---
+
+### Ryan Law — Ahrefs
+
+**Role:** Director of Content Marketing, Ahrefs
+**Domain:** Commercial-intent BOFU content, product-led comparison pages, and editorial differentiation
+
+**Public Channels**
+- 🔗 [ahrefs.com/blog/author/ryan-law](https://ahrefs.com/blog/author/ryan-law/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/thinkingslow/)
+
+**Key Frameworks:** Commercial-Intent BOFU Content Playbook · Product-Led Comparison Differentiation
+
+**Skills:** `comparison-pages`
+
+---
+
 ## Index by Skill Cluster
 
 | Cluster | Lead experts |

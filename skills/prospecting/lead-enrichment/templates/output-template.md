@@ -29,7 +29,7 @@
 | Layer | Provider | Trigger Condition | Fields Populated | Cost/Record | Records Processed |
 |-------|----------|-------------------|-----------------|-------------|-------------------|
 | 1 | Seed Data | Always | domain, name | $0.00 | [#] |
-| 2 | Clearbit Free | Always | basic firmographics | $0.00 | [#] |
+| 2 | Public/Free Domain Sources | Always | basic firmographics | $0.00 | [#] |
 | 3 | Apollo | employee_count IS NULL | employees, revenue, industry | $0.03 | [#] |
 | 4 | LeadMagic | employee_count IS NULL | employees, tech stack | $0.05 | [#] |
 | 5 | Claude | industry IS NULL | description, norm | $0.02 | [#] |

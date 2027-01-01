@@ -206,7 +206,7 @@ HOUR 3 — Video (if needed):
 
 HOUR 4 — Launch & Automate:
 - Schedule all content (Buffer, Hootsuite, or native schedulers)
-- Set up email sequence (ConvertKit, HubSpot, Customer.io)
+- Set up email sequence (Kit (formerly ConvertKit), HubSpot, Customer.io)
 - Launch ads (LinkedIn, Meta, Google)
 - Set up analytics and tracking
 ```

@@ -60,7 +60,7 @@ request", "DPIA", "privacy program", "enterprise privacy requirements"
 | Law | Applies If | Key Requirements | Penalty |
 |---|---|---|---|
 | **GDPR** | You process data of ANY person in the EU/UK (regardless of where your company is) | Lawful basis, consent/legitimate interest, DPA, data subject rights, breach notification (72 hrs), DPO (in some cases) | Up to 4% of global annual revenue or €20M |
-| **CCPA/CPRA** | $25M+ revenue OR 100K+ California consumers OR 50%+ revenue from selling data | Right to know/delete/opt-out, privacy notice, data inventory | $2,500 per violation ($7,500 intentional) + private right of action |
+| **CCPA/CPRA** | $26.625M+ gross annual revenue (CPPA Jan 1, 2025 CPI-adjusted) OR buy/sell/share PI of 100K+ CA consumers or households OR 50%+ revenue from selling/sharing PI (CA B2B & employee exemptions expired Jan 1, 2023) | Right to know/delete/correct/opt-out of sale or sharing, GPC signal recognition, privacy notice, data inventory | Administrative fines + breach-only private right of action |
 | **ePrivacy** | You use cookies or tracking in the EU | Cookie consent before non-essential cookies, clear disclosure | Up to 4% of global revenue |
 | **PIPEDA (Canada)** | Processing Canadian personal data | Consent, purpose limitation, safeguards | Up to CAD $100K per violation |
 | **LGPD (Brazil)** | Processing Brazilian personal data | Similar to GDPR — consent, rights, breach notification | Up to 2% of Brazilian revenue (capped at R$50M) |
@@ -157,7 +157,7 @@ users' locations — assume all three apply.
 
 ### Phase 4: CCPA/CPRA Compliance
 
-**If you meet CCPA thresholds ($25M+ revenue OR 100K+ CA consumers OR 50%+ revenue from data sales):**
+**If you meet CCPA/CPRA thresholds ($26.625M+ gross annual revenue as CPI-adjusted Jan 1, 2025, OR buy/sell/share PI of 100K+ CA consumers or households, OR 50%+ revenue from selling/sharing PI — note CA's B2B and employee exemptions expired Jan 1, 2023):**
 
 1. Privacy notice at collection
 2. "Do Not Sell or Share My Personal Information" link on homepage
@@ -247,9 +247,7 @@ Before delivering, verify:
    breach exposure. Fix: Incident response plan with notification triggers
    and templates.
 
-5. **Ignoring CCPA until $25M.** CCPA has a private right of action for data
-   breaches. You don't need to hit the threshold to get sued for a breach.
-   Fix: Implement reasonable security measures regardless of revenue.
+5. **Ignoring CCPA/CPRA until $26.625M.** CCPA/CPRA has a private right of action for certain data breaches regardless of revenue threshold. Implement reasonable security measures early.
 
 6. **Forgetting about vendor sub-processors.** You sign a DPA with a customer
    promising GDPR compliance — but you never collected DPAs from your own

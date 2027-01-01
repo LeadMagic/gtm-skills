@@ -105,7 +105,7 @@ This skill draws from the following established methodologies:
 
 ## Prerequisites
 
-- Access to a domain registrar (Namecheap, GoDaddy, Google Domains, Cloudflare
+- Access to a domain registrar (Namecheap, GoDaddy, Squarespace Domains, Cloudflare
   Registrar, Porkbun, etc.)
 - Budget for domains ($10-15/year per domain) and mailboxes (Google Workspace
   ~$6-18/user/month, M365 ~$6-22/user/month, Zoho ~$1-4/user/month)
@@ -256,11 +256,8 @@ For each mailbox on a Google Workspace domain:
    - Set up forwarding to a monitoring inbox for reply handling
 
 4. Google Workspace-specific sending considerations:
-   - Google Workspace has a sending limit of 2,000 recipients per day per
-     account, but cold email reputation management requires staying at 30-50
-   - Google enforces the limit based on the account's reputation, not just
-     the raw number
-   - New accounts (under 30 days) face stricter rate limiting
+   - Paid Google Workspace allows 2,000 messages/day (1,500/day mail merge) on a rolling 24-hour quota (trial: 500/day); cold email reputation budgets stay at 30–50/inbox/day (operational observation, not a vendor ceiling).
+   - Bulk-sender rules (Google/Yahoo 2024, Gmail Nov 2025 ramp, Microsoft May 5, 2025 >5,000/day SPF+DKIM+DMARC+alignment or `550 5.7.515`) apply at the domain level; new accounts (<30 days) face stricter throttling.
 
 5. Document for each mailbox: email address, display name, app password
    (store securely), login email, 2FA method, forwarding configuration.
@@ -328,11 +325,7 @@ D. **Custom tracking domain (for sending platforms):** If using Smartlead,
    This prevents the platform's shared tracking domain from being flagged
    and dragging down your deliverability.
 
-E. **Verify DNS propagation:** After adding records, verify with:
-   - `dig TXT [domain]` for SPF
-   - `dig TXT google._domainkey.[domain]` for DKIM
-   - `dig TXT _dmarc.[domain]` for DMARC
-   - MXToolbox or similar for comprehensive verification
+E. **Verify DNS propagation:** Verify records with `dig +short TXT [domain]`, `dig +short TXT google._domainkey.[domain]`, `dig +short TXT _dmarc.[domain]`, and Gmail **Show original** (`Authentication-Results`).
 
 #### Step 5: Design Inbox Rotation
 
@@ -364,8 +357,9 @@ Before sending, set up monitoring for every domain and mailbox:
 1. **Google Postmaster Tools:** Register every domain. This is free and
    provides the best deliverability data for Gmail recipients (~45% of B2B).
 
-2. **Microsoft SNDS:** Register every sending IP. Covers Outlook/Hotmail
-   recipients (~20% of B2B).
+2. **Microsoft SNDS (Dedicated IPs Only):** Register dedicated sending IPs you own. Google Workspace / M365 shared-IP users cannot register Google/Microsoft IPs in SNDS.
+
+> *Compliance Note:* Infrastructure guidance here is informational only and not legal advice; see `docs/LEGAL_AND_COMPLIANCE.md`.
 
 3. **MXToolbox monitoring:** Set up automated blacklist checks for every
    domain. Free tier allows weekly monitoring.

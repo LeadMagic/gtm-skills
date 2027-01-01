@@ -25,6 +25,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import shutil
@@ -34,6 +35,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS_DIR = ROOT / "skills"
 REFERENCES_DIR = ROOT / "references"
+BUNDLES_FILE = Path(__file__).resolve().parent / "bundles.json"
 DEFAULT_REL = ".claude/skills"
 
 LM_URL = "https://leadmagic.io/?utm_source=github&utm_medium=organic&utm_campaign=gtm-skills"
@@ -69,32 +71,20 @@ def banner():
 def sep(char="-", w=62):
     return char * w
 
-BUNDLES = {
-    "buyer-insight": ["customer-research", "win-loss-analysis", "competitive-intel", "positioning-messaging"],
-    "outbound-stack": ["cold-email-strategy", "cold-email-copywriting", "domain-infrastructure",
-                       "email-deliverability", "inbox-setup", "sending-platforms", "reply-handling"],
-    "outbound-phone": ["cold-calling"],
-    "prospecting-stack": ["lead-finding", "lead-enrichment", "email-finding", "contact-verification",
-                          "list-building", "signal-scoring"],
-    "sales-revops-stack": ["pipeline-management", "revenue-forecasting", "meeting-prep", "deal-desk", "sales-enablement",
-                           "demo-scripts", "objection-handling", "buyer-indecision", "transparency-selling"],
-    "founder-gtm": ["founder-sales", "solo-founder-gtm", "pricing-strategy", "positioning-messaging",
-                    "pitch-deck-builder", "fundraising-strategy", "financial-modeling"],
-    "inbound-stack": ["content-marketing", "inbound-triage", "landing-pages", "seo-strategy",
-                      "social-selling", "linkedin-algorithm"],
-    "cs-stack": ["customer-onboarding", "cs-playbooks", "sla-management", "headless-support", "qbr-planning"],
-    "analytics-stack": ["gtm-metrics", "attribution", "campaign-analytics", "tracking-plan", "a-b-testing"],
-    "automation-stack": ["clay-automation", "n8n-automation", "crm-integration", "api-enrichment",
-                         "waterfall-enrichment", "mcp-setup"],
-    "abm-stack": ["abm-strategy", "account-selection", "multi-thread-orchestration", "strategic-gifting"],
-    "tools-stack": ["clay-toolkit", "sequencing-toolkit", "n8n-toolkit", "ai-prompts-toolkit", "crm-toolkit"],
-    "startup-essentials": ["gtm-context-bootstrap", "gtm-context", "icp-scoring", "customer-research", "positioning-messaging", "pricing-strategy",
-                           "founder-sales", "pitch-deck-builder", "financial-modeling", "saas-metrics-calculator"],
-    "enterprise-deals": ["meddpicc-qualification", "mutual-action-plans", "solutions-engineering-pov", "deal-desk", "objection-handling", "pipeline-management"],
-    "category-and-pmm": ["positioning-messaging", "message-testing", "category-design-narrative", "analyst-relations", "earned-media-pr", "competitive-intel", "product-launch-play"],
-    "saas-company-builder": ["product-discovery", "product-operations", "positioning-messaging", "message-testing", "usage-based-ai-pricing",
-                             "brand-demand-allocation", "revenue-capacity-planning", "cs-capability-model", "renewal-and-ndr-management", "devrel-strategy"],
-}
+def _load_bundles():
+    data = json.loads(BUNDLES_FILE.read_text(encoding="utf-8"))
+    bundles = {}
+    aliases = {}
+    for entry in data.get("bundles", []):
+        bid = entry["id"]
+        bundles[bid] = [spec.split("/")[-1] for spec in entry["skills"]]
+        aliases[bid] = bid
+        for alias in entry.get("aliases", []):
+            aliases[alias] = bid
+    return bundles, aliases
+
+
+BUNDLES, BUNDLE_ALIASES = _load_bundles()
 
 def discover_skills():
     result = {}
@@ -168,7 +158,8 @@ def resolve_skill_paths(cats, skill_names, catalog):
     return paths
 
 def resolve_bundle(name, catalog):
-    bundle = BUNDLES.get(name.lower())
+    canonical = BUNDLE_ALIASES.get(name.lower())
+    bundle = BUNDLES.get(canonical) if canonical else None
     if not bundle:
         print(f"  {yellow('!')}  Bundle {red(name)} not found. Available: {cyan(', '.join(BUNDLES.keys()))}")
         return []

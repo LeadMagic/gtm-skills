@@ -21,22 +21,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 SHARED_REFERENCES = ROOT / "references"
+BUNDLES_FILE = Path(__file__).resolve().parent / "bundles.json"
 
+
+def load_bundles() -> tuple[dict[str, dict], dict[str, str]]:
+    """Load curated bundles and alias mapping from scripts/bundles.json."""
+    data = json.loads(BUNDLES_FILE.read_text(encoding="utf-8"))
+    bundles: dict[str, dict] = {}
+    aliases: dict[str, str] = {}
+    for entry in data.get("bundles", []):
+        bid = entry["id"]
+        bundles[bid] = entry
+        aliases[bid] = bid
+        for alias in entry.get("aliases", []):
+            aliases[alias] = bid
+    return bundles, aliases
+
+
+BUNDLE_META, BUNDLE_ALIASES = load_bundles()
 BUNDLES: dict[str, tuple[str, ...]] = {
-    "buyer-insight": ("customer-research", "win-loss-analysis", "competitive-intel", "positioning-messaging"),
-    "outbound-stack": ("cold-email-strategy", "cold-email-copywriting", "domain-infrastructure", "email-deliverability", "inbox-setup", "sending-platforms", "reply-handling"),
-    "prospecting-stack": ("lead-finding", "lead-enrichment", "email-finding", "contact-verification", "list-building", "signal-scoring"),
-    "sales-revops-stack": ("pipeline-management", "revenue-forecasting", "meeting-prep", "deal-desk", "sales-enablement", "demo-scripts", "objection-handling"),
-    "founder-gtm": ("founder-sales", "solo-founder-gtm", "pricing-strategy", "positioning-messaging", "pitch-deck-builder", "fundraising-strategy", "financial-modeling"),
-    "inbound-stack": ("content-marketing", "inbound-triage", "landing-pages", "seo-strategy", "social-selling", "linkedin-algorithm"),
-    "customer-success": ("customer-onboarding", "cs-playbooks", "sla-management", "headless-support", "qbr-planning"),
-    "analytics-stack": ("gtm-metrics", "attribution", "campaign-analytics", "tracking-plan", "a-b-testing"),
-    "automation-stack": ("clay-automation", "n8n-automation", "crm-integration", "api-enrichment", "waterfall-enrichment", "mcp-setup"),
-    "abm-stack": ("abm-strategy", "account-selection", "multi-thread-orchestration", "strategic-gifting"),
-    "startup-essentials": ("gtm-context-bootstrap", "gtm-context", "icp-scoring", "customer-research", "positioning-messaging", "pricing-strategy", "founder-sales", "saas-metrics-calculator"),
-    "enterprise-deals": ("meddpicc-qualification", "mutual-action-plans", "solutions-engineering-pov", "deal-desk", "objection-handling", "pipeline-management"),
-    "category-and-pmm": ("positioning-messaging", "message-testing", "category-design-narrative", "analyst-relations", "earned-media-pr", "competitive-intel", "product-launch-play"),
-    "saas-company-builder": ("product-discovery", "product-operations", "positioning-messaging", "message-testing", "usage-based-ai-pricing", "brand-demand-allocation", "revenue-capacity-planning", "cs-capability-model", "renewal-and-ndr-management", "devrel-strategy"),
+    bid: tuple(spec.split("/")[-1] for spec in entry["skills"])
+    for bid, entry in BUNDLE_META.items()
 }
 
 
@@ -51,9 +56,9 @@ class Target:
     aliases: tuple[str, ...] = ()
 
 
-# Project paths verified against `gh skill install` on gh v2.103.3.
-# windsurf and zed are not native `gh skill --agent` values, so they map to
-# the universal Agent Skills directory (.agents/skills).
+# Project paths verified against `gh skill install` on gh v2.103.3 and Agent Skills specs.
+# Agents without a native `gh skill --agent` value map to `universal` (.agents/skills)
+# for gh skill, while local copy mode installs directly to their native discovery folder.
 TARGETS: tuple[Target, ...] = (
     Target("claude", "Claude Code", "claude-code", ".claude/skills", "~/.claude/skills", "Claude Code skill discovery folders.", ("claude-code",)),
     Target("copilot", "GitHub Copilot", "github-copilot", ".agents/skills", "~/.copilot/skills", "gh skill installs project skills to .agents/skills.", ("github-copilot", "vscode")),
@@ -72,6 +77,18 @@ TARGETS: tuple[Target, ...] = (
     Target("grok", "Grok", "grok", ".grok/skills", "~/.grok/skills", "gh skill --agent grok (.grok/skills)."),
     Target("warp", "Warp", "warp", ".agents/skills", "~/.agents/skills", "gh skill --agent warp (.agents/skills)."),
     Target("pi", "Pi", "pi", ".pi/skills", "~/.pi/agent/skills", "gh skill --agent pi (.pi/skills at project scope)."),
+    Target("droid", "Factory Droid", "universal", ".factory/skills", "~/.factory/skills", "Factory Droid skills (.factory/skills); also reads .agents/skills.", ("factory", "factory-droid")),
+    Target("kiro-cli", "Kiro CLI", "universal", ".kiro/skills", "~/.kiro/skills", "Kiro CLI skills (.kiro/skills).", ("kiro",)),
+    Target("kilo", "Kilo Code", "universal", ".kilocode/skills", "~/.kilocode/skills", "Kilo Code skills (.kilocode/skills).", ("kilocode",)),
+    Target("augment", "Augment Code", "universal", ".augment/skills", "~/.augment/skills", "Augment Code skills (.augment/skills).", ("auggie",)),
+    Target("trae", "Trae", "universal", ".trae/skills", "~/.trae/skills", "Trae IDE skills (.trae/skills)."),
+    Target("antigravity", "Antigravity", "universal", ".agent/skills", "~/.gemini/antigravity/skills", "Antigravity skills (.agent/skills)."),
+    Target("continue", "Continue", "universal", ".continue/skills", "~/.continue/skills", "Continue skills (.continue/skills)."),
+    Target("qwen-code", "Qwen Code", "universal", ".qwen/skills", "~/.qwen/skills", "Qwen Code skills (.qwen/skills).", ("qwen",)),
+    Target("kimi-cli", "Kimi CLI", "universal", ".agents/skills", "~/.agents/skills", "Kimi CLI uses universal .agents/skills.", ("kimi",)),
+    Target("devin", "Devin", "universal", ".devin/skills", "~/.devin/skills", "Devin skills (.devin/skills)."),
+    Target("junie", "Junie", "universal", ".junie/skills", "~/.junie/skills", "JetBrains Junie skills (.junie/skills)."),
+    Target("openhands", "OpenHands", "universal", ".openhands/skills", "~/.openhands/skills", "OpenHands skills (.openhands/skills)."),
 )
 
 _GH_SKILL_AVAILABLE: bool | None = None
@@ -174,19 +191,57 @@ def choose_scope() -> str:
     raise SystemExit(f"Unknown scope: {raw}")
 
 
+def read_skill_description(skill_dir: Path) -> str:
+    text = (skill_dir / "SKILL.md").read_text(encoding="utf-8", errors="replace")
+    if not text.startswith("---"):
+        return ""
+    end = text.find("\n---\n", 4)
+    if end == -1:
+        return ""
+    lines = text[4:end].splitlines()
+    for idx, line in enumerate(lines):
+        if line.startswith("description:"):
+            val = line.split(":", 1)[1].strip()
+            if val in (">-", ">", "|", "|-"):
+                parts = []
+                for cl in lines[idx + 1:]:
+                    if cl.startswith("  ") or cl.strip() == "":
+                        parts.append(cl.strip())
+                    else:
+                        break
+                return " ".join(parts).strip()
+            return val.strip("'\"")
+    return ""
+
+
+def search_catalog(query: str, catalog: dict[str, list[Path]]) -> list[tuple[Path, str]]:
+    needle = query.strip().lower()
+    matches: list[tuple[Path, str]] = []
+    for path in all_skills(catalog):
+        desc = read_skill_description(path)
+        haystack = f"{path.parent.name}/{path.name} {desc}".lower()
+        if needle in haystack:
+            matches.append((path, desc))
+    return matches
+
+
 def choose_skills(catalog: dict[str, list[Path]]) -> list[Path]:
     total = len(all_skills(catalog))
     print("\n3/3 Choose what to install\n")
-    print("  [x] 1. bundles     Curated, task-oriented groups (recommended)")
+    print("  [x] 1. role/bundle Curated role & task-oriented skill libraries (recommended)")
     print("  [ ] 2. categories  One or more complete GTM categories")
     print("  [ ] 3. skills      Individual skills by exact name")
-    print(f"  [ ] 4. all         Complete catalog ({total} skills)")
+    print("  [ ] 4. search      Search skills by keyword (e.g. seo, crm, pricing)")
+    print(f"  [ ] 5. all         Complete catalog ({total} skills)")
     mode = input("\nMode [1]: ").strip().lower() or "1"
-    if mode in ("4", "all"):
+    if mode in ("5", "all"):
         return all_skills(catalog)
-    if mode in ("1", "bundles", "bundle"):
-        details = {name: f"({len(BUNDLES[name])} skills)" for name in BUNDLES}
-        names = checkbox_menu("Choose bundles", sorted(BUNDLES), details)
+    if mode in ("1", "role", "roles", "bundles", "bundle"):
+        details = {
+            name: f"({len(BUNDLES[name])} skills) — {BUNDLE_META[name].get('label', name)}"
+            for name in BUNDLES
+        }
+        names = checkbox_menu("Choose role / bundle", list(BUNDLES.keys()), details)
         return dedupe(resolve_skill_names([skill for name in names for skill in BUNDLES[name]], catalog))
     if mode in ("2", "categories", "category"):
         details = {name: f"({len(catalog[name])} skills)" for name in catalog}
@@ -195,6 +250,17 @@ def choose_skills(catalog: dict[str, list[Path]]) -> list[Path]:
     if mode in ("3", "skills", "skill"):
         names = input("Exact skill names, comma-separated: ").strip().split(",")
         return resolve_skill_names([name.strip() for name in names if name.strip()], catalog)
+    if mode in ("4", "search"):
+        query = input("Search keyword: ").strip()
+        if not query:
+            raise SystemExit("Empty search query.")
+        matches = search_catalog(query, catalog)
+        if not matches:
+            raise SystemExit(f"No skills matched: {query}")
+        labels = [f"{p.parent.name}/{p.name}" for p, _ in matches]
+        details = {f"{p.parent.name}/{p.name}": (d[:72] + "..." if len(d) > 75 else d) for p, d in matches}
+        chosen = checkbox_menu(f"Search results for '{query}'", labels, details)
+        return resolve_skill_names([item.split("/")[-1] for item in chosen], catalog)
     raise SystemExit(f"Unknown mode: {mode}")
 
 
@@ -221,10 +287,17 @@ def resolve_requested_skills(args: argparse.Namespace, catalog: dict[str, list[P
     selected: list[Path] = []
     if args.all:
         selected.extend(all_skills(catalog))
-    bundles = parse_csv(args.bundle)
-    unknown_bundles = sorted(set(bundles) - set(BUNDLES))
+    raw_bundles = parse_csv(args.bundle)
+    bundles: list[str] = []
+    unknown_bundles: list[str] = []
+    for name in raw_bundles:
+        canonical = BUNDLE_ALIASES.get(name)
+        if canonical:
+            bundles.append(canonical)
+        else:
+            unknown_bundles.append(name)
     if unknown_bundles:
-        raise SystemExit("Unknown bundle(s): " + ", ".join(unknown_bundles))
+        raise SystemExit("Unknown bundle(s): " + ", ".join(sorted(set(unknown_bundles))))
     selected.extend(resolve_skill_names([skill for name in bundles for skill in BUNDLES[name]], catalog))
     categories = parse_csv(args.category)
     unknown_categories = sorted(set(categories) - set(catalog))
@@ -466,7 +539,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--scope", choices=("project", "user"), help="Install scope (default: project).")
     parser.add_argument("--project", default=os.getcwd(), help="Project directory for project-scoped installs (default: cwd).")
     parser.add_argument("--dir", dest="dir", help="Install into this exact custom directory for every selected target.")
-    parser.add_argument("--bundle", action="append", help="Curated bundle; repeatable or comma-separated.")
+    parser.add_argument("--bundle", "--role", dest="bundle", action="append", help="Curated bundle or role library; repeatable or comma-separated.")
     parser.add_argument("--category", action="append", help="Category; repeatable or comma-separated.")
     parser.add_argument("--skill", action="append", help="Exact skill name; repeatable or comma-separated.")
     parser.add_argument("--exclude", action="append", help="Skill name(s) to exclude from the selection; repeatable or comma-separated.")
@@ -481,6 +554,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--list-targets", action="store_true", help="List supported installer targets, aliases, and discovery paths.")
     parser.add_argument("--list-categories", action="store_true", help="List catalog categories and skill counts.")
     parser.add_argument("--list-skills", action="store_true", help="List all skill names with category/slug.")
+    parser.add_argument("--search", metavar="KEYWORD", help="Search catalog skills by keyword across slug, category, and description.")
     parser.add_argument("--json", action="store_true", help="Print the installation plan as JSON and exit without changes.")
     parser.add_argument("--status", action="store_true", help="Inspect which catalog skills are already installed in the selected targets.")
     parser.add_argument("--uninstall", action="store_true", help="Remove the selected skills from the selected target directories (with confirmation).")
@@ -508,8 +582,19 @@ def main() -> int:
         return 0
 
     if args.list_bundles:
-        for name in sorted(BUNDLES):
-            print(f"{name} ({len(BUNDLES[name])}): {', '.join(BUNDLES[name])}")
+        for name in BUNDLES:
+            meta = BUNDLE_META[name]
+            print(f"{name} ({len(BUNDLES[name])}) — {meta.get('label', name)}: {', '.join(BUNDLES[name])}")
+        return 0
+    if args.search:
+        matches = search_catalog(args.search, catalog)
+        if not matches:
+            print(f"No skills matched '{args.search}'.")
+            return 0
+        print(f"Matches for '{args.search}' ({len(matches)}):")
+        for path, desc in matches:
+            short = desc[:90] + "..." if len(desc) > 93 else desc
+            print(f"  {path.parent.name}/{path.name} — {short}")
         return 0
     if args.list_targets:
         for t in TARGETS:

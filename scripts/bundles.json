@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "description": "Single source of truth for curated LeadMagic GTM Skills starter bundles and role libraries.",
+  "bundles": [
+    {
+      "id": "essential",
+      "label": "Essential GTM Core",
+      "description": "Context bootstrap, ICP scoring, positioning, pricing, customer research, competitive intel, SaaS metrics",
+      "aliases": ["startup-essentials"],
+      "skills": [
+        "foundation/using-gtm-skills",
+        "foundation/gtm-context-bootstrap",
+        "foundation/gtm-context",
+        "foundation/icp-scoring",
+        "foundation/positioning-messaging",
+        "foundation/pricing-strategy",
+        "foundation/competitive-intel",
+        "product-marketing/customer-research",
+        "founder-led/saas-metrics-calculator"
+      ]
+    },
+    {
+      "id": "founder",
+      "label": "Founder & Early-Stage GTM",
+      "description": "Solo/founder GTM, founder sales, fundraising, VC outreach, financial model, pitch deck, legal, investor updates",
+      "aliases": ["founder-gtm"],
+      "skills": [
+        "founder-led/solo-founder-gtm",
+        "founder-led/founder-sales",
+        "founder-led/fundraising-strategy",
+        "founder-led/financial-modeling",
+        "founder-led/vc-outreach",
+        "design/pitch-deck-builder",
+        "foundation/pricing-strategy",
+        "foundation/positioning-messaging",
+        "founder-led/legal-for-founders",
+        "founder-led/investor-updates"
+      ]
+    },
+    {
+      "id": "sdr-outbound",
+      "label": "SDR & Outbound Engine",
+      "description": "Cold email & calling, domain infra, deliverability monitoring, inboxes, sending platforms, replies, prospecting",
+      "aliases": ["outbound-stack", "prospecting-stack"],
+      "skills": [
+        "outbound/cold-email-strategy",
+        "outbound/cold-email-copywriting",
+        "outbound/cold-calling",
+        "outbound/domain-infrastructure",
+        "outbound/email-deliverability",
+        "outbound/deliverability-monitoring",
+        "outbound/inbox-setup",
+        "outbound/sending-platforms",
+        "outbound/reply-handling",
+        "prospecting/lead-finding",
+        "prospecting/email-finding",
+        "prospecting/contact-verification",
+        "prospecting/signal-scoring"
+      ]
+    },
+    {
+      "id": "marketing-growth",
+      "label": "Marketing, PMM & Demand Gen",
+      "description": "Marketing strategy, brand/demand allocation, paid social, webinars, message testing, comparison pages, launches, PR",
+      "aliases": ["inbound-stack", "category-and-pmm", "buyer-insight"],
+      "skills": [
+        "demand-gen/marketing-strategy",
+        "demand-gen/brand-demand-allocation",
+        "demand-gen/paid-social-strategy",
+        "demand-gen/webinar-strategy",
+        "product-marketing/message-testing",
+        "product-marketing/comparison-pages",
+        "product-marketing/launch-planning",
+        "product-marketing/win-loss-analysis",
+        "inbound/earned-media-pr",
+        "growth/growth-experimentation"
+      ]
+    },
+    {
+      "id": "ai-seo-content",
+      "label": "AI Search (AEO) & Technical SEO",
+      "description": "SEO strategy, technical audits, AEO, AI visibility audit, content decay pruning, pSEO indexation, JSON-LD schema",
+      "aliases": [],
+      "skills": [
+        "content-seo/seo-strategy",
+        "content-seo/technical-seo-audit",
+        "content-seo/aeo-strategy",
+        "content-seo/ai-visibility-audit",
+        "content-seo/content-decay-pruning",
+        "content-seo/pseo-indexation-scaling",
+        "content-seo/schema-markup",
+        "content-seo/pillar-pages",
+        "content-seo/faq-seo",
+        "content-seo/content-led-growth"
+      ]
+    },
+    {
+      "id": "revops-crm",
+      "label": "RevOps, CRM & Sales Execution",
+      "description": "GTM ops, CRM hygiene/lifecycle/migration, lead-to-account routing, capacity planning, pipeline, MEDDPICC, Reverse-ETL",
+      "aliases": ["sales-revops-stack", "automation-stack", "enterprise-deals"],
+      "skills": [
+        "gtm-ops/gtm-operations",
+        "gtm-ops/crm-data-hygiene",
+        "gtm-ops/crm-lifecycle-architecture",
+        "gtm-ops/crm-migration-playbook",
+        "gtm-ops/lead-to-account-routing",
+        "gtm-ops/revenue-capacity-planning",
+        "sales-revops/pipeline-management",
+        "sales-revops/revenue-forecasting",
+        "sales-revops/meddpicc-qualification",
+        "sales-revops/deal-desk",
+        "automation/crm-integration",
+        "automation/reverse-etl-activation"
+      ]
+    },
+    {
+      "id": "data-analytics",
+      "label": "Data, Attribution & MMM",
+      "description": "GTM metrics, attribution, campaign analytics, SQL cohort retention, incrementality/MMM, tracking plans, A/B testing",
+      "aliases": ["analytics-stack"],
+      "skills": [
+        "analytics/gtm-metrics",
+        "analytics/attribution",
+        "analytics/campaign-analytics",
+        "analytics/cohort-retention-analysis",
+        "analytics/incrementality-mmm",
+        "analytics/tracking-plan",
+        "analytics/1p-tagging-pixels",
+        "analytics/a-b-testing",
+        "analytics/event-analytics"
+      ]
+    },
+    {
+      "id": "plg-cro",
+      "label": "PLG, Activation & Signup CRO",
+      "description": "PLG strategy, freemium optimization, signup flow CRO, free-tool growth, developer GTM, DevRel, AI/usage pricing",
+      "aliases": ["saas-company-builder"],
+      "skills": [
+        "product-led-growth/plg-strategy",
+        "product-led-growth/freemium-optimization",
+        "product-led-growth/signup-flow-cro",
+        "product-led-growth/free-tool-growth",
+        "product-led-growth/developer-gtm",
+        "product-led-growth/devrel-strategy",
+        "inbound/landing-pages",
+        "creative/v0-lander",
+        "foundation/usage-based-ai-pricing"
+      ]
+    },
+    {
+      "id": "customer-success",
+      "label": "Customer Success & Retention",
+      "description": "Onboarding, CS playbooks & capability model, renewal & NDR, QBRs, SLAs, cancel/save dunning, expansion selling",
+      "aliases": ["cs-stack"],
+      "skills": [
+        "customer-success/customer-onboarding",
+        "customer-success/cs-playbooks",
+        "customer-success/cs-capability-model",
+        "customer-success/renewal-and-ndr-management",
+        "customer-success/qbr-planning",
+        "customer-success/sla-management",
+        "growth/cancel-save-dunning",
+        "growth/churn-prevention",
+        "growth/expansion-selling"
+      ]
+    },
+    {
+      "id": "leadership-exec",
+      "label": "Executive & GTM Leadership",
+      "description": "GTM leadership, annual OKRs, operating cadence, exec hiring scorecards, exec comp, sales team building, board prep",
+      "aliases": [],
+      "skills": [
+        "management-leadership/gtm-leadership",
+        "management-leadership/annual-gtm-okr-planning",
+        "management-leadership/executive-operating-cadence",
+        "management-leadership/executive-hiring-scorecards",
+        "management-leadership/executive-compensation",
+        "management-leadership/sales-team-building",
+        "management-leadership/product-discovery",
+        "management-leadership/product-operations",
+        "founder-led/board-meeting-prep"
+      ]
+    },
+    {
+      "id": "leadmagic",
+      "label": "LeadMagic Enrichment Stack",
+      "description": "LeadMagic waterfall, CLI, MCP server, bulk enrichment, integrations, job-change detection, Clay/API waterfalls",
+      "aliases": [],
+      "skills": [
+        "leadmagic/leadmagic-waterfall",
+        "leadmagic/leadmagic-cli",
+        "leadmagic/leadmagic-mcp",
+        "leadmagic/leadmagic-bulk-enrichment",
+        "leadmagic/leadmagic-integrations",
+        "leadmagic/leadmagic-job-change",
+        "tools/leadmagic-toolkit",
+        "prospecting/lead-enrichment",
+        "automation/waterfall-enrichment"
+      ]
+    }
+  ]
+}

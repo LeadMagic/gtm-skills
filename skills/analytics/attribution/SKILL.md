@@ -54,7 +54,7 @@ This skill draws from the following established methodologies:
 ## Prerequisites
 
 - CRM data with opportunity records including: create date, close date, deal amount, primary campaign source (HubSpot, Salesforce, or Attio)
-- Marketing platform data with touch history: email opens, clicks, form fills, content downloads, webinar attendance, ad clicks (Marketo, HubSpot, Pardot, or GA4)
+- Marketing platform data with touch history: email opens, clicks, form fills, content downloads, webinar attendance, ad clicks (Marketo, HubSpot, Marketing Cloud Account Engagement (Pardot), or GA4)
 - Sales activity data: calls, emails, meetings logged on opportunities (CRM activity history)
 - UTM-tagged URLs across all marketing channels (website, ads, email, social, partner)
 - Cost data by channel: total spend per channel per period for ROI calculation
@@ -351,7 +351,7 @@ Before delivering, verify:
 
 6. **Attribution windows too short or too long.** Too short: you miss early-stage touches that educated the buyer (especially for long sales cycles). Too long: you credit touches from 18 months ago that are no longer relevant. Set the window based on your actual sales cycle data (90th percentile time from first touch to close for won deals).
 
-7. **Treating attribution as a one-time setup.** Attribution models should be reviewed quarterly. Channel mix changes, buyer behavior evolves, campaign types shift. A model built on 2023 data may be wrong for 2024. Schedule quarterly model reviews.
+7. **Treating attribution as a one-time setup.** Attribution models should be reviewed quarterly. Channel mix changes, buyer behavior evolves, and campaign types shift—a model calibrated more than 90 days ago can drift quickly. Schedule a 90-day recalibration review.
 
 ## Execution Artifacts
 

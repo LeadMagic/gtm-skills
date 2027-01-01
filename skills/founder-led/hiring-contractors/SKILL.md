@@ -152,6 +152,12 @@ Before delivering, verify:
    attend your standups unless you're paying for that time. Set clear
    expectations and respect boundaries.
 
+## ⚠️ Disclaimer
+
+This skill provides general informational guidance based on publicly available frameworks and operator experience. It is NOT legal advice, accounting advice, tax advice, financial advice, insurance advice, or professional services advice.
+
+Consult qualified professionals for your specific situation — attorneys for legal/equity/worker-classification matters, CPAs for tax and accounting, licensed brokers for insurance, and certified security assessors for compliance. This skill does not create a professional-client relationship. See `docs/LEGAL_AND_COMPLIANCE.md`.
+
 ## Execution Artifacts
 
 - `references/framework-notes.md` — Named frameworks and reference tables

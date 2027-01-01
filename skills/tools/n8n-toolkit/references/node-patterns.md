@@ -154,7 +154,7 @@ Load formatting rules from `proactive-alerts`.
 
 ## AI Agent Node (Reply Classify)
 
-**Model:** gpt-4o-mini or claude-3-haiku (cost control)
+**Model:** `{{ $vars.CLASSIFIER_MODEL }}` — parameterize via a current low-cost/fast tier model (e.g., current OpenAI mini or Anthropic Haiku tier) for cost control
 
 **System prompt:** Load P08 from `ai-prompts-toolkit`
 
