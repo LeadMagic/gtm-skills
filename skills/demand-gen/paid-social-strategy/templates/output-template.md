@@ -1,27 +1,50 @@
 # Paid Social Strategy — Deliverable
 
 ## Context
-- Company / product:
-- Owner:
-- Date:
+- **Company / product:** [Company or product name]
+- **Target segment / ICP:** [Primary ICP, segment, or cohort]
+- **Owner:** [Deliverable owner]
+- **Date:** [YYYY-MM-DD]
 
 ## Summary
-[One paragraph: what this deliverable decides or enables]
+[One paragraph: what this deliverable decides, changes, or enables, and the primary target metric]
 
-## Core output
+## Core Output
 
-<!-- Structure derived from SKILL.md Output Format -->
 Paid social plan with: platform allocation, audience architecture, creative
-
 briefs, budget model, and pipeline measurement framework.
 
-## Frameworks Applied
+### platform allocation
+- **Current state / baseline:** [Fill in baseline]
+- **Target design / decision:** [Fill in specific decision or asset]
+- **Owner & SLA:** [Owner] — [Date / cadence]
 
+### audience architecture
+- **Current state / baseline:** [Fill in baseline]
+- **Target design / decision:** [Fill in specific decision or asset]
+- **Owner & SLA:** [Owner] — [Date / cadence]
+
+### creative
+briefs
+- **Current state / baseline:** [Fill in baseline]
+- **Target design / decision:** [Fill in specific decision or asset]
+- **Owner & SLA:** [Owner] — [Date / cadence]
+
+### budget model
+- **Current state / baseline:** [Fill in baseline]
+- **Target design / decision:** [Fill in specific decision or asset]
+- **Owner & SLA:** [Owner] — [Date / cadence]
+
+### and pipeline measurement framework
+- **Current state / baseline:** [Fill in baseline]
+- **Target design / decision:** [Fill in specific decision or asset]
+- **Owner & SLA:** [Owner] — [Date / cadence]
+
+## Frameworks Applied
 - **Chris Walker — Demand Creation & Paid Social Education**
 - **B2B Paid Social Framework**
 
-## Quality check
-
+## Quality Check
 Before delivering, verify:
 - [ ] All required sections are complete
 - [ ] Output matches the user's stated need
@@ -29,7 +52,7 @@ Before delivering, verify:
 - [ ] No vague claims — every recommendation has a specific action
 - [ ] Deliverable is ready for operational use, not just conceptual
 
-## Next steps
-1. 
-2. 
-3. 
+## Next Steps
+1. [Immediate action — owner — due date]
+2. [Follow-up milestone — owner — due date]
+3. [Review / measurement checkpoint — owner — due date]

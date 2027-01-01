@@ -13,7 +13,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: outbound
   tags: [email, deliverability, SPF, DKIM, DMARC, warmup, reputation]
   related_skills:
@@ -75,42 +75,23 @@ Do NOT use for:
 
 This skill draws from the following established methodologies:
 
-- **Google Postmaster Tools** — The authoritative source for Gmail deliverability
-  data. Provides domain-level spam rate, IP reputation, domain reputation,
-  feedback loop data, authentication status, and encryption status. Every
-  sending domain must be registered here. Google processes ~45% of B2B email
-  — if your Gmail deliverability is broken, your outbound is broken.
+- **Google Postmaster Tools** — Authoritative Gmail deliverability data (domain/IP reputation, spam rate, auth, delivery errors). Register every sending domain.
+- **Microsoft SNDS (Dedicated IPs Only)** — Outlook/Hotmail IP-level reputation for dedicated IPs you own (shared-IP Google Workspace/M365 users cannot register provider IPs).
+- **M³AAWG** — Industry best practices for sending limits, authentication, and complaint thresholds.
+- **Validity / Return Path** — Sender Score (0-100; >90 good, <70 concerning, <50 blocking).
+- **RFC 7208 (SPF), RFC 6376 (DKIM), RFC 7489 (DMARC)** — Core IETF authentication standards.
+- **Eric Nowoslawski (Growth Engine X)** — 2 inboxes/domain, 30 sends/inbox/day baseline (escalate only on winning campaigns), 3-week warmup minimum, 50% spare capacity warming, 1:1 active-to-backup inbox ratio (provision fresh capacity; don't recycle burned inboxes). → `references/eric-nowoslawski-outbound.md`
 
-- **Microsoft SNDS (Smart Network Data Services)** — The equivalent for
-  Outlook/Hotmail/Office 365. Provides IP-level reputation data, spam
-  complaint rates, and trap hits. Microsoft processes ~20% of B2B email.
-  Combined with Google Postmaster Tools, these cover ~65% of all B2B inboxes.
+## Bulk-Sender Requirements & Ways to Check
 
-- **M³AAWG (Messaging, Malware, Mobile Anti-Abuse Working Group)** — Industry
-  best practices for email sending. Their guidelines inform the volume limits,
-  authentication requirements, and complaint thresholds used by all major
-  inbox providers and email service providers.
+- **Provider Enforcement Baseline:** Google & Yahoo (2024) and Gmail's Nov 2025 enforcement ramp require SPF, DKIM, DMARC, `<0.3%` spam rate (`<0.1%` target), and RFC 8058 one-click unsubscribe (`List-Unsubscribe` + `List-Unsubscribe-Post: List-Unsubscribe=One-Click`, honored within **48 hours**) for marketing/subscribed bulk mail. Microsoft Outlook.com/Hotmail/Live (effective May 5, 2025) requires SPF + DKIM + DMARC with `From` alignment for domains sending >5,000/day or rejects with `550 5.7.515` (distinct from 30–50/day per-mailbox cold budgets).
+- **Lightweight Ways to Check:**
+  - **DNS:** `dig +short TXT <domain>` (SPF), `dig +short TXT _dmarc.<domain>`, `dig +short TXT <selector>._domainkey.<domain>`.
+  - **Google Postmaster Tools v2:** Check the **Compliance status** dashboard (`Compliant` / `Needs work` / `No data found`; `<0.1%` target, `<0.3%` ceiling; primary-domain rollup, 24h–7d lag).
+  - **Gmail "Show original":** Inspect `Authentication-Results` for `spf=pass`, `dkim=pass`, `dmarc=pass`.
+  - **Bounce triage:** Separate invalid recipients (`550 5.1.1` → suppress) from auth/policy/rate rejections (`550 5.7.26`, `550 5.7.515`, `421 4.7.28` → fix auth or throttle, do not delete lead).
 
-- **Validity / Return Path** — Email certification and reputation data.
-  Industry-standard Sender Score (0-100) used by many inbox providers as a
-  reputation input. Sender Score above 90 is good; below 70 is concerning;
-  below 50 will cause widespread blocking.
-
-- **RFC 7208 (SPF), RFC 6376 (DKIM), RFC 7489 (DMARC)** — The IETF standards
-  that define these protocols. This skill describes compliant configurations,
-  not every possible variation.
-
-- **Eric Nowoslawski (Growth Engine X)** — Agency-scale deliverability defaults:
-  2 inboxes/domain, 30 sends/inbox/day baseline, 3-week warmup, 50% backup
-  capacity, 1:1 active-to-backup inbox ratio. → `references/eric-nowoslawski-outbound.md`
-
-- **Eric Nowoslawski — Growth Engine X Cold Email Infrastructure.** Operational
-  defaults for agency-scale outbound: **2 inboxes per domain**, **30 sends/day/inbox**
-  baseline (escalate only on winning campaigns with ~1 positive per 50 sends),
-  **3-week warmup minimum**, **50% spare capacity** always warming, **1:1 backup
-  rule** (backup inboxes = active sending capacity for zero-downtime swap). Burned
-  inboxes are not reliably recyclable — provision fresh capacity. Canonical playbook →
-  `references/eric-nowoslawski-outbound.md`.
+> *Compliance Note:* Technical deliverability guidance here is informational only and not legal advice; see `docs/LEGAL_AND_COMPLIANCE.md`.
 
 ## Prerequisites
 
@@ -162,8 +143,8 @@ Gather the following from the user. Ask all questions at once:
 Before configuring, audit the current state:
 
 1. **DNS audit:** Check current SPF, DKIM, DMARC records for all sending
-   domains. Use `dig TXT [domain]` for SPF, `dig TXT [selector]._domainkey.[domain]`
-   for DKIM, `dig TXT _dmarc.[domain]` for DMARC. Document what exists
+   domains. Use `dig +short TXT [domain]` for SPF, `dig +short TXT [selector]._domainkey.[domain]`
+   for DKIM, and `dig +short TXT _dmarc.[domain]` for DMARC. Document what exists
    and what's missing.
 
 2. **Blacklist check:** Run all sending IPs and domains through MXToolbox,
@@ -254,8 +235,7 @@ Key selection: Use a distinct DKIM selector for each sending platform
 (e.g., `google._domainkey`, `smartlead._domainkey`). This allows independent
 key rotation without breaking other services.
 
-DKIM key length: 2048-bit minimum. 1024-bit keys are deprecated and
-increasingly rejected by major inbox providers.
+DKIM key length: **1024-bit minimum, 2048-bit recommended** (per Google Workspace/bulk-sender standards; use 2048-bit wherever DNS supports it).
 
 #### Step 3: Configure DMARC
 
@@ -351,10 +331,7 @@ Ongoing monitoring is not optional. Set up the following:
    - Feedback loop: watch for complaint spikes
    - Authentication: all DKIM/SPF should show "pass"
 
-2. **Microsoft SNDS:** Register every sending IP. Check weekly. Watch for:
-   - Spam complaint rate: under 0.1%
-   - Trap hits: zero is the only acceptable number
-   - Block status: any block requires immediate investigation
+2. **Microsoft SNDS (Dedicated IPs Only):** Register dedicated sending IPs you own. Google Workspace / M365 shared-IP users cannot register Google or Microsoft IPs in SNDS. Keep JMRP (complaint feedback) separate from SNDS/delisting. Watch for complaint rate (<0.1%), trap hits (zero), and block status.
 
 3. **Blacklist monitoring:** Use MXToolbox or similar to check major
    blacklists weekly. Automate with alerts. Blacklists to monitor:
@@ -418,7 +395,7 @@ Before delivering, verify:
 
 - [ ] Are SPF, DKIM, DMARC records provided in copy-paste format?
 - [ ] Does SPF use `-all` (hard fail), not `~all`?
-- [ ] Is DKIM using 2048-bit keys minimum?
+- [ ] Is DKIM using 1024-bit minimum (2048-bit recommended)?
 - [ ] Does DMARC start with `p=none` and plan to progress to `p=reject`?
 - [ ] Is the warmup schedule 2-4 weeks with per-week volume targets?
 - [ ] Does the plan NEVER recommend sending cold from the primary domain?
@@ -428,7 +405,7 @@ Before delivering, verify:
 - [ ] Is blacklist monitoring included with specific blacklists named?
 - [ ] Does the incident response plan have time-based escalation steps?
 - [ ] Is there a quarterly audit checklist?
-- [ ] Are unsubscribe requirements specified (CAN-SPAM, GDPR)?
+- [ ] Are unsubscribe requirements specified (CAN-SPAM 10-business-day floor, GDPR, and RFC 8058 one-click headers honored within 48h for bulk mail)?
 - [ ] Is email validation mentioned but NEVER described internally?
 
 ## Common Pitfalls

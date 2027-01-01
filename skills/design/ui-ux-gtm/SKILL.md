@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.0.1"
-  author: LeadMagic
+  author: jesse
   category: design
   tags:
     [

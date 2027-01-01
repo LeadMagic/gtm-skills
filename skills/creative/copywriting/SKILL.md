@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [copywriting, marketing, conversion, brand-voice]
   frameworks: [Joanna Wiebe Copyhackers, Cialdini Persuasion, Eugene Schwartz Awareness Levels, Neville Medhora Kopywriting Kourse]

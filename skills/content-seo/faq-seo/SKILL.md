@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: content-seo
   tags: [content-seo, faq, featured-snippets, people-also-ask, questions]
   frameworks:
@@ -92,13 +92,13 @@ For each question, create a dedicated section:
 
 - Group questions by topic (H2 per topic group)
 - 10-20 questions per page
-- FAQ schema markup on every question-answer pair
+- Optional `FAQPage` schema markup matching visible question-answer pairs
 - Table of contents at the top (jump links to each question)
 - CTA after the most business-relevant question
 
 ### Phase 4: Schema Implementation
 
-Implement FAQ schema on every question page:
+Optionally implement `FAQPage` schema matching visible Q&A on question pages:
 
 ```json
 {

@@ -8,7 +8,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [founder, sales, demo, negotiation, closing, early-stage, b2b]
   related_skills: [sales-enablement, demo-scripts, pricing-strategy, sales-team-building, meeting-prep]

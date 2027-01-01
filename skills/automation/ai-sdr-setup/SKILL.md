@@ -9,7 +9,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: automation
   tags: [ai-sdr, automation, prospecting, ai-agents, outbound]
   related_skills: [cold-email-strategy, signal-scoring, reply-handling, mcp-setup]

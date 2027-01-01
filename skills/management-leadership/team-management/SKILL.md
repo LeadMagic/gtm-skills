@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.0.1"
-  author: LeadMagic
+  author: jesse
   category: management-leadership
   tags: [management, team, 1-1, performance-review, okrs, delegation, remote]
   related_skills: [gtm-leadership, sales-coaching, first-hires-playbook, hiring-by-role, employment-compliance]

@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.1"
-  author: LeadMagic
+  author: jesse
   category: outbound
   tags: [inbox-setup, infrastructure, deliverability, google, microsoft, domains]
   related_skills: [email-deliverability, domain-infrastructure, sending-platforms]
@@ -52,7 +52,7 @@ and Azure/Entra, plus DNS authentication, warmup, and infrastructure scaling.
 
 ## Prerequisites
 
-- Domain registrar account (Namecheap, GoDaddy, Google Domains)
+- Domain registrar account (Namecheap, GoDaddy, Squarespace Domains)
 - Google Workspace or Microsoft 365 tenant (or Azure/Entra for Hypertide-style)
 - DNS management access
 - Budget: ~$6-15/mailbox/month for Google, ~$4-6/mailbox/month for Microsoft,
@@ -103,8 +103,9 @@ Microsoft: Security > DKIM). Add the generated TXT record to DNS.
 **DMARC:** Start with `v=DMARC1; p=none; rua=mailto:person@example.com`.
 After monitoring for 2-4 weeks, tighten to `p=quarantine`, eventually `p=reject`.
 
-**Verification:** Use MXToolbox or Google Admin Toolbox to verify all records
-resolve correctly. A single misconfigured record = spam placement.
+**Verification & Bulk-Sender Baseline:** Verify with `dig +short TXT <domain>`, `dig +short TXT _dmarc.<domain>`, `dig +short TXT <selector>._domainkey.<domain>`, and Gmail **Show original** (`Authentication-Results`). Google/Yahoo (2024), Gmail's Nov 2025 enforcement ramp, and Microsoft Outlook.com/Hotmail/Live (May 5, 2025 >5,000/day SPF+DKIM+DMARC+`From` alignment, `550 5.7.515`) enforce domain-level auth (distinct from 30–50/day per-mailbox cold budgets).
+
+> *Compliance Note:* Setup guidance here is informational only and not legal advice; see `docs/LEGAL_AND_COMPLIANCE.md`.
 
 ### Phase 4: Warmup (2-4 Weeks Minimum)
 

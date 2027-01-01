@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: foundation
   tags: [icp, targeting, small-business, mid-market, enterprise, segmentation]
   related_skills: [icp-scoring, positioning-messaging, pricing-strategy, gtm-context, sales-team-building]

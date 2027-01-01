@@ -94,7 +94,7 @@ Dashboards:
 ## Phase 6 — Integrations
 
 - Clay / LeadMagic → Salesforce: **one-way in**
-- Marketing: HubSpot sync OR Pardot — pick one source of truth for email
+- Marketing: HubSpot sync OR Marketing Cloud Account Engagement (Pardot) — pick one source of truth for email
 - Product events → Contact/Account custom fields via API
 
 ## Lead Off Pattern (advanced)

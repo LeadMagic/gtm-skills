@@ -58,6 +58,7 @@ ALLOWED_URL_HOSTS = {
     "claude.ai",
     "support.claude.com",
     "code.claude.com",
+    "skills.sh",
 }
 JUNK_SUFFIXES = (".orig", ".rej", "~")
 JUNK_NAMES = {".DS_Store"}
@@ -173,6 +174,9 @@ def main() -> int:
             bad_skills.append(f"{rel}: empty frameworks array")
         if "frameworks:" not in fm and "## Authoritative" not in read(path):
             bad_skills.append(f"{rel}: missing frameworks/authoritative foundations")
+        author_match = re.search(r"^\s{2}author:\s*['\"]?([^'\"\n]+?)['\"]?\s*$", fm, re.M)
+        if not author_match or not author_match.group(1).strip():
+            bad_skills.append(f"{rel}: missing or empty metadata.author")
     if bad_skills:
         fail("skill metadata failures:\n  " + "\n  ".join(bad_skills[:30]), failures)
 
@@ -390,6 +394,24 @@ def main() -> int:
             fail("regenerate workflow must support workflow_dispatch", failures)
         if "generated-artifacts.txt" not in regen:
             fail("regenerate workflow must read scripts/generated-artifacts.txt", failures)
+
+    # Workflow anti-hijacking checks across every GitHub Actions workflow.
+    workflows_dir = ROOT / ".github/workflows"
+    for wf in sorted(workflows_dir.glob("*.y*ml")):
+        rel = wf.relative_to(ROOT).as_posix()
+        body = read(wf)
+        if "pull_request_target" in body:
+            fail(f"{rel}: pull_request_target is forbidden (untrusted code can reach write tokens)", failures)
+        if re.search(r"contents:\s*write|permissions:\s*write-all|\bwrite-all\b", body):
+            fail(f"{rel}: write permissions (contents: write / write-all) are forbidden", failures)
+        for uses_ref in re.findall(r"\buses:\s*([^\s#]+)", body):
+            if uses_ref.startswith("./"):
+                continue
+            if not re.search(r"@[0-9a-f]{40}$", uses_ref):
+                fail(f"{rel}: unpinned action reference {uses_ref!r} (must use a full 40-char commit SHA)", failures)
+        for checkout in re.finditer(r"(?m)^(\s*)- uses: actions/checkout@[^\n]*\n(.*?)(?=^\1- |\Z)", body, re.S):
+            if not re.search(r"^\s*persist-credentials:\s*false\s*$", checkout.group(2), re.M):
+                fail(f"{rel}: actions/checkout step missing persist-credentials: false", failures)
 
     plugin_path = ROOT / ".claude-plugin/plugin.json"
     if plugin_path.exists():

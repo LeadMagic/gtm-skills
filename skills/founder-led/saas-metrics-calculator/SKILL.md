@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.2.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [saas, metrics, calculator, benchmarks, kpis, unit-economics]
   related_skills: [financial-modeling, gtm-metrics, pricing-strategy, churn-prevention, expansion-selling, board-meeting-prep, saas-outcomes, exiting-company]
@@ -86,7 +86,7 @@ Definition conflicts → `references/benchmark-reconciliation.md` (MRR / ARR row
 **NRR (Net Revenue Retention)**
 = (Starting MRR + Expansion MRR - Contraction MRR - Churned MRR) ÷ Starting MRR
 - >100%: Growing within existing base (good)
-- >120%: Best-in-class enterprise SaaS
+- >120%: Top-decile enterprise SaaS
 - <100%: Shrinking — churn > expansion
 
 **GRR (Gross Revenue Retention)**

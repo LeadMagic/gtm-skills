@@ -6,4 +6,4 @@ Use the official links in the repository README and [LeadMagic documentation](ht
 
 Keep credentials in a secret manager or the client's supported authentication flow. Public examples must use synthetic data. If a real credential has been published, revoke or rotate it with its issuing service; deleting a file does not invalidate a credential or erase Git history.
 
-Security controls, service commitments, and contractual terms are defined by the applicable published policies and agreements. This repository does not claim certification, universal legal compliance, or guaranteed security.
+Security controls, service commitments, and contractual terms are defined by the applicable published policies and agreements of **Lead Magic Corporation**. This repository is provided as-is under the [MIT License](LICENSE) and does not claim certification, universal legal compliance, or guaranteed security. See [docs/LEGAL_AND_COMPLIANCE.md](docs/LEGAL_AND_COMPLIANCE.md).

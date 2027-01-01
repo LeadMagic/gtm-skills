@@ -13,7 +13,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [vibe-marketing, ai-marketing, ai-content, chatgpt, claude, midjourney, runway, heygen]
   related_skills: [vibe-coding, ai-content-creation, ai-video-creation, content-marketing, social-media-strategy, copywriting, ad-creative-strategy, growth-hacking-tactics]
@@ -206,7 +206,7 @@ HOUR 3 — Video (if needed):
 
 HOUR 4 — Launch & Automate:
 - Schedule all content (Buffer, Hootsuite, or native schedulers)
-- Set up email sequence (ConvertKit, HubSpot, Customer.io)
+- Set up email sequence (Kit (formerly ConvertKit), HubSpot, Customer.io)
 - Launch ads (LinkedIn, Meta, Google)
 - Set up analytics and tracking
 ```

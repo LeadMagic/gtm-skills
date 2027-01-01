@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: product-marketing
   tags: [customer-research, voice-of-customer, jtbd, buyer-journey, interviews]
   related_skills: [gtm-context-bootstrap, buyer-psychology, positioning-messaging, win-loss-analysis]

@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [security, pen-testing, bug-bounty, incident-response, security-questionnaire, vsaq, compliance]
   related_skills: [soc2-compliance, data-privacy-compliance, legal-for-founders, vendor-contracts, business-insurance]

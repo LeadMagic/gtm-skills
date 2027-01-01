@@ -1,34 +1,46 @@
 # Clay Toolkit — Framework Notes
 
-Reference index for `SKILL.md`. Apply named frameworks to justify recommendations — not as decoration.
+Operational reference for `clay-toolkit` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
 
-## Primary Frameworks
+## Framework-to-Decision Mapping
 
-- **Clay — Waterfall enrichment, Claygent, Sculptor, table architecture**
-- **LeadMagic — Primary email find, verify, person enrich on Clay**
-- **Clay University — Official tutorials and certification**
-- **GTME Pulse — Production GTM table templates**
-- **ColdIQ — Signal-to-Action routing in Clay**
-- **Pat Spielmann — Research → Angle → Copy**
-- **Pat Spielmann — Cold to Gold**
+- **Clay.** Table-native enrichment: source → waterfall columns → formula → output.
+Separate company and person tables; join on `domain`.
+- **LeadMagic on Clay.** Default first step for email: Find (1 cr) → Verify (1 cr) →
+Enrich Person (2 cr). Highest accuracy-per-credit for outbound tables. Load
+`leadmagic-toolkit` for column wiring.
+- **Pat Spielmann — Clay + enrichment outbound.** Signal table → LeadMagic waterfall →
+validate → AI personalization column → sequencer push. Copy structure: Hook-Line-Sinker.
+Canonical playbook → `references/pat-spielmann-outbound-copy.md`.
+- **Clay University / GTME Pulse.** Production table patterns at scale.
+- **ColdIQ.** Signal tables feed `clay-loops-toolkit` — not mixed into static tables.
 
-## Deep-dive references
+## Process & Threshold Guardrails
 
-| File | Authority | Use when |
+- Define scope, ICP/segment, and baseline metrics before drafting the clay-toolkit deliverable.
+- Separate diagnostic evidence from execution recommendations so every action is auditable.
+- Quantify target thresholds, owners, and review cadences before handoff.
+
+## Common Pitfalls to Prevent
+
+1. **Flat enrichment (no waterfall).** One provider. Missed contacts stay missed.
+2. **Credit burn on bad data.** Enriching 10,000 contacts with bad names/domains.
+3. **No ICP filter before CRM push.** All contacts pushed to CRM. SDR team
+
+## Artifact Quality Criteria
+
+- [ ] All required sections complete
+- [ ] Output matches the user's stated need
+- [ ] No vague or unsupported claims
+- [ ] Frameworks cited where applicable
+
+## Skill-Local Execution Routing
+
+| Need | File | Purpose |
 |---|---|---|
-| `references/gtm-table-blueprints.md` | Clay Toolkit reference | Extended gtm table blueprints detail |
-
-## Templates
-
-- `templates/output-template.md` — Primary deliverable shell
-- `templates/waterfall-config.md` — Role-specific deliverable
-
-## Agent routing
-
-| Question | Action |
-|---|---|
-| Full process | Follow `SKILL.md` step-by-step |
-| Build deliverable | Start from `templates/output-template.md` |
-| Validate output | Run `scripts/check-output.py` |
-
-Before final output, cite which framework shaped the recommendation.
+| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
+| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
+| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+| Deep-dive reference | `references/gtm-table-blueprints.md` | Domain reference material |
+| Deep-dive reference | `references/pat-spielmann-outbound-copy.md` | Domain reference material |
+| Supporting template | `templates/waterfall-config.md` | Supplemental worksheet |

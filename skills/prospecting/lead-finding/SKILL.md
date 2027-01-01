@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: prospecting
   tags: [lead-generation, prospecting, list-building, sourcing, discovery]
   related_skills: [gtm-context, icp-scoring, lead-enrichment, list-building, signal-scoring, sales-navigator-prospecting]

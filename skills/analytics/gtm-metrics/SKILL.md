@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.4.0"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [saas-metrics, cac, ltv, nrr, magic-number, rule-of-40, pipeline, gtm-index, benchmarks]
   related_skills: [campaign-analytics, attribution, saas-metrics-calculator, pipeline-management, saas-outcomes, financial-modeling]
@@ -280,7 +280,7 @@ Unit economics. Scoring criteria:
 - 4-5: CAC/LTV calculated but not fully loaded. Payback period unknown.
 - 6-7: Fully-loaded CAC/LTV. Payback within target for stage. NRR tracked.
 - 8-9: Unit economics excellent for stage. Payback <12 months. NRR >120%. Magic Number >0.75.
-- 10: Best-in-class unit economics. Rule of 40 >40%. Efficient growth machine.
+- 10: Top-decile unit economics. Rule of 40 >40%. Efficient growth machine.
 
 **Model 4: Operating Model (1-10)**
 How do you execute? Scoring criteria:

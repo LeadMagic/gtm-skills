@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.1.0"
-  author: LeadMagic
+  author: jesse
   category: growth
   tags: [referral, affiliate, partner, word-of-mouth, customer-referral]
   related_skills: [customer-marketing, partner-programs, cs-playbooks, growth-hacking-tactics, expansion-selling]

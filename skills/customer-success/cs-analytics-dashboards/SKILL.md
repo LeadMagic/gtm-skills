@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: customer-success
   tags: [cs-analytics, health-score, nps, csat, churn-prediction, customer-success-metrics, dashboards]
   related_skills: [cs-playbooks, sla-management, support-tool-stack, churn-prevention, expansion-selling, gtm-metrics]

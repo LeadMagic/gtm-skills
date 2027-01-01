@@ -47,7 +47,7 @@ Happy to provide more detail if helpful.
 | | CRO | GTM, pipeline | |
 | | Product | UX, roadmap themes | |
 
-## Data-Driven PR Calendar
+## Original-Research PR Calendar
 
 | Quarter | Data asset | Publish date | Pitch list (outlets) | Expected links |
 |---|---|---|---|---:|

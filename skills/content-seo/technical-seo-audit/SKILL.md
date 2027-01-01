@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: content-seo
   tags: [seo, technical-seo, search-console, web-performance, structured-data]
   related_skills: [seo-strategy, pillar-pages, pseo-strategy, tracking-plan]

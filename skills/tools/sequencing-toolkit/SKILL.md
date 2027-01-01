@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: tools
   tags: [sequencing, smartlead, instantly, salesloft, outreach, lemlist, cold-email, mailbox-rotation]
   related_skills: [smartlead-workflows, instantly-sequences, salesloft-cadences, outreach-sequences, lemlist-setup, email-deliverability, domain-infrastructure, inbox-setup, gtm-spend-management]
@@ -56,8 +56,8 @@ Comparison: `references/platform-comparison.md` · Sequence template: `templates
 
 | Platform | Best For | Key Features | Cost |
 |---|---|---|---|
-| **Smartlead** | High-volume, multi-mailbox | Unlimited mailboxes, auto-rotation, master inbox | $89-249/mo |
-| **Instantly** | Warmup-first, agencies | Largest warmup pool, campaign optimization | $37-97/mo |
+| **Smartlead** | High-volume, multi-mailbox | Unlimited mailboxes, auto-rotation, master inbox | $39–$379/mo (monthly; verify current pricing) |
+| **Instantly** | Warmup-first, agencies | Largest warmup pool, campaign optimization | From $47/mo monthly (annual discount; verify current) |
 | **Salesloft** | Enterprise, multi-channel | Rhythm cadences, Conversation intelligence | $125-165/seat |
 | **Outreach** | Enterprise, complex workflows | Sequencing engine, triggers, analytics | $100-160/seat |
 | **Lemlist** | Personalized outreach, SMB | AI images/video, multi-channel | $59-99/mo |

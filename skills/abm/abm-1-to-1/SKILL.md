@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: abm
   tags: [abm, 1-to-1, strategic-accounts, enterprise, key-accounts]
   frameworks: [ITSMA Strategic ABM, Force Management Command of the Message, John Ruhlin Giftology, Sendoso Sending Platform]

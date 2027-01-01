@@ -49,7 +49,7 @@ flowchart TD
 
 | Company stage | Start with | Add person ID when |
 |---|---|---|
-| **<$1M ARR** | Clearbit Reveal / Leadfeeder free tier — company only | Never auto; manual LinkedIn research |
+| **<$1M ARR** | Leadfeeder free tier / HubSpot Breeze Intelligence — company only (Clearbit free tools sunset Apr 30, 2025) | Never auto; manual LinkedIn research |
 | **$1–5M ARR** | Company ID + ICP routing to SDR | Pilot RB2B/Warmly with legal OK, US-only traffic |
 | **$5M+ ARR** | 6sense/Demandbase account intent + ABM | Person ID for Tier 1 accounts with RevOps + legal SOP |
 | **Enterprise / EU-heavy** | Company ID + first-party form strategy | Person ID only post-counsel; prefer 1P identity |

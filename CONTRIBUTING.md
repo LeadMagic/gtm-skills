@@ -39,28 +39,43 @@ See `docs/SKILL_AUTHORING.md` and `docs/QUALITY_BAR.md` for the full standard.
 
 ## Local Validation
 
-Run all checks before opening a PR:
+Install the repo-managed git hooks once after cloning (`npm run hooks:install` or `bash scripts/setup-githooks.sh`). This sets `core.hooksPath=.githooks` so local commits strip AI agent trailers and pass the attribution check.
+
+Run the full validation gate before opening a PR:
 
 ```bash
-npm run regenerate   # or: npm run build
-npm run verify       # check + generated drift gate
+npm run regenerate              # rebuild catalogs + skills.lock from disk
+npm run verify                  # npm run check + check:generated (drift gate)
 gh skill publish --dry-run
 ```
 
-`npm run check` runs the agentskills.io + GTM validator (`scripts/validate-skills.js`), the reference audit (`scripts/audit-references.py`), the lock check, the installer dry-run, and the public-repo hygiene audit.
+`npm run check` runs the agentskills.io + GTM validator (`scripts/validate-skills.js`), the artifact and reference audits, the GTM coverage audit, shared-reference portability check, deliverable checker execution, the `skills.lock` check, installer dry-run smoke checks (`check:install`), secret/file safety (`scripts/check-public-files.py`), and the public-repo + workflow anti-hijacking audit (`scripts/public-repo-audit.py`).
+
+Useful focused gates:
+
+```bash
+npm run check:public-files      # secret/credential pattern scan on tracked + new files
+npm run check:attribution       # verify local git identity/hooks + scan commit messages for AI trailers
+python3 scripts/public-repo-audit.py
+```
 
 Repair helpers: `npm run fix:authority`, `npm run fix:artifacts`, `npm run sync:artifacts`.
 
-Expected result (count matches the current catalog):
+## CI and the `regeneration.patch` workflow
 
-```text
-<current count> skills checked. 0 errors, 0 warnings.
-Reference audit passed: <current count> skills, all reference targets resolve, layout and frontmatter names clean.
-skills.lock verified: <current count> skills
-npm run check:generated — no drift in files listed in scripts/generated-artifacts.txt
-```
+`.github/workflows/regenerate.yml` runs on pushes to `main` (touching `skills/`, `scripts/`, `references/`, or `package.json`) and on manual `workflow_dispatch`. **It never auto-commits to `main`.** It runs with read-only `contents: read` permissions, builds the catalog into `regeneration.patch`, and uploads that patch as the `catalog-regeneration-patch` artifact for maintainer review.
 
-After merge to `main`, `.github/workflows/regenerate.yml` auto-commits catalog updates if anything drifted. On PRs, drift fails CI — run `npm run regenerate` locally first.
+On pull requests, drift fails CI via `npm run check:generated` (inside `npm run verify`). If drift fails:
+
+1. Run `npm run regenerate` locally.
+2. Commit the updated generated files (`README.md`, `AGENTS.md`, `CLAUDE.md`, `taxonomy.csv`, `skills.lock`, `references/*index*.md`, `.claude-plugin/*`) in your branch.
+3. Push the branch and re-run checks.
+
+## Contributor security and workflow expectations
+
+- Workflows use `contents: read`, pinned 40-character action SHAs, `persist-credentials: false` on `actions/checkout`, and never use `pull_request_target`. Keep it that way; `scripts/public-repo-audit.py` fails the build otherwise.
+- Never add `contents: write` or `write-all` permissions to workflows. Changes land through reviewed pull requests.
+- Use squash-merge cleanly without AI agent trailers; repo hooks and CI both enforce this.
 
 ## Adding a Skill
 
@@ -83,9 +98,11 @@ Do not nest deeper than `skills/<category>/<skill-name>/SKILL.md`. Agentskills m
 
 - **OK:** Listing Cursor in skill `compatibility`, install guides, README
   platform tables, and GitHub topics — it is a supported agent runtime.
-- **Not OK:** `Co-authored-by:` lines from AI agents, "Made with …" footers,
-  or any agent/tool trailer on squash-merge commit messages. Those pollute
-  GitHub contributor stats and attribute work to the wrong author.
+- **Not OK:** `Co-authored-by:` lines from AI agents (Cursor, Claude, Codex,
+  Copilot, Gemini, Windsurf, Devin, Grok, etc.), "Made with …" / "Generated with …"
+  footers, or bot `Signed-off-by:` trailers on squash-merge commit messages. Normal
+  human `Co-authored-by:` lines are preserved. Agent trailers pollute GitHub
+  contributor stats and attribute work to the wrong author.
 
 After cloning, enable repo hooks once:
 
@@ -96,9 +113,13 @@ bash scripts/setup-githooks.sh
 Hooks strip agent co-author lines from commit messages automatically. CI also
 runs `python3 scripts/check-commit-attribution.py` on every PR.
 
+## Licensing of Contributions
+
+By submitting a pull request or other contribution to this repository, you agree that your contribution is licensed to **Lead Magic Corporation** and downstream users under the same [MIT License](LICENSE) that governs this repository (inbound = outbound). You retain copyright in your original contributions and affirm that you have the right and authority to grant this license without violating any third-party rights or confidentiality obligations. Bot or AI-agent `Signed-off-by:` trailers remain blocked by repo policy.
+
 ## Pull Request Checklist
 
-- [ ] `npm run check` passes.
+- [ ] `npm run verify` passes.
 - [ ] `gh skill publish --dry-run` passes.
 - [ ] New/changed skills cite named authorities.
 - [ ] Generated files are current: README.md, AGENTS.md, CLAUDE.md, taxonomy.csv, skills.lock, `.claude-plugin/*`.

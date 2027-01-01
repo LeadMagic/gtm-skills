@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: foundation
   tags: [icp, scoring, qualification, lead-scoring, account-scoring, fit]
   related_skills: [gtm-context, lead-finding, signal-scoring, list-building]

@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.0.0"
-  author: LeadMagic
+  author: jesse
   category: automation
   tags: [skills-lock, integrity, sha256, artifacts, ci]
   related_skills: [using-gtm-skills, mcp-setup]

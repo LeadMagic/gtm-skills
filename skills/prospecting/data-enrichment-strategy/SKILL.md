@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.1"
-  author: LeadMagic
+  author: jesse
   category: prospecting
   tags: [enrichment, data-strategy, providers, architecture, build-vs-buy]
   related_skills: [lead-enrichment, waterfall-enrichment, clay-automation, api-enrichment]

@@ -13,7 +13,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.2.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [solo-founder, bootstrapper, lean, startup, gtm, tools]
   related_skills: [founder-comp-playbook, sales-team-building, founder-brand, tool-selection-stack, saas-metrics-calculator, gtm-tool-cost-model, gtm-spend-management, saas-outcomes, financial-modeling]
@@ -95,14 +95,14 @@ Score `references/scale-readiness-gates.md` before first AE hire.
 - Calendly (free): scheduling.
 - That's it. Every additional tool is distraction. Talk to customers.
 
-**$10-50K MRR (~$250/mo):**
+**$10-50K MRR (~$250–$400/mo):**
 - Add: LeadMagic Email Validation (pay-per-use) — verify before sending.
 - Add: LinkedIn Sales Nav ($99/mo) — research prospects.
 - Add: HubSpot free CRM — track conversations.
-- Optional: Clay ($149/mo) if doing significant list building.
+- Optional: Clay (verify current Starter/Launch/Growth tiers) if doing significant list building.
 
 **$50K+ MRR (~$500/mo):**
-- Add: Smartlead or Instantly ($33-97/mo) — dedicated sequencer.
+- Add: Smartlead ($39–$379/mo monthly) or Instantly (from $47/mo monthly; annual discount) — dedicated sequencer.
 - Add: n8n (free self-hosted) — workflow automation.
 - Add: 3-5 sending domains + inboxes ($75-150/mo).
 - Optional: Clay Enterprise if running complex enrichment.

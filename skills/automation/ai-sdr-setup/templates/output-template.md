@@ -1,20 +1,48 @@
 # Ai Sdr Setup — Deliverable
 
 ## Context
-- Company / product:
-- Owner:
-- Date:
+- **Company / product:** [Company or product name]
+- **Target segment / ICP:** [Primary ICP, segment, or cohort]
+- **Owner:** [Deliverable owner]
+- **Date:** [YYYY-MM-DD]
 
 ## Summary
-[One paragraph: what this deliverable decides or enables]
+[One paragraph: what this deliverable decides, changes, or enables, and the primary target metric]
 
-## Core output
+## Core Output
 
-<!-- Structure derived from SKILL.md Output Format -->
-```markdown
+### AI SDR Deployment Plan
+
+### Pilot Scope
+- Segment:
+- Personas:
+- Contact count:
+- Channels:
+- Send permissions:
+
+### Signal-to-Action Matrix
+| Signal | Evidence Required | AI Draft | Human Review | Handoff Rule |
+|---|---|---|---|---|
+
+### Guardrails
+- Hard stop rules:
+- Suppression rules:
+- Approval gates:
+
+### 4-Week Rollout
+Week 1:
+Week 2:
+Week 3:
+Week 4:
+
+### Metrics
+- Positive reply rate:
+- Meeting conversion:
+- Bounce rate:
+- Bad-draft rate:
+- Human override rate:
 
 ## Frameworks Applied
-
 - **11x AI SDR Deployment Model**
 - **ColdIQ Signal-to-Action Routing**
 - **Anthropic Tool Use Patterns**
@@ -23,8 +51,7 @@
 - **Justin Michael — Technology Quotient (TQ)**
 - **Justin Michael — Semi-Automation Ceiling**
 
-## Quality check
-
+## Quality Check
 Before delivering, verify:
 - [ ] Pilot is limited to one ICP segment
 - [ ] Human review gates are explicit
@@ -34,7 +61,7 @@ Before delivering, verify:
 - [ ] Metrics include quality and safety, not just volume
 - [ ] No autonomous send access is recommended before QA passes
 
-## Next steps
-1. 
-2. 
-3. 
+## Next Steps
+1. [Immediate action — owner — due date]
+2. [Follow-up milestone — owner — due date]
+3. [Review / measurement checkpoint — owner — due date]

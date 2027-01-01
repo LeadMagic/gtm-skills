@@ -1,26 +1,41 @@
 # Leadmagic Bulk Enrichment — Deliverable
 
 ## Context
-- Company / product:
-- Owner:
-- Date:
+- **Company / product:** [Company or product name]
+- **Target segment / ICP:** [Primary ICP, segment, or cohort]
+- **Owner:** [Deliverable owner]
+- **Date:** [YYYY-MM-DD]
 
 ## Summary
-[One paragraph: what this deliverable decides or enables]
+[One paragraph: what this deliverable decides, changes, or enables, and the primary target metric]
 
-## Core output
+## Core Output
 
-<!-- Structure derived from SKILL.md Output Format -->
-```markdown
+### LeadMagic Bulk Enrichment Plan
+
+### Input File Requirements
+- Required columns:
+- Optional columns:
+- Suppression rules:
+
+### Batch Plan
+| Batch | Records | Segment | Action | Retry Rule |
+|---|---|---|---|---|
+
+### Result Handling
+| Status | CRM Action | Sequencer Action | Notes |
+|---|---|---|---|
+
+### Export Map
+| LeadMagic Field | Destination Field | Overwrite Rule |
+|---|---|---|
 
 ## Frameworks Applied
-
 - **DAMA-DMBOK Data Quality Management**
 - **CSV Batching Best Practices**
 - **Data Quality Management**
 
-## Quality check
-
+## Quality Check
 Before delivering, verify:
 - [ ] Input file has enough identity/company fields
 - [ ] Suppression rules are applied before enrichment
@@ -30,7 +45,7 @@ Before delivering, verify:
 - [ ] Existing human-owned CRM fields are protected
 - [ ] Sequencer export excludes invalid and suppressed records
 
-## Next steps
-1. 
-2. 
-3. 
+## Next Steps
+1. [Immediate action — owner — due date]
+2. [Follow-up milestone — owner — due date]
+3. [Review / measurement checkpoint — owner — due date]

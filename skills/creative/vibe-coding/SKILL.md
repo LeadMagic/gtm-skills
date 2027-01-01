@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: creative
   tags: [vibe-coding, ai-development, v0, cursor, claude-code, lovable, bolt, replit, karpathy, building-with-ai]
   related_skills: [vibe-marketing, v0-lander, ai-content-creation, ui-ux-gtm, landing-pages, design-system-gtm]
@@ -238,7 +238,7 @@ Paste into v0 / Lovable / Bolt / Cursor / Claude Code.
 - Copy: write real copy, not lorem ipsum
 - Images: add real screenshots, logos, photos
 - Links: connect CTAs to actual URLs
-- Forms: connect to your email/CRM (ConvertKit, HubSpot, etc.)
+- Forms: connect to your email/CRM (Kit (formerly ConvertKit), HubSpot, etc.)
 
 ### Step 6: Ship (5 min)
 - Deploy (Vercel, Netlify, or platform's built-in deploy)
@@ -251,7 +251,7 @@ Paste into v0 / Lovable / Bolt / Cursor / Claude Code.
 - A/B test variations (built fast with AI)
 - Replace what doesn't convert
 
-## What AI Dev Tools CAN Do for GTM in 2025
+## What AI Dev Tools CAN Do for GTM
 
 - Full landing pages in under 1 hour
 - Interactive calculators and tools in under 4 hours
@@ -261,15 +261,15 @@ Paste into v0 / Lovable / Bolt / Cursor / Claude Code.
 - Email templates (HTML) in under 30 minutes
 - A/B test variants in under 15 minutes each
 
-## What AI Dev Tools CAN'T Do (Yet)
+## Where AI Dev Tools Require Engineering & Security Review
 
 - Complex backend logic with edge cases
-- Production-grade security and auth
-- Performance optimization for scale
+- Production-grade security, auth, and access controls (require security review)
+- Performance optimization for high-concurrency scale
 - Deep integrations with proprietary APIs
-- GDPR/HIPAA/SOC2 compliance logic
-- Custom animations beyond basic CSS
-- Maintain a codebase over months without human oversight
+- GDPR/HIPAA/SOC2 compliance logic (require legal/engineering review)
+- Custom animations beyond standard CSS/motion libraries
+- Long-term codebase maintainability without engineering ownership
 
 **The rule:** Use vibe coding for the presentation layer. Use real engineering
 for the critical path. Your landing page can be vibe-coded. Your payment

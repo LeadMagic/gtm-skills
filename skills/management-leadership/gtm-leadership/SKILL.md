@@ -14,7 +14,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.7.0"
-  author: LeadMagic
+  author: jesse
   category: management-leadership
   tags: [gtm-leadership, hiring, firing, difficult-conversations, comp, performance, pip, revenue-leaders, team-design, project-management]
   related_skills: [gtm-recruiting, gtm-role-descriptions, sales-team-building, hiring-by-role, team-management, sales-coaching, employment-compliance, buyer-indecision, pipeline-management, gtm-operations, revenue-team-onboarding]

@@ -66,9 +66,11 @@ Router for the **lifecycle** skill cluster and cross-category lifecycle work.
 | `solo-founder-gtm` | PMF → Activation definition; scale gates |
 | `engineer-to-founder` | PMF tests + scale gates via `solo-founder-gtm/references/pmf-testing-playbook.md`, `pmf-signal-checklist.md`, `scale-readiness-gates.md` |
 | `saas-outcomes` | `journey-stage-gates.md` ↔ lifecycle stage health |
-| `pmf-signal-checklist` | Pre-activation: prove retention pull (`solo-founder-gtm/references/pmf-signal-checklist.md`) |
-| `scale-readiness-gates` | Require green Activation + Acquisition before scale (`solo-founder-gtm/references/scale-readiness-gates.md`) |
 | `gtm-spend-management` | ARR-stage spend guardrails → `gtm-spend-management/references/spend-by-stage.md` |
+
+*Reference playbooks (under `skills/founder-led/solo-founder-gtm/references/`, not standalone skills):*
+- `solo-founder-gtm/references/pmf-signal-checklist.md` — Pre-activation retention-pull checklist
+- `solo-founder-gtm/references/scale-readiness-gates.md` — Green Activation + Acquisition gates before scale
 
 ---
 

@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: foundation
   tags: [gtm, context, icp, strategy, planning, foundation]
   related_skills: [icp-scoring, positioning-messaging, pricing-strategy, competitive-intel]

@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: content-seo
   tags: [content-seo, AEO, AI-search, answer-engine, generative-search]
   frameworks:
@@ -72,8 +72,7 @@ clear, and well-structured source on the topic.
   AI engines follow citations to verify claims.
 - **Entity-rich content:** Mention specific companies, products, people, and
   concepts by name. AI engines build knowledge graphs from entities.
-- **Schema markup:** FAQ schema, HowTo schema, Article schema. Helps AI engines
-  parse your content structure.
+- **Schema markup:** Article and Organization schema (plus optional FAQPage matching visible Q&A). Helps search and AI engines resolve entities and parse content structure. (Avoid deprecated `HowTo` schema; FAQ rich results are restricted to gov/health sites.)
 
 ### Phase 3: Content Formats AI Engines Prefer
 
@@ -89,7 +88,7 @@ clear, and well-structured source on the topic.
 - **Indexability:** AI engines can't cite content they can't crawl. Ensure
   your content is publicly accessible (no paywalls, no login walls).
 - **Page speed:** AI engines time out on slow pages. Core Web Vitals passing.
-- **Structured data:** Implement FAQ, HowTo, Article, and Organization schema.
+- **Structured data:** Implement Article and Organization schema (plus optional FAQPage matching visible Q&A).
 - **RSS/API feeds:** Make content available via RSS and API for direct ingestion.
 - **LLMs.txt:** Create an llms.txt file at your root domain listing your key
   content pages with descriptions (emerging standard for AI crawlability).
@@ -143,7 +142,7 @@ Use this section when the user asks for a finished asset, not a high-level expla
 Map the recommendation explicitly to the named frameworks in this skill:
 
 - AEO Framework: apply only the part that directly improves the requested deliverable.
-- Google Search Generative Experience Guidelines: apply only the part that directly improves the requested deliverable.
+- Google Search Central — AI features and your website (AI Overviews and AI Mode): apply only the part that directly improves the requested deliverable.
 - Google Search Central — SEO Starter Guide: apply only the part that directly improves the requested deliverable.
 
 ### Deliverable Standard

@@ -12,7 +12,7 @@ SKILLS = ROOT / "skills"
 
 # Skill-specific reference index: path -> (authority, use_when)
 REF_INDEX: dict[str, dict[str, tuple[str, str]]] = {
-    "founder-led/gtm-recruiting": {
+    "management-leadership/gtm-recruiting": {
         "references/inclusive-recruiting.md": (
             "It's Destiny Recruiting / Google re:Work",
             "Structured, inclusive interview loops without tokenization",
@@ -26,7 +26,7 @@ REF_INDEX: dict[str, dict[str, tuple[str, str]]] = {
             "When to use contingency search vs in-house sourcing",
         ),
     },
-    "founder-led/gtm-role-descriptions": {
+    "management-leadership/gtm-role-descriptions": {
         "references/comp-benchmarks.md": ("Bridge Group / RepVue", "OTE and quota benchmarks by role"),
         "references/gtm-engineer-hiring.md": ("Operator GTM patterns", "GTM engineer JD and comp bands"),
         "references/hr-gtm-playbook.md": ("SaaS HR operators", "Role sequencing and headcount planning"),
@@ -34,7 +34,7 @@ REF_INDEX: dict[str, dict[str, tuple[str, str]]] = {
         "references/role-catalog.md": ("LeadMagic catalog", "Standard GTM role definitions"),
         "references/saas-comp-strategies.md": ("Patrick Campbell / OpenView", "Comp plan design patterns"),
     },
-    "founder-led/hiring-by-role": {
+    "management-leadership/hiring-by-role": {
         "references/interview-experts.md": (
             "Mark Roberge / Lou Adler",
             "Role-specific interview frameworks and scorecards",

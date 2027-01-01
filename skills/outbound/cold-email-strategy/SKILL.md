@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.4.0"
-  author: LeadMagic
+  author: jesse
   category: outbound
   tags: [cold-email, sequence-design, cadence, outbound, prospecting]
   related_skills:
@@ -105,7 +105,9 @@ Specify which channel owns each touch and what changes after a positive reply, o
 
 ### 5. Set capacity and governance
 
-Document mailbox eligibility, ramp status, per-mailbox limits, domain-health stop conditions, duplicate prevention, ownership, approval, pause rules, and re-enrollment policy. Escalate to the deliverability skills before scaling uncertain infrastructure.
+Document mailbox eligibility, ramp status, per-mailbox limits (30–50/day cold budget), domain-level bulk-sender compliance (Google/Yahoo 2024, Gmail Nov 2025 ramp, Microsoft May 5, 2025 >5,000/day SPF+DKIM+DMARC+alignment / `550 5.7.515`), duplicate prevention, ownership, approval, pause rules, and re-enrollment policy. Escalate to the deliverability skills before scaling uncertain infrastructure.
+
+> *Compliance Note:* Outbound strategy guidance here is informational only and not legal advice; see `docs/LEGAL_AND_COMPLIANCE.md`.
 
 ### 6. Design the test
 

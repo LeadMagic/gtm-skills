@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.0.0"
-  author: LeadMagic
+  author: jesse
   category: design
   tags: [roi, calculator, business-case, financial, value-selling, meddic]
   related_skills: [deal-desk, pricing-strategy, saas-metrics-calculator, sales-enablement, demo-scripts]

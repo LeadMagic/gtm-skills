@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: automation
   tags: [clay, automation, enrichment, waterfall, workflows]
   related_skills: [clay-toolkit, clay-loops-toolkit, ai-prompts-toolkit, waterfall-enrichment, lead-enrichment, list-building, n8n-automation]

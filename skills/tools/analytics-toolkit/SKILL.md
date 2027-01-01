@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: tools
   tags: [analytics, segment, amplitude, mixpanel, posthog, ga4]
   related_skills: [tracking-plan, event-analytics, gtm-metrics, campaign-analytics, a-b-testing, gtm-spend-management, gtm-tool-cost-model]
@@ -63,7 +63,7 @@ Spend tracking: `gtm-spend-management` vendor register.
 // Segment → Amplitude + GA4 + Data Warehouse
 analytics.track('Feature Used', { feature_name: 'Reports' });
 // → Amplitude: behavioral cohort
-// → GA4: custom event + conversion tracking
+// → GA4: custom event + key events (and Google Ads conversions)
 // → Data Warehouse: raw event for BI analysis
 ```
 
@@ -72,7 +72,7 @@ analytics.track('Feature Used', { feature_name: 'Reports' });
 - [ ] CDP implemented (Segment or Rudderstack) — single source of truth
 - [ ] Server-side tracking for critical events (signup, payment)
 - [ ] Client-side tracking for behavioral events
-- [ ] GA4 configured with custom events + conversions
+- [ ] GA4 configured with custom events + key events (and Google Ads conversions)
 - [ ] Product analytics tool configured with retention + funnel reports
 - [ ] Data warehouse receiving all events for BI
 

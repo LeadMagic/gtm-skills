@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: design
   tags: [pitch-deck, presentations, slides, storytelling, sales]
   related_skills: [sales-enablement, one-pager-builder, battlecard-builder, positioning-messaging]

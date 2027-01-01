@@ -13,7 +13,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: inbound
   tags: [linkedin, sales-navigator, prospecting, social-selling, outbound, sdr]
   related_skills: [social-selling, linkedin-algorithm, multi-channel-outreach, list-building, lead-finding, multi-thread-orchestration]

@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [co-founder, equity-split, founding-team, vesting, partnership, technical-founder]
   related_skills: [first-hires-playbook, fundraising-strategy, financial-modeling, solo-founder-gtm, building-saas]

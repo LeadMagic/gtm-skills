@@ -2,7 +2,7 @@
 name: citation-harvesting
 description: >-
   Builds backlinks and brand citations through digital PR: expert-source
-  platforms (Qwoted, Muck Rack), source-blogger outreach, and data-driven PR
+  platforms (Qwoted, Muck Rack), source-blogger outreach, and original-research PR
   assets. Use when the user needs authoritative links or press mentions, wants
   to answer journalist requests, or is planning a link-building campaign.
   Triggers on: "citation harvesting", "backlink building", "digital PR", "link
@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: content-seo
   tags: [content-seo, citations, backlinks, digital-pr, link-building]
   frameworks:
@@ -93,7 +93,7 @@ Happy to provide more detail or data if helpful.
 - Include credentials. Why should they quote you?
 - Never pitch your product. This is about being a source, not a vendor.
 
-### Phase 3: Data-Driven PR
+### Phase 3: Original-Research PR
 
 Create original data that journalists want to cite:
 
@@ -130,7 +130,7 @@ pre-written response draft they can customize in 5 minutes.
 ## Output Format
 
 Citation harvesting playbook with: source monitoring setup, response templates,
-data-driven PR calendar, expert database, and measurement dashboard.
+original-research PR calendar, expert database, and measurement dashboard.
 
 ## Quality Check
 

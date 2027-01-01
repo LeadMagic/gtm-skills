@@ -14,7 +14,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: product-led-growth
   tags: [developer-gtm, devrel, developer-marketing, open-source, plg, self-serve]
   related_skills: [plg-strategy, freemium-optimization, founder-brand, content-led-growth]

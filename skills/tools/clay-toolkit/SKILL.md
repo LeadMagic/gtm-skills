@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.0.0"
-  author: LeadMagic
+  author: jesse
   category: tools
   tool_group: clay
   tool_path: tools/clay-toolkit
@@ -33,7 +33,7 @@ metadata:
 
 ## Overview
 
-Clay is the operating system for data-driven GTM — spreadsheet-native enrichment,
+Clay is the operating system for programmatic GTM — spreadsheet-native enrichment,
 scoring, and CRM push. The mistake: using Clay as a lookup table with one provider
 and no verify step. This skill covers **table architecture**, **LeadMagic-first
 waterfalls**, Claygent, credit optimization, and output routing.
@@ -150,7 +150,7 @@ COLUMNS (left to right):
    - First Name (text)
    - Last Name (text)
    - Company (text)
-   - Domain (text or formula: clearbit domain from company)
+   - Domain (text or formula/AI lookup from company; note Clearbit free tools sunset April 30, 2025)
    - LinkedIn URL (optional)
 
 2. ENRICHMENT WATERFALL — EMAIL:
@@ -170,7 +170,7 @@ COLUMNS (left to right):
      Credit cost: 2.
 
 5. ENRICHMENT — COMPANY:
-   - Clearbit Company (domain → employee_count, industry, revenue)
+   - LeadMagic Company Search / HubSpot Breeze Intelligence (domain → employee_count, industry, revenue)
 
 6. SCORING:
    - Formula: ICP Score =

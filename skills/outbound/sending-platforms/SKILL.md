@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: outbound
   tags: [sending-platforms, smartlead, instantly, salesforge, apollo]
   related_skills:
@@ -368,10 +368,9 @@ Before delivering, verify:
    depends on CRM-driven sequence management, verify the integration depth
    before committing.
 
-5. **Scaling linearly with per-sender pricing.** Smartlead and Instantly
-   charge per sender (mailbox). At 5 mailboxes, the difference between
-   $33/sender and $37/sender is $20/month. At 50 mailboxes, it's $200/month
-   and growing. Model the cost at your target scale, not your current scale.
+5. **Scaling tiers without modeling volume/add-on costs.** Smartlead and Instantly both include unlimited mailboxes on their base plans—pricing scales by active contact/lead limits, monthly send-volume tiers, and add-ons (such as dedicated IPs or extra seats), not per-mailbox fees. Model your cost at target lead/send volume, not just current tier.
+
+> *Compliance Note:* Platform guidance here is informational only and not legal advice, and Google/Yahoo (2024), Gmail Nov 2025, and Microsoft May 5, 2025 (`550 5.7.515`) bulk-sender auth/opt-out rules still apply at the domain level; see `docs/LEGAL_AND_COMPLIANCE.md`.
 
 6. **Not testing deliverability before migrating.** Before committing to a
    new platform, set up a test domain and mailbox, run it through warmup,

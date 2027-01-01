@@ -9,7 +9,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: automation
   tags: [mcp, agents, tools, integration, automation]
   related_skills: [ai-sdr-setup, leadmagic-mcp, headless-support, n8n-toolkit, crm-integration, api-enrichment]

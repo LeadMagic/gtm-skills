@@ -14,7 +14,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.2.0"
-  author: LeadMagic
+  author: jesse
   category: management-leadership
   tags: [executive-comp, gtm-comp, cro, vp-sales, pavilion, ote, quota, equity, severance, clauses]
   related_skills:

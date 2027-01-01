@@ -9,7 +9,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [board-meetings, governance, metrics, investor-relations, deck, narrative]
   related_skills: [financial-modeling, saas-metrics-calculator, fundraising-strategy, investor-updates, pitch-deck-builder, saas-outcomes, exiting-company]

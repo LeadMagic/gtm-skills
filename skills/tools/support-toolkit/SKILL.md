@@ -10,7 +10,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.1.0"
-  author: LeadMagic
+  author: jesse
   category: tools
   tags: [support, intercom, zendesk, front, help-scout, customer-service, chatbots]
   related_skills: [support-tool-stack, headless-support, sla-management, cs-analytics-dashboards, cs-playbooks, gtm-spend-management]

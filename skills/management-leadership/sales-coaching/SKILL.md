@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.0.0"
-  author: LeadMagic
+  author: jesse
   category: management-leadership
   tags: [coaching, sales-management, reks, meddicc, jolt, 1-1, deal-review]
   related_skills:

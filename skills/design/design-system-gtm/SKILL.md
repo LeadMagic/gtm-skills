@@ -11,7 +11,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "2.0.0"
-  author: LeadMagic
+  author: jesse
   category: design
   tags: [design-system, brand, visual-identity, voice-tone, design-tokens, css-variables, claude-design]
   related_skills: [ui-ux-gtm, landing-pages, brand-kit]
@@ -149,7 +149,7 @@ CSS:
 
 **Banned Words and Phrases:**
 - "Revolutionary," "high-impact," "disruptive" (vague, overused)
-- "Best-in-class," "industry-leading" (meaningless without data)
+- "World-class," "industry-leading" (meaningless without data)
 - "Synergize," "leverage" (as a verb), "holistic" (jargon)
 - "We're excited to announce" (nobody cares if you're excited)
 - Passive voice: "Results were achieved" → "We achieved results"

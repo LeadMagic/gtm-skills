@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: prospecting
   tags: [signals, scoring, intent, prioritization, triggers]
   related_skills: [icp-scoring, lead-enrichment, proactive-alerts]

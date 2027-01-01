@@ -2,7 +2,7 @@
 
 # GTM Skills — Common Pitfalls Index
 
-Auto-generated from skill `## Common Pitfalls` sections. **1079 pitfalls** across **211** skills (211 total). Regenerate: `npm run build`.
+Auto-generated from skill `## Common Pitfalls` sections. **1189 pitfalls** across **244** skills (244 total). Regenerate: `npm run build`.
 
 Agents: load the source skill for full context, fixes, and quality checks — this index is for discovery and cross-skill pattern matching.
 
@@ -84,7 +84,7 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Ignoring offline touches.** — Events, phone calls, in-person meetings, and direct mail often don't have digital tracking. If these are significant in your GTM motion, your attribution data is incomplete. Add manual touch logging or proxy metrics (e.g., "event attendee → opportunity created within 30 days" as a rule-based attribution).
 - **Not handling multi-person buying groups.** — Person-level attribution credits the individual who converted, but in enterprise B2B, 5-10 people influence the decision. If you only attribute to the contact who became the opportunity, you miss the influence of the champion, the economic buyer, and the technical evaluator. Use account-level attribution for enterprise.
 - **Attribution windows too short or too long.** — Too short: you miss early-stage touches that educated the buyer (especially for long sales cycles). Too long: you credit touches from 18 months ago that are no longer relevant. Set the window based on your actual sales cycle data (90th percentile time from first touch to close for won deals).
-- **Treating attribution as a one-time setup.** — Attribution models should be reviewed quarterly. Channel mix changes, buyer behavior evolves, campaign types shift. A model built on 2023 data may be wrong for 2024. Schedule quarterly model reviews.
+- **Treating attribution as a one-time setup.** — Attribution models should be reviewed quarterly. Channel mix changes, buyer behavior evolves, and campaign types shift—a model calibrated more than 90 days ago can drift quickly. Schedule a 90-day recalibration review.
 
 ### campaign-analytics (`campaign-analytics`)
 
@@ -96,15 +96,11 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Optimizing for the wrong time horizon.** — Campaign performance varies seasonally (Q4 holidays, summer slowdown, end-of-quarter urgency). Comparing week-over-week without accounting for seasonal patterns leads to false signals. Use 4-week rolling averages and compare to same-period-last-year where data exists.
 - **Neglecting reply sentiment analysis.** — Counting replies without reading them is dangerous. A campaign generating 5% reply rate where 80% of replies are "unsubscribe" or "wrong person" is worse than a 1% reply rate with 100% positive sentiment. Always categorize replies: positive (interested), neutral (info request, not now), negative (unsubscribe, wrong person, complaint).
 
-### deliverability-monitoring (`deliverability-monitoring`)
+### cohort-retention-analysis (`cohort-retention-analysis`)
 
-- **Monitoring only bounce rate.** — Bounce rate tells you about list quality, not reputation. A domain can have 0% bounce rate and 100% spam placement. Always combine bounce tracking with spam placement testing and blacklist monitoring. Bounce rate is necessary but insufficient.
-- **Ignoring Google Postmaster Tools.** — Google delivers to approximately 50% of B2B inboxes. If you're not monitoring Google Postmaster Tools, you're flying blind on half your deliverability. Setup takes 5 minutes (DNS TXT verification). The data is free and authoritative — it comes directly from Google.
-- **Reacting instead of trending.** — Blacklistings don't happen instantly — complaint rates rise over days to weeks before listing. Monitoring trends (rising complaints, declining open rates by provider, increasing block rates) lets you intervene before blacklisting occurs. Set trend-based alerts, not just threshold-based ones.
-- **Treating all blacklists equally.** — Spamhaus SBL listing will cripple deliverability immediately. A listing on a minor blacklist with few downstream consumers may have zero impact. Prioritize remediation based on blacklist impact, not just listing count. Better to be on 3 minor blacklists than 1 Spamhaus listing.
-- **DMARC `p=reject` without understanding forwarding impact.** — Moving to `p=reject` before analyzing forwarding patterns will break legitimate email delivery through mailing lists, forwarding services, and some corporate email forwarding rules. Analyze DMARC reports for at least 30 days at `p=none` before considering stricter policies.
-- **Not isolating cold sending domains.** — Using the same domain for cold outreach and transactional email means a reputation hit from cold outreach takes down password resets, invoices, and product notifications. This is the single most common deliverability catastrophe. Always separate sending domains by purpose.
-- **Misdiagnosing low open rates.** — Low open rates can be caused by spam placement (invisible to open tracking), image blocking (open pixel doesn't load), Apple Mail Privacy Protection (pre-fetches all images, inflating open rates), or genuinely uninterested recipients. Cross-reference with click rates, reply rates, and seed-list tests to determine actual cause.
+- **Letting expansion mask logo churn.** — Reporting only NRR hides a 40% SMB logo bleed. *Fix:* Always report Logo Retention, GRR, and NRR side by side.
+- **Changing cohort denominators.** — Filtering out later-churned accounts inflates retention. *Fix:* Lock `cohort_size` and `starting_mrr` at `period_number = 0`.
+- **Mixing calendar months with cohort age.** — Calendar-month churn shifts with signup volume. *Fix:* Always index by `period_number` (M0, M1, M2...).
 
 ### event-analytics (`event-analytics`)
 
@@ -113,13 +109,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Client-side only tracking.** — Ad blockers block client-side tracking (30-50% of users). Critical events lost. Fix: Server-side tracking for key events (signup, payment, subscription changes). Client-side for behavioral events.
 - **No group/account context for B2B.** — Events tracked to individual users but not linked to their company workspace. Can't answer "what are our top 10 accounts doing?" Fix: `group()` call on login linking user to workspace.
 - **PII in event properties.** — `email: "person@example.com"` in event properties is a data privacy violation waiting to happen. Fix: Use user IDs. Store PII in your database, not your event pipeline.
-
-### growth-experimentation (`growth-experimentation`)
-
-- **Tests too large** — — redesigning entire onboarding (4 weeks to build) loses to testing a single screen change (2 days). Small tests = fast learning.
-- **No learning repository** — — running 50 experiments without documenting learnings is running the same test twice. Document everything.
-- **Statistical ignorance** — — calling a test at 70% confidence produces false positives. Wait for 95%+ confidence.
-- **Winner's bias** — — only shipping winners without understanding losers means you don't know why things work.
 
 ### gtm-metrics (`gtm-metrics`)
 
@@ -140,20 +129,11 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Trying to fix everything at once.** — Six-model overhauls take 12-18 months. Sequence one or two per quarter.
 - **GTM model owned by one function.** — GTM alignment requires sales, marketing, and CS leadership in the same room with shared metrics.
 
-### marketing-strategy (`marketing-strategy`)
+### incrementality-mmm (`incrementality-mmm`)
 
-- **No strategy, just tactics.** — "Let's post on LinkedIn and run some ads" without a channel mix and budget is a tactic list, not a strategy.
-- **Too many channels too early.** — A $1M ARR company doesn't need events, programmatic, and TikTok. 2-3 channels done well beats 8 channels done poorly.
-- **Marketing-sales misalignment.** — Marketing measured on MQLs, sales measured on closed revenue. Different incentives, different behaviors. Align on pipeline generated, not leads.
-- **Brand as an afterthought.** — Brand is the thing that makes outbound reply rates go up, paid CPC go down, and win rates increase. Invest before you need it.
-
-### paid-advertising (`paid-advertising`)
-
-- **LinkedIn as the only platform.** — LinkedIn gets you targeting but misses intent capture (Google) and retargeting (Meta). Run all three.
-- **Not enough budget to test.** — LinkedIn at $1K/mo won't produce meaningful data. Minimum $3K/mo for 6-8 weeks to validate.
-- **B2C metrics for B2B.** — Cost per lead is meaningless if those leads don't become pipeline. Measure cost per opportunity and revenue.
-- **No retargeting.** — 97% of first-time visitors don't convert. Retargeting captures the other 97%.
-- **Creative fatigue.** — Same ad for 6 weeks burns out. Rotate creative every 2-3 weeks. Test multiple variants simultaneously.
+- **Optimizing on average ROI instead of marginal ROI.** — A channel with high average ROI can already be 95% saturated on the next dollar. *Fix:* Reallocate strictly on marginal ROI at current spend.
+- **Running geo-holdouts that are underpowered.** — Small DMAs or 1-week tests cannot detect a 10% lift. *Fix:* Run pre-test power analysis to lock MDE and duration before pausing spend.
+- **Removing spend caps in MMM optimizers.** — Unconstrained optimizers suggest 10x increases in untested channels. *Fix:* Enforce +/-20–30% reallocation guardrails and validate with a follow-up holdout.
 
 ### proactive-alerts (`proactive-alerts`)
 
@@ -241,6 +221,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **No queue.** — Processing 10K records without a pause mechanism means no recovery point if something fails at record 5,000.
 - **Credentials in workflow.** — Use built-in credential store, never hardcode API keys in nodes.
 
+### reverse-etl-activation (`reverse-etl-activation`)
+
+- **Syncing raw event streams instead of aggregated warehouse models.** — Burns CRM API quotas on every pageview. *Fix:* Aggregate to daily/hourly account- or user-grain SQL marts and sync diffs only.
+- **Using `Upsert` on non-unique names.** — Creates duplicate accounts when `ACME Corp` vs `Acme, Inc.` differ. *Fix:* Match on `crm_id` or `canonical_domain` / `email` only, or use `Update-Only` for non-sales-created leads.
+- **Silent row failures.** — Validation rules in Salesforce silently drop 15% of PQLs. *Fix:* Monitor dead-letter rejection logs and alert on >2% row failure.
+
 ### salesforce-setup (`salesforce-setup`)
 
 - **Over-customization before process.** — Custom objects and fields without a defined process create complexity without value. Design the process, then configure Salesforce to support it.
@@ -280,11 +266,32 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Publishing and praying.** — Creating content without a distribution plan. Fix: every piece gets a 30-day promotion calendar across email, social, and paid.
 - **Ignoring content freshness.** — 2-year-old content with outdated data and examples still ranking. Fix: quarterly content audit — update or retire stale pieces.
 
+### ai-visibility-audit (`ai-visibility-audit`)
+
+- **Blocking retrieval bots while trying to block training.** — Disallowing `OAI-SearchBot` or `PerplexityBot` removes live citations. *Fix:* Separate `GPTBot`/`CCBot` training rules from live search bots.
+- **Testing only branded prompts.** — Asking "What is [Brand]?" hides category invisibility. *Fix:* Weight >=70% of the prompt panel toward unbranded discovery and comparison queries.
+- **Treating one prompt run as ground truth.** — LLM answers are non-deterministic. *Fix:* Run a fixed 20–50 prompt panel on a monthly cadence and track directional Share-of-Model trends.
+
 ### citation-harvesting (`citation-harvesting`)
 
 - **Writing for search engines, not humans.** — Keyword-stuffed content that reads like a robot wrote it. Fix: write for your ICP first, optimize for search second.
 - **Publishing and praying.** — Creating content without a distribution plan. Fix: every piece gets a 30-day promotion calendar across email, social, and paid.
 - **Ignoring content freshness.** — 2-year-old content with outdated data and examples still ranking. Fix: quarterly content audit — update or retire stale pieces.
+
+### content-decay-pruning (`content-decay-pruning`)
+
+- **Redirecting pruned pages to the homepage.** — Google treats irrelevant homepage redirects as soft 404s. *Fix:* Return `410` for true deadwood with zero links, or `301` only to a direct topical equivalent.
+- **Deleting pages with valuable backlinks or sales-assisted conversions.** — *Fix:* Always check referring domains and GA4/CRM conversions before assigning `Prune-410`.
+- **Leaving redirected URLs in internal links and sitemaps.** — *Fix:* Update all internal anchors and regenerate XML sitemaps in the same release.
+
+### content-led-growth (`content-led-growth`)
+
+- **Creating content nobody asked for.** — "What I want to write about" ≠ "what my ICP needs to know." Fix: Mine customer calls, support tickets, and sales objections for topics. Write what they're already asking about.
+- **Writing but not distributing.** — A blog post with no promotion is a tree falling in an empty forest. Fix: 80% distribution, 20% creation. For every hour writing, spend 4 hours distributing.
+- **Link-dumping on social.** — "New blog post: [link]" gets 10% of the reach of native content. Fix: Post the full framework natively on social. Link in the reply or bio. Give the value on-platform.
+- **Measuring pageviews not pipeline.** — 10,000 pageviews that generate 0 demos is a hobby, not a GTM channel. Fix: Track content → demo → revenue attribution with UTMs and self-reported source.
+- **Too many channels too early.** — Newsletter + podcast + YouTube + LinkedIn + X + TikTok = burnout in 2 months. Fix: Master ONE channel first. Add channels when the first one is producing pipeline consistently.
+- **Inconsistent publishing.** — The algorithm rewards consistency. A newsletter that goes out "when I have time" never grows. Fix: Same day, same time, every week. Pre-write 4 issues before launching.
 
 ### faq-seo (`faq-seo`)
 
@@ -298,11 +305,23 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Publishing and praying.** — Creating content without a distribution plan. Fix: every piece gets a 30-day promotion calendar across email, social, and paid.
 - **Ignoring content freshness.** — 2-year-old content with outdated data and examples still ranking. Fix: quarterly content audit — update or retire stale pieces.
 
+### pseo-indexation-scaling (`pseo-indexation-scaling`)
+
+- **Shipping 100,000+ pages on Day 1.** — Floods crawl queue with unproven thin pages and triggers sitewide quality suppression. *Fix:* Gate Wave 2+ behind Wave 1 indexation >=70%.
+- **Leaving multi-filter combinations crawlable.** — Generates millions of near-empty URLs. *Fix:* Allow only single-facet high-demand combinations; `noindex` or `Disallow` 2+ facet permutations.
+- **Putting all URLs in one giant sitemap.** — Hides which template is failing to index in GSC. *Fix:* Shard by template and rollout wave.
+
 ### pseo-strategy (`pseo-strategy`)
 
 - **Writing for search engines, not humans.** — Keyword-stuffed content that reads like a robot wrote it. Fix: write for your ICP first, optimize for search second.
 - **Publishing and praying.** — Creating content without a distribution plan. Fix: every piece gets a 30-day promotion calendar across email, social, and paid.
 - **Ignoring content freshness.** — 2-year-old content with outdated data and examples still ranking. Fix: quarterly content audit — update or retire stale pieces.
+
+### schema-markup (`schema-markup`)
+
+- **Promising rich results from `FAQPage` or `HowTo` on SaaS pages.** — *Fix:* State Google's 2023 deprecation/restriction explicitly and focus rich-result effort on `SoftwareApplication`, `Product`/`Offer`, `VideoObject`, `Article`, and `BreadcrumbList`.
+- **Duplicate `Organization` nodes on every page.** — *Fix:* Use one stable `/#organization` `@id` and reference `{"@id": "https://example.com/#organization"}`.
+- **Marking up invisible ratings or fake prices.** — Google issues manual actions for hidden structured data. *Fix:* Require 1:1 parity with visible DOM copy.
 
 ### seo-strategy (`seo-strategy`)
 
@@ -369,15 +388,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **No brand consistency** — — different colors, fonts, and styles across assets signals amateur. Templates enforce consistency.
 - **Stock photography** — — generic stock photos reduce trust. Use product screenshots, team photos, or custom illustrations.
 
-### growth-hacking-tactics (`growth-hacking-tactics`)
-
-- **Tactic copying without model understanding.** — "Dropbox did a referral program. We should too!" But you're an enterprise SaaS company where referrals come from relationships, not viral loops. Fix: Build your growth model first. THEN pick tactics that fit your model.
-- **Running too many experiments.** — 10 simultaneous experiments = can't isolate what worked. Fix: 2-3 experiments per week max. One variable changed per experiment. Everything else held constant.
-- **Over-optimizing the wrong metric.** — Growing signups 50% while activation stays at 10% = growing a leaky bucket. Fix: Find the bottleneck. Fix activation BEFORE scaling acquisition.
-- **Declaring victory too early.** — "Our experiment increased conversion by 15%!" With n=20. Statistical noise. Fix: Minimum 100 conversions per variant before calling a winner. Use a significance calculator.
-- **Scaling unscalable tactics.** — "We got 100 users from manually DMing people on LinkedIn." Great. Now automate it or find a scalable channel. Don't do 1,000 manual DMs. Fix: Scalable > manual. Find channels that compound.
-- **Killing too slow.** — "Let's give it another week." 3 weeks later: same result. 3 months of momentum lost. Fix: Kill threshold: if confidence interval suggests it won't hit target, kill immediately. Move on.
-
 ### landing-page-copy (`landing-page-copy`)
 
 - **Clever over clear.** — "We're the Salesforce of email" = I need to know what Salesforce is to understand you. Just say what you do. Fix: "Find any email in 30 seconds." No metaphors. No analogies. Just the outcome.
@@ -431,6 +441,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Measuring activity instead of outcomes.** — "# of QBRs completed" is an activity metric. "% of QBRs that uncovered expansion opportunities" is an outcome metric. Fix: Every CS metric should tie to revenue or retention.
 - **Champion churn undetected.** — Your champion leaves the company and you find out 3 months later when the contract doesn't renew. Fix: Automated job change monitoring (LinkedIn alerts, LeadMagic Job Change, manual LinkedIn check quarterly).
 
+### cs-capability-model (`cs-capability-model`)
+
+- **Assigning two Accountable owners in RACI.** — "Shared accountability" means nobody owns the outcome. *Fix:* Lock exactly one `A` per capability per segment.
+- **Omitting Onboarding and Engineering Assist from Cost-to-Serve.** — Counting only CSM salary hides 30–50% of true post-sale COGS. *Fix:* Include all four labor buckets as % of ARR.
+- **Letting Enterprise CSMs act as Concierge Support.** — High-paid strategic CSMs answering password/API tickets destroy capacity. *Fix:* Enforce ticket deflection and Support SLA routing.
+- **Skipping the Commit step in ABC²AI.** — Success plans written only by the CSM without customer executive sign-off sit unused. *Fix:* Require explicit customer sponsor commitment before execution.
+
 ### cs-playbooks (`cs-playbooks`)
 
 - **Measuring activity, not outcomes** — — logins are not value. Map customer Desired Outcomes and measure progress toward them.
@@ -463,6 +480,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Your metrics, not theirs** — — "you logged in 50 times" means nothing. "Your team reduced time-to-close by 40%" means everything.
 - **No action items** — — a QBR without mutual commitments is a meeting, not a milestone.
 
+### renewal-and-ndr-management (`renewal-and-ndr-management`)
+
+- **Polluting NDR with new-logo ARR** — Counting new customers in Expansion inflates NDR and masks cohort decay.
+- **Missing auto-renewal notice deadlines** — Losing track of a 60-day opt-out window damages buyer trust or forces emergency discounting.
+- **Single-threaded renewals** — If your only contact left 4 months ago, T-30 outreach is already too late; verify multi-threading at T-120.
+- **Confusing GRR (>100% impossible) with NDR** — GRR is capped at 100.0% because it excludes expansion.
+
 ### sla-management (`sla-management`)
 
 - **Overpromising SLAs.** — "We respond in 15 minutes to everyone" with a 2-person team = broken promise within 24 hours. Fix: Set SLAs your team can meet 95%+ of the time. Underpromise, overdeliver.
@@ -483,12 +507,43 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 
 ## demand-gen
 
+### brand-demand-allocation (`brand-demand-allocation`)
+
+- **Judging brand spend on 30-day MQL CPA.** — Memory links take quarters to convert into in-market pipeline. *Fix:* Lock a 3–4 quarter review horizon for brand metrics while reviewing activation monthly.
+- **Confusing "gated whitepaper ads" with brand building.** — Gated lead-gen forms optimize for cheap CPLs among non-buyers, not mental availability. *Fix:* Put high-value brand creative in-feed without gates.
+- **Hyper-targeting only 5% in-market accounts.** — Narrow audience lists drive CPMs up and miss future buyers. *Fix:* Reach the full ICP category buying group with light-buyer frequency caps.
+- **Inconsistent creative assets.** — Changing colors, taglines, and formats every campaign prevents memory encoding. *Fix:* Lock 3–5 distinctive assets across every channel.
+
 ### content-syndication (`content-syndication`)
 
 - **Creating without distributing.** — The 30-hour creation / 3-minute promotion ratio (Simmonds) describes most B2B content teams. Fix: plan the 30-day distribution calendar before writing the pillar; block calendar time for the sequence before publication day, not after.
 - **Ignoring the Consumption Gap.** — SDRs follow up on syndication leads within minutes of form-fill. The prospect has not read the content yet. The conversation has no shared context and reads as a cold call. Fix: encode the 48-hour wait in your CRM or sequencer as a required delay before SDR enrollment.
 - **Measuring paid syndication on CPL alone.** — A $55 CPL from NetLine looks expensive next to a $20 CPM awareness campaign — until you compare cost-per-SQO (~5% lead-to-SQO for syndication vs ~2% for paid social). Fix: always report lead-to-SQO alongside CPL; gate budget decisions on pipeline yield.
 - **Bare link drops in communities.** — Reddit, LinkedIn groups, and Slack communities suppress or remove posts that are pure promotional links. Fix: follow Simmonds' community-first rule — contribute value to the thread first; share the asset as a resource in response to an existing question.
+
+### lead-magnets (`lead-magnets`)
+
+- **Gating something nobody wants.** — "Download our company overview PDF" is not a lead magnet — it's a brochure. Fix: Would you give YOUR email for this? If you hesitate, prospects will bounce.
+- **Too many form fields.** — Name + Email + Phone + Company + Role + "How did you hear about us?" = 2% conversion. Fix: Email only. Ask for the rest during onboarding or via progressive profiling.
+- **Delayed delivery.** — "Thanks! We'll email you the magnet within 24 hours." 50%+ of people never open the email. Fix: Deliver instantly — on-page redirect or automated email within 60 seconds.
+- **No nurture sequence.** — Capturing an email and doing nothing with it is collecting, not converting. Fix: 4-email nurture sequence over 14 days, bridging from magnet value → product value → demo CTA.
+- **Magnet disconnected from product.** — A lead magnet about "10 best coffee shops in Boston" generates leads who like coffee, not your B2B SaaS product. Fix: The magnet must naturally bridge to your product's value proposition.
+- **Building instead of testing.** — Spending $15K and 6 weeks on a calculator before validating demand. Fix: Test with a manual version first (spreadsheet, consultant gives you the output). If people use the manual version, build the tool.
+
+### marketing-strategy (`marketing-strategy`)
+
+- **No strategy, just tactics.** — "Let's post on LinkedIn and run some ads" without a channel mix and budget is a tactic list, not a strategy.
+- **Too many channels too early.** — A $1M ARR company doesn't need events, programmatic, and TikTok. 2-3 channels done well beats 8 channels done poorly.
+- **Marketing-sales misalignment.** — Marketing measured on MQLs, sales measured on closed revenue. Different incentives, different behaviors. Align on pipeline generated, not leads.
+- **Brand as an afterthought.** — Brand is the thing that makes outbound reply rates go up, paid CPC go down, and win rates increase. Invest before you need it.
+
+### paid-advertising (`paid-advertising`)
+
+- **LinkedIn as the only platform.** — LinkedIn gets you targeting but misses intent capture (Google) and retargeting (Meta). Run all three.
+- **Not enough budget to test.** — LinkedIn at $1K/mo won't produce meaningful data. Minimum $3K/mo for 6-8 weeks to validate.
+- **B2C metrics for B2B.** — Cost per lead is meaningless if those leads don't become pipeline. Measure cost per opportunity and revenue.
+- **No retargeting.** — 97% of first-time visitors don't convert. Retargeting captures the other 97%.
+- **Creative fatigue.** — Same ad for 6 weeks burns out. Rotate creative every 2-3 weeks. Test multiple variants simultaneously.
 
 ### paid-social-strategy (`paid-social-strategy`)
 
@@ -519,10 +574,18 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Too long.** — Reps cannot read a 3-page document during a call. One card per topic, scannable in 10 seconds.
 - **One card for all competitors.** — Different competitors attack from different angles. A battlecard for Salesforce looks different from one for a startup.
 
+### brand-kit (`brand-kit`)
+
+- **Logo without an icon variant.** — You need a square icon for favicons, social avatars, and app icons. Design the icon separately.
+- **Too many colors.** — More than 5 colors dilutes brand recognition. Primary + secondary + neutral + accent = 6-10 total. That's the limit.
+- **Voice as "professional."** — Every company claims to be professional. Be specific: "direct, opinionated, data-backed" tells people how you actually sound.
+- **No banned words list.** — Without explicit prohibitions, "leverage" and "synergy" creep into every piece of copy. Ban them explicitly.
+- **Templates that nobody uses.** — If templates require a designer to operate, they won't be used. Build templates that a non-designer can fill in.
+
 ### case-study-builder (`case-study-builder`)
 
 - **No metrics.** — "They love our product" is a testimonial, not a case study. Every case study needs specific, named numbers.
-- **Marketing language in quotes.** — "We leveraged their best-in-class solution" — no human talks like this. Use their actual words.
+- **Marketing language in quotes.** — "We leveraged their industry-leading solution" — no human talks like this. Use their actual words.
 - **Too many results.** — 3-4 metrics max. Pick the strongest ones. More metrics dilute the impact of each.
 - **No customer approval.** — Never publish a case study without written permission. Include the approval step in your process.
 - **One format for everything.** — Sales needs a 1-pager. Marketing needs a story. Website needs both. Build both formats.
@@ -541,7 +604,7 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Two pages pretending to be one.** — If it takes 5 minutes to read, it's a brochure. Cut ruthlessly. Every sentence must earn its space.
 - **Feature list, not benefit list.** — "10GB storage" → "Store 50,000 files without worrying about space."
 - **No CTA.** — What should they do after reading? Visit a URL? Book a call? Email someone? Make it specific.
-- **Generic differentiators.** — "Best-in-class" means nothing. "Only solution that verifies emails in real-time at 99%+ accuracy" means something.
+- **Generic differentiators.** — "Industry-leading" means nothing. "Only solution that verifies emails in real-time at 99%+ accuracy" means something.
 - **person@example.com as contact.** — A one-pager with a generic email address signals "we don't actually want you to reach out."
 
 ### pitch-deck-builder (`pitch-deck-builder`)
@@ -584,6 +647,14 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **No pre-event outreach.** — Showing up to a conference without booked meetings wastes the investment. Fix: scrape attendee lists, research targets, and book meetings 2-3 weeks before.
 - **Booth staff without training.** — Untrained staff give generic demos and fail to qualify. Fix: train on qualification questions, demo flow, and data entry before the event.
 - **No post-event follow-up system.** — Leads go cold within 48 hours. Fix: Day 1 personalized follow-up, Day 3 value-add, Day 7 soft CTA.
+
+### events-planning (`events-planning`)
+
+- **Event without pipeline goal.** — "Let's host a dinner" without a target attendee list and pipeline goal is an expensive meal, not a GTM activity.
+- **No post-event follow-up.** — Conversations at events die without follow-up within 48 hours. The event is the opener, not the close.
+- **Sponsoring the wrong conference.** — A $25K sponsorship where your ICP doesn't attend is $25K wasted. Verify attendee demographics before committing.
+- **Webinar as product pitch.** — Nobody attends a webinar to hear a sales pitch. Teach something valuable. The product is the logical next step, not the topic.
+- **Measuring vanity metrics.** — "200 attendees" means nothing if zero become pipeline. Track conversations → meetings → pipeline → revenue.
 
 ### field-marketing (`field-marketing`)
 
@@ -657,6 +728,15 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Voice guidelines that describe an aspiration rather than a reality.** — "We sound like trusted advisors" is meaningless. Describe specific attributes: "We use short sentences. We cite data. We ask questions more than we make claims. We never use the word 'leverage' as a verb."
 - **Messaging that sounds like it was written by a committee.** — Strong positioning has a point of view. It deliberately excludes some buyers. It takes a stance. If the messaging tries to appeal to everyone, it appeals to no one. The target customer section should make it clear who this is NOT for.
 
+### pricing-psychology (`pricing-psychology`)
+
+- **Cost-plus pricing.** — "Our costs are $X, so we charge $X + 30%." This ignores what customers are willing to pay. You might be leaving 50%+ on the table. Fix: Value-based pricing. What is the problem worth to them?
+- **Competitor-minus pricing.** — "Competitor charges $100, we'll charge $80." This starts a race to the bottom. The cheapest option is not the best option — it's the cheapest. Fix: Differentiate on value, not price.
+- **Too many tiers.** — 5+ tiers creates analysis paralysis. Prospects can't decide, so they leave. Fix: 3 tiers. 4 maximum. Each with a clear persona.
+- **Flat pricing with no expansion.** — If every customer pays the same price, your revenue is capped at customer count. Fix: Add a usage dimension (contacts, emails, API calls, seats) so revenue grows with customer usage.
+- **Founder discount reflex.** — "They asked for a discount, so I gave them 20%." This trains customers to ask and destroys your pricing integrity. Fix: Concession menu, not straight discounts. "I can't reduce the price, but I can..."
+- **No annual option.** — Monthly billing = monthly churn risk. Annual billing = 12 months of committed revenue, lower churn, better cash flow. Fix: Always offer annual with 10-20% discount. Default to annual on pricing page.
+
 ### pricing-strategy (`pricing-strategy`)
 
 - **Pricing based on competitor pricing minus 10%.** — This is the race to the bottom. If you're always 10% cheaper than the category leader, you're training the market to see you as the discount option. Price based on your value, not their price. If your value is higher, price higher. If it's lower, fix the product, not the price.
@@ -667,6 +747,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Enterprise tier that's just "contact us."** — "Contact us for pricing" without any anchor or range drives away qualified enterprise buyers who need to budget before engaging. Provide a "starting at" price or a range. The actual price can be negotiated up from the starting point.
 - **Pricing that doesn't account for expansion revenue.** — If your model is per-seat, the path to higher NRR is seat expansion. If your model is usage-based, it's consumption growth. If your model is tiered, it's upgrades. Design the tier structure so that expansion is a natural path, not a forced upsell.
 - **Treating pricing as fixed once set.** — Pricing should be reviewed quarterly in early-stage companies and at least annually in scaled companies. Market conditions change, competitors move, and value perception evolves. The pricing strategy document should include a review cadence and triggers for revisiting (e.g., "revisit if win rate drops below X%").
+
+### usage-based-ai-pricing (`usage-based-ai-pricing`)
+
+- **Pricing on raw tokens for business buyers** — Buyers cannot budget around "1M output tokens"; abstract compute into workflow credits or outcomes.
+- **Modeling margin only on P50 average cost** — Heavy agent loops at P95/P99 can turn "unlimited" tiers negative-margin overnight.
+- **Silent overage shock** — Always pair usage meters with Stripe/Metronome 80%/100% threshold alerts and soft caps.
+- **Unreconciled commit math** — Giving 120% bonus credits without updating the effective credit rate breaks overage anchoring.
 
 ### using-gtm-skills (`using-gtm-skills`)
 
@@ -695,14 +782,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Surprising board members in the meeting.** — If you're proposing a major pivot, funding strategy change, or team restructure, board members should know BEFORE the meeting. Fix: Pre-align on anything controversial.
 - **No executive session.** — This is standard governance — the board meets without the CEO to discuss CEO performance, compensation, and succession. It's not a vote of no confidence. If your board isn't doing it, suggest it. Fix: Always include 10-15 min executive session at end.
 
-### brand-kit (`brand-kit`)
-
-- **Logo without an icon variant.** — You need a square icon for favicons, social avatars, and app icons. Design the icon separately.
-- **Too many colors.** — More than 5 colors dilutes brand recognition. Primary + secondary + neutral + accent = 6-10 total. That's the limit.
-- **Voice as "professional."** — Every company claims to be professional. Be specific: "direct, opinionated, data-backed" tells people how you actually sound.
-- **No banned words list.** — Without explicit prohibitions, "leverage" and "synergy" creep into every piece of copy. Ban them explicitly.
-- **Templates that nobody uses.** — If templates require a designer to operate, they won't be used. Build templates that a non-designer can fill in.
-
 ### building-saas (`building-saas`)
 
 - **Overbuilding before validation.** — Spending 6 months on architecture before talking to a single customer. Ship in days, iterate based on usage.
@@ -728,22 +807,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Unequal commitment unaddressed.** — One founder works 60 hours. The other works 20 and has a side project. This festers. Fix: Full-time commitment expectation in the agreement. If someone wants part-time, their equity should reflect it.
 - **Ignoring founder-market fit.** — A great engineer doesn't automatically make a great SaaS CTO. A great salesperson doesn't automatically understand developer tools. Fix: The co-founder should have deep domain knowledge or intense curiosity about the problem space.
 
-### content-led-growth (`content-led-growth`)
-
-- **Creating content nobody asked for.** — "What I want to write about" ≠ "what my ICP needs to know." Fix: Mine customer calls, support tickets, and sales objections for topics. Write what they're already asking about.
-- **Writing but not distributing.** — A blog post with no promotion is a tree falling in an empty forest. Fix: 80% distribution, 20% creation. For every hour writing, spend 4 hours distributing.
-- **Link-dumping on social.** — "New blog post: [link]" gets 10% of the reach of native content. Fix: Post the full framework natively on social. Link in the reply or bio. Give the value on-platform.
-- **Measuring pageviews not pipeline.** — 10,000 pageviews that generate 0 demos is a hobby, not a GTM channel. Fix: Track content → demo → revenue attribution with UTMs and self-reported source.
-- **Too many channels too early.** — Newsletter + podcast + YouTube + LinkedIn + X + TikTok = burnout in 2 months. Fix: Master ONE channel first. Add channels when the first one is producing pipeline consistently.
-- **Inconsistent publishing.** — The algorithm rewards consistency. A newsletter that goes out "when I have time" never grows. Fix: Same day, same time, every week. Pre-write 4 issues before launching.
-
 ### data-privacy-compliance (`data-privacy-compliance`)
 
 - **Copy-pasted privacy policy.** — "We don't use cookies" while using Google Analytics, Stripe, and Intercom = false statement, GDPR violation. Fix: Document what you actually do. Update when your stack changes.
 - **No DPA ready for enterprise.** — Enterprise customer asks for DPA. You don't have one. Deal stalls for weeks while you scramble. Fix: Have a DPA template ready. Termly can generate one.
 - **Pre-ticked cookie consent.** — "Accept All" is pre-selected. This is illegal under GDPR. CNIL (France) fined Google €150M for this. Fix: "Accept All" and "Reject All" must be equally prominent. Nothing pre-ticked.
 - **No breach notification plan.** — Breach happens Friday at 9pm. No one knows what to do. 72-hour clock is ticking. Monday morning: GDPR violation + breach exposure. Fix: Incident response plan with notification triggers and templates.
-- **Ignoring CCPA until $25M.** — CCPA has a private right of action for data breaches. You don't need to hit the threshold to get sued for a breach. Fix: Implement reasonable security measures regardless of revenue.
+- **Ignoring CCPA/CPRA until $26.625M.** — CCPA/CPRA has a private right of action for certain data breaches regardless of revenue threshold. Implement reasonable security measures early.
 - **Forgetting about vendor sub-processors.** — You sign a DPA with a customer promising GDPR compliance — but you never collected DPAs from your own vendors (AWS, Intercom, etc.). Fix: Collect and maintain DPAs from all sub-processors. Share the list with enterprise customers.
 
 ### employment-compliance (`employment-compliance`)
@@ -770,14 +840,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Nowhere near enough equity for key hires.** — "0.1% for our VP Engineering" won't close a candidate who can get 1%+ elsewhere. Fix: Benchmark against stage and role. Don't be stingy on your most critical hires.
 - **Forgotten option pool at fundraising.** — You model dilution from the new round but forget the option pool refresh. Surprise: an extra 15% dilution. Fix: Model dilution including option pool. Negotiate pool size at term sheet stage.
 - **Missing 83(b) for founders.** — Miss it and you owe tax on phantom income as your shares vest over 4 years. Fix: File within 30 days. Keep proof. This is the #1 unforced error in startup equity.
-
-### events-planning (`events-planning`)
-
-- **Event without pipeline goal.** — "Let's host a dinner" without a target attendee list and pipeline goal is an expensive meal, not a GTM activity.
-- **No post-event follow-up.** — Conversations at events die without follow-up within 48 hours. The event is the opener, not the close.
-- **Sponsoring the wrong conference.** — A $25K sponsorship where your ICP doesn't attend is $25K wasted. Verify attendee demographics before committing.
-- **Webinar as product pitch.** — Nobody attends a webinar to hear a sales pitch. Teach something valuable. The product is the logical next step, not the topic.
-- **Measuring vanity metrics.** — "200 attendees" means nothing if zero become pipeline. Track conversations → meetings → pipeline → revenue.
 
 ### exiting-company (`exiting-company`)
 
@@ -838,26 +900,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Neglecting the partner meeting.** — First meeting is screening. Partner meeting is where the decision happens. Send updated metrics, prep references, and anticipate every hard question. Fix: Do a mock partner meeting with an experienced founder.
 - **Announcing before money hits the bank.** — Term sheets fall through. Wires can take days. Fix: Wait until funds are in your account.
 
-### gtm-recruiting (`gtm-recruiting`)
-
-- **Post and pray.** — Zero outbound. Fix: 70% sourcing / 30% inbound.
-- **Hidden comp.** — Candidate discovers gap on RepVue. Fix: publish range in JD.
-- **Negotiate base only.** — Ignore quota reachability. Fix: total package math.
-- **Token diversity hire.** — Lower bar. Fix: same scorecard; diversity of thought.
-- **Slow offer.** — Candidate takes competing offer. Fix: pre-draft comp before finals.
-- **Recruiter misalignment.** — No exclusive terms. Fix: written fee + guarantee.
-
-### gtm-role-descriptions (`gtm-role-descriptions`)
-
-- **JD without org context.** — Candidate can't tell if they're hire #2 or #20. Fix: title includes stage and team size.
-- **Quota not tied to OTE.** — $200K OTE with $400K quota = rep leaves. Fix: Bridge Group ~5:1 ratio.
-- **SDR comp on activity.** — Pays for dials, not pipeline quality. Fix: qualified meetings held + SQO bonus.
-- **VP Sales too early.** — 70% failure before $2M ARR. Fix: follow hire sequence.
-- **Comp hidden.** — RepVue-savvy candidates skip. Fix: publish range.
-- **Same JD for SMB and enterprise AE.** — Different skills, different comp. Fix: separate role catalog entries.
-- **GTM Engineer vs RevOps conflation.** — Forecast owner ≠ Clay builder. Fix: `gtm-engineer-hiring.md` role table; split titles at scale.
-- **Hiring GTM Engineer before process exists.** — Automates broken CRM stages. Fix: Operating Model ≥6 (`pipeline-management`) before FTE.
-
 ### hiring-agencies (`hiring-agencies`)
 
 - **Agency before process.** — Without `pipeline-management` stages and SPICED fields, the agency invents its own motion. Fix: document process first.
@@ -866,15 +908,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Unverified data.** — Bad lists burn domain reputation. Fix: require verified emails and suppression checks before any send.
 - **No kill switch.** — Sunk-cost extensions for 6+ months. Fix: 90-day pilot with explicit stop criteria.
 - **Never bringing in-house.** — Perpetual agency dependency at 2–3x employee cost. Fix: graduate proven channels to hires.
-
-### hiring-by-role (`hiring-by-role`)
-
-- **Trusting gut over scorecard.** — "They didn't score well, but I liked them." Likability bias is one of the strongest hiring biases. Fix: If scorecard < threshold, no hire. Gut is a tiebreaker, not a decider.
-- **Same process for every role.** — Engineering interview for sales candidate = "what's your favorite data structure?" Salesperson walks out. Fix: Role-specific processes.
-- **No work sample.** — "They interviewed well" but can't do the actual work. Fix: Every role includes a work sample that mirrors the actual job.
-- **"Would I get a beer with them?" test.** — Filters for people like you. Reduces diversity. Amplifies unconscious bias. Fix: Assess values alignment, working style, and contribution to team — not social compatibility.
-- **Asking about past salary.** — Banned in many states. Anchors offer to previous pay (which may reflect discrimination). Fix: Pay based on the role, not the candidate's previous salary.
-- **Years of experience as a requirement.** — "15+ years experience" filters out the 10-year person who's done 3x as much. Fix: Describe what they've achieved, not how long they've been working.
 
 ### hiring-contractors (`hiring-contractors`)
 
@@ -892,32 +925,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Dense walls of text.** — Nobody reads 5-page updates. One page. Metrics first. Narrative second. Bullet points, not paragraphs.
 - **Inconsistent format.** — Different structure every month means investors can't find what they're looking for. Same format, every month, forever.
 
-### job-posting-strategy (`job-posting-strategy`)
-
-- **Spraying every job board.** — Same post on LinkedIn + Indeed + Monster + Glassdoor + 10 niche boards. 500 unqualified applicants. Team spends 40 hours screening. Fix: 2-3 highest-signal channels per role. More channels = more noise, not more signal.
-- **Years of experience as primary filter.** — "7+ years experience" filters out the 5-year engineer who built 3 successful products. Years ≠ capability. Fix: Describe what they've BUILT or ACHIEVED, not how long they've existed.
-- **No compensation range.** — Candidates assume the worst. Strong candidates don't apply. You're fishing in a shallow pool. Fix: Include salary range in every posting. It's required by law in many states anyway.
-- **Passive job posting (post and pray).** — Post goes up. Nobody applies. Post sits there. Nobody applies. Fix: Posting is 20% of the work. Sourcing (outbound to passive candidates) is 80%.
-- **Generic job post.** — "We're looking for a talented engineer to join our dynamic team..." Every company says this. Zero differentiation. Fix: Constraint-first format. Why this role exists NOW. What they'll OWN.
-
-### launch-planning (`launch-planning`)
-
-- **Launch without pre-launch.** — Showing up on launch day with no audience, no partners, and no press list is publishing, not launching. Fix: 6 weeks pre-launch for Tier 1. 70% of effort is pre-launch.
-- **One channel only.** — Product Hunt without email, social, partners, and press reaches 10% of your potential audience. Fix: Activate minimum 8 channels for Tier 1 launches.
-- **No launch narrative.** — "We launched a new feature" is not news. "The old way of X is dead — here's the new way" is a launch. Fix: Write the Raskin strategic narrative before writing anything else.
-- **Poor Product Hunt execution.** — Launching at 9am with no first-hour supporters and a generic first comment = page 3 of PH, 10 upvotes. Fix: Launch at midnight PST, line up 20+ supporters, write a compelling first comment story.
-- **No post-launch follow-up.** — Traffic spikes and disappears in 48 hours. If you don't have retargeting, email sequences, and follow-up content ready, you'll capture 5% of the value. Fix: Build post-launch sequences during pre-launch. They go live automatically.
-- **Measuring the wrong things.** — Upvotes and pageviews feel good but don't pay bills. Fix: Measure pipeline and revenue. Content → signup → demo → close. Launch is a GTM motion, not a vanity contest.
-
-### lead-magnets (`lead-magnets`)
-
-- **Gating something nobody wants.** — "Download our company overview PDF" is not a lead magnet — it's a brochure. Fix: Would you give YOUR email for this? If you hesitate, prospects will bounce.
-- **Too many form fields.** — Name + Email + Phone + Company + Role + "How did you hear about us?" = 2% conversion. Fix: Email only. Ask for the rest during onboarding or via progressive profiling.
-- **Delayed delivery.** — "Thanks! We'll email you the magnet within 24 hours." 50%+ of people never open the email. Fix: Deliver instantly — on-page redirect or automated email within 60 seconds.
-- **No nurture sequence.** — Capturing an email and doing nothing with it is collecting, not converting. Fix: 4-email nurture sequence over 14 days, bridging from magnet value → product value → demo CTA.
-- **Magnet disconnected from product.** — A lead magnet about "10 best coffee shops in Boston" generates leads who like coffee, not your B2B SaaS product. Fix: The magnet must naturally bridge to your product's value proposition.
-- **Building instead of testing.** — Spending $15K and 6 weeks on a calculator before validating demand. Fix: Test with a manual version first (spreadsheet, consultant gives you the output). If people use the manual version, build the tool.
-
 ### legal-for-founders (`legal-for-founders`)
 
 - **Missing 83(b) election.** — Miss the 30-day window and you can be taxed on millions in phantom income as your company grows. Fix: File immediately after receiving shares. Certified mail. Keep proof.
@@ -926,24 +933,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Shaking hands on equity splits.** — "50/50, we trust each other." No vesting. No agreement. No IP assignment. This is not a company — it's a lawsuit waiting to happen. Fix: Clerky incorporation with 4-year vesting. All founders sign.
 - **Using the wrong SAFE.** — Pre-money SAFE (pre-2018) means dilution is unclear. Post-money SAFE (current YC standard) is clearer. Fix: Use the YC post-money SAFE. Don't modify unless your lawyer says so.
 - **No DPA for enterprise customers.** — Enterprise customers will send you a DPA to sign. If you don't have one, they won't buy. Fix: Have a standard DPA ready. Termly and Iubenda can generate one. Lawyer-review if you're enterprise-scale.
-
-### partner-programs (`partner-programs`)
-
-- **Partners without enablement.** — A portal with "sign up here" generates signups and zero revenue. Partners need training, assets, deal registration, and someone to call when they're stuck. Fix: Don't launch until enablement is built.
-- **One-size-fits-all economics.** — 15% for an agency that closes the deal AND implements is too low. 25% for a referral partner who just makes an intro is too high. Fix: Economics vary by partner type and effort.
-- **No deal registration.** — Without deal reg, partners won't share pipeline (they'll get undercut by your direct team). Fix: Implement deal registration with clear protection windows as the FIRST piece of infrastructure.
-- **Too many partners, too little support.** — 50 signed partners with 0 dedicated PAM = 45 inactive partners. Fix: Cap at what you can support. 10 well-enabled partners produce more revenue than 100 shelf partners.
-- **Hiring a VP of Partnerships too early.** — If you're under $5M ARR, the founder is the partnerships team. A VP Partnerships at $2M ARR will build a program but can't generate enough revenue to justify the hire. Fix: Founder-led partnerships until $5-10M ARR with proven partner pipeline.
-- **Mixing partner types in one program.** — Agencies need different economics, training, and support than referral partners. A single "Partner Program" with one set of rules fits nobody. Fix: Separate programs (or sub-programs) per partner type.
-
-### pricing-psychology (`pricing-psychology`)
-
-- **Cost-plus pricing.** — "Our costs are $X, so we charge $X + 30%." This ignores what customers are willing to pay. You might be leaving 50%+ on the table. Fix: Value-based pricing. What is the problem worth to them?
-- **Competitor-minus pricing.** — "Competitor charges $100, we'll charge $80." This starts a race to the bottom. The cheapest option is not the best option — it's the cheapest. Fix: Differentiate on value, not price.
-- **Too many tiers.** — 5+ tiers creates analysis paralysis. Prospects can't decide, so they leave. Fix: 3 tiers. 4 maximum. Each with a clear persona.
-- **Flat pricing with no expansion.** — If every customer pays the same price, your revenue is capped at customer count. Fix: Add a usage dimension (contacts, emails, API calls, seats) so revenue grows with customer usage.
-- **Founder discount reflex.** — "They asked for a discount, so I gave them 20%." This trains customers to ask and destroys your pricing integrity. Fix: Concession menu, not straight discounts. "I can't reduce the price, but I can..."
-- **No annual option.** — Monthly billing = monthly churn risk. Annual billing = 12 months of committed revenue, lower churn, better cash flow. Fix: Always offer annual with 10-20% discount. Default to annual on pricing page.
 
 ### saas-metrics-calculator (`saas-metrics-calculator`)
 
@@ -961,14 +950,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Mixing playbooks.** — VC burn with bootstrap ownership goals. Fix: one primary end goal per `end-goal-matrix.md (in the `saas-outcomes` skill)`.
 - **Selling at peak FOMO.** — After-tax hold may beat LOI. Fix: DCF vs sale scenario in `financial-modeling`.
 - **Optimizing valuation before retention.** — Multiples compress in diligence. Fix: unit economics first (Skok).
-
-### sales-team-building (`sales-team-building`)
-
-- **VP Sales before $2M ARR.** — 70% failure rate. Cost: $300-500K in comp + opportunity cost. VP's job is to scale what works, not discover it.
-- **SDR as first hire.** — Founder closes every deal + manages junior rep = neither done well. First hire: full-stack AE who prospects AND closes.
-- **No written sales process.** — The first AE builds the playbook, not just closes deals. If the founder can't document the process, the AE can't replicate it.
-- **AE mis-hire.** — 40% mis-hire rate, $484K cost over 24 months. Validate with a paid project before full-time. Check: can they self-source pipeline? Do they have ACV-relevant experience?
-- **Comp complexity.** — A compensation plan that fits on one page is 3x more likely to drive the right behavior. Show causality: comp tied directly to desired outcome.
 
 ### security-assessments (`security-assessments`)
 
@@ -1012,14 +993,6 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **No follow-up after the meeting.** — A VC meets 20 founders a week. If you don't follow up within 2 hours, they forget which one you were. Fix: Follow-up email sent before you leave the parking lot. Every meeting.
 - **Artificial urgency.** — "The round is closing fast — we need an answer by Friday." This works exactly once: when it's true. VCs have seen it faked 1,000 times. Fix: Real urgency is traction and competing term sheets, not fabricated deadlines.
 
-### vendor-contracts (`vendor-contracts`)
-
-- **No standard MSA.** — Every enterprise customer sends you THEIR contract. You're negotiating from their paper. Every time. Every deal takes months. Fix: Have your own MSA template. "We use our standard MSA. Our customers find it fair."
-- **Unlimited liability.** — You signed a contract with no liability cap. A customer sues for $5M in damages from your $10K/year SaaS product. Your company is dead. Fix: Liability cap = 12 months of fees. Non-negotiable for early-stage companies.
-- **Custom contracts for every deal.** — "This customer wants their own MSA." Now you're managing 50 unique contracts with different terms. Legal risk per contract. Fix: 80/20 rule. 80% of deals use standard contract. 20% negotiate minor terms. 0% get fully custom.
-- **No auto-renewal tracking.** — Contract auto-renews at 3x the price. You didn't notice. Customer is furious. Fix: Calendar reminders 90 days before every renewal. Review terms before auto-renewal triggers.
-- **Ignoring vendor security review.** — You bought a tool without checking its security. It gets breached. Your customer data is exposed. Your customer sues YOU — not the vendor. Fix: Security review every vendor that touches customer data. DPA + SOC2 minimum.
-
 ### yc-ecosystem (`yc-ecosystem`)
 
 - **Applying the night before.** — Your first draft is never your best. YC tracks application updates and sees iteration as a positive signal. Fix: Start 4 weeks before deadline. Iterate weekly.
@@ -1030,6 +1003,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Not doing Demo Day prep until month 3.** — Your 1-minute pitch needs 50+ iterations to be sharp. Fix: Start practicing your pitch in month 1. Iterate weekly. By month 3, it should be muscle memory.
 
 ## growth
+
+### cancel-save-dunning (`cancel-save-dunning`)
+
+- **Offering 30% off to every user who clicks Cancel.** — Trains savvy customers to click Cancel every quarter for a perpetual discount. *Fix:* Gate discounts strictly to the `Price/Budget` reason with a 12-month cooldown.
+- **Hiding the final "Confirm Cancel" button or forcing a phone call.** — Causes angry chargebacks, social backlash, and FTC Click-to-Cancel exposure. *Fix:* Keep a visible `Confirm Cancellation` button on the single save screen.
+- **Sending dunning emails that link to a login-walled settings page.** — Users on mobile abandon when forced to reset forgotten passwords. *Fix:* Use tokenized 1-click hosted payment-update links.
 
 ### churn-prevention (`churn-prevention`)
 
@@ -1051,6 +1030,22 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **No expansion comp for CSMs.** — CSMs comped on retention only = no expansion. Fix: Variable comp tied to NRR. 50% base, 50% variable on NRR target.
 - **Missing consumption triggers.** — Customer usage spikes. Nobody notices. Fix: Automated alerts when usage hits 80% of plan limit.
 - **One-size expansion play.** — Seat expansion for every customer ignores cross-sell and tier upgrade opportunities. Fix: Multiple playbooks.
+
+### growth-experimentation (`growth-experimentation`)
+
+- **Tests too large** — — redesigning entire onboarding (4 weeks to build) loses to testing a single screen change (2 days). Small tests = fast learning.
+- **No learning repository** — — running 50 experiments without documenting learnings is running the same test twice. Document everything.
+- **Statistical ignorance** — — calling a test at 70% confidence produces false positives. Wait for 95%+ confidence.
+- **Winner's bias** — — only shipping winners without understanding losers means you don't know why things work.
+
+### growth-hacking-tactics (`growth-hacking-tactics`)
+
+- **Tactic copying without model understanding.** — "Dropbox did a referral program. We should too!" But you're an enterprise SaaS company where referrals come from relationships, not viral loops. Fix: Build your growth model first. THEN pick tactics that fit your model.
+- **Running too many experiments.** — 10 simultaneous experiments = can't isolate what worked. Fix: 2-3 experiments per week max. One variable changed per experiment. Everything else held constant.
+- **Over-optimizing the wrong metric.** — Growing signups 50% while activation stays at 10% = growing a leaky bucket. Fix: Find the bottleneck. Fix activation BEFORE scaling acquisition.
+- **Declaring victory too early.** — "Our experiment increased conversion by 15%!" With n=20. Statistical noise. Fix: Minimum 100 conversions per variant before calling a winner. Use a significance calculator.
+- **Scaling unscalable tactics.** — "We got 100 users from manually DMing people on LinkedIn." Great. Now automate it or find a scalable channel. Don't do 1,000 manual DMs. Fix: Scalable > manual. Find channels that compound.
+- **Killing too slow.** — "Let's give it another week." 3 weeks later: same result. 3 months of momentum lost. Fix: Kill threshold: if confidence interval suggests it won't hit target, kill immediately. Move on.
 
 ### referral-programs (`referral-programs`)
 
@@ -1076,6 +1071,24 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Governance without consequences.** — Marketers ignore rules if bad data still appears in reports. Fix: exclude non-compliant campaigns from ROI dashboards.
 - **Marketing spend invisible to finance.** — Paid campaigns on personal cards. Fix: Ramp caps per program (`gtm-spend-management`).
 - **Everyone Responsible, nobody Accountable on launch.** — UTMs ship wrong; CRM empty. Fix: RACI before assets (the `gtm-operations` skill (raci-matrix-template.md)).
+
+### crm-data-hygiene (`crm-data-hygiene`)
+
+- **Auto-merging fuzzy company-name matches.** — Merges distinct subsidiaries or similarly named businesses (`Apex Cloud` vs. `Apex Cleaning`). *Fix:* Auto-merge only on deterministic `canonical_domain` or `email`; route fuzzy matches to a review queue.
+- **Overwriting `Created Date` or `First Touch` on merge.** — Corrupts cohort and attribution reporting. *Fix:* Enforce `Keep Earliest` survivorship on all original-source and timestamp fields.
+- **Running bulk merges without a pre-merge snapshot.** — *Fix:* Export full record JSON/CSV and log `Survivor_ID <- Merged_ID` before executing.
+
+### crm-lifecycle-architecture (`crm-lifecycle-architecture`)
+
+- **Mixing New Logo, Renewal, and Expansion in one pipeline.** — Inflates new-logo win rates and hides contraction. *Fix:* Require explicit `Deal Type` and separate ARR delta tracking.
+- **Overwriting `MQL_Date` when a lead recycles.** — Destroys cohort velocity and SLA reporting. *Fix:* Keep `first_mql_at` immutable and track re-entries in `latest_mql_at`.
+- **Allowing Opportunities without Buying Committee Contact Roles.** — Makes multi-threading and attribution impossible. *Fix:* Gate `SQO` entry on >=1 linked `Contact Role`.
+
+### crm-migration-playbook (`crm-migration-playbook`)
+
+- **Migrating dirty data "to clean it up later."** — Dirty picklists and duplicate domains break routing and reporting on day one in the new CRM. *Fix:* Enforce a hard dedupe and field-deprecation gate before extraction.
+- **Dropping `legacy_crm_id` after import.** — Without the original primary key stored on target records, delta loads duplicate records and historical email/call threads cannot be re-attached. *Fix:* Store `legacy_crm_id` as a unique external ID on every object.
+- **Skipping a full-volume sandbox dress rehearsal.** — Testing with 50 sample rows hides API rate limits, picklist truncation, and timeout failures. *Fix:* Run at least one full-volume rehearsal at T-7.
 
 ### gtm-operations (`gtm-operations`)
 
@@ -1103,12 +1116,32 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Ignoring implementation.** — SF $50K year 1 missing from budget.
 - **No allocation to CS/marketing.** — Shared tools need cost split.
 
+### lead-to-account-routing (`lead-to-account-routing`)
+
+- **Routing on raw email domain without subsidiary/parent mapping.** — Leads from `aws.amazon.com` or acquired subsidiaries create duplicate accounts and bypass strategic AEs. *Fix:* Add a Tier-2 Ultimate-Parent / domain-alias lookup before net-new account creation.
+- **Round-robin without OOO or ramp weighting.** — Sending hot demo requests to a rep on vacation tanks speed-to-lead. *Fix:* Gate every pool on calendar/OOO status and ramp weights.
+- **Shipping routing changes without a QA matrix.** — Overlapping territory rules silently drop leads into the Admin queue. *Fix:* Run all >=5 QA scenarios in sandbox before publishing.
+
+### revenue-capacity-planning (`revenue-capacity-planning`)
+
+- **Multiplying street headcount by street quota.** — Ignoring ramp, attainment, and attrition overstates capacity by 25–40%. *Fix:* Always apply ramp curves and P50 attainment + attrition haircuts.
+- **Hiring AEs without funding Marketing/SDR pipeline lead time.** — Adding 5 AEs without 3.5x pipeline coverage produces idle reps and missed quarters. *Fix:* Model the pipeline bridge 1–2 sales cycles ahead of AE start dates.
+- **Carving territories by headcount/geography instead of ICP potential.** — Unequal territories cause top reps to miss while others sandbag. *Fix:* Balance by scored ICP account potential.
+
 ### revops-tech-stack (`revops-tech-stack`)
 
 - **Adding tools before auditing existing ones.** — With 15,000+ vendors (Brinker 2025), the default GTM motion is "there's a tool for that." Fix: run the Phase 1 audit before evaluating any new vendor; close a tool before opening one.
 - **Tool decisions driven by tool fashion, not operating model.** — Forrester's warning: revenue tech that doesn't trace to the operating model creates data fragmentation. Fix: every tool in Phase 3 must map to a bowtie stage; if you cannot name the stage, the tool does not belong in the stack.
 - **CRM disconnected from the integration hub.** — Data that lives only in sequencing or enrichment tools is invisible to leadership. Fix: enforce the hub-and-spoke model in Phase 4 — every tool either pushes to or pulls from CRM; no closed loops outside the CRM.
 - **Asserting savings targets before running the audit.** — "We'll save 20%" stated before utilization is measured is fiction. Fix: compute the savings figure from Phase 2 audit actuals; commit to a target only once the data supports it.
+
+### vendor-contracts (`vendor-contracts`)
+
+- **No standard MSA.** — Every enterprise customer sends you THEIR contract. You're negotiating from their paper. Every time. Every deal takes months. Fix: Have your own MSA template. "We use our standard MSA. Our customers find it fair."
+- **Unlimited liability.** — You signed a contract with no liability cap. A customer sues for $5M in damages from your $10K/year SaaS product. Your company is dead. Fix: Liability cap = 12 months of fees. Non-negotiable for early-stage companies.
+- **Custom contracts for every deal.** — "This customer wants their own MSA." Now you're managing 50 unique contracts with different terms. Legal risk per contract. Fix: 80/20 rule. 80% of deals use standard contract. 20% negotiate minor terms. 0% get fully custom.
+- **No auto-renewal tracking.** — Contract auto-renews at 3x the price. You didn't notice. Customer is furious. Fix: Calendar reminders 90 days before every renewal. Review terms before auto-renewal triggers.
+- **Ignoring vendor security review.** — You bought a tool without checking its security. It gets breached. Your customer data is exposed. Your customer sues YOU — not the vendor. Fix: Security review every vendor that touches customer data. DPA + SOC2 minimum.
 
 ## inbound
 
@@ -1119,6 +1152,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Volume over strategy.** — 50 average posts lose to 10 excellent ones that build topical authority. Quality clusters > volume.
 - **No content updates.** — Stale content loses rankings. Refresh top performers quarterly with new data, examples, and links.
 - **Writing for everyone.** — Content that targets "business leaders" targets no one. Write for your specific ICP — their title, their problems, their reading habits.
+
+### earned-media-pr (`earned-media-pr`)
+
+- **Spray-and-pray personal email blasts** — Scraping personal emails destroys domain reputation and alienates reporters; use public newsroom/masthead channels or opt-in media databases.
+- **Confusing an embargo with an exclusive** — Promising "exclusive" access to three reporters simultaneously permanently burns trust.
+- **Hype-adjective soup** — Promotional adjectives like *revolutionary* or *groundbreaking* signal zero substance and trigger instant deletion.
+- **Pitching without a spokesperson ready** — Never send a pitch unless your executive spokesperson has calendar blocks held for interviews that week.
 
 ### inbound-triage (`inbound-triage`)
 
@@ -1271,6 +1311,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 
 ## management-leadership
 
+### annual-gtm-okr-planning (`annual-gtm-okr-planning`)
+
+- **Assigning two owners to one Key Result.** — Shared ownership guarantees missed targets. *Fix:* Enforce 1 single DRI per KR in the OKR table.
+- **Writing tasks instead of measurable outcomes as KRs.** — "Launch new outbound sequence" is an initiative, not a KR. *Fix:* Pair every KR with a numeric metric delta (`0% → 25%` or `$4.2M → $6.8M`).
+- **Skipping the Stop List.** — Adding new annual OKRs without cutting existing work causes team burnout and 0.3 scores across the board. *Fix:* Require >=3 explicit Stop items before finalizing Q1.
+
 ### executive-compensation (`executive-compensation`)
 
 - **Bookings-only CRO bonus.** — Pays for bad-fit ARR. Fix: NRR + efficiency gates.
@@ -1279,6 +1325,18 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Verbal equity.** — Fix: written grant with board approval date.
 - **National non-compete template.** — Unenforceable in many states. Fix: counsel.
 
+### executive-hiring-scorecards (`executive-hiring-scorecards`)
+
+- **Hiring for "big company pedigree" instead of stage-fit outcomes.** — A VP who managed a $200M team often stalls when asked to build from $10M to $25M. *Fix:* Anchor Outcomes #1–#3 in the exact build-vs-scale motion required over the next 12 months.
+- **Letting all 5 interviewers ask "walk me through your background."** — Unstructured loops waste 4 hours and test charisma five times. *Fix:* Lock distinct competency assignments per interviewer in the loop matrix.
+- **Accepting cherry-picked peer references without former bosses.** — Finalists hide underperformance behind friendly peers. *Fix:* Require >=2 direct former managers via TORC.
+
+### executive-operating-cadence (`executive-operating-cadence`)
+
+- **Reviewing Green metrics in the WBR.** — Spending 35 minutes celebrating what is on track leaves 10 minutes for broken pipeline. *Fix:* Auto-skip Green rows; spend 90% of WBR time on Red/Amber exceptions.
+- **Allowing "verbal updates" when a pre-read is late.** — Rewarding unprepared VPs kills the written culture. *Fix:* If the memo is not posted 24h prior, reschedule that agenda item.
+- **Recording meeting notes without a Decision Log.** — Prose notes bury commitments. *Fix:* Extract every call into the Decision & Action-Owner table before closing the meeting.
+
 ### gtm-leadership (`gtm-leadership`)
 
 - **Ruinous empathy.** — Avoiding quota truth until Q4. Fix: weekly pipeline reviews with documented feedback.
@@ -1286,6 +1344,55 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **No PIP paper trail.** — Legal and moral risk. Fix: written expectations + dates.
 - **Comp plans that reward bad revenue.** — Bookings without NRR. Fix: clawbacks, CRO gates at scale.
 - **Backchannel skip on leader hires.** — Supervisors lie. Fix: 2+ direct report refs.
+
+### gtm-recruiting (`gtm-recruiting`)
+
+- **Post and pray.** — Zero outbound. Fix: 70% sourcing / 30% inbound.
+- **Hidden comp.** — Candidate discovers gap on RepVue. Fix: publish range in JD.
+- **Negotiate base only.** — Ignore quota reachability. Fix: total package math.
+- **Token diversity hire.** — Lower bar. Fix: same scorecard; diversity of thought.
+- **Slow offer.** — Candidate takes competing offer. Fix: pre-draft comp before finals.
+- **Recruiter misalignment.** — No exclusive terms. Fix: written fee + guarantee.
+
+### gtm-role-descriptions (`gtm-role-descriptions`)
+
+- **JD without org context.** — Candidate can't tell if they're hire #2 or #20. Fix: title includes stage and team size.
+- **Quota not tied to OTE.** — $200K OTE with $400K quota = rep leaves. Fix: Bridge Group ~5:1 ratio.
+- **SDR comp on activity.** — Pays for dials, not pipeline quality. Fix: qualified meetings held + SQO bonus.
+- **VP Sales too early.** — 70% failure before $2M ARR. Fix: follow hire sequence.
+- **Comp hidden.** — RepVue-savvy candidates skip. Fix: publish range.
+- **Same JD for SMB and enterprise AE.** — Different skills, different comp. Fix: separate role catalog entries.
+- **GTM Engineer vs RevOps conflation.** — Forecast owner ≠ Clay builder. Fix: `gtm-engineer-hiring.md` role table; split titles at scale.
+- **Hiring GTM Engineer before process exists.** — Automates broken CRM stages. Fix: Operating Model ≥6 (`pipeline-management`) before FTE.
+
+### hiring-by-role (`hiring-by-role`)
+
+- **Trusting gut over scorecard.** — "They didn't score well, but I liked them." Likability bias is one of the strongest hiring biases. Fix: If scorecard < threshold, no hire. Gut is a tiebreaker, not a decider.
+- **Same process for every role.** — Engineering interview for sales candidate = "what's your favorite data structure?" Salesperson walks out. Fix: Role-specific processes.
+- **No work sample.** — "They interviewed well" but can't do the actual work. Fix: Every role includes a work sample that mirrors the actual job.
+- **"Would I get a beer with them?" test.** — Filters for people like you. Reduces diversity. Amplifies unconscious bias. Fix: Assess values alignment, working style, and contribution to team — not social compatibility.
+- **Asking about past salary.** — Banned in many states. Anchors offer to previous pay (which may reflect discrimination). Fix: Pay based on the role, not the candidate's previous salary.
+- **Years of experience as a requirement.** — "15+ years experience" filters out the 10-year person who's done 3x as much. Fix: Describe what they've achieved, not how long they've been working.
+
+### job-posting-strategy (`job-posting-strategy`)
+
+- **Spraying every job board.** — Same post on LinkedIn + Indeed + Monster + Glassdoor + 10 niche boards. 500 unqualified applicants. Team spends 40 hours screening. Fix: 2-3 highest-signal channels per role. More channels = more noise, not more signal.
+- **Years of experience as primary filter.** — "7+ years experience" filters out the 5-year engineer who built 3 successful products. Years ≠ capability. Fix: Describe what they've BUILT or ACHIEVED, not how long they've existed.
+- **No compensation range.** — Candidates assume the worst. Strong candidates don't apply. You're fishing in a shallow pool. Fix: Include salary range in every posting. It's required by law in many states anyway.
+- **Passive job posting (post and pray).** — Post goes up. Nobody applies. Post sits there. Nobody applies. Fix: Posting is 20% of the work. Sourcing (outbound to passive candidates) is 80%.
+- **Generic job post.** — "We're looking for a talented engineer to join our dynamic team..." Every company says this. Zero differentiation. Fix: Constraint-first format. Why this role exists NOW. What they'll OWN.
+
+### product-discovery (`product-discovery`)
+
+- **Writing solutions disguised as opportunities.** — *"Users need a bulk CSV importer"* is a solution; *"Ops leads spend 3 hours re-keying account lists"* is an opportunity. *Fix:* Phrase every opportunity as a customer pain or unmet need.
+- **Testing only Usability and skipping Value.** — Users can click through a clean Figma prototype and still never pay for or use the feature. *Fix:* Test Value (willingness to commit time, data, or budget) before writing production code.
+- **Vague test criteria ("see if users like it").** — Qualitative enthusiasm without a threshold creates confirmation bias. *Fix:* Lock numeric pass/fail gates before running the test.
+
+### product-operations (`product-operations`)
+
+- **Turning Product Ops into "Process Police."** — Heavy templates that slow PMs down get bypassed. *Fix:* Automate telemetry pulls and keep pre-reads to 2 pages.
+- **Listing "Product Team" as AOR owner.** — Group ownership equals zero ownership. *Fix:* Enforce 1 Primary DRI + 1 Backup per Mochary's rule.
+- **Reviewing sprint velocity instead of Product Kata outcomes.** — Shipping 40 tickets that do not move activation is the Build Trap. *Fix:* Open every review with outcome metric movement.
 
 ### revenue-team-onboarding (`revenue-team-onboarding`)
 
@@ -1303,6 +1410,14 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **1:1 as pipeline readout.** — Fix: CRM for status; 1:1 for development.
 - **ROI pile-on for indecision.** — Fix: JOLT — recommendation + risk removal.
 - **Founder stops coaching after hire #1.** — Fix: meta-coach the manager.
+
+### sales-team-building (`sales-team-building`)
+
+- **VP Sales before $2M ARR.** — 70% failure rate. Cost: $300-500K in comp + opportunity cost. VP's job is to scale what works, not discover it.
+- **SDR as first hire.** — Founder closes every deal + manages junior rep = neither done well. First hire: full-stack AE who prospects AND closes.
+- **No written sales process.** — The first AE builds the playbook, not just closes deals. If the founder can't document the process, the AE can't replicate it.
+- **AE mis-hire.** — 40% mis-hire rate, $484K cost over 24 months. Validate with a paid project before full-time. Check: can they self-source pipeline? Do they have ACV-relevant experience?
+- **Comp complexity.** — A compensation plan that fits on one page is 3x more likely to drive the right behavior. Show causality: comp tied directly to desired outcome.
 
 ### team-management (`team-management`)
 
@@ -1344,6 +1459,16 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **No exception routing** — — Treat replies, referrals, bounces, and suppression as designed states.
 - **Mixing cells** — — Separate materially different personas, problems, triggers, or offers.
 - **Ignoring infrastructure** — — Stop and fix domain or mailbox risk before raising volume.
+
+### deliverability-monitoring (`deliverability-monitoring`)
+
+- **Monitoring only bounce rate.** — Bounce rate tells you about list quality, not reputation. A domain can have 0% bounce rate and 100% spam placement. Always combine bounce tracking with spam placement testing and blacklist monitoring. Bounce rate is necessary but insufficient.
+- **Ignoring Google Postmaster Tools.** — Google delivers to approximately 50% of B2B inboxes. If you're not monitoring Google Postmaster Tools, you're flying blind on half your deliverability. Setup takes 5 minutes (DNS TXT verification). The data is free and authoritative — it comes directly from Google.
+- **Reacting instead of trending.** — Blacklistings don't happen instantly — complaint rates rise over days to weeks before listing. Monitoring trends (rising complaints, declining open rates by provider, increasing block rates) lets you intervene before blacklisting occurs. Set trend-based alerts, not just threshold-based ones.
+- **Treating all blacklists equally.** — Spamhaus SBL listing will cripple deliverability immediately. A listing on a minor blacklist with few downstream consumers may have zero impact. Prioritize remediation based on blacklist impact, not just listing count. Better to be on 3 minor blacklists than 1 Spamhaus listing.
+- **DMARC `p=reject` without understanding forwarding impact.** — Moving to `p=reject` before analyzing forwarding patterns will break legitimate email delivery through mailing lists, forwarding services, and some corporate email forwarding rules. Analyze DMARC reports for at least 30 days at `p=none` before considering stricter policies.
+- **Not isolating cold sending domains.** — Using the same domain for cold outreach and transactional email means a reputation hit from cold outreach takes down password resets, invoices, and product notifications. This is the single most common deliverability catastrophe. Always separate sending domains by purpose.
+- **Misdiagnosing low open rates.** — Low open rates can be caused by spam placement (invisible to open tracking), image blocking (open pixel doesn't load), Apple Mail Privacy Protection (pre-fetches all images, inflating open rates), or genuinely uninterested recipients. Cross-reference with click rates, reply rates, and seed-list tests to determine actual cause.
 
 ### domain-infrastructure (`domain-infrastructure`)
 
@@ -1415,7 +1540,7 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Underestimating switching costs.** — Migrating between platforms mid-campaign is painful. Data export/import, DNS reconfiguration, sequence recreation, and SDR retraining all take time. Plan migrations during natural pauses in outbound activity.
 - **Choosing Apollo for the database, not the sending.** — Apollo's B2B database is valuable, but using it for sending ties your deliverability to Apollo's shared infrastructure. Many teams use Apollo for prospecting and a dedicated sending platform (Smartlead/Instantly) for outreach — best of both worlds but double the cost.
 - **Ignoring CRM integration depth.** — "HubSpot integration" means different things on different platforms. Some do one-way push (sequence → CRM), others do bi-directional sync (CRM → sequence updates). If your workflow depends on CRM-driven sequence management, verify the integration depth before committing.
-- **Scaling linearly with per-sender pricing.** — Smartlead and Instantly charge per sender (mailbox). At 5 mailboxes, the difference between $33/sender and $37/sender is $20/month. At 50 mailboxes, it's $200/month and growing. Model the cost at your target scale, not your current scale.
+- **Scaling tiers without modeling volume/add-on costs.** — Smartlead and Instantly both include unlimited mailboxes on their base plans—pricing scales by active contact/lead limits, monthly send-volume tiers, and add-ons (such as dedicated IPs or extra seats), not per-mailbox fees. Model your cost at target lead/send volume, not just current tier. > *Compliance Note:* Platform guidance here is informational only and not legal advice, and Google/Yahoo (2024), Gmail Nov 2025, and Microsoft May 5, 2025 (`550 5.7.515`) bulk-sender auth/opt-out rules still apply at the domain level; see `docs/LEGAL_AND_COMPLIANCE.md`.
 - **Not testing deliverability before migrating.** — Before committing to a new platform, set up a test domain and mailbox, run it through warmup, and send test campaigns. Measure inbox placement across Google, Microsoft, Yahoo. Platform claims about deliverability may not match reality for your specific sending profile.
 - **Choosing Salesforge for AI copy without human review.** — AI-generated cold email copy varies widely in quality. For high-value personas (C-suite, enterprise), always have a human review and tune AI-generated copy. The AI is a starting point, not a final draft.
 
@@ -1432,6 +1557,15 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Skipping research.** — Building output without understanding the specific context. Fix: always gather required inputs before producing deliverables.
 - **Generic output.** — "Improve your process" without concrete steps. Fix: every recommendation must include a specific action, timeline, and owner.
 - **Missing framework citations.** — Advice without named authorities. Fix: ground every recommendation in a cited framework from a recognized authority.
+
+### partner-programs (`partner-programs`)
+
+- **Partners without enablement.** — A portal with "sign up here" generates signups and zero revenue. Partners need training, assets, deal registration, and someone to call when they're stuck. Fix: Don't launch until enablement is built.
+- **One-size-fits-all economics.** — 15% for an agency that closes the deal AND implements is too low. 25% for a referral partner who just makes an intro is too high. Fix: Economics vary by partner type and effort.
+- **No deal registration.** — Without deal reg, partners won't share pipeline (they'll get undercut by your direct team). Fix: Implement deal registration with clear protection windows as the FIRST piece of infrastructure.
+- **Too many partners, too little support.** — 50 signed partners with 0 dedicated PAM = 45 inactive partners. Fix: Cap at what you can support. 10 well-enabled partners produce more revenue than 100 shelf partners.
+- **Hiring a VP of Partnerships too early.** — If you're under $5M ARR, the founder is the partnerships team. A VP Partnerships at $2M ARR will build a program but can't generate enough revenue to justify the hire. Fix: Founder-led partnerships until $5-10M ARR with proven partner pipeline.
+- **Mixing partner types in one program.** — Agencies need different economics, training, and support than referral partners. A single "Partner Program" with one set of rules fits nobody. Fix: Separate programs (or sub-programs) per partner type.
 
 ### partnership-strategy (`partnership-strategy`)
 
@@ -1450,6 +1584,18 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Treating DevRel as lead gen.** — A DevRel team on an SDR quota loses credibility with developers. DevRel earns trust; sales closes.
 - **Confusing the user with the buyer.** — The developer recommends; the economic buyer signs. Enable the champion, sell the buyer (Verna/Bush hybrid).
 
+### devrel-strategy (`devrel-strategy`)
+
+- **Treating DevRel as "developer marketing with stickers."** — Optimizing for booth traffic and swag burns budget without moving Active Dev Users. *Fix:* Enforce the vanity-metric firewall and measure TTV and Revenue Influence.
+- **Sending traffic to broken quickstarts.** — Driving Discover traffic into a 40-minute broken onboarding flow wastes every campaign. *Fix:* Fix Learn → Build friction in Days 1–30 before scaling outreach.
+- **Writing high-level thought leadership instead of runnable code.** — Developers evaluate tools by copying snippets and checking edge cases. *Fix:* Pair every narrative with a working repo or executable quickstart.
+
+### free-tool-growth (`free-tool-growth`)
+
+- **Gating the tool behind a 5-field lead form before showing any result.** — Kills viral sharing and bounces >80% of search visitors. *Fix:* Show the interactive result immediately; soft-gate only exports or ongoing alerts.
+- **Building a cute calculator that attracts non-ICP students or consumers.** — High traffic with zero pipeline wastes engineering cycles. *Fix:* Weight ICP Adjacency 2x in the scoring matrix.
+- **Treating the tool as a one-off hackathon with no maintenance owner.** — Broken APIs and stale benchmarks hurt brand credibility. *Fix:* Lock an Engineering Owner and 6-month deprecation review date before writing code.
+
 ### freemium-optimization (`freemium-optimization`)
 
 - **Optimizing conversion rate instead of full-funnel customers-per-visit.** — A CC-gated trial shows 50%+ conversion but suppresses signup volume 4-6×; end-to-end customer count can be lower than freemium. Fix: always run the full-funnel math before declaring a model "better."
@@ -1463,7 +1609,33 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Freemium without conversion path** — — a free tier without a clear upgrade trigger is a cost center, not a growth engine.
 - **Blended metrics** — — PLG and sales-led metrics don't mix. Track separately.
 
+### signup-flow-cro (`signup-flow-cro`)
+
+- **Forcing hard email verification before letting the user see the app.** — Confirm-email walls drop 15–30% of signups to spam folders and tab abandonment. *Fix:* Grant immediate sandbox/session access and verify email asynchronously before external invites/exports.
+- **Asking for Company Size, Role, and Phone on step 1.** — Multi-field forms trigger Baymard abandonment. *Fix:* Capture Work Email + SSO on step 1, enrich company attributes via domain, and defer role/use-case to post-auth onboarding.
+- **Leaving full marketing navigation on the `/signup` page.** — High attention ratio leaks visitors back to pricing or blog pages. *Fix:* Strip header/footer navigation to achieve a 1:1 attention ratio.
+
 ## product-marketing
+
+### analyst-relations (`analyst-relations`)
+
+- **Pitching vaporware as GA** — Analysts penalize credibility severely if a "live" feature turns out to be 6 months from beta.
+- **Using a 35-slide sales deck for a 30-minute briefing** — Analysts want dense architecture, customer proof, and roadmap clarity in <=10 slides.
+- **Treating an Inquiry like a Briefing** — Wasting a paid 30-minute Inquiry slot reading slides forfeits the analyst's candid market feedback.
+- **Implying analyst endorsement** — Never claim Gartner, Forrester, or IDC "recommends" or "endorses" your product.
+
+### category-design-narrative (`category-design-narrative`)
+
+- **8-word mouthful category names** — If a buyer cannot say it in one breath on an earnings call or RFP, shorten it to 2–4 words.
+- **Naming a competitor as the Category Enemy** — Attack the legacy *way of working*, not a single vendor — otherwise you validate their category.
+- **Skipping trademark clearance until after launch** — Rebranding a category name 6 months post-launch destroys SEO and analyst momentum.
+- **Spreading launch budget evenly over 12 months** — Concentrate energy into a 90-day lightning strike anchored by one flagship POV asset.
+
+### comparison-pages (`comparison-pages`)
+
+- **100% green checkmarks for Us, 100% red Xs for Competitor.** — Buyers immediately distrust biased tables and bounce back to Reddit/G2. *Fix:* Explicitly state where the competitor wins.
+- **Publishing outdated competitor pricing without a verification date.** — Stale pricing undermines trust and creates deceptive-advertising risk. *Fix:* Stamp `Pricing verified as of YYYY-MM-DD` with public URLs.
+- **Making unsubstantiated claims ("10x faster," "never fails").** — Violates FTC Section 5 substantiation standards. *Fix:* Replace superlatives with dated benchmarks or scoped customer metrics.
 
 ### customer-research (`customer-research`)
 
@@ -1472,6 +1644,22 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Leading with the product.** — The interview becomes validation theater. Fix: begin with the struggling moment and current alternative.
 - **Producing a research deck nobody uses.** — Insight decays without operational ownership. Fix: attach every finding to a decision, owner, and downstream artifact.
 - **Quote laundering.** — Removing source context makes evidence look more universal than it is. Fix: retain cohort, date, situation, and permission metadata.
+
+### launch-planning (`launch-planning`)
+
+- **Launch without pre-launch.** — Showing up on launch day with no audience, no partners, and no press list is publishing, not launching. Fix: 6 weeks pre-launch for Tier 1. 70% of effort is pre-launch.
+- **One channel only.** — Product Hunt without email, social, partners, and press reaches 10% of your potential audience. Fix: Activate minimum 8 channels for Tier 1 launches.
+- **No launch narrative.** — "We launched a new feature" is not news. "The old way of X is dead — here's the new way" is a launch. Fix: Write the Raskin strategic narrative before writing anything else.
+- **Poor Product Hunt execution.** — Launching at 9am with no first-hour supporters and a generic first comment = page 3 of PH, 10 upvotes. Fix: Launch at midnight PST, line up 20+ supporters, write a compelling first comment story.
+- **No post-launch follow-up.** — Traffic spikes and disappears in 48 hours. If you don't have retargeting, email sequences, and follow-up content ready, you'll capture 5% of the value. Fix: Build post-launch sequences during pre-launch. They go live automatically.
+- **Measuring the wrong things.** — Upvotes and pageviews feel good but don't pay bills. Fix: Measure pipeline and revenue. Content → signup → demo → close. Launch is a GTM motion, not a vanity contest.
+
+### message-testing (`message-testing`)
+
+- **Testing multi-variable rewrites at once.** — Changing headline, layout, pricing, and CTA simultaneously makes it impossible to know what moved the score. *Fix:* Lock design and CTA; test one narrative axis per variant.
+- **Polling internal teams or generic crowds.** — Colleagues know your internal jargon; consumer panels do not feel the B2B pain. *Fix:* Enforce role, company-size, and workflow screener gates.
+- **Collapsing clarity and persuasion into one score.** — A headline can be crystal clear yet irrelevant, or exciting yet unbelievable. *Fix:* Score Comprehension, Relevance, and Believability independently.
+- **Shipping clever slogans over buyer vocabulary.** — Abstract metaphors fail the 5-Second Test. *Fix:* Pull exact nouns and verbs from VoC message mining.
 
 ### win-loss-analysis (`win-loss-analysis`)
 
@@ -1620,6 +1808,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Pitching to one persona in a room of five.** — The CTO and the VP Sales care about different things. Acknowledge all stakeholders.
 - **No clear differentiator moment.** — If the prospect can't name one thing only you do after the demo, you failed to differentiate.
 
+### meddpicc-qualification (`meddpicc-qualification`)
+
+- **Confusing a Coach with a Champion** — A friendly user who likes the demo but cannot get you in front of the Economic Buyer is a Coach, not a Champion.
+- **Empty Paper Process until week of close** — Legal, InfoSec, and Procurement routinely add 3–6 weeks; map them before Proposal.
+- **Rep-invented ROI metrics** — Never mark Metrics `Confirmed` using vendor benchmark math the buyer has not validated.
+- **Advancing stages on activity** — "Demo completed" is an activity, not buyer-evidenced Decision Criteria confirmation.
+
 ### meeting-prep (`meeting-prep`)
 
 - **MEDDICC as a discovery script.** — Running all seven dimensions on a first call feels like an audit. Fix: SPICED first; MEDDICC scores build over calls.
@@ -1627,6 +1822,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Vendor-defined Metrics.** — "You'll save 30%" is not M=2. Fix: buyer must name the KPI and baseline.
 - **Ignoring status quo as Competition.** — "No competitors" still has a competitor: do nothing. Fix: always assess status quo.
 - **SPICED and MEDDICC in separate silos.** — Reps capture Impact in SPICED notes but leave Metrics blank. Fix: Impact field populates Metrics in CRM.
+
+### mutual-action-plans (`mutual-action-plans`)
+
+- **One-sided "Seller Action Plan"** — Listing only rep tasks turns the MAP into a nag list; buyers must co-own every approval step.
+- **Sequential legal + security when they can run in parallel** — Launch InfoSec and Legal redlines concurrently to save 2–3 weeks.
+- **Signature date before PO issuance** — Enterprise procurement often requires an approved PO before DocuSign signature; model PO issuance explicitly.
+- **Stale MAPs** — A MAP not confirmed with the buyer in the last 14 days is fiction; always stamp `Last Confirmed Date`.
 
 ### objection-handling (`objection-handling`)
 
@@ -1660,6 +1862,13 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **No talk tracks in battlecards.** — A feature comparison table without language the rep can actually say in a call isn't a battlecard — it's a reference doc.
 - **Assets nobody can find.** — PDFs buried in a Drive folder. Build a single access point (Notion, SharePoint, dedicated Slack channel).
 - **Static assets.** — Enablement degrades monthly. Schedule quarterly reviews to update metrics, add new competitors, and retire stale decks.
+
+### solutions-engineering-pov (`solutions-engineering-pov`)
+
+- **Provisioning before criteria are signed** — Never spin up a trial tenant until the Buyer Technical Owner agrees in writing to the Pass/Fail rules.
+- **Missing non-goals** — Without explicit exclusions, buyers treat the POV as free custom implementation.
+- **Testing production PII in a trial** — Always mandate synthetic or masked datasets unless full InfoSec clearance is complete.
+- **No Decision Meeting on the calendar at kickoff** — If the readout isn't booked on Day 1, the POV drifts past End Date.
 
 ### transparency-selling (`transparency-selling`)
 

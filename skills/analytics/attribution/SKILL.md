@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: analytics
   tags: [attribution, multi-touch, utm, roi, channel, marketing-analytics, campaign-roi]
   related_skills: [campaign-analytics, gtm-metrics, pipeline-management, crm-integration]
@@ -47,14 +47,14 @@ This skill draws from the following established methodologies:
 
 - **Full Circle Insights (Salesforce-native)** — Attribution built inside the CRM rather than appended to it. The implicit criticism of marketing-platform-first attribution is that it misses sales touches. Full Circle captures both marketing and sales activity within the CRM.
 
-- **Google Analytics — Attribution Models** — The most accessible attribution implementation, now with data-driven attribution as the default in GA4. Google's shift from rules-based to machine-learning-based attribution reflects the industry trend toward algorithmic models.
+- **Google Analytics — Attribution Models** — The most accessible attribution implementation, now with algorithmic attribution as the default in GA4. Google's shift from rules-based to machine-learning-based attribution reflects the industry trend toward algorithmic models.
 
 - **DreamData — B2B Attribution** — Account-based attribution for companies where multiple stakeholders influence a deal. Critical distinction: person-level attribution credits the individual who converted; account-level attribution distributes credit across the buying group.
 
 ## Prerequisites
 
 - CRM data with opportunity records including: create date, close date, deal amount, primary campaign source (HubSpot, Salesforce, or Attio)
-- Marketing platform data with touch history: email opens, clicks, form fills, content downloads, webinar attendance, ad clicks (Marketo, HubSpot, Pardot, or GA4)
+- Marketing platform data with touch history: email opens, clicks, form fills, content downloads, webinar attendance, ad clicks (Marketo, HubSpot, Marketing Cloud Account Engagement (Pardot), or GA4)
 - Sales activity data: calls, emails, meetings logged on opportunities (CRM activity history)
 - UTM-tagged URLs across all marketing channels (website, ads, email, social, partner)
 - Cost data by channel: total spend per channel per period for ROI calculation
@@ -182,7 +182,7 @@ Build and compare multiple attribution models:
 **Model 7 (Advanced): Custom Weighted / Algorithmic Attribution**
 - Use machine learning (Shapley values, Markov chains) to determine touch weights from historical data.
 - Best for: companies with 500+ closed-won deals and reliable touch data.
-- Available in: Google Analytics 4 (data-driven attribution), Bizible, DreamData, CaliberMind.
+- Available in: Google Analytics 4 (algorithmic attribution), Bizible, DreamData, CaliberMind.
 - If implementing custom: use logistic regression with conversion as the dependent variable and touch channel counts as independent variables to estimate channel coefficients.
 
 ### Phase 5: Model Comparison and Selection
@@ -351,7 +351,7 @@ Before delivering, verify:
 
 6. **Attribution windows too short or too long.** Too short: you miss early-stage touches that educated the buyer (especially for long sales cycles). Too long: you credit touches from 18 months ago that are no longer relevant. Set the window based on your actual sales cycle data (90th percentile time from first touch to close for won deals).
 
-7. **Treating attribution as a one-time setup.** Attribution models should be reviewed quarterly. Channel mix changes, buyer behavior evolves, campaign types shift. A model built on 2023 data may be wrong for 2024. Schedule quarterly model reviews.
+7. **Treating attribution as a one-time setup.** Attribution models should be reviewed quarterly. Channel mix changes, buyer behavior evolves, and campaign types shift—a model calibrated more than 90 days ago can drift quickly. Schedule a 90-day recalibration review.
 
 ## Execution Artifacts
 

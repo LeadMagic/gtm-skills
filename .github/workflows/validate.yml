@@ -20,12 +20,12 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
 
@@ -34,20 +34,9 @@ jobs:
           node --check scripts/validate-skills.js
           node --check scripts/generate-indexes.js
           node --check scripts/generate-pitfalls-index.js
-          python3 -m py_compile \
-            scripts/audit-artifacts.py \
-            scripts/audit-checkers.py \
-            scripts/generate-skills-lock.py \
-            scripts/harden-check-output.py \
-            scripts/install-tui.py \
-            scripts/materialize-shared-references.py \
-            scripts/public-repo-audit.py \
-            scripts/audit-references.py \
-            scripts/strip-commit-trailers.py \
-            scripts/check-commit-attribution.py \
-            scripts/fix-decoration-authority.py \
-            scripts/fix-weak-skill-artifacts.py \
-            scripts/sync-execution-artifacts.py
+          node --check scripts/lib/compatibility.js
+          python3 -m py_compile scripts/*.py
+          bash -n install.sh cc-gtm scripts/*.sh scripts/lib/*.sh .githooks/*
 
       - name: Block agent co-author commit trailers
         run: python3 scripts/check-commit-attribution.py

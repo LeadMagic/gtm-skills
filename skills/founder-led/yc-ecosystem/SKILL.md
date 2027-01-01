@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [yc, y-combinator, startup-school, accelerator, fundraising, demo-day, paul-graham]
   related_skills: [fundraising-strategy, co-founder-dynamics, building-saas, solo-founder-gtm, pitch-deck-builder, first-hires-playbook]
@@ -172,7 +172,7 @@ questions crisply, you're not ready to build a company.
 
 ## YC Standard Deal
 
-**Current standard deal (as of 2025):**
+**Current standard deal (verify current YC standard deal terms):**
 - $125,000 for 7% equity (uncapped SAFE, MFN clause)
 - Additional $375,000 uncapped SAFE with MFN (invested at next round terms)
 - Total: $500,000 in funding

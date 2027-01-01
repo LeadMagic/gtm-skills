@@ -9,7 +9,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: automation
   tags: [api, enrichment, automation, pipelines, data-quality]
   related_skills: [waterfall-enrichment, data-enrichment-strategy, crm-integration, campaign-analytics]

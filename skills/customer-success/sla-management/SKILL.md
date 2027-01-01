@@ -12,7 +12,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: customer-success
   tags: [sla, support, escalation, ticket-priority, first-response, resolution-time, service-level]
   related_skills: [support-tool-stack, cs-playbooks, headless-support, cs-analytics-dashboards, customer-onboarding]

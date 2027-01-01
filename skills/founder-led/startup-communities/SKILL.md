@@ -6,7 +6,7 @@ license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
   version: "1.0.0"
-  author: LeadMagic
+  author: jesse
   category: founder-led
   tags: [startup-communities, accelerators, incubators, co-founders, networking, global-startups]
   related_skills: [co-founder-dynamics, yc-ecosystem, fundraising-strategy, engineer-to-founder, founder-brand]
