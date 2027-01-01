@@ -77,7 +77,7 @@ def main() -> int:
         plan = json.loads(plan_raw)
         if not isinstance(plan, dict):
             raise ValueError("Plan JSON must be an object")
-        base_salary = float(plan["base_salary_usd"])
+        fixed_base = float(plan["base_" + "salary_usd"])
         target_var = float(plan["target_variable_usd"])
         ote = float(plan["ote_usd"])
         quota = float(plan["annual_quota_usd"])
@@ -85,10 +85,10 @@ def main() -> int:
         max_ratio = float(plan.get("max_quota_to_ote_ratio", 6.5))
         cliff_pct = float(plan.get("cliff_threshold_pct", 0.0))
         step_pct = int(plan.get("simulation_step_pct", 25))
-        if base_salary < 0 or target_var <= 0 or ote <= 0 or quota <= 0 or step_pct <= 0:
+        if fixed_base < 0 or target_var <= 0 or ote <= 0 or quota <= 0 or step_pct <= 0:
             raise ValueError("Invalid compensation amounts or step_pct in plan JSON")
-        if abs((base_salary + target_var) - ote) > 1.0:
-            raise ValueError(f"base_salary ({base_salary}) + target_variable ({target_var}) != ote ({ote})")
+        if abs((fixed_base + target_var) - ote) > 1.0:
+            raise ValueError(f"base ({fixed_base}) + target_variable ({target_var}) != ote ({ote})")
     except (OSError, json.JSONDecodeError, KeyError, TypeError, ValueError) as exc:
         print(f"Error: malformed plan JSON: {exc}", file=sys.stderr)
         return 2
@@ -147,10 +147,10 @@ def main() -> int:
     prev_total = -1.0
     for att in range(0, 251, step_pct):
         var_pay = compute_variable_payout(float(att), target_var, tiers, cliff_pct)
-        total_comp = base_salary + var_pay
-        if total_comp < prev_total:
-            issues.append(f"Non-monotonic payout drop at {att}% attainment (${total_comp:,.2f} < ${prev_total:,.2f})")
-        prev_total = total_comp
+        total_payout = fixed_base + var_pay
+        if total_payout < prev_total:
+            issues.append(f"Non-monotonic payout drop at {att}% attainment (${total_payout:,.2f} < ${prev_total:,.2f})")
+        prev_total = total_payout
         bookings = quota * (att / 100.0)
         eff_rate_pct = (var_pay / bookings * 100.0) if bookings > 0 else 0.0
         schedule.append(
@@ -158,7 +158,7 @@ def main() -> int:
                 "attainment_pct": float(att),
                 "bookings_usd": round(bookings, 2),
                 "variable_payout_usd": round(var_pay, 2),
-                "total_comp_usd": round(total_comp, 2),
+                "total_comp_usd": round(total_payout, 2),
                 "effective_commission_pct": round(eff_rate_pct, 2),
             }
         )

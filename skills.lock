@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "repository": "LeadMagic/gtm-skills",
-  "generated_at": "2027-01-01T03:53:33+00:00",
+  "generated_at": "2027-01-01T03:56:53+00:00",
   "total_skills": 254,
   "total_files": 1767,
   "file_counts": {
@@ -8562,8 +8562,8 @@
       "kind": "scripts"
     },
     "skills/management-leadership/sales-team-building/scripts/comp-payout-simulator.py": {
-      "sha256": "31d2fa66d8101d435b28494e6570430b97430c5a7cb7bc06ae1ec4debcfc80ea",
-      "size_bytes": 8265,
+      "sha256": "c440f252ab923fa1378022c228721e1a3ec22b4406386422778d64144f117354",
+      "size_bytes": 8268,
       "kind": "scripts"
     },
     "skills/management-leadership/sales-team-building/templates/output-template.md": {
