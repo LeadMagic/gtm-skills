@@ -1,0 +1,10 @@
+lead_id,email,fit_tier,event_key,event_date,click_delay_sec
+L-1001,sarah@acmelogistics.com,A,demo_request,2026-12-28,45
+L-1001,sarah@acmelogistics.com,A,pricing_page_view,2026-12-29,12
+L-1002,mark@northstar.io,B,pricing_page_view,2026-12-20,30
+L-1002,mark@northstar.io,B,case_study_download,2026-12-24,18
+L-1002,mark@northstar.io,B,webinar_attended,2026-12-29,60
+L-1003,bot@scanner-test.com,A,pricing_page_view,2026-12-30,1
+L-1003,bot@scanner-test.com,A,email_open,2026-12-30,0
+L-1004,alex@gmail.com,D,demo_request,2026-12-29,25
+L-1005,rival@competitor.com,A,competitor_domain,2026-12-25,10

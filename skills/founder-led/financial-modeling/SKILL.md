@@ -464,6 +464,8 @@ Before delivering, verify:
 - `references/bookings-billings-revenue-matrix.md` — cash vs committed ARR
 - `references/unit-economics-exit-bridge.md` — LTV/NRR/EBITDA → valuation multiple bridge
 **Cross-skill (journey / exit):** `gtm-spend-management` (vendor budget) · `saas-metrics-calculator` (MRR bridge) · `saas-outcomes/references/journey-stage-gates.md`, `saas-outcomes/references/bootstrap-founder-playbook.md`, `saas-outcomes/templates/bootstrap-capital-plan.md`, `saas-outcomes/templates/journey-planning-worksheet.md`, `saas-outcomes/references/valuation-multiples.md`, `exiting-company/templates/valuation-sensitivity-table.md`, `exiting-company/templates/earn-out-term-sheet-review.md`, `exiting-company/references/negotiating-earn-out.md`, `exiting-company/references/buyer-readiness-checklist.md`, `saas-metrics-calculator/references/metric-definitions-exit-weight.md`, `references/benchmark-reconciliation.md`
+- `references/force-management-playbook.md` — Supporting execution artifact
+- `references/meritech-saas-benchmarks.md` — Supporting execution artifact
 
 ## ⚠️ Disclaimer
 

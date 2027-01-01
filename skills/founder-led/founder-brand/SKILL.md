@@ -193,6 +193,7 @@ calendar, audience growth plan, media pitch list, and voice guidelines.
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
 - `references/adam-robinson-founder-brand.md` — Adam Robinson (RB2B) founder-led LinkedIn playbook
+- `references/jessie-lizak-linkedin-live.md` — Supporting execution artifact
 
 ## Related Skills
 

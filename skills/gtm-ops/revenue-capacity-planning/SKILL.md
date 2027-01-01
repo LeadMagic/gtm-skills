@@ -113,6 +113,13 @@ Deliver a structured markdown model matching `templates/output-template.md`:
 - `references/framework-notes.md` — Synthesis of Ignacio PEAS/FAST, Diorio & Hummel, Santa Elena, Roberge, and Kellogg
 - `templates/output-template.md` — Capacity model, pipeline bridge, territory, and PEAS scorecard shell
 - `scripts/check-output.py` — Executable validator enforcing ramp + attainment + attrition haircuts, pipeline bridge, and all 4 PEAS pillars
+- `scripts/fixtures/fail-hollow-skeleton.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-peas.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-pipeline-bridge.md` — Supporting execution artifact
+- `scripts/fixtures/fail-naive-headcount-quota.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
+- `scripts/territory-quota-planner.py` — Supporting execution artifact
+- `assets/territory-balance-sheet.csv` — Supporting execution artifact
 
 ## Related Skills
 

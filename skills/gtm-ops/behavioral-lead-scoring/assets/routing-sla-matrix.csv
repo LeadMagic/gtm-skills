@@ -1,0 +1,9 @@
+fit_tier,min_behavior_score,max_behavior_score,routing_bucket,sla_minutes,owner_queue
+A,65,9999,MQL-FastTrack,5,Enterprise-SDR-Pod
+A,40,64,MQL-Standard,240,Enterprise-SDR-Pod
+A,0,39,Nurture,0,Marketing-Nurture
+B,65,9999,MQL-FastTrack,5,MidMarket-SDR-Pod
+B,40,64,MQL-Standard,240,MidMarket-SDR-Pod
+B,0,39,Nurture,0,Marketing-Nurture
+C,0,9999,Nurture,0,Marketing-Nurture
+D,0,9999,Disqualified,0,Suppression-Pool

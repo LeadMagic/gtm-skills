@@ -116,9 +116,9 @@ Produce a forecast pack containing:
 
 - `references/framework-notes.md` — methodology sources and calculation rules
 - `templates/output-template.md` — complete forecast pack
+- `scripts/check-output.py` — forecast-pack completeness validator
 - `templates/forecast-model.csv` — opportunity and scenario model schema
 - `templates/inspection-agenda.md` — weekly evidence-review agenda
-- `scripts/check-output.py` — forecast-pack completeness validator
 
 ## Related Skills
 

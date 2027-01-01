@@ -1,58 +1,28 @@
 # Fundraising Strategy — Framework Notes
 
-Operational reference for `fundraising-strategy` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Jason Lemkin (SaaStr), Christoph Janz (Point Nine SaaS Napkin), Brad Feld (*Venture Deals*), Mark Suster, Rob Walling, Tyler Tringas, and Samir Kaji.
 
-## Framework-to-Decision Mapping
+## 1. Point Nine SaaS Napkin & SaaStr ARR Thresholds
 
-- **Jason Lemkin (SaaStr).** 3x YoY at seed; burn multiple gates at A/B;
-VP Sales hiring ~$2M ARR.
-- **Christoph Janz (Point Nine).** ARR napkin — stage-appropriate growth expectations.
-- **David Skok.** Unit economics before scale — LTV:CAC, payback.
-- **Rob Walling (TinySeed).** Bootstrap-first path; raise from strength at $1–2M ARR.
-- **Brad Feld — Venture Deals.** Term sheet mechanics (not valuation advice).
-Load `references/vc-milestone-gates.md` for round-by-round metric gates.
-**Investor diligence:** Present **committed ARR bridge** (not bookings TCV) aligned with
-`references/saas-mrr-accounting-nuances.md`. Clean books handoff → `references/saas-tax-founder-awareness.md`.
-Annual budget scenario → `references/gtm-budget-playbook.md` + `financial-modeling`.
+Fundraising benchmarks are binary—either your metrics clear the stage bar or you are raising on narrative alone:
 
-## Process & Threshold Guardrails
+| Round | Typical ARR Floor | YoY Growth Target | NRR Floor | Burn Multiple Ceiling |
+|---|---|---|---|---|
+| **Pre-Seed / Seed** | `$0 – $400K` ARR | `15%–20% MoM` (early) | `>= 95%` | `< 2.5x` |
+| **Series A** | `$1.5M – $3.0M` ARR | `2.5x – 3.0x YoY` | `>= 105%` | `< 1.8x` |
+| **Series B** | `$6.0M – $12.0M` ARR | `2.0x – 2.5x YoY` | `>= 110%` | `< 1.5x` |
 
-- **Phase 1: Preparation (4-6 weeks before first meeting)**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Pitch deck** (12-15 slides, see pitch-deck-builder skill for structure)
-- 2. **Financial model** (3-year projections, unit economics, hiring plan)
-- 3. **Data room** (incorporation docs, cap table, customer contracts, financials, team bios, product roadmap)
-- 4. **Target investor list** (20-50 funds, researched for fit)
-- 5. **Warm introductions** (no cold emailing VCs — find mutual connections)
-- **Phase 2: Pipeline Building (Weeks 1-2 of active raise)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: The First Meeting (30 min)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: The Process (Weeks 3-8)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Term Sheet Evaluation**: Follow the phase sequence and verify inputs before advancing.
+## 2. Capital Path Decision: Venture vs. Bootstrap / Shared Earnings
 
-## Common Pitfalls to Prevent
+- **Venture Path (Feld / Suster):** Choose only when TAM `>= $1B+` and winner-take-most speed requires front-loaded R&D/GTM burn. Run a tight **6–8 week parallel process** (`30–40` targeted partner intros), never a 6-month trickle.
+- **Bootstrap / Calm Path (Walling / Tringas):** Retain `80%–100%` equity when ACV supports profitable growth (`LTV:CAC >= 5x`, `Payback <= 6m`). Use Rob Walling's **Stair-Step Method** (small profitable tool -> recurring SaaS) or revenue-based / shared-earnings structures if avoiding dilution.
 
-1. **Fundraising before you're ready.** If growth is under 10% MoM and retention
-2. **Taking the first term sheet.** Unless it's from your dream investor with
-3. **Over-raising on SAFEs.** Multiple SAFE rounds with escalating caps create a
-4. **Neglecting the partner meeting.** First meeting is screening. Partner meeting
-5. **Announcing before money hits the bank.** Term sheets fall through. Wires can
+## 3. Brad Feld — Term Sheet Guardrails
 
-## Artifact Quality Criteria
+Optimize for **clean terms** over vanity valuation: `1x` non-participating liquidation preference, broad-based weighted-average anti-dilution, standard `4-year` vesting with `1-year` cliff, and balanced board governance. Reject `2x+` participating preferred or aggressive full-ratchet clauses.
 
-- [ ] Output matches the user's stated request
-- [ ] Named frameworks or sources are reflected in the recommendation
-- [ ] The deliverable is specific enough for an agent to execute
-- [ ] Any assumptions, risks, or dependencies are explicit
-- [ ] No unsupported claims, invented facts, or private/internal references are included
+## Operational Audit & Execution Checklist (`fundraising-strategy`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/benchmark-reconciliation.md` | Domain reference material |
-| Deep-dive reference | `references/gtm-budget-playbook.md` | Domain reference material |
-| Deep-dive reference | `references/saas-mrr-accounting-nuances.md` | Domain reference material |
-| Deep-dive reference | `references/saas-tax-founder-awareness.md` | Domain reference material |
-| Deep-dive reference | `references/vc-milestone-gates.md` | Domain reference material |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Jason Lemkin (SaaStr).** 3x YoY at seed; burn multiple gates at A/B;; **Christoph Janz (Point Nine).** ARR napkin — stage-appropriate growth expectations.; **David Skok.** Unit economics before scale — LTV:CAC, payback.) and hands off cleanly to `financial-modeling, investor-updates, pitch-deck-builder, pricing-strategy, equity-management, saas-outcomes, saas-metrics-calculator, vc-outreach` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

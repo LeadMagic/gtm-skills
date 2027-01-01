@@ -461,6 +461,11 @@ This skill includes lightweight artifacts the agent can load on demand:
 - `references/gtm-lifecycle-stages.md` — 7-stage index + Bowtie
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
 **Cross-skill (exit/valuation):** `saas-metrics-calculator/references/metric-definitions-exit-weight.md`, `financial-modeling/references/unit-economics-exit-bridge.md`, `saas-outcomes/references/exit-metrics-matrix.md`
+- `references/activation-playbook.md` — Supporting execution artifact
+- `references/benchmark-reconciliation.md` — Supporting execution artifact
+- `references/dharmesh-shah-hubspot-inbound.md` — Supporting execution artifact
+- `references/force-management-playbook.md` — Supporting execution artifact
+- `references/meritech-saas-benchmarks.md` — Supporting execution artifact
 
 ## Related Skills
 

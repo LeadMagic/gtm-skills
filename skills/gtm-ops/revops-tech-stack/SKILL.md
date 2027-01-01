@@ -275,6 +275,7 @@ Before delivering, verify:
 - `gtm-operations/references/gtm-project-management-playbook.md` — Tool rollout milestones
 - `templates/stack-audit-scorecard.md` — Tool inventory worksheet
 - `templates/target-state-architecture.md` — Category-owner target stack
+- `references/gtm-security-hygiene-basics.md` — Supporting execution artifact
 
 ## Related Skills
 

@@ -105,6 +105,7 @@ Before delivering, verify:
 - `scripts/check-output.py` — local checklist validator for required sections
 This skill includes lightweight artifacts the agent can load on demand:
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
+- `references/lars-nilsson-absd.md` — Supporting execution artifact
 
 ## Implementation Depth
 

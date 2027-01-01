@@ -1,53 +1,31 @@
-# Ai Sdr Setup — Framework Notes
+# AI SDR Setup — Framework Notes
 
-Operational reference for `ai-sdr-setup` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Anthropic tool-use guardrails, ColdIQ signal-to-action routing, Winning by Design Bowtie, and Justin Michael's Sales Borg semi-automation model.
 
-## Framework-to-Decision Mapping
+## 1. Human+Machine Division (Justin Michael — Sales Borg & Semi-Automation Ceiling)
 
-### Anthropic — Tool Use and Human-in-the-Loop Patterns
-AI agents should be given constrained tools, clear success criteria, and explicit approval gates for external actions. For SDR work, drafts can be automated, but sending, CRM mutation, and sequence enrollment need controls.
-### ColdIQ — Signal-to-Action Routing
-ColdIQ's automation patterns map observed signals to deterministic plays: hiring signal → hiring-specific sequence, funding signal → expansion or scale message, job change → champion-tracking play. AI SDRs work best when the routing is deterministic and the writing is assisted.
-### Winning by Design — Bowtie Revenue Model
-Outbound is only one stage of the revenue bowtie. AI SDRs should optimize for qualified pipeline and customer fit, not raw activity volume. The handoff to AE and CS must preserve context.
-### 11x / Artisan / AiSDR / Jason AI — AI SDR Category Patterns
-AI SDR platforms converge around the same operating model: data input, account/contact research, sequence generation, reply classification, and human handoff. Vendor choice matters less than workflow control.
-### Justin Michael — Sales Borg (*Tech-Powered Sales*)
-Michael's first book frames outbound automation as **semi-automation**, not full replacement: machines handle data, triggers, cadence execution, and A/B tests; humans handle empathy, referrals, strategic accounts, and all high-stakes replies. RevOps **orchestrates bots** — CRM, enrichment, and SEP must sync with suppression governance. AI SDR pilots should mirror this split: automate Tier 1–2 workflow steps, keep humans on send approval (week 1), positive replies, pricing, and legal threads. Part III caveat: bots can replace humans for commodity buying, not complex B2B value selling. Playbook → `cold-email-strategy/references/justin-michael-sales-borg.md`.
+AI SDRs fail when deployed as unconstrained autonomous reps. Enforce the **Semi-Automation Split**:
 
-## Process & Threshold Guardrails
+| Workflow Step | Machine Responsibility | Human Responsibility | Guardrail |
+|---|---|---|---|
+| **Signal & Research** | Aggregate funding, hiring, tech-stack, job-change signals | Approve signal-to-segment ICP rules | Zero unverified enrichment fields in copy |
+| **Message Drafting** | Generate signal-referenced first draft | Week-1 100% send approval; spot-check 20% thereafter | Block generic flattery & hallucinated case studies |
+| **Reply Handling** | Classify intent (Positive / Objection / OOO / Unsub) | Handle all positive, pricing, legal, and referral replies | Hard-stop AI auto-reply on any multi-question thread |
+| **CRM & Suppression** | Log touches, enforce DNC/opt-out lists | Own stage progression & AE handoff | Global suppression check prior to every send |
 
-- **Phase 1: Scope the Pilot (Day 0)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Configure Data Inputs (Day 1-2)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Build Signal-to-Action Rules (Day 2-3)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Set Guardrails (Day 3-4)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Pilot and QA (Week 1-2)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 6: Controlled Scale (Week 3-4)**: Follow the phase sequence and verify inputs before advancing.
+## 2. Pilot Scope & Kill Gates (11x / Artisan / AiSDR / Jason AI)
 
-## Common Pitfalls to Prevent
+Never launch an AI SDR across your entire TAM on Day 1:
 
-1. **Starting with auto-send.** AI can produce plausible but wrong copy. Fix: draft-only pilot first.
-2. **Mixed ICP pilot.** SMB, mid-market, and enterprise require different messages. Fix: one segment per pilot.
-3. **No suppression logic.** Agents can accidentally contact customers, competitors, or opted-out contacts. Fix: suppression check before every sequence enrollment.
-4. **Measuring only activity.** Emails sent is not success. Fix: track positive replies, meetings, bad-draft rate, and human override rate.
-5. **No handoff map.** Agents keep replying when a human should intervene. Fix: hard handoff on positive intent, pricing, security, procurement, or legal.
-6. **Unverified personalization.** AI invents reasons to reach out. Fix: require source URL or evidence for every personalized claim.
+| Pilot Gate | Minimum Sample | Pass Threshold | Kill / Pause Trigger |
+|---|---|---|---|
+| **Deliverability Health** | First `500` sends | Bounce `< 2.0%`, spam `< 0.1%` | Pause immediately if bounce `> 3.0%` |
+| **Draft QA Score** | `50` sampled drafts | `>= 90%` factual accuracy, zero banned claims | Halt auto-send until prompt/data fixed |
+| **Positive Reply Rate** | `1,000` delivered contacts | `>= 1.2%` positive/meeting-intent reply | Rewrite signal-angle if `< 0.5%` |
 
-## Artifact Quality Criteria
+## 3. ColdIQ Deterministic Signal-to-Action Routing
 
-- [ ] Pilot is limited to one ICP segment
-- [ ] Human review gates are explicit
-- [ ] Suppression and compliance rules are included
-- [ ] Every trigger requires source evidence
-- [ ] Handoff rules cover positive replies, objections, pricing, security, and legal topics
-- [ ] Metrics include quality and safety, not just volume
-- [ ] No autonomous send access is recommended before QA passes
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/justin-michael-sales-borg.md` | Domain reference material |
+Route observed signals into constrained, pre-approved playbooks rather than open-ended prompts:
+- **Job Change (Champion):** Route to 3-step warm-alumni sequence with AE CC'd.
+- **Hiring Surge (`>= 3` ICP roles):** Route to capacity/efficiency angle referencing exact open reqs.
+- **Pricing/Docs Intent:** Route to human SDR within `< 15 min`—do not leave high-intent inbound solely to async AI cadences.

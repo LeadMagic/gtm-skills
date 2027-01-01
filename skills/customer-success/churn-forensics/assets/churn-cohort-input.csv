@@ -1,0 +1,8 @@
+account_id,cohort_channel,sales_rep,discount_band,onboarding_cohort,contract_term,begin_arr,expansion_arr,contraction_arr,churn_arr,end_arr,raw_reason,normalized_root_cause,is_voluntary,is_avoidable
+ACC-01,Inbound,Rep-A,0-10%,2026-Q1,Annual,120000,20000,0,0,140000,Retained,Retained,false,false
+ACC-02,Outbound,Rep-B,>25%,2026-Q1,Annual,60000,0,0,60000,0,Budget,Value Gap / Low Adoption,true,true
+ACC-03,Outbound,Rep-B,>25%,2026-Q2,Monthly,30000,0,0,30000,0,Setup Stalled,Poor Onboarding,true,true
+ACC-04,Inbound,Rep-A,11-25%,2026-Q2,Annual,90000,0,10000,0,80000,Seat Reduction,Contraction - Downsize,true,true
+ACC-05,Partner,Rep-C,0-10%,2026-Q1,Multi-Year,150000,15000,0,0,165000,Retained,Retained,false,false
+ACC-06,Inbound,Rep-C,11-25%,2026-Q2,Annual,50000,0,0,50000,0,Budget - Layoffs,Macro / Downsizing,true,false
+ACC-07,Outbound,Rep-B,0-10%,2026-Q2,Annual,40000,0,0,40000,0,Card Failed,Involuntary Payment Failure,false,true

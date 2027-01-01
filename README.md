@@ -2,11 +2,11 @@
 
 <img src="assets/leadmagic.svg" width="64" height="64" alt="LeadMagic logo">
 
-[![skills.sh](https://img.shields.io/badge/skills.sh-LeadMagic%2Fgtm--skills-111111)](https://skills.sh/LeadMagic/gtm-skills) [![Skills](https://img.shields.io/badge/skills-244-blue)](skills/) [![Categories](https://img.shields.io/badge/categories-25-green)](skills/) [![Release](https://img.shields.io/github/v/release/LeadMagic/gtm-skills)](https://github.com/LeadMagic/gtm-skills/releases) [![CI](https://github.com/LeadMagic/gtm-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/LeadMagic/gtm-skills/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE) [![Stars](https://img.shields.io/github/stars/LeadMagic/gtm-skills?style=social)](https://github.com/LeadMagic/gtm-skills)
+[![skills.sh](https://img.shields.io/badge/skills.sh-LeadMagic%2Fgtm--skills-111111)](https://skills.sh/LeadMagic/gtm-skills) [![Skills](https://img.shields.io/badge/skills-254-blue)](skills/) [![Categories](https://img.shields.io/badge/categories-25-green)](skills/) [![Release](https://img.shields.io/github/v/release/LeadMagic/gtm-skills)](https://github.com/LeadMagic/gtm-skills/releases) [![CI](https://github.com/LeadMagic/gtm-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/LeadMagic/gtm-skills/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE) [![Stars](https://img.shields.io/github/stars/LeadMagic/gtm-skills?style=social)](https://github.com/LeadMagic/gtm-skills)
 
-**244 go-to-market (GTM) agent skills across 25 categories.** Artifact-first GTM playbooks across sales, marketing, RevOps, AI SEO (AEO), PLG, outbound, customer success, and executive leadership—built for **29 AI coding agents** including Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Windsurf, Goose, Factory Droid, Kiro CLI, Cline, Roo Code, and Universal `.agents/skills`.
+**254 go-to-market (GTM) agent skills across 25 categories.** Artifact-first GTM playbooks across sales, marketing, RevOps, AI SEO (AEO), PLG, outbound, customer success, and executive leadership—built for **29 AI coding agents** including Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Windsurf, Goose, Factory Droid, Kiro CLI, Cline, Roo Code, and Universal `.agents/skills`.
 
-Every skill ships a complete 4-file triad: `SKILL.md`, source-backed `references/framework-notes.md`, fillable `templates/output-template.md`, and executable `scripts/check-output.py` deliverable validator. Across the catalog: **1535 packaged skill files**, **1126 framework/source assignments**, and **181 named practitioner entries**—generated and verified directly from disk.
+Every skill ships a complete 4-file triad: `SKILL.md`, source-backed `references/framework-notes.md`, fillable `templates/output-template.md`, and executable `scripts/check-output.py` deliverable validator. Flagship skills also ship **26 offline Python stdlib calculators/linters**, **55 structured `assets/` files** (CSV/SQL/JSON/YAML), and **21 Tier-2 golden-fixture semantic validators**, organized into **14 curated role bundles**. Across the catalog: **1767 packaged skill files**, **1159 framework/source assignments**, and **185 named practitioner entries**—generated and verified directly from disk.
 
 [LeadMagic B2B enrichment](https://leadmagic.io?utm_source=github&utm_medium=readme&utm_campaign=gtm-skills&utm_content=readme-intro) · [API documentation](https://leadmagic.io/docs?utm_source=github&utm_medium=readme&utm_campaign=gtm-skills&utm_content=readme-intro) · [Pricing and credits](https://leadmagic.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=gtm-skills&utm_content=readme-intro)
 
@@ -66,12 +66,15 @@ Generated directly from [`scripts/bundles.json`](scripts/bundles.json). Install 
 | `essential` | Essential GTM Core | 9 | Context bootstrap, ICP scoring, positioning, pricing, customer research, competitive intel, SaaS metrics | `./install.sh --bundle essential` |
 | `founder` | Founder & Early-Stage GTM | 10 | Solo/founder GTM, founder sales, fundraising, VC outreach, financial model, pitch deck, legal, investor updates | `./install.sh --bundle founder` |
 | `sdr-outbound` | SDR & Outbound Engine | 13 | Cold email & calling, domain infra, deliverability monitoring, inboxes, sending platforms, replies, prospecting | `./install.sh --bundle sdr-outbound` |
-| `marketing-growth` | Marketing, PMM & Demand Gen | 10 | Marketing strategy, brand/demand allocation, paid social, webinars, message testing, comparison pages, launches, PR | `./install.sh --bundle marketing-growth` |
+| `marketing-growth` | Marketing, PMM & Demand Gen | 13 | Marketing strategy, brand/demand allocation, paid media, webinars, community, message testing, comparison pages, launches, PR | `./install.sh --bundle marketing-growth` |
+| `paid-media-ops` | Paid Media & Performance Ops | 10 | Google Ads, LinkedIn Ads, Meta B2B Ads, creative fatigue analysis, tracking plans, 1P tagging, campaign analytics, MMM | `./install.sh --bundle paid-media-ops` |
+| `organic-community-gtm` | Organic, Community & Partner GTM | 9 | Reddit GTM, community-led growth, affiliate programs, partner co-marketing, customer marketing, referrals, earned PR, LinkedIn | `./install.sh --bundle organic-community-gtm` |
 | `ai-seo-content` | AI Search (AEO) & Technical SEO | 10 | SEO strategy, technical audits, AEO, AI visibility audit, content decay pruning, pSEO indexation, JSON-LD schema | `./install.sh --bundle ai-seo-content` |
-| `revops-crm` | RevOps, CRM & Sales Execution | 12 | GTM ops, CRM hygiene/lifecycle/migration, lead-to-account routing, capacity planning, pipeline, MEDDPICC, Reverse-ETL | `./install.sh --bundle revops-crm` |
+| `revops-crm` | RevOps, CRM & Sales Execution | 15 | GTM ops, CRM hygiene/lifecycle/migration, routing, behavioral lead scoring, capacity, pipeline, MEDDPICC, post-call, RFPs, deal desk | `./install.sh --bundle revops-crm` |
+| `enterprise-deal-execution` | Enterprise Deal Execution | 10 | MEDDPICC qualification, mutual action plans, deal desk, post-call follow-through, RFP/proposal response, SE POV, ROI calculator | `./install.sh --bundle enterprise-deal-execution` |
 | `data-analytics` | Data, Attribution & MMM | 9 | GTM metrics, attribution, campaign analytics, SQL cohort retention, incrementality/MMM, tracking plans, A/B testing | `./install.sh --bundle data-analytics` |
 | `plg-cro` | PLG, Activation & Signup CRO | 9 | PLG strategy, freemium optimization, signup flow CRO, free-tool growth, developer GTM, DevRel, AI/usage pricing | `./install.sh --bundle plg-cro` |
-| `customer-success` | Customer Success & Retention | 9 | Onboarding, CS playbooks & capability model, renewal & NDR, QBRs, SLAs, cancel/save dunning, expansion selling | `./install.sh --bundle customer-success` |
+| `customer-success` | Customer Success & Retention | 10 | Onboarding, CS playbooks & capability model, churn forensics, renewal & NDR, QBRs, SLAs, cancel/save dunning, expansion | `./install.sh --bundle customer-success` |
 | `leadership-exec` | Executive & GTM Leadership | 9 | GTM leadership, annual OKRs, operating cadence, exec hiring scorecards, exec comp, sales team building, board prep | `./install.sh --bundle leadership-exec` |
 | `leadmagic` | LeadMagic Enrichment Stack | 9 | LeadMagic waterfall, CLI, MCP server, bulk enrichment, integrations, job-change detection, Clay/API waterfalls | `./install.sh --bundle leadmagic` |
 
@@ -93,7 +96,9 @@ flowchart LR
 |---|---|---|
 | License | **MIT** (`Lead Magic Corporation`) | Often restrictive or unclear |
 | Deliverable structure | **4-file artifact-first triad** per skill | Prose-only markdown prompts |
-| Output validation | **244 executable `check-output.py` scripts** | Manual review only |
+| Output validation | **254 executable `check-output.py` scripts** (21 Tier-2 golden-fixture validators) | Manual review only |
+| Domain calculators & assets | **26 offline stdlib calculators/linters** + **55 `assets/` files** | Prose-only guesswork |
+| Curated role bundles | **14 curated role bundles** via `./install.sh --bundle <name>` | All-or-nothing install |
 | Supported agents | **29 coding agents** + `.agents/skills` | Single-tool lock-in |
 | Integrity & CI | **SHA-256 `skills.lock`** + SHA-pinned CI | No lockfile or verification |
 | Runtime telemetry | **Zero** (100% local static files + stdlib) | Varies |
@@ -156,26 +161,29 @@ All **29 targets** supported by `./install.sh` (plus custom `--dir /custom/path`
 | Pricing & positioning | [pricing-strategy](skills/foundation/pricing-strategy/SKILL.md) · [usage-based-ai-pricing](skills/foundation/usage-based-ai-pricing/SKILL.md) | `foundation/` |
 | SEO & AI search (AEO) | [technical-seo-audit](skills/content-seo/technical-seo-audit/SKILL.md) · [aeo-strategy](skills/content-seo/aeo-strategy/SKILL.md) · [ai-visibility-audit](skills/content-seo/ai-visibility-audit/SKILL.md) | `content-seo/` |
 | SaaS building & PLG | [plg-strategy](skills/product-led-growth/plg-strategy/SKILL.md) · [signup-flow-cro](skills/product-led-growth/signup-flow-cro/SKILL.md) · [vibe-coding](skills/creative/vibe-coding/SKILL.md) | `product-led-growth/`, `creative/` |
-| LinkedIn inbound engine | [linkedin-algorithm](skills/inbound/linkedin-algorithm/SKILL.md) · [linkedin-live-strategy](skills/inbound/linkedin-live-strategy/SKILL.md) · [sales-navigator-prospecting](skills/inbound/sales-navigator-prospecting/SKILL.md) | `inbound/` (9 skills) |
-| Named experts & frameworks | [references/experts.md](references/experts.md) | 181 practitioner entries |
+| LinkedIn inbound engine | [linkedin-algorithm](skills/inbound/linkedin-algorithm/SKILL.md) · [linkedin-live-strategy](skills/inbound/linkedin-live-strategy/SKILL.md) · [sales-navigator-prospecting](skills/inbound/sales-navigator-prospecting/SKILL.md) | `inbound/` (11 skills) |
+| Named experts & frameworks | [references/experts.md](references/experts.md) | 185 practitioner entries |
 
 ## Exact Catalog Value
 
 | Inventory | Exact value |
 |---|---:|
-| Marketplace-discoverable skills | 244 |
+| Marketplace-discoverable skills | 254 |
 | Categories | 25 |
-| Skill entrypoint files | 244 |
-| Reference files | 706 |
-| Template files | 341 |
-| Script files | 244 |
-| Asset files | 0 |
+| Skill entrypoint files | 254 |
+| Reference files | 719 |
+| Template files | 354 |
+| Script files | 385 |
+| Offline domain calculators/linters | 26 |
+| Tier-2 golden-fixture validator skills | 21 |
+| Asset files | 55 |
+| Curated role bundles | 14 |
 | Other packaged files | 0 |
-| Total packaged skill files | 1535 |
+| Total packaged skill files | 1767 |
 | Generated shared-reference copies | 342 |
-| Minimum required skill files | 976 |
-| Framework/source assignments | 1126 |
-| Named expert index entries | 181 |
+| Minimum required skill files | 1016 |
+| Framework/source assignments | 1159 |
+| Named expert index entries | 185 |
 
 ## Category Map
 
@@ -186,25 +194,25 @@ All **29 targets** supported by `./install.sh` (plus custom `--dir /custom/path`
 | automation | 13 | ai-sdr-setup, api-enrichment, attio-setup, clay-automation, crm-integration |
 | content-seo | 12 | aeo-strategy, ai-visibility-audit, citation-harvesting, content-decay-pruning, content-le… |
 | creative | 11 | ad-creative-strategy, ai-content-creation, ai-video-creation, content-distribution, copyw… |
-| customer-success | 9 | cs-analytics-dashboards, cs-capability-model, cs-playbooks, customer-onboarding, headless… |
-| demand-gen | 8 | brand-demand-allocation, content-syndication, lead-magnets, marketing-strategy, paid-adve… |
+| customer-success | 10 | churn-forensics, cs-analytics-dashboards, cs-capability-model, cs-playbooks, customer-onb… |
+| demand-gen | 11 | brand-demand-allocation, content-syndication, google-ads-playbook, lead-magnets, linkedin… |
 | design | 8 | battlecard-builder, brand-kit, case-study-builder, design-system-gtm, one-pager-builder |
 | events | 4 | conference-strategy, event-driven-outreach, events-planning, field-marketing |
 | foundation | 11 | buyer-psychology, competitive-intel, gtm-context, gtm-context-bootstrap, icp-scoring |
 | founder-led | 28 | advisor-recruitment, board-meeting-prep, building-saas, business-insurance, co-founder-dy… |
 | growth | 8 | cancel-save-dunning, churn-prevention, customer-marketing, expansion-selling, growth-expe… |
-| gtm-ops | 11 | campaign-governance, crm-data-hygiene, crm-lifecycle-architecture, crm-migration-playbook… |
-| inbound | 9 | content-marketing, earned-media-pr, inbound-triage, landing-pages, linkedin-algorithm |
+| gtm-ops | 12 | behavioral-lead-scoring, campaign-governance, crm-data-hygiene, crm-lifecycle-architectur… |
+| inbound | 11 | community-led-growth, content-marketing, earned-media-pr, inbound-triage, landing-pages |
 | leadmagic | 6 | leadmagic-bulk-enrichment, leadmagic-cli, leadmagic-integrations, leadmagic-job-change, l… |
 | lifecycle | 5 | churn-prediction, lifecycle-drips, mql-nurture, onboarding-sequences, re-engagement |
 | management-leadership | 15 | annual-gtm-okr-planning, executive-compensation, executive-hiring-scorecards, executive-o… |
 | outbound | 11 | cold-calling, cold-email-copywriting, cold-email-strategy, deliverability-monitoring, dom… |
-| partnerships | 4 | co-marketing, integration-partnerships, partner-programs, partnership-strategy |
+| partnerships | 5 | affiliate-program-gtm, co-marketing, integration-partnerships, partner-programs, partners… |
 | product-led-growth | 6 | developer-gtm, devrel-strategy, free-tool-growth, freemium-optimization, plg-strategy |
 | product-marketing | 7 | analyst-relations, category-design-narrative, comparison-pages, customer-research, launch… |
 | prospecting | 8 | contact-verification, data-enrichment-strategy, email-finding, lead-enrichment, lead-find… |
 | sales-plays | 5 | earnings-signal-play, funding-signal-play, hiring-signal-play, job-change-play, product-l… |
-| sales-revops | 12 | buyer-indecision, deal-desk, demo-scripts, meddpicc-qualification, meeting-prep |
+| sales-revops | 14 | buyer-indecision, deal-desk, demo-scripts, meddpicc-qualification, meeting-prep |
 | tools | 15 | ai-prompts-toolkit, analytics-toolkit, clay-loops-toolkit, clay-toolkit, crm-toolkit |
 
 ## Top Authority Catalog
@@ -218,13 +226,14 @@ All **29 targets** supported by `./install.sh` (plus custom `--dir /custom/path`
 | Eric Nowoslawski | 10 |
 | Andy Whyte | 9 |
 | Bridge Group | 9 |
-| Chris Walker | 8 |
+| Chris Walker | 9 |
 | Todd Caponi | 8 |
 | John McMahon | 7 |
+| Lincoln Murphy | 7 |
 | Pavilion | 7 |
 | Dharmesh Shah | 6 |
-| Lincoln Murphy | 6 |
 | Richard van der Blom | 6 |
+| Amanda Natividad | 5 |
 | April Dunford | 5 |
 | Ben Murray | 5 |
 | Betts Recruiting | 5 |
@@ -232,16 +241,15 @@ All **29 targets** supported by `./install.sh` (plus custom `--dir /custom/path`
 | Elena Verna | 5 |
 | Eli Schwartz | 5 |
 | Jacco van der Kooij | 5 |
+| Jeff Ignacio | 5 |
 | Jessie Lizak | 5 |
-| Joanna Wiebe | 5 |
-| Justin Michael | 5 |
 
 Browse the [expert catalog](references/experts.md), [master skill index](references/skill-index-master.md), and [pitfalls index](references/pitfalls-index.md).
 
 ## Security, Integrity & Verification
 
 - **Zero runtime dependencies & zero telemetry:** Static markdown playbooks, templates, and Python/Node stdlib scripts only.
-- **SHA-256 lockfile integrity:** `skills.lock` inventories and hashes every packaged file across all 244 skills.
+- **SHA-256 lockfile integrity:** `skills.lock` inventories and hashes every packaged file across all 254 skills.
 - **Read-only, SHA-pinned CI:** All GitHub Actions workflows enforce `contents: read`, `persist-credentials: false`, and full 40-char commit SHA action pins.
 - **Local verification:**
 
@@ -251,11 +259,11 @@ npm run verify
 gh skill publish --dry-run
 ```
 
-Expected result: 244 skills checked, 0 errors, 0 warnings; all 244 deliverable checkers reject usage errors, unfilled templates, and headings-only skeletons; generated catalogs and `skills.lock` are current; installer dry-runs succeed.
+Expected result: 254 skills checked, 0 errors, 0 warnings; all 254 deliverable checkers reject usage errors, unfilled templates, and headings-only skeletons; generated catalogs and `skills.lock` are current; installer dry-runs succeed.
 
 ## Full Skills Catalog
 
-Expand any category below to browse all **244 skills** with direct links and descriptions:
+Expand any category below to browse all **254 skills** with direct links and descriptions:
 
 <details>
 <summary><strong>abm</strong> (7 skills)</summary>
@@ -342,8 +350,9 @@ Expand any category below to browse all **244 skills** with direct links and des
 </details>
 
 <details>
-<summary><strong>customer-success</strong> (9 skills)</summary>
+<summary><strong>customer-success</strong> (10 skills)</summary>
 
+- [churn-forensics](skills/customer-success/churn-forensics/SKILL.md) — Use after customer cancellations or quarterly retention reviews to run post-cancellation churn forensics. Normalizes vague "budget" reasons into root causes, reconciles logo vs GRR/NRR revenue bridges, segments cohorts,…
 - [cs-analytics-dashboards](skills/customer-success/cs-analytics-dashboards/SKILL.md) — Build customer success analytics dashboards — NPS, CSAT, CES, customer health scores, churn prediction models, expansion propensity, support volume trends, and CS team performance. Use when designing CS metrics, buildin…
 - [cs-capability-model](skills/customer-success/cs-capability-model/SKILL.md) — Design a scalable Customer Success operating model using the 7 CS Capabilities RACI matrix, segment Cost-to-Serve unit economics (% of ARR), onboarding specialization, anti-Concierge CS guardrails, and the ABC²AI cadenc…
 - [cs-playbooks](skills/customer-success/cs-playbooks/SKILL.md) — Build customer success playbooks — onboarding, health scoring, CSQLs, expansion plays, QBRs, and churn intervention. Use when building a CS function, designing customer journeys, or creating playbooks for retention and…
@@ -357,13 +366,16 @@ Expand any category below to browse all **244 skills** with direct links and des
 </details>
 
 <details>
-<summary><strong>demand-gen</strong> (8 skills)</summary>
+<summary><strong>demand-gen</strong> (11 skills)</summary>
 
 - [brand-demand-allocation](skills/demand-gen/brand-demand-allocation/SKILL.md) — Allocate B2B SaaS marketing budget between brand building and demand activation using the 95-5 Rule, Binet & Field horizon splits, Category Entry Points (CEPs), and distinctive brand assets. Use when setting annual or q…
 - [content-syndication](skills/demand-gen/content-syndication/SKILL.md) — Plans content syndication across paid and organic channels: content atomization with Ross Simmonds' distribution framework, NetLine-informed lead follow-up timing, syndication network economics, and channel-user fit. Us…
+- [google-ads-playbook](skills/demand-gen/google-ads-playbook/SKILL.md) — B2B Google Ads operating playbook covering intent-tiered Search campaigns, Performance Max with brand exclusions, Quality Score diagnostics, gclid offline SQL/Opportunity conversion sync, PPC unit-economics forecasting,…
 - [lead-magnets](skills/demand-gen/lead-magnets/SKILL.md) — Create lead magnets that convert qualified buyers: calculators, checklists, teardown offers, templates, benchmarks, reports, and free tools. Produces concept shortlist, landing page outline, capture flow, nurture path,…
+- [linkedin-ads-playbook](skills/demand-gen/linkedin-ads-playbook/SKILL.md) — B2B LinkedIn Ads operating system covering matched-audience and buying-committee sizing, Thought Leader Ads, Document Ads, Single Image, and Lead Gen Forms, penetration and frequency bands, Insight Tag + CAPI + li_fat_i…
 - [marketing-strategy](skills/demand-gen/marketing-strategy/SKILL.md) — Build complete B2B marketing strategies — channel mix, budget allocation, content strategy, demand generation, brand building, and measurement framework. Use when building a marketing plan, allocating marketing budget,…
-- [paid-advertising](skills/demand-gen/paid-advertising/SKILL.md) — Build and manage paid advertising campaigns across B2B platforms — LinkedIn Ads, Google Ads, Meta (Facebook/Instagram) Ads, TikTok Ads, and programmatic. Use when launching paid campaigns, allocating ad budget, selectin…
+- [meta-b2b-ads-playbook](skills/demand-gen/meta-b2b-ads-playbook/SKILL.md) — Use when launching, auditing, or scaling B2B Meta Ads. Covers ABO audience/angle validation to CBO and Advantage+ scaling, creative volume and angle rotation, Pixel + Conversions API (CAPI) event_id deduplication and Ev…
+- [paid-advertising](skills/demand-gen/paid-advertising/SKILL.md) — Cross-platform B2B paid media allocator and governance hub across Google Ads, LinkedIn Ads, Meta B2B Ads, TikTok, and programmatic. Use when allocating total paid media budget across channels, modeling blended CAC and m…
 - [paid-social-strategy](skills/demand-gen/paid-social-strategy/SKILL.md) — Builds a B2B paid social plan across LinkedIn, Meta, and TikTok: platform selection, audience building, creative testing, and budget allocation. Use when the user is launching paid social, planning LinkedIn ads, or allo…
 - [podcast-gtm](skills/demand-gen/podcast-gtm/SKILL.md) — Turns podcast guesting into a GTM channel: show targeting, booking pitches, interview prep, content repurposing, and pipeline attribution. Use when a founder or executive wants to get booked on podcasts or turn appearan…
 - [webinar-strategy](skills/demand-gen/webinar-strategy/SKILL.md) — Plans demand-gen webinars: topic selection, speaker sourcing, promotion cadence, run-of-show, and post-event follow-up sequences. Use when the user is planning a single webinar or a webinar series intended to generate p…
@@ -460,8 +472,9 @@ Expand any category below to browse all **244 skills** with direct links and des
 </details>
 
 <details>
-<summary><strong>gtm-ops</strong> (11 skills)</summary>
+<summary><strong>gtm-ops</strong> (12 skills)</summary>
 
+- [behavioral-lead-scoring](skills/gtm-ops/behavioral-lead-scoring/SKILL.md) — Use when designing or auditing a behavioral/engagement MQL scoring model that pairs with ICP fit scoring. Defines high- vs low-intent events, Apple MPP and bot-click filtering, exponential time-decay half-lives, negativ…
 - [campaign-governance](skills/gtm-ops/campaign-governance/SKILL.md) — Sets campaign governance: naming conventions, UTM standards, campaign hierarchy, launch RACI, and ROI and budget tracking. Use when campaign data is inconsistent across tools, the team needs UTM rules, or ownership of a…
 - [crm-data-hygiene](skills/gtm-ops/crm-data-hygiene/SKILL.md) — Use when cleaning duplicate CRM records, standardizing picklists, or setting up field-level survivorship rules before enrichment or migration. Produces a six-dimension quality scorecard, deterministic and fuzzy dedupe r…
 - [crm-lifecycle-architecture](skills/gtm-ops/crm-lifecycle-architecture/SKILL.md) — Use when designing a platform-agnostic B2B CRM data model, canonical object ERD, or revenue lifecycle stage blueprint. Produces an Account/Contact/Deal/ Buying-Committee schema, stage entry/exit SLAs, timestamp hygiene…
@@ -477,14 +490,16 @@ Expand any category below to browse all **244 skills** with direct links and des
 </details>
 
 <details>
-<summary><strong>inbound</strong> (9 skills)</summary>
+<summary><strong>inbound</strong> (11 skills)</summary>
 
+- [community-led-growth](skills/inbound/community-led-growth/SKILL.md) — Use when designing an owned B2B peer community (Slack, Circle, Discord) or structuring non-extractive community-to-pipeline architecture, member onboarding loops, ambassador tiers, and cohort pipeline/retention attribut…
 - [content-marketing](skills/inbound/content-marketing/SKILL.md) — Build content marketing strategies that generate pipeline — SEO/AEO optimization, pillar page design, programmatic SEO, content-to-pipeline mapping. Use when the user wants to plan content strategy, build a content cale…
 - [earned-media-pr](skills/inbound/earned-media-pr/SKILL.md) — Use when planning earned media outreach, scoring announcement newsworthiness, building a journalist beat target map, writing a <=150-word reporter pitch, or setting up a newsjacking approval flow. Produces a newsworthin…
 - [inbound-triage](skills/inbound/inbound-triage/SKILL.md) — Design inbound lead triage workflows — demo form qualification, MQL to SQL routing, automated enrichment on form fill, speed-to-lead SLAs. Use when the user wants to handle inbound leads, route demo requests, qualify fo…
 - [landing-pages](skills/inbound/landing-pages/SKILL.md) — Audit and optimize landing pages for conversion — hero/offer/proof/CTA patterns, CRO audits, A/B testing, signup flow optimization. Use when the user wants to improve conversion rates, audit a landing page, optimize a s…
 - [linkedin-algorithm](skills/inbound/linkedin-algorithm/SKILL.md) — Optimize LinkedIn organic reach using Richard van der Blom's Algorithm Insights Report (Just Connecting) — interest graph mechanics, format rankings, post anatomy, dwell time, golden hour engagement, and company page st…
 - [linkedin-live-strategy](skills/inbound/linkedin-live-strategy/SKILL.md) — Launch and scale B2B LinkedIn Live using Jessie Lizak's Reveting playbook — weekly livestream shows, conversation-first content engines, pre-live promotion, live engagement, and repurposing into podcasts, clips, and fee…
+- [reddit-gtm](skills/inbound/reddit-gtm/SKILL.md) — Use when designing an ethical, durable B2B Reddit go-to-market motion, vetting subreddits, or turning practitioner threads into high-trust pipeline and LLM citations. Explicitly prohibits deceptive multi-account persona…
 - [sales-navigator-prospecting](skills/inbound/sales-navigator-prospecting/SKILL.md) — Run LinkedIn Sales Navigator prospecting using Morgan J. Ingram's AMP playbook — high-intent filters, filter-specific messaging, insight+question executive engagement, saved-search alerts, and a 15-minute daily workflow…
 - [social-selling](skills/inbound/social-selling/SKILL.md) — Build a LinkedIn social selling strategy — Sales Navigator, DM sequences, content-to-conversation, profile optimization, and SSI scoring. Use when the user wants to sell on LinkedIn, build a LinkedIn presence, use Sales…
 - [website-visitor-identification](skills/inbound/website-visitor-identification/SKILL.md) — Design website visitor identification and deanonymization programs — company vs person-level ID, vendor selection (Clearbit/Breeze, RB2B, 6sense, etc.), privacy guardrails (GDPR/CCPA operational), Slack alert triage, an…
@@ -553,8 +568,9 @@ Expand any category below to browse all **244 skills** with direct links and des
 </details>
 
 <details>
-<summary><strong>partnerships</strong> (4 skills)</summary>
+<summary><strong>partnerships</strong> (5 skills)</summary>
 
+- [affiliate-program-gtm](skills/partnerships/affiliate-program-gtm/SKILL.md) — Use when designing or auditing a B2B cash-commission affiliate program—setting net-cash commission bases, recurring vs flat-bounty unit economics, CAC-payback guardrails, cookie windows, ICP affiliate recruitment, and f…
 - [co-marketing](skills/partnerships/co-marketing/SKILL.md) — Plans co-marketing campaigns with partners: joint webinars, co-branded content, audience swaps, and lead-sharing rules. Use when the user is launching a campaign with a partner or needs terms for sharing leads and credi…
 - [integration-partnerships](skills/partnerships/integration-partnerships/SKILL.md) — Builds go-to-market for technology integration partnerships: partner selection, integration launch plans, marketplace listings, and co-selling motions. Use when the user is launching an integration, getting listed on a…
 - [partner-programs](skills/partnerships/partner-programs/SKILL.md) — Design partner programs for startups: partner ICP, co-marketing offers, referral mechanics, integration partners, attribution, enablement, and compensation. Use when building affiliates, referral partners, ecosystem cha…
@@ -613,7 +629,7 @@ Expand any category below to browse all **244 skills** with direct links and des
 </details>
 
 <details>
-<summary><strong>sales-revops</strong> (12 skills)</summary>
+<summary><strong>sales-revops</strong> (14 skills)</summary>
 
 - [buyer-indecision](skills/sales-revops/buyer-indecision/SKILL.md) — Overcome buyer indecision with the JOLT Effect — Judge indecision, Offer recommendation, Limit exploration, Take risk off the table. For deals stuck on "need to think about it", FOMU (fear of messing up), and no-decisio…
 - [deal-desk](skills/sales-revops/deal-desk/SKILL.md) — Structure deals, pricing, and proposals — pricing model selection, discount guidance, business case construction, and negotiation strategy. Use when structuring a deal, building a pricing proposal, negotiating, or creat…
@@ -623,6 +639,8 @@ Expand any category below to browse all **244 skills** with direct links and des
 - [mutual-action-plans](skills/sales-revops/mutual-action-plans/SKILL.md) — Use when building a buyer-facing Mutual Action Plan (MAP), aligning post-demo evaluation and procurement milestones, or preventing end-of-quarter deal slip. Produces a shared milestone table, paper-process swimlane, and…
 - [objection-handling](skills/sales-revops/objection-handling/SKILL.md) — Build comprehensive objection handling playbooks — 6-category taxonomy, AER framework, battlecards per competitor, pre-handling in outreach. Use when creating objection responses, building an objection playbook, or prep…
 - [pipeline-management](skills/sales-revops/pipeline-management/SKILL.md) — Design and manage B2B sales processes using Winning by Design's GTM Playbook Kit — stage goals, in-stage actions, exit criteria, SPICED qualification fields, conversion metrics, Bowtie handoffs, forecasting, and deal in…
+- [post-call-follow-through](skills/sales-revops/post-call-follow-through/SKILL.md) — Use after any discovery, demo, executive, or CS call when turning a pasted or exported transcript into a verified buyer-facing recap email, reviewable CRM field diff, cross-call commitment ledger, and internal handoff n…
+- [proposal-and-rfp-response](skills/sales-revops/proposal-and-rfp-response/SKILL.md) — Use when building a champion-forwardable B2B proposal, Statement of Work (SOW), or RFP response. Enforces a discovery-readiness gate before quoting, reconciles commercial line-item math, defines explicit SOW non-goals a…
 - [revenue-forecasting](skills/sales-revops/revenue-forecasting/SKILL.md) — Build an evidence-based B2B revenue forecast with category definitions, opportunity-level rollup, pipeline coverage, conversion and timing assumptions, scenario ranges, inspection cadence, and forecast accuracy tracking…
 - [sales-enablement](skills/sales-revops/sales-enablement/SKILL.md) — Create sales collateral that reps actually use — pitch decks, one-pagers, battlecards, objection docs, demo scripts, talk tracks, and playbooks. Use when the user wants to create sales materials, build a pitch deck, wri…
 - [solutions-engineering-pov](skills/sales-revops/solutions-engineering-pov/SKILL.md) — Use when scoping, executing, or governing a B2B technical Proof of Value (POV) or Proof of Concept (POC). Produces a buyer-aligned POV Charter with pre-agreed pass/fail success criteria, weighted decision matrix, data i…
@@ -668,7 +686,7 @@ Commit a `gtm-skills.json` config (`./install.sh --init-config > gtm-skills.json
 - [SECURITY.md](SECURITY.md) — Vulnerability reporting and security posture
 - [docs/SKILL_AUTHORING.md](docs/SKILL_AUTHORING.md) — Authoring standards, structure, and deliverable requirements
 - [docs/SOURCE_STANDARDS.md](docs/SOURCE_STANDARDS.md) — Named authority and primary-source citation rules
-- [docs/QUALITY_BAR.md](docs/QUALITY_BAR.md) — Public quality bar across all 244 skills
+- [docs/QUALITY_BAR.md](docs/QUALITY_BAR.md) — Public quality bar across all 254 skills
 - [docs/INSTALL.md](docs/INSTALL.md) — Full installation, bundle, config, and verification reference
 - [docs/LEGAL_AND_COMPLIANCE.md](docs/LEGAL_AND_COMPLIANCE.md) — Entity, licensing, and compliance posture
 

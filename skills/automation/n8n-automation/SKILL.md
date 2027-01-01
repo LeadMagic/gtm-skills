@@ -114,12 +114,13 @@ Before delivering, verify:
 ## Execution Artifacts
 
 - `references/framework-notes.md` — named frameworks, citation anchors, and operating assumptions
-- `references/gtm-flow-catalog.md` — Reusable GTM automation flow catalog
 - `templates/output-template.md` — copy-paste deliverable structure for the user
 - `scripts/check-output.py` — local checklist validator for required sections
+- `references/gtm-flow-catalog.md` — Reusable GTM automation flow catalog
 This skill includes lightweight artifacts the agent can load on demand:
 - `references/gtm-automation-expert-playbook.md` — Jen Igartua RevOps automation strategy (shared repository reference; Pattern 30)
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
+- `references/automation-playbook-index.md` — Supporting execution artifact
 
 ## Implementation Depth
 

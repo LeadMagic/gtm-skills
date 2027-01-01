@@ -195,6 +195,8 @@ Before delivering, verify:
 **Lifecycle (Revenue stage):** `references/gtm-lifecycle-stages.md` · `references/lifecycle-skill-index.md` · Pattern 18 in `using-gtm-skills`  
 **Cross-skill:** `saas-metrics-calculator/references/metric-definitions-exit-weight.md` (NRR exit weight) · `references/saas-metrics-reference.md`
 **Canonical lifecycle:** `references/gtm-lifecycle-stages.md` (Revenue) · `references/lifecycle-metrics-by-stage.md` · the `gtm-metrics` skill (stage-health-scorecard.md)
+- `references/benchmark-reconciliation.md` — Supporting execution artifact
+- `references/dharmesh-shah-hubspot-inbound.md` — Supporting execution artifact
 
 ## Related Skills
 

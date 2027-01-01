@@ -313,6 +313,15 @@ Before delivering, verify:
 - `templates/mrr-bridge-template.md` — logo + expansion − contraction − churn
 **Canonical lifecycle:** `references/lifecycle-metrics-by-stage.md` (per-stage formulas) · `references/gtm-lifecycle-stages.md` · the `gtm-metrics` skill (stage-health-scorecard.md)
 **Cross-skill:** `exiting-company/references/due-diligence-metrics-pack.md`, `fundraising-strategy/references/vc-milestone-gates.md`, `financial-modeling/references/unit-economics-exit-bridge.md`
+- `references/benchmark-reconciliation.md` — Supporting execution artifact
+- `references/meritech-saas-benchmarks.md` — Supporting execution artifact
+- `scripts/fixtures/fail-broken-nrr-bridge.md` — Supporting execution artifact
+- `scripts/fixtures/fail-hollow-skeleton.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-metrics.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-sections.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
+- `scripts/saas-unit-economics.py` — Supporting execution artifact
+- `assets/saas-metrics-input.csv` — Supporting execution artifact
 
 ## Related Skills
 

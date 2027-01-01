@@ -1,45 +1,28 @@
 # Hiring Contractors — Framework Notes
 
-Operational reference for `hiring-contractors` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of IRS Common-Law Control Rules, California AB5 (ABC Test), and Deel international contractor compliance standards.
 
-## Framework-to-Decision Mapping
+## 1. Classification Risk: IRS Common Law & California AB5 (ABC Test)
 
-- **IRS — Independent contractor or employee (common-law rules)** — Classify workers by behavioral control, financial control, and the relationship; misclassification creates tax liability.
-- **California AB5 — ABC test** — California presumes employment unless all three ABC conditions are met; check state rules before engaging a contractor.
-- **Deel — International contractor agreements** — Use localized contracts and compliant payments for cross-border contractors, including IP assignment.
+Misclassifying a full-time employee as a `1099` / independent contractor triggers back-taxes, `20%–40%` penalties, and IP-ownership disputes. Under the strict **ABC Test**, a worker is an employee unless **all three** hold:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: When to Use Contractors**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Where to Find Them**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Rate Benchmarks (2026)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Engagement Structure**: Follow the phase sequence and verify inputs before advancing.
-- 1. Scope of work — specific deliverables, not vague descriptions
-- 2. Timeline — start date, milestones, completion date
-- 3. Payment terms — hourly or fixed-price, payment schedule
-- 4. IP assignment — contractor assigns all work product to your company. THIS
-- **Phase 5: Management Practices**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **No IP assignment clause.** The most expensive mistake. Without it, the
-2. **Vague scope.** "Improve the app" is not a scope. "Add single sign-on via
-3. **Hiring the cheapest option.** A $15/hr contractor who takes 4x as long
-4. **No code review.** Contractor code without review becomes technical debt
-5. **Treating contractors like employees.** They have other clients. They don't
-
-## Artifact Quality Criteria
-
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Prong | Requirement for Contractor Status | Common SaaS Violation |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+| **A — Free from Control** | Worker controls *how* and *when* work is performed | Requiring fixed `9–5` Slack hours, daily standups, and company-mandated tools |
+| **B — Outside Usual Business** | Work is outside the hiring entity's core business | Hiring a "contractor" AE to sell your core SaaS full-time alongside W-2 AEs |
+| **C — Independent Trade** | Worker has an established business/LLC serving multiple clients | Worker derives `100%` of income from your startup for `12+` months |
+
+## 2. Deel International & IP Protection Guardrails
+
+- **Written Agreement Before Day 1:** Every contractor agreement must include explicit **Work-Made-for-Hire + Present IP Assignment** (`"hereby assigns"`), confidentiality/NDA, and clear deliverable-based milestones (never hourly salary equivalents without SOW scope).
+- **EOR vs. Contractor:** If a foreign hire works full-time, exclusively for you, under manager direction, use an **Employer of Record (EOR)** rather than a cross-border contractor agreement to avoid permanent-establishment and local labor-law penalties.
+
+## 3. Trial-to-Hire & Security Offboarding
+
+Cap initial contractor SOWs at **30–60 days** with a defined deliverable rubric. Provision least-privilege, time-boxed access (`SSO`/contractor email) and revoke all tokens within `2 hours` of contract end.
+
+## Operational Audit & Execution Checklist (`hiring-contractors`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**IRS — Independent contractor or employee (common-law rules)** — Classify workers by behavioral control, financial control, and the relationship; misclassification creates tax liability.; **California AB5 — ABC test** — California presumes employment unless all three ABC conditions are met; check state rules before engaging a contractor.; **Deel — International contractor agreements** — Use localized contracts and compliant payments for cross-border contractors, including IP assignment.) and hands off cleanly to `hiring-agencies, sales-team-building, building-saas, solo-founder-gtm` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

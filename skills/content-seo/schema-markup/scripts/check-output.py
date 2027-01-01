@@ -1,11 +1,22 @@
 #!/usr/bin/env python3
-"""Validate a completed schema-markup deliverable."""
+"""Tier-2 semantic + JSON-LD validator for schema-markup deliverables."""
 from __future__ import annotations
 
 import json
 import re
 import sys
 from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+RULES_PATH = SCRIPT_DIR.parent / "assets" / "schema-org-rules.json"
+
+sys.path.insert(0, str(SCRIPT_DIR))
+import importlib.util
+
+_spec = importlib.util.spec_from_file_location("jsonld_validator", SCRIPT_DIR / "jsonld-validator.py")
+assert _spec and _spec.loader
+_jmod = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_jmod)
 
 REQUIRED_SECTIONS = [
     "## Page-Type to Schema Eligibility Matrix",
@@ -79,22 +90,16 @@ def count_table_data_rows(body: str) -> int:
     rows = 0
     for line in body.splitlines():
         s = line.strip()
-        if not s.startswith("|"):
-            continue
-        if re.match(r"^\|[-:\s|]+\|$", s):
+        if not s.startswith("|") or re.match(r"^\|[-:\s|]+\|$", s):
             continue
         rows += 1
     return max(0, rows - 1)
 
 
-def extract_json_blocks(text: str) -> list[str]:
-    return re.findall(r"```(?:json|json-ld|jsonld)?\s*\n(\{[\s\S]*?\})\s*\n```", text, flags=re.IGNORECASE)
-
-
 def main() -> int:
     path = Path(sys.argv[1]) if len(sys.argv) == 2 else None
     if not path or not path.is_file():
-        print("Usage: check-output.py path/to/deliverable.md")
+        print("Usage: check-output.py path/to/deliverable.md", file=sys.stderr)
         return 2
 
     text = path.read_text(encoding="utf-8", errors="replace")
@@ -121,24 +126,16 @@ def main() -> int:
     if matrix_rows < 4:
         errors.append(f"Eligibility matrix must include >=4 page-type rows (found {matrix_rows})")
 
-    json_blocks = extract_json_blocks(text)
-    if len(json_blocks) < 2:
-        errors.append(f"Must include >=2 JSON-LD code blocks (found {len(json_blocks)})")
+    rules = json.loads(RULES_PATH.read_text(encoding="utf-8")) if RULES_PATH.is_file() else _jmod.DEFAULT_RULES
+    blocks = _jmod.extract_blocks(text)
+    if len(blocks) < 2:
+        errors.append(f"Must include >=2 JSON-LD code blocks (found {len(blocks)})")
     else:
-        valid_blocks = 0
-        for idx, raw in enumerate(json_blocks, 1):
-            try:
-                parsed = json.loads(raw)
-            except json.JSONDecodeError as exc:
-                errors.append(f"JSON-LD block #{idx} failed to parse: {exc}")
-                continue
-            dumped = json.dumps(parsed)
-            if "@context" not in dumped or "@type" not in dumped or "@id" not in dumped:
-                errors.append(f"JSON-LD block #{idx} must include @context, @type, and @id")
-            else:
-                valid_blocks += 1
-        if valid_blocks < 2 and not errors:
-            errors.append("Need >=2 valid JSON-LD blocks with @context, @type, and @id")
+        _, jld_errors = _jmod.validate_document(text, rules)
+        errors.extend(jld_errors)
+        for idx, raw in enumerate(blocks, 1):
+            if "@id" not in raw:
+                errors.append(f"JSON-LD block #{idx} must include @id entity linking")
 
     guardrails_body = section_body(text, "## Deprecation & Eligibility Guardrails").lower()
     if "howto" not in guardrails_body:
@@ -166,7 +163,7 @@ def main() -> int:
 
     print(
         f"OK: schema-markup deliverable validated ({len(text.strip())} chars, "
-        f"{matrix_rows} templates, {len(json_blocks)} JSON-LD blocks)"
+        f"{matrix_rows} templates, {len(blocks)} JSON-LD blocks)"
     )
     return 0
 

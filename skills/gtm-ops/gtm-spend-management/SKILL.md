@@ -246,6 +246,8 @@ Vendor comparison + pilot scorecard:
 - `templates/vendor-spend-register.md` — Master vendor inventory
 - `templates/spend-approval-matrix.md` — Who approves what
 - `templates/ramp-card-policy-gtm.md` — Card-per-vendor map
+- `references/bookings-billings-revenue-matrix.md` — Supporting execution artifact
+- `references/saas-tax-founder-awareness.md` — Supporting execution artifact
 
 ## Related Skills
 

@@ -168,6 +168,7 @@ A strong output from this skill includes:
 - `scripts/check-output.py` — Lightweight deliverable validator
 - `references/seo-strategy-playbook.md` — Repo root: §8 AEO / AI search overlap
 - the `using-gtm-skills` skill — Pattern 25: B2B SEO Stack (step 4)
+- `references/chris-walker-mental-models.md` — Supporting execution artifact
 
 ## Related Skills
 

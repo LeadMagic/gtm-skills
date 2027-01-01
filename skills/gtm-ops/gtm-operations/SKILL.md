@@ -284,6 +284,7 @@ customer/prospect data and approved exchange paths — see
 - `templates/raci-matrix-template.md` — RACI + filled GTM examples
 - `templates/revops-maturity-assessment.md` — Maturity scorecard
 - `templates/operating-cadence-calendar.md` — Meeting rhythm
+- `references/force-management-playbook.md` — Supporting execution artifact
 
 ## Related Skills
 

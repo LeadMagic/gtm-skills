@@ -1,48 +1,33 @@
-# One Pager Builder — Framework Notes
+# One-Pager Builder — Framework Notes
 
-Operational reference for `one-pager-builder` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of AIDA (Attention, Interest, Desire, Action), Robert Cialdini's Influence principles, and Nielsen Norman Group web/print scanning patterns.
 
-## Framework-to-Decision Mapping
+## 1. Hard Word-Count & Layout Budgets (1-Page Constraint)
 
-- **AIDA (Attention, Interest, Desire, Action)** — Order the page from hook to proof to call to action so it reads top-down in under a minute.
-- **Robert Cialdini — Influence** — Influence principles — reciprocity, social proof, authority in copy.
-- **Nielsen Norman Group — How users read on the web** — Readers scan; use headings, short bullets, and one visual so the page works at a glance.
+A sales one-pager that spills onto Page 2 or uses 8-point font fails its job as a leave-behind champion asset:
 
-## Process & Threshold Guardrails
+| Zone | Purpose (AIDA) | Word Budget | Visual Format |
+|---|---|---|---|
+| **Header & Value Prop** | **Attention** — Name problem & target ICP | `20 – 35` words | Headline + 1-line subhead |
+| **Problem & Cost of Inaction** | **Interest** — Why status quo fails | `50 – 80` words | 3 crisp bullets with bold lead-ins |
+| **Solution & 3 Capabilities** | **Desire** — How product solves it | `90 – 130` words | 3-column grid or icon list |
+| **Proof & Social Validation** | **Desire (Cialdini)** — Peer logos + 1 metric | `40 – 60` words | 1-sentence quote + stat callout |
+| **CTA & Next Step** | **Action** — Single clear conversion step | `15 – 25` words | URL / QR / calendar link |
 
-- **Phase 1: Variant Selection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Content Structure**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Problem statement** — one sentence. Use the prospect's language.
-- 2. **Solution** — what you do and how. 3 key benefits, not 10.
-- 3. **3 differentiators** — why you vs alternatives. Specific, provable.
-- 4. **Proof point** — one strong metric or customer quote. Not five weak ones.
-- 5. **CTA** — clear next step with specific contact person.
-- **Phase 3: Design Principles**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Variant-Specific Templates**: Follow the phase sequence and verify inputs before advancing.
+**Total Ceiling:** `250 – 350` words maximum with `>= 30%` whitespace.
 
-## Common Pitfalls to Prevent
+## 2. Nielsen Norman Group — F-Pattern & Scanning Hierarchy
 
-1. **Two pages pretending to be one.** If it takes 5 minutes to read, it's
-2. **Feature list, not benefit list.** "10GB storage" → "Store 50,000 files
-3. **No CTA.** What should they do after reading? Visit a URL? Book a call?
-4. **Generic differentiators.** "Industry-leading" means nothing. "Only solution
-5. **person@example.com as contact.** A one-pager with a generic email address
+- Buyers scan left-to-right across the top, then down the left margin. Front-load **action verbs and numbers** in the first 3 words of every bullet.
+- Never place dense `> 4`-line paragraphs anywhere on a one-pager.
 
-## Artifact Quality Criteria
+## 3. Anti-Patterns
 
-- [ ] Fits on one physical page (not two pages crammed)
-- [ ] Scannable in 30 seconds — bold headers visible, bullets short
-- [ ] Problem stated in customer language, not marketing copy
-- [ ] Differentiators are specific and provable
-- [ ] CTA is clear — one action, not three
-- [ ] Contact is a specific person, not info@
-- [ ] Brand colors and logo placement noted
-- [ ] Variant-appropriate sections included (champion email, trade show QR)
+- **Internal Org-Chart Jargon:** Writing *"Next-gen unified AI-powered orchestration"* instead of *"Cut manual invoice reconciliation from 14 hours/week to 20 minutes."*
+- **Multiple Competing CTAs:** Asking the reader to read a blog, watch a webinar, follow on LinkedIn, and book a demo—pick **one** primary action.
 
-## Skill-Local Execution Routing
+## Operational Audit & Execution Checklist (`one-pager-builder`)
 
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**AIDA (Attention, Interest, Desire, Action)** — Order the page from hook to proof to call to action so it reads top-down in under a minute.; **Robert Cialdini — Influence** — Influence principles — reciprocity, social proof, authority in copy.; **Nielsen Norman Group — How users read on the web** — Readers scan; use headings, short bullets, and one visual so the page works at a glance.) and hands off cleanly to `sales-enablement, pitch-deck-builder, battlecard-builder` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

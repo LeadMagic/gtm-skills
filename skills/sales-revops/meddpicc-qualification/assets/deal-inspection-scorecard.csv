@@ -1,0 +1,9 @@
+opportunity_id,account,stage,dimension,status,owner,buyer_quote_citation
+OPP-401,Acme Logistics,Validation,Metrics,Confirmed,Maya Chen (VP Ops),"2026-12-22 11:04 - Detention fees run $42k/mo; target 50% cut"
+OPP-401,Acme Logistics,Validation,Economic Buyer,Confirmed,Maya Chen (VP Ops),"2026-12-22 08:15 - I control the Q1 ops tooling budget"
+OPP-401,Acme Logistics,Validation,Decision Criteria,Confirmed,Marcus Reid (IT),"2026-12-28 19:30 - Okta SSO and <15m API sync latency required"
+OPP-401,Acme Logistics,Validation,Decision Process,Confirmed,Maya Chen (VP Ops),"2026-12-28 34:10 - Pilot review 2027-01-06 then VP sign-off"
+OPP-401,Acme Logistics,Validation,Paper Process,Confirmed,Elena Vance (Legal),"2026-12-28 37:45 - InfoSec + MSA review completes by 2027-01-20"
+OPP-401,Acme Logistics,Validation,Identify Pain,Confirmed,Maya Chen (VP Ops),"2026-12-22 04:50 - Manual dock sheets cause 4-hr truck backups"
+OPP-401,Acme Logistics,Validation,Champion,Confirmed,Samir Patel (Dir Ops),"2026-12-29 09:00 - Co-authored internal business case deck"
+OPP-401,Acme Logistics,Validation,Competition,Confirmed,Maya Chen (VP Ops),"2026-12-22 25:12 - Comparing against internal spreadsheet + LegacyWMS"

@@ -1,0 +1,13 @@
+member_id,cohort_month,activated,sourced_pipeline,influenced_pipeline,self_reported,retained_90d
+m_001,2026-08,true,45000,0,true,true
+m_002,2026-08,true,0,60000,false,true
+m_003,2026-08,false,0,0,false,false
+m_004,2026-08,true,28000,0,true,true
+m_005,2026-09,true,0,35000,false,true
+m_006,2026-09,false,0,15000,false,true
+m_007,2026-09,true,52000,0,true,true
+m_008,2026-09,false,0,0,false,false
+m_009,2026-10,true,0,40000,false,true
+m_010,2026-10,false,0,0,false,true
+m_011,2026-10,true,30000,0,true,true
+m_012,2026-10,false,0,0,false,false

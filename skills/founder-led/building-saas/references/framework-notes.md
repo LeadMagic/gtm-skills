@@ -1,43 +1,29 @@
-# Building Saas — Framework Notes
+# Building a SaaS — Framework Notes
 
-Operational reference for `building-saas` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of David Skok's SaaS Metrics, Jason Lemkin's SaaStr ARR Stages, and Winning by Design's GTM Index.
 
-## Framework-to-Decision Mapping
+## 1. ARR Stage Milestones & Operating Focus
 
-- **David Skok (Matrix Partners)** — SaaS metrics and unit economics. LTV:CAC
-ratios by stage, CAC payback benchmarks, Magic Number.
-- **SaaStr (Jason Lemkin)** — ARR stages and hiring triggers. Founder must
-personally close 10-20 deals before first sales hire.
-- **Winning by Design GTM Index** — 1-10 scoring across 6 models to assess
-revenue system maturity.
+Trying to build Series B infrastructure at `$10K` MRR kills startup velocity. Match engineering, pricing, and GTM investments strictly to ARR stage:
 
-## Process & Threshold Guardrails
+| ARR Stage | Primary Objective | Product / Infra Rule | GTM & Hiring Gate |
+|---|---|---|---|
+| **$0 – $120K ARR (`$0–$10K` MRR)** | Validate willingness-to-pay with 10 design partners | Monolith + managed auth/billing (Stripe/Clerk); zero microservices | **Founder-led only**; 0 sales hires |
+| **$120K – $1M ARR** | Prove repeatable ICP acquisition & `< 2%` monthly logo churn | Instrument core activation & retention events | Founder closes `10–20` deals -> hire `1–2` founding AEs |
+| **$1M – $3M ARR** | Lock unit economics (`LTV:CAC >= 3x`, `Payback <= 12m`) | SOC2, role permissions, billing automation | First Sales Leader (`$1.5M–$2M` ARR floor; 70% fail if hired earlier) |
+| **$3M – $10M ARR** | Scale multi-channel repeatability & NRR `>= 110%` | Dedicated RevOps, CS onboarding, API/integrations | Pod-based AE/SDR/CSM scaling gated by pipeline coverage |
 
-- **Phase 1: $0-10K MRR — Validation**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: $10-100K MRR — Repeatability**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: $100K-2M ARR — Growth**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: $2-10M ARR — Scale**: Follow the phase sequence and verify inputs before advancing.
+## 2. Build vs. Buy Discipline
 
-## Common Pitfalls to Prevent
+- **Always Buy (Commodity Infra):** Auth, billing/tax, transactional email, error tracking, analytics ingestion, enrichment APIs.
+- **Always Build (Core Moat):** Proprietary workflow logic, domain-specific data models, and customer-facing UX differentiators.
 
-1. **Overbuilding before validation.** Spending 6 months on architecture before
-2. **Free tier without conversion path.** Freemium with 5% conversion means
-3. **Hiring VP Sales before $2M ARR.** 70% failure rate. Founder-led sales
-4. **Enterprise features too early.** SSO, audit logs, and SOC2 matter when
-5. **No unit economics tracking.** CAC, LTV, churn, payback period. If you
+## 3. Winning by Design GTM Index Pre-Scale Check
 
-## Artifact Quality Criteria
+Before raising headcount burn above `$100K/mo`, score all 6 WbD GTM Index models (`1–10`). Any score `< 6` (especially **Math Model** or **Data Model**) must be fixed before hiring additional reps.
 
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
+## Operational Audit & Execution Checklist (`building-saas`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to David Skok SaaS Metrics, SaaStr Stages, Winning by Design GTM Index rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (How do I build a SaaS company?; What tech stack should I use?; Start a SaaS from scratch) and hands off cleanly to `solo-founder-gtm, saas-metrics-calculator, pricing-strategy, sales-team-building` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

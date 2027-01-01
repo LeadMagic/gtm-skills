@@ -1,42 +1,25 @@
-# Job Change Play — Framework Notes
+# Job Change Outbound Play — Framework Notes
 
-Operational reference for `job-change-play` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Winning by Design SPICED, UserGems Champion Tracking, and LinkedIn Sales Navigator lead alerts.
 
-## Framework-to-Decision Mapping
+## 1. The 4-Segment Job Change Priority Matrix
 
-- **Winning by Design — SPICED** — Discovery framework — Situation, Pain, Impact, Critical Event, Decision; a champion's new role is the critical event.
-- **UserGems — Champion tracking** — Track past buyers and users as they change companies and reach out in their first months, when they set new priorities.
-- **LinkedIn Sales Navigator — Lead alerts** — Save champions as leads to get job-change alerts without manual monitoring.
+Former buyers and power users convert at `3x – 5x` the rate of cold prospects—**if** you match the message to their exact prior relationship:
 
-## Process & Threshold Guardrails
+| Segment | Prior Relationship | Outreach Window | Core Angle |
+|---|---|---|---|
+| **1. Past Champion -> New ICP Account** | Closed-won power user / buyer at prior company | `Days 15 – 60` in new role | Warm peer check-in + "90-day playbook" for their new team |
+| **2. Past Closed-Lost Evaluator -> New ICP Account** | Evaluated you, blocked by prior company's timing/budget | `Days 30 – 75` in new role | Fresh environment—revisit pain without prior org blockers |
+| **3. Exec Sponsor Departed Customer** | Churn/contraction risk at original account | `< 48 hours` (CSM + AE) | Multi-thread to incoming leader + executive alignment |
+| **4. New ICP Exec Hired (`No Prior History`)** | External VP/C-level hire at target ABM account | `Days 21 – 60` in new role | Industry peer benchmark for their first 90-day audit |
 
-- **Phase 1: Job Change Detection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Old Company — Champion Replacement**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: New Company — New Role Outreach**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Sequence Architecture**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: CRM Hygiene**: Follow the phase sequence and verify inputs before advancing.
+## 2. Timing & Multi-Channel Cadence (UserGems Best Practice)
 
-## Common Pitfalls to Prevent
+- **Wait Period (`14–21 days`):** Never pitch on Day 1–7 while the buyer is still in onboarding. Send a zero-ask congrats note on LinkedIn Day 3, then launch the value-first email/call sequence at **Day 21–30**.
+- **Anti-Pattern:** Saying *"I'm following up because my tracker alerted me you changed jobs."* Reference the new role naturally and focus on the business problem in their new environment.
 
-1. **Contacting Day 1 of the new role.** The first week is onboarding chaos — they're not evaluating tools. Fix: wait until Day 14-21 when they've surfaced what's broken and are assessing what they need.
-2. **'Congrats on the new role' as the entire opener.** This wastes the warm permission a job change creates. Fix: bridge past success to new context — reference what they accomplished at the old company and connect it to challenges their new company likely faces.
-3. **Forgetting the old company.** When a champion leaves, the replacement inherits a relationship they didn't build. Fix: reach out to the new contact within 5 days with account history, usage data, and an offer to help them look good during the transition.
-4. **CRM records left stale.** A changed contact with old company data means outreach goes to dead email and pipeline attribution breaks. Fix: update contact records, create the new opportunity at the new company, and tag both records for appropriate follow-up.
-5. **Treating every job change as equal.** A SDR moving to a new SDR role carries less buying power than a VP Sales moving to a CRO role. Fix: tier signals by seniority and function — exec moves get immediate personal outreach; IC moves get automated nurture.
+## Operational Audit & Execution Checklist (`job-change-play`)
 
-## Artifact Quality Criteria
-
-- [ ] Job change detection covers at least 4 sources: LinkedIn notifications, CRM enrichment triggers, Sales Navigator alerts, and monthly contact re-verification
-- [ ] Old company champion replacement: new contact identified and reached within 5 days with account history transfer
-- [ ] New company outreach: first touch at Day 14-21 (after onboarding chaos settles), not Day 1
-- [ ] Sequence architecture: 7-day 3-touch sequence (email → LinkedIn → email with value-add) with Day 14+ fallback to standard nurture
-- [ ] CRM hygiene: contact records updated (title, company, email), new opportunity created at new company, old company flagged for champion replacement
-- [ ] Job change signals tiered by seniority: exec moves get immediate personal outreach, IC moves get automated nurture
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Winning by Design — SPICED** — Discovery framework — Situation, Pain, Impact, Critical Event, Decision; a champion's new role is the critical event.; **UserGems — Champion tracking** — Track past buyers and users as they change companies and reach out in their first months, when they set new priorities.; **LinkedIn Sales Navigator — Lead alerts** — Save champions as leads to get job-change alerts without manual monitoring.) and hands off cleanly to `adjacent GTM skills` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

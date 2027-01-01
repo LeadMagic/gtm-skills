@@ -111,9 +111,9 @@ Produce a win-loss program pack containing:
 
 - `references/framework-notes.md` — source anchors and evidence standards
 - `templates/output-template.md` — decision-ready win/loss report
+- `scripts/check-output.py` — report completeness validator
 - `templates/interview-guide.md` — neutral recent-buyer interview guide
 - `templates/decision-driver-taxonomy.csv` — coding schema for drivers and sentiment
-- `scripts/check-output.py` — report completeness validator
 
 ## Related Skills
 

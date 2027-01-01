@@ -1,6 +1,6 @@
 # gtm-skills — Agent Skills Index
 
-244 production GTM skills for AI agents. This repository follows the Agent Skills open specification: portable skill folders with SKILL.md plus optional scripts/, references/, templates/, and assets/.
+254 production GTM skills for AI agents. This repository follows the Agent Skills open specification: portable skill folders with SKILL.md plus optional scripts/, references/, templates/, and assets/.
 
 ## Install
 
@@ -41,25 +41,25 @@ Local installer:
 - **automation** — 13 skills
 - **content-seo** — 12 skills
 - **creative** — 11 skills
-- **customer-success** — 9 skills
-- **demand-gen** — 8 skills
+- **customer-success** — 10 skills
+- **demand-gen** — 11 skills
 - **design** — 8 skills
 - **events** — 4 skills
 - **foundation** — 11 skills
 - **founder-led** — 28 skills
 - **growth** — 8 skills
-- **gtm-ops** — 11 skills
-- **inbound** — 9 skills
+- **gtm-ops** — 12 skills
+- **inbound** — 11 skills
 - **leadmagic** — 6 skills
 - **lifecycle** — 5 skills
 - **management-leadership** — 15 skills
 - **outbound** — 11 skills
-- **partnerships** — 4 skills
+- **partnerships** — 5 skills
 - **product-led-growth** — 6 skills
 - **product-marketing** — 7 skills
 - **prospecting** — 8 skills
 - **sales-plays** — 5 skills
-- **sales-revops** — 12 skills
+- **sales-revops** — 14 skills
 - **tools** — 15 skills
 
 ## Quality Standard

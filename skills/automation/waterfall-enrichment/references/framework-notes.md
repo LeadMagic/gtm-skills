@@ -1,46 +1,26 @@
 # Waterfall Enrichment — Framework Notes
 
-Operational reference for `waterfall-enrichment` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of DAMA-DMBOK data quality dimensions, Clay waterfall enrichment architecture, and Google/Yahoo 2024 bulk sender deliverability requirements.
 
-## Framework-to-Decision Mapping
+## 1. Cost-Ordered Waterfall Sequencing
 
-- **DAMA-DMBOK — Data quality dimensions** — Score each provider on accuracy, completeness, validity, and timeliness, not coverage alone.
-- **Clay — Waterfall enrichment** — Query providers in sequence and stop at the first validated result to control cost.
-- **Google and Yahoo — Bulk sender requirements (2024)** — Validate every email the waterfall returns; bounces and complaints from bad data damage sender reputation.
+A waterfall queries providers sequentially from **lowest cost / highest accuracy** to **highest cost / broadest fallback**, stopping the moment a `valid` verified result is returned:
 
-## Process & Threshold Guardrails
+| Step | Action | Stop Condition | Target Cost / Row |
+|---|---|---|---|
+| **Step 0 — Hygiene** | Normalize domain, deduplicate, filter non-ICP rows | Drop non-ICP before spending credits | `$0.00` |
+| **Step 1 — Primary Finder** | High-precision work email finder (e.g., LeadMagic) | Stop on `valid` SMTP/MX verified email | `$0.01 – $0.03` |
+| **Step 2 — Fallback Finder** | Secondary email provider | Only runs if Step 1 returned `not_found` | `$0.02 – $0.05` |
+| **Step 3 — Verification Gate** | Independent email validation prior to sequencer push | Block `invalid` & `disposable`; isolate `catch-all` | `$0.003 – $0.01` |
 
-- **Phase 1: Three Separate Waterfalls**: Follow the phase sequence and verify inputs before advancing.
-- 1. Clay native / Clearbit (cheap, broad)
-- 2. Apollo Company (mid-cost, good SMB coverage)
-- 3. ZoomInfo (expensive, enterprise depth)
-- 4. Claygent AI research (unstructured, last resort)
-- 1. LeadMagic Email Finder (verified results, pay-per-result)
-- 2. Apollo (270M+ contacts, subscription)
-- 3. Hunter.io (domain-pattern matching)
-- **Phase 2: Provider Ordering**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Conditional Fallback Logic**: Follow the phase sequence and verify inputs before advancing.
+## 2. DAMA-DMBOK Data Quality Dimensions
 
-## Common Pitfalls to Prevent
+Score every enrichment pipeline monthly across four measurable dimensions:
+- **Completeness:** `%` of `Tier 1/2` ICP contacts with verified work email (benchmark target: `>= 75%`–`85%`).
+- **Accuracy / Validity:** Hard-bounce rate on live sends (`< 1.5%` target; `>= 2.0%` triggers immediate sender pause).
+- **Timeliness:** Median age of job-title verification (`<= 90 days` for active outbound).
+- **Consistency:** Standardized job-level/department enums (`VP`, `Director`, `C-Level`) rather than raw unparsed titles.
 
-1. **One giant waterfall for everything.** Different data types need
-2. **Wrong provider order.** Sort by cost-per-hit, not coverage percentage.
-3. **Skipping verification.** Every waterfall returns 5-15% stale emails.
-4. **No credit caps.** Without caps, a single stubborn row can consume 15+
-5. **Not re-testing provider order.** Provider performance changes quarterly.
+## 3. Google & Yahoo 2024 Bulk Sender Guardrails
 
-## Artifact Quality Criteria
-
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+Google and Yahoo enforce strict spam-complaint (`< 0.3%` hard ceiling, `< 0.1%` target) and bounce thresholds. Never push unverified `catch-all` addresses into primary domain pools—route verified `valid` emails to primary campaigns and test `catch-all` addresses only on isolated, throttled validation domains if at all.

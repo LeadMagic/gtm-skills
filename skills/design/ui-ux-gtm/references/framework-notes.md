@@ -1,63 +1,25 @@
-# Ui Ux Gtm — Framework Notes
+# UI/UX for GTM — Framework Notes
 
-Operational reference for `ui-ux-gtm` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Nielsen Norman Group Usability Heuristics, Baymard Institute Form UX, Steve Krug's *Don't Make Me Think*, GoodUI conversion patterns, WCAG 2.1 AA, and Luke Wroblewski's Mobile-First Form Design.
 
-## Framework-to-Decision Mapping
+## 1. Baymard & Luke Wroblewski — High-Converting Form & Demo UX
 
-### Nielsen Norman Group — 10 Usability Heuristics
-1. Visibility of system status
-2. Match between system and real world
-3. User control and freedom
-4. Consistency and standards
-5. Error prevention
-6. Recognition rather than recall
-7. Flexibility and efficiency of use
-8. Aesthetic and minimalist design
-9. Help users recognize, diagnose, and recover from errors
-10. Help and documentation
-### Baymard Institute — Form UX Research
-- Average form abandonment rate: 68%
-- Every field removed increases conversion by 5-10%
-- Inline validation reduces errors by 22%
-- Single-column forms outperform multi-column by 15%
-### Steve Krug — Don't Make Me Think
-"Don't make me think" is the first law of usability. If a user pauses to
-figure out what to do next, the design has failed.
+Every unnecessary form field drops B2B conversion by `4% – 10%`:
 
-## Process & Threshold Guardrails
+| Element | Standard Guideline | Target Threshold |
+|---|---|---|---|
+| **Form Field Count** | Ask only what is needed to route (`Work Email` + optional `Company` / `How did you hear?`) | `<= 4` visible fields (enrich firmographics server-side) |
+| **Label & Error Placement** | Top-aligned labels (`14–16px`), inline validation on blur (never on keystroke) | Zero placeholder-only labels |
+| **Single-Column Layout** | Strict single-column form flow | `>= 44x44px` tap targets on mobile |
+| **Self-Reported Attribution** | Optional or required single-line `"How did you hear about us?"` | Capture dark-social channels without multi-select clutter |
 
-- **Phase 1: Landing Page Architecture**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Hero (above fold — 3 seconds to communicate value):**
-- 2. **Social proof (immediately after hero):**
-- 3. **Value props (3-5, each with visual):**
-- 4. **How it works (3 steps):**
-- 5. **Detailed features (for comparison shoppers):**
-- 6. **Pricing (if self-serve):**
-- 7. **FAQ (address top 5 objections):**
-- **Phase 2: Form Design**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Signup and Onboarding Flow**: Follow the phase sequence and verify inputs before advancing.
+## 2. Steve Krug & GoodUI — Above-the-Fold Clarity & Conversion
 
-## Common Pitfalls to Prevent
+- **5-Second Trunk Test:** A first-time visitor must immediately answer *Who is this for? What does it do? What do I click next?* within `5` seconds without scrolling.
+- **Social Proof Proximity:** Place customer logos and a quantified metric (`"Trusted by 400+ RevOps teams — 3.2x faster close"`) directly adjacent to the primary CTA button.
+- **Single Primary CTA:** Avoid competing equal-weight buttons (`Book Demo`, `Start Trial`, `Watch Video`, `Download PDF`) in the hero—pick one primary (`solid`) and at most one secondary (`ghost/link`).
 
-1. **Design over conversion.** A beautiful page with 1% conversion is worse
-2. **Too many fields.** "Name + Email + Phone + Company + Role + Team Size +
-3. **Inaccessible color choices.** Thin gray text on white background.
-4. **No mobile testing.** "Our B2B buyers are on desktop." Wrong. 50%+ of
-5. **Vague error messages.** "An error occurred." "Invalid input." These
-6. **Ignoring the empty state.** New users see a blank dashboard that says
+## 3. WCAG 2.1 AA & Core Web Vitals Guardrails
 
-## Artifact Quality Criteria
-
-- [ ] Output matches the user's stated request
-- [ ] Named frameworks or sources are reflected in the recommendation
-- [ ] The deliverable is specific enough for an agent to execute
-- [ ] Any assumptions, risks, or dependencies are explicit
-- [ ] No unsupported claims, invented facts, or private/internal references are included
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Contrast & Keyboard:** Body text `>= 4.5:1` contrast, visible `:focus-visible` outlines, and full `Tab` navigation across modals and pricing toggles.
+- **Performance Floor:** `LCP <= 2.5s`, `INP <= 200ms`, `CLS <= 0.1`—heavy unoptimized hero videos or blocking chat widgets directly tax paid-search CAC.

@@ -1,0 +1,103 @@
+{
+  "name": "Post-Call Transcript to Draft Follow-Up (Review Queue Only)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "post-call-transcript",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "node-webhook-transcript",
+      "name": "Webhook: Receive Transcript",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body || $input.first().json;\nif (!body.transcript || !body.account) {\n  throw new Error('Missing required transcript or account field');\n}\nreturn [{ json: { account: body.account, call_date: body.call_date || new Date().toISOString().slice(0, 10), transcript: body.transcript, sender_email: body.sender_email || '' } }];"
+      },
+      "id": "node-validate-input",
+      "name": "Validate Transcript Payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/chat/completions",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'gpt-4o-mini', temperature: 0.2, messages: [{ role: 'system', content: 'Extract verified decisions, dated owner-tagged action items with transcript timestamps, open questions, and a reviewable CRM field diff. Never fabricate facts.' }, { role: 'user', content: $json.transcript }] }) }}"
+      },
+      "id": "node-llm-extract",
+      "name": "Extract Follow-Up & CRM Diff",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [680, 300],
+      "credentials": {
+        "openAiApi": {
+          "id": "",
+          "name": "OPENAI_API_CREDENTIAL_PLACEHOLDER"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "draft",
+        "operation": "create",
+        "subject": "={{ $json.account + ' — Call Recap & Next Steps' }}",
+        "message": "={{ $json.choices[0].message.content }}"
+      },
+      "id": "node-gmail-draft",
+      "name": "Create Gmail Draft (Never Auto-Send)",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2,
+      "position": [900, 220],
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "",
+          "name": "GMAIL_OAUTH_CREDENTIAL_PLACEHOLDER"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "channel": "#revops-review-queue",
+        "text": "={{ 'Draft follow-up & CRM diff ready for review: ' + $json.account }}"
+      },
+      "id": "node-slack-review",
+      "name": "Notify Rep Review Queue",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2,
+      "position": [900, 380],
+      "credentials": {
+        "slackApi": {
+          "id": "",
+          "name": "SLACK_API_CREDENTIAL_PLACEHOLDER"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook: Receive Transcript": {
+      "main": [[{ "node": "Validate Transcript Payload", "type": "main", "index": 0 }]]
+    },
+    "Validate Transcript Payload": {
+      "main": [[{ "node": "Extract Follow-Up & CRM Diff", "type": "main", "index": 0 }]]
+    },
+    "Extract Follow-Up & CRM Diff": {
+      "main": [[
+        { "node": "Create Gmail Draft (Never Auto-Send)", "type": "main", "index": 0 },
+        { "node": "Notify Rep Review Queue", "type": "main", "index": 0 }
+      ]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

@@ -174,6 +174,17 @@ framework, and negotiation strategy.
 - `references/legal-gtm-playbook.md` — Eunice Buhler + Ironclad commercial counsel for sales (Pattern 29)
 - `references/gtm-data-exchange-playbook.md` — Canonical customer data exchange SOP
 - `references/security-questionnaire-deal-guide.md` — When security review enters the deal
+- `references/benchmark-reconciliation.md` — Supporting execution artifact
+- `references/experts.md` — Supporting execution artifact
+- `references/procurement-gauntlet-playbook.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-quality-check.md` — Supporting execution artifact
+- `scripts/fixtures/fail-no-approval-tier.md` — Supporting execution artifact
+- `scripts/fixtures/fail-no-give-get.md` — Supporting execution artifact
+- `scripts/fixtures/fail-no-numbers.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
+- `scripts/pricing-margin-impact.py` — Supporting execution artifact
+- `assets/discount-approval-matrix.csv` — Supporting execution artifact
+- `assets/security-evidence-pack-index.csv` — Supporting execution artifact
 
 ## Related Skills
 

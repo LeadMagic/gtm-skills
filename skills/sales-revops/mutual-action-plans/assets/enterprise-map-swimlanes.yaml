@@ -1,0 +1,24 @@
+version: "1.0.0"
+swimlanes:
+  - id: alignment
+    name: Executive & Value Alignment
+    required_artifacts:
+      - Signed scope & success metrics summary
+  - id: technical
+    name: Technical Validation
+    required_artifacts:
+      - Staging integration readout
+      - SSO/SCIM test confirmation
+  - id: paper_process
+    name: Paper Process (Parallel Tracks)
+    tracks:
+      - Security Review (SOC2 / Trust Center)
+      - Privacy & DPA
+      - Legal MSA Redlines
+      - Procurement & Vendor Onboarding / PO
+      - Final Signature
+  - id: onboarding
+    name: Go-Live & Value Realization
+    required_artifacts:
+      - Production workspace provisioned
+      - First value milestone verified

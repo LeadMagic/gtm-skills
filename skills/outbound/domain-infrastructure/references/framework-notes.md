@@ -4,68 +4,41 @@ Operational reference for `domain-infrastructure` in `SKILL.md`. Map each named 
 
 ## Framework-to-Decision Mapping
 
-This skill draws from the following established methodologies:
-- **Google Workspace Admin Best Practices** — Documentation on mailbox
-provisioning, sending limits, and security configuration. Google Workspace
-is the most common cold email mailbox provider due to deliverability
-reputation and API access for sending platforms.
-- **Microsoft 365 Exchange Online** — Admin documentation on mailbox
-provisioning, outbound spam policies, and sending limits. M365 is second
-most common. Higher reputation barrier for new tenants but stronger
-deliverability once established.
-- **Zoho Mail Admin** — Alternative provider for cost-conscious setups.
-Lower per-mailbox cost but lower default sending limits and less API
-maturity for sending platform integration.
-- **ICANN / Domain Registration Best Practices** — Guidelines on domain
-registration, WHOIS privacy, and domain age considerations. Domain age is
-a reputation factor — newly registered domains (under 90 days) face higher
-scrutiny from inbox providers.
-- **Validity / Return Path — Sender Score** — Domain-level reputation scoring
-that informs domain rotation decisions. A domain with a Sender Score below
-70 should be rotated out of active sending.
-- **Eric Nowoslawski — Growth Engine X.** Capacity planning for scale: **2
-inboxes per domain** (contain blast radius), **1:1 backup inboxes** matching
-active send capacity, **50% spare warming** at all times. Scale math: target
-daily volume ÷ 30 sends/inbox ÷ 2 inboxes/domain = domains needed. Pair with
-`email-deliverability` for warmup and monitoring. Playbook →
-`references/eric-nowoslawski-outbound.md`.
+| Authority / Model | Operational Rule | Quantitative Threshold / Trigger |
+|---|---|---|
+| **Eric Nowoslawski — Growth Engine X** | Cap blast radius per domain and maintain hot backup capacity | **2 inboxes/domain** (3 max); **30–40 sends/inbox/day**; **1:1 backup inboxes** + **50% spare warming** capacity at all times |
+| **Google Workspace & Microsoft 365 Bulk Sender Guidelines** | Enforce domain-level authentication and strict new-tenant throttling | SPF + DKIM + DMARC alignment required; keep cold volume <=40/inbox/day (never near the 2,000/day Workspace transactional ceiling) |
+| **ICANN / Domain Registration Best Practices** | Isolate secondary domains from the primary brand domain | Age domains >=14 days minimum (90+ days ideal) before cold sending; enable WHOIS privacy on 100% of sending domains |
+| **Validity / Return Path — Sender Score** | Monitor domain-level reputation and rotate degraded domains immediately | Rotate any sending domain out of active campaigns if Sender Score drops <70 or bounce rate >2% |
 
-## Process & Threshold Guardrails
+## Phase Decision Gates & Thresholds
 
-- **Phase 1: Intake**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Primary business domain:** What is the domain used for corporate email,
-- 2. **Target sending volume:** How many total emails per day do you need to
-- 3. **Budget:** What's the monthly budget for domains and mailboxes? This
-- 4. **Current setup:** Any existing secondary domains or mailboxes already
-- 5. **Preferred providers:** Any existing relationship with Google Workspace,
-- 6. **Domain registrar:** Which registrar do you use? Do you use Cloudflare
-- 7. **Sending platform:** Which platform will send the emails (Smartlead,
-- **Phase 2: Research**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Execution**: Follow the phase sequence and verify inputs before advancing.
+1. **Phase 1 — Intake Gate:** Capture all 9 inputs before selecting registrars or providers: primary corporate domain (strictly excluded from cold sending), target daily volume, monthly budget, existing secondary domains/age, preferred mailbox provider(s), registrar/DNS host, sending platform, warmup plan, and GDPR/data residency needs.
+2. **Phase 2 — Domain & Provider Research:**
+   - Verify primary domain health (Google Postmaster Tools, blacklist status, existing SPF/DKIM/DMARC) so brand reputation is clean.
+   - Select secondary domain names using `[brand][variant].com` / `[brand]ops.com` patterns: **no hyphens**, **<=20 characters**, **standard TLDs (.com/.co/.io)**, **no exact primary match**.
+   - Compare provider unit economics: Google Workspace (~$7.20/user/mo Business Starter), M365 (~$6.00/user/mo Business Basic), Zoho (~$1–$4/user/mo). Mix Google + M365 across domains for ESP diversity.
+3. **Phase 3 — Capacity & Provisioning Execution:**
+   - Run `scripts/outbound-capacity-calc.py --config assets/sender-capacity-config.json` to compute required active inboxes, backup inboxes, domains, and 4-week warmup ramp.
+   - **Blast-radius rule:** `mailboxes_needed = ceil(daily_target_volume / 40)`; **2–3 mailboxes per domain max**, minimum **3–5 domains** for production redundancy.
+   - **DNS per domain:** SPF TXT (`v=spf1 include:... -all`), provider DKIM selector (`google._domainkey`, `selector1`/`selector2`, or `zoho._domainkey`), DMARC (`v=DMARC1; p=none; ...`), and custom tracking CNAME (`track.[domain]`). Wait 48h for propagation and verify with `dig +short TXT`.
+   - **Inbox rotation:** Assign each prospect to a single mailbox for the entire sequence (never rotate mid-thread); balance daily volume ±10% across mailboxes.
+   - **Monitoring:** Register every domain in Google Postmaster Tools and weekly blacklist checks before sending the first campaign email.
 
 ## Common Pitfalls to Prevent
 
-1. **Sending from the primary domain.** This is the cardinal sin of domain
-2. **Too few domains.** Running all mailboxes on a single domain means one
-3. **Too many mailboxes per domain.** When one mailbox on a domain gets
-4. **Spammy mailbox names.** `email-marketing@`, `sales-outreach@`, `cold1@`
-5. **No WHOIS privacy.** Matching WHOIS registrant info across domains
-6. **Sending from brand-new domains.** A domain registered yesterday and
-7. **No tracking domain customization.** Using the sending platform's
-8. **No monitoring before sending.** Setting up domains and mailboxes without
+1. **Sending cold email from the primary corporate domain:** One spam spike breaks password resets, invoices, and executive email. Fix: 100% isolation on secondary domains.
+2. **Over-packing mailboxes per domain (>3):** One flagged inbox tanks the entire domain's reputation. Fix: cap at 2–3 mailboxes/domain.
+3. **Spam-signaling mailbox names or shared tracking domains:** Addresses like `cold1@` or default sequencer tracking links trigger filters. Fix: human names (`alex@`, `a.smith@`) + custom `track.` CNAME per domain.
+4. **Sending from brand-new domains (<14 days) without warmup:** Immediate throttling or blacklisting. Fix: 2–4 week warmup ramp tracked in `assets/outbound-domain-tracker.csv`.
 
 ## Artifact Quality Criteria
 
-- [ ] Is the primary business domain completely excluded from cold sending?
-- [ ] Are 3-5 secondary domains planned (or scaled proportionally to volume)?
-- [ ] Are there 2-3 mailboxes per domain maximum?
-- [ ] Is the daily volume per mailbox set to 30-50 (recommended 40)?
-- [ ] Are domain names professional and not spam-signaling?
-- [ ] Is WHOIS privacy enabled on all domains?
-- [ ] Are DNS records provided in copy-paste format for each domain?
-- [ ] Does DMARC start in monitoring mode (`p=none`)?
-- [ ] Is there a custom tracking domain configured per domain?
-- [ ] Is Google Postmaster Tools registration included?
+- [ ] Primary corporate domain is explicitly excluded from all cold sending
+- [ ] Domain & inbox math satisfies <=3 mailboxes/domain, 30–40 sends/inbox/day, and 1:1 / 50% backup capacity
+- [ ] Copy-paste DNS records (SPF, DKIM, DMARC `p=none`, custom tracking CNAME) specified for every domain
+- [ ] WHOIS privacy, 2FA/app passwords, and 48h DNS verification gate included
+- [ ] Google Postmaster Tools and blacklist monitoring configured prior to campaign launch
 
 ## Skill-Local Execution Routing
 
@@ -74,7 +47,7 @@ daily volume ÷ 30 sends/inbox ÷ 2 inboxes/domain = domains needed. Pair with
 | Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
 | Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
 | Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/deliverability-primer.md` | Domain reference material |
-| Deep-dive reference | `references/eric-nowoslawski-outbound.md` | Domain reference material |
-| Deep-dive reference | `references/output-artifacts.md` | Domain reference material |
-| Deep-dive reference | `references/provider-decision-matrix.md` | Domain reference material |
+| Model capacity & warmup | `scripts/outbound-capacity-calc.py` | Offline capacity & 4-week warmup ramp calculator (`--config`, `--json`) |
+| Domain tracker asset | `assets/outbound-domain-tracker.csv` | Domain, DNS auth, inbox count, and warmup pool tracker |
+| Capacity config asset | `assets/sender-capacity-config.json` | Sample capacity & conversion rate config |
+| Deep-dive references | `references/eric-nowoslawski-outbound.md`, `references/deliverability-primer.md`, `references/provider-decision-matrix.md` | Scale math, deliverability fundamentals, and provider comparison |

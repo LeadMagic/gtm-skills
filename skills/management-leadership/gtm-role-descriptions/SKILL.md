@@ -272,6 +272,8 @@ Run `scripts/check-output.py` before delivery.
 - `templates/job-description.md` — master JD template
 - `templates/comp-plan.md` — OTE, quota, accelerators
 - `templates/org-chart.md` — reporting structure template
+- `references/benchmark-reconciliation.md` — Supporting execution artifact
+- `references/tito-bohrt-sdr-science.md` — Supporting execution artifact
 
 ## Related Skills
 

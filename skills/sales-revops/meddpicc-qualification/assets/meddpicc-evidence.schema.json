@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MEDDPICC Evidence Scorecard",
+  "type": "object",
+  "required": ["opportunity_id", "account", "stage", "dimensions"],
+  "properties": {
+    "opportunity_id": { "type": "string" },
+    "account": { "type": "string" },
+    "stage": { "type": "string", "enum": ["Discovery", "Validation", "Proposal", "Negotiation", "Commit"] },
+    "dimensions": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["dimension", "status", "owner", "buyer_quote_citation"],
+        "properties": {
+          "dimension": {
+            "type": "string",
+            "enum": ["Metrics", "Economic Buyer", "Decision Criteria", "Decision Process", "Paper Process", "Identify Pain", "Champion", "Competition"]
+          },
+          "status": { "type": "string", "enum": ["Confirmed", "Partial", "Open"] },
+          "owner": { "type": "string" },
+          "buyer_quote_citation": { "type": "string" }
+        }
+      }
+    }
+  }
+}

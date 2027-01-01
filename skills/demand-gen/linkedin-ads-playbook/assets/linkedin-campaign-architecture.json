@@ -1,0 +1,26 @@
+{
+  "platform": "linkedin_ads",
+  "abm_tiers": [
+    {
+      "tier": "abm-1-to-few",
+      "audience_size_min": 1000,
+      "audience_size_max": 15000,
+      "formats": ["thought_leader_ad", "document_ad", "single_image"],
+      "frequency_band_30d": [4.0, 8.0],
+      "penetration_target_30d": [0.35, 0.60],
+      "audience_expansion": false,
+      "lan_enabled": false
+    },
+    {
+      "tier": "abm-1-to-many",
+      "audience_size_min": 20000,
+      "audience_size_max": 150000,
+      "formats": ["thought_leader_ad", "document_ad", "video_ad"],
+      "frequency_band_30d": [2.0, 4.0],
+      "penetration_target_30d": [0.20, 0.45],
+      "audience_expansion": false,
+      "lan_enabled": false
+    }
+  ],
+  "excluded_formats": ["text_ad", "spotlight_ad", "follower_ad"]
+}

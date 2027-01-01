@@ -51,17 +51,27 @@ Keep the core discovery, output, quality, pitfalls, artifact, and related-skill 
 
 ## Artifact Pattern
 
-Use support files when the skill includes long references, reusable templates, or deterministic checks:
+Use support files when the skill includes long references, reusable templates, machine-readable assets, or deterministic checks:
 
 ```text
 skill-name/
 ├── SKILL.md
 ├── references/framework-notes.md
 ├── templates/output-template.md
-└── scripts/check-output.py
+├── assets/                     # optional: machine-readable drop-in files (.csv, .sql, .json, .yaml, .yml)
+└── scripts/
+    ├── check-output.py         # required deliverable checker
+    ├── <domain-tool>.py        # optional: offline stdlib-only domain script
+    └── fixtures/               # optional: Tier-2 golden pass-* / fail-* fixtures
 ```
 
 Keep `SKILL.md` focused. Move long tables and libraries into `references/`.
+
+### Support Directory Contracts
+
+- **`assets/` directory contract:** Machine-readable drop-in files ONLY (`.csv`, `.sql`, `.json`, `.yaml`, `.yml`). Prose markdown (`.md`) is forbidden inside `assets/` (it belongs in `references/` or `templates/`). JSON files must parse cleanly; CSV files must have a non-empty header, at least one data row, and consistent column counts; SQL files must be non-empty and read-only (no `INSERT`, `UPDATE`, `DELETE`, `DROP`, `ALTER`, or `TRUNCATE` outside SQL comments, unless placed under `assets/fixtures/` for test seed tables).
+- **Executable domain scripts (`scripts/*.py` besides `check-output.py`):** Must run offline using Python 3 standard library only (plus optional sibling modules in the same `scripts/` directory; network and third-party packages are forbidden, except `urllib.parse` for offline URL/UTM parsing). Must be non-destructive (read-only inputs; output to stdout or explicit `--out`), support `--help` and `--json`, refuse missing or malformed input with exit code `2` rather than guessing, return `0` on pass and `1` on domain-gate failure (for linters), and carry the executable bit (`chmod +x`).
+- **Tier-2 Semantic `check-output.py` + Golden Fixtures:** Skills carrying `scripts/fixtures/` must ship at least 1 `pass-*` fixture (must exit `0` when passed to `scripts/check-output.py`) and at least 2 (target 4+) `fail-*` fixtures (must exit `1`). Supported fixture extensions: `.md`, `.json`, `.html`, `.txt`.
 
 ## Reference Paths
 
@@ -112,7 +122,10 @@ Avoid:
 | Authority | `Authoritative Foundations` or `Frameworks Referenced` with ≥3 named sources |
 | Process | `Step-by-Step`, `Implementation Checklist`, or documented workflow section |
 | Artifacts | Every skill: `references/framework-notes.md`, `templates/output-template.md`, `scripts/check-output.py` |
-| Execution Artifacts | SKILL.md lists all three artifacts above |
+| Assets | Machine-readable only (`.csv`, `.sql`, `.json`, `.yaml`, `.yml`); no `.md` files |
+| Domain scripts | Offline Python 3 stdlib-only, executable (`+x`), `--help` -> `0`, missing/bad input -> `2` |
+| Golden fixtures | If `scripts/fixtures/` exists: `>=1` `pass-*` (`0`) and `>=2` `fail-*` (`1`) |
+| Execution Artifacts | SKILL.md lists all three required artifacts plus any skill-local references, templates, scripts, and assets (`scripts/fixtures/` excluded) |
 | Hygiene | No decoration filler, AI-slop phrases, or broken reference paths |
 | Length | ≤500 physical lines with no exceptions; move detail to skill-local `references/` |
 

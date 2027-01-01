@@ -25,7 +25,7 @@ metadata:
 
 ## Overview
 
-This is the lightweight router for the 244-skill, 25-category catalog. It selects the smallest useful set of skills, identifies missing inputs, and keeps installation and integrity checks separate from the GTM work itself. Load the complete usage guide only when detailed expert maps or multi-skill patterns are needed.
+This is the lightweight router for the 254-skill, 25-category catalog. It selects the smallest useful set of skills, identifies missing inputs, and keeps installation and integrity checks separate from the GTM work itself. Load the complete usage guide only when detailed expert maps or multi-skill patterns are needed.
 
 ## When to Use
 
@@ -138,13 +138,14 @@ Use `templates/output-template.md` when a saved routing plan is requested.
 
 ## Execution Artifacts
 
-- `references/complete-usage-guide.md` — Detailed expert maps, workflow patterns, category routing, and advanced usage
 - `references/framework-notes.md` — Named frameworks and routing principles
 - `templates/output-template.md` — Deliverable shell for a skill-routing brief
 - `scripts/check-output.py` — Lightweight deliverable validator
+- `references/complete-usage-guide.md` — Detailed expert maps, workflow patterns, category routing, and advanced usage
 - `references/skill-index-master.md` — Generated full catalog map
 - `references/experts.md` — Named expert catalog
 - `references/pitfalls-index.md` — Generated cross-skill pitfalls catalog
+- `references/lifecycle-skill-index.md` — Supporting execution artifact
 
 ## Related Skills
 

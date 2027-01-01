@@ -250,6 +250,13 @@ Before delivering, verify:
 - `scripts/check-output.py` — local checklist validator for required sections
 This skill includes lightweight artifacts the agent can load on demand:
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
+- `scripts/fixtures/fail-hollow-skeleton.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-sections.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-sources.md` — Supporting execution artifact
+- `scripts/fixtures/fail-single-scenario-only.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
+- `scripts/roi-scenario-engine.py` — Supporting execution artifact
+- `assets/roi-scenario-inputs.json` — Supporting execution artifact
 
 ## Related Skills
 

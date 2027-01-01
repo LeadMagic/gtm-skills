@@ -192,6 +192,7 @@ This skill includes lightweight artifacts the agent can load on demand:
 - `references/gtm-automation-expert-playbook.md` — Jen Igartua RevOps automation strategy (Pattern 30)
 - `references/eric-nowoslawski-outbound.md` — Crawl Walk Run, Creative Ideas, GEX stack (Eric Nowoslawski)
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
+- `references/automation-playbook-index.md` — Supporting execution artifact
 
 ## Related Skills
 

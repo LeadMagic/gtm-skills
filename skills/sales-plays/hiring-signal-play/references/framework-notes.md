@@ -1,42 +1,26 @@
-# Hiring Signal Play — Framework Notes
+# Hiring Signal Outbound Play — Framework Notes
 
-Operational reference for `hiring-signal-play` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Winning by Design SPICED, Lars Nilsson's Account-Based Sales Development (ABSD), and LinkedIn Sales Navigator alert workflows.
 
-## Framework-to-Decision Mapping
+## 1. Hiring Signal Quality Tiers (Signal-to-Noise Filtering)
 
-- **Winning by Design — SPICED** — Discovery framework — Situation, Pain, Impact, Critical Event, Decision; the new hire's mandate is the critical event to anchor on.
-- **Lars Nilsson — Account-based sales development (ABSD)** — Treat hiring as one buying signal among several; stack it with funding, tech changes, or leadership moves before prioritizing.
-- **LinkedIn Sales Navigator — Account and lead alerts** — Monitor saved accounts for hiring and leadership changes so outreach happens within days of the signal.
+Not every job posting signals budget or urgency. Filter out generic evergreen reqs and prioritize **inflection-point hiring**:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Signal Detection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Timing Strategy**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: CEO/Founder Outreach (Week 1-2 of posting)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: New Hire Outreach (Week 1-30 post-hire)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Multi-Thread Touch Plan**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **Waiting for the job posting to close.** Contacting weeks after the hire is made means competing with tools they already chose. Fix: monitor for the posting itself — reach out to the CEO during the first 2 weeks while budget is fresh.
-2. **Treating all hiring signals equally.** A 'VP Sales' posting at a 15-person startup signals build-from-scratch; the same title at a 500-person company may mean replacement, not greenfield. Fix: weight by company stage.
-3. **Generic 'I see you're hiring' opener.** Every vendor with a job alert can say this. Fix: reference specific role requirements from the job description and connect them to a concrete operational problem.
-4. **Contacting only the new hire.** The CEO/Founder who approved the budget has context the new hire doesn't yet have. Fix: dual-track outreach — CEO during posting period, new hire during evaluation period.
-5. **No urgency after Day 60.** New hires make most tool decisions in their first 60-90 days. Fix: if no engagement by Day 60, escalate to executive-level outreach with a value proposition tied to the new hire's announced priorities.
-
-## Artifact Quality Criteria
-
-- [ ] Four hiring signal categories defined (Hiring Manager, Builder, Scaler, Specialist) with role-to-relevance mapping
-- [ ] Timing strategy covers both windows: Week 1-2 for CEO/Founder (budget approval), Week 1-30 for new hire (evaluation mode)
-- [ ] CEO/Founder outreach template uses insight-first positioning — not selling, but offering perspective from similar-scale teams
-- [ ] New hire outreach template references their previous company context (stack, challenges) and bridges to their new role
-- [ ] Multi-thread calendar spans 12 weeks: CEO → LinkedIn connect → new hire email → LinkedIn DM → breakup
-- [ ] 90-day post-hire window is the evaluation deadline — if no engagement by Day 90, move to standard nurture
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Signal Strength | Job Posting Pattern | Why It Converts |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+| **Tier 1 — Leadership Build-Out** | First `VP RevOps`, `Head of Security`, or `Director of Demand Gen` | New leader has 90-day mandate & fresh budget to replace manual workflows |
+| **Tier 2 — Volume Scaling (`>= 3` reqs)** | `3+` open roles in same ICP department (e.g., 4 SDRs, 3 Data Engineers) | Signals headcount bottlenecks your automation/platform directly relieves |
+| **Tier 3 — Tool/Stack Explicit** | Job description names your category or competitor (`"Experience with [Competitor]"`) | Confirms active stack ownership and migration/expansion window |
+| **Skip — Evergreen / Backfill** | Posting open `> 90 days` or single junior backfill | Low urgency; high noise |
+
+## 2. SPICED Messaging Structure (Zero Creepy "Saw You're Hiring" Clichés)
+
+- **Bad Opener:** *"Congrats on your 3 open RevOps roles! Want to see a demo?"*
+- **High-Signal Opener (Nilsson / SPICED):** Connect the **job requirement** directly to the **operational pain** (*"Noticed your team is hiring 3 RevOps analysts to manage HubSpot-to-Snowflake attribution—usually when teams scale past 2 reps on manual SQL pipelines, reporting lags 3–5 days. Worth sharing how Peer Co cut that to real time?"*).
+- **Timing SLA:** Trigger outreach within `7 days` of posting detection; multi-thread to both the Hiring Manager and relevant VP.
+
+## Operational Audit & Execution Checklist (`hiring-signal-play`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Winning by Design — SPICED** — Discovery framework — Situation, Pain, Impact, Critical Event, Decision; the new hire's mandate is the critical event to anchor on.; **Lars Nilsson — Account-based sales development (ABSD)** — Treat hiring as one buying signal among several; stack it with funding, tech changes, or leadership moves before prioritizing.; **LinkedIn Sales Navigator — Account and lead alerts** — Monitor saved accounts for hiring and leadership changes so outreach happens within days of the signal.) and hands off cleanly to `adjacent GTM skills` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

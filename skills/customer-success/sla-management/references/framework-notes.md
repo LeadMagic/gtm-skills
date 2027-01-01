@@ -1,45 +1,30 @@
-# Sla Management — Framework Notes
+# SLA Management — Framework Notes
 
-Operational reference for `sla-management` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of ITIL 4 Service Level Management, Zendesk SLA Policy Design, Intercom Business Hours SLAs, and HDI Support Center standards.
 
-## Framework-to-Decision Mapping
+## 1. Tiered SLA Matrix (First Response & Resolution)
 
-- **ITIL 4** — Service Level Management practice
-- **Zendesk** — SLA Policy Design Guide
-- **Intercom** — SLA and Business Hours Configuration
-- **HDI** — Support Center Certification Standards
+SLAs must align with customer ARR tier, severity, and **configured business hours** (24/7 for P1 outages; local business hours for P3/P4):
 
-## Process & Threshold Guardrails
+| Priority / Severity | Definition | Enterprise (`>$50K ARR`) FRT | Growth / Pro FRT | Target Resolution / Update Cadence |
+|---|---|---|---|---|
+| **P1 — Urgent / Outage** | Production down, data loss, security incident | `<= 15 min` (24/7) | `<= 1 hour` (24/7) | `<= 4 hours` resolution; hourly status updates |
+| **P2 — High** | Core workflow degraded, no workaround | `<= 1 hour` | `<= 4 hours` | `<= 1 business day` |
+| **P3 — Normal** | Non-blocking bug, feature question | `<= 4 business hrs` | `<= 1 business day` | `<= 3 business days` |
+| **P4 — Low** | Cosmetic UI, enhancement request | `<= 1 business day` | `<= 2 business days` | `<= 5 business days` |
 
-- **Phase 1: SLA Architecture**: Follow the phase sequence and verify inputs before advancing.
-- 1. **First Response Time (FRT):** Time until a HUMAN acknowledges the ticket.
-- 2. **Resolution Time:** Time until the issue is resolved. "Resolved" = customer
-- **Phase 2: Tier-Based SLAs**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Escalation Paths**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Business Hours and Coverage**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: SLA Performance Dashboard**: Follow the phase sequence and verify inputs before advancing.
+## 2. ITIL 4 & Operational Pause Rules
 
-## Common Pitfalls to Prevent
+- **Clock-Pause Hygiene:** Pause the **Resolution SLA** clock only when status is explicitly `Pending Customer` (waiting on customer logs/repro) or outside contracted business hours. Never pause **First Response Time (FRT)** with an automated auto-responder—human or verified AI-resolution acknowledgment only.
+- **Breach Warning Escalation:** Trigger automated Slack/pager alerts at **75% SLA elapsed** (Yellow) and **90% SLA elapsed** (Red) to the queue lead so breaches are prevented before expiry.
 
-1. **Overpromising SLAs.** "We respond in 15 minutes to everyone" with a 2-person
-2. **P1 inflation.** "The dashboard font is ugly" marked P1 by an enterprise
-3. **No after-hours clock pause.** P3 ticket at 11pm Friday with "4-hour FRT"
-4. **Auto-replies counting as FRT.** "We've received your request" is not a
-5. **No escalation automation.** Agent forgets to escalate at 50% SLA. Ticket
-6. **SLA breaches without follow-up.** A breached SLA without customer
+## 3. SLA Health Benchmarks & Anti-Patterns
 
-## Artifact Quality Criteria
+- **Target Attainment Floor:** Maintain `>= 95%` SLA attainment on P1/P2 and `>= 90%` on P3/P4.
+- **Anti-Pattern ("Cherry-Picking"):** Reps grabbing easy P4 tickets to hit volume quotas while P2 tickets age toward breach. *Fix:* Route queues strictly by **Next SLA Breach Timestamp** ascending.
 
-- [ ] Output matches the user's stated request
-- [ ] Named frameworks or sources are reflected in the recommendation
-- [ ] The deliverable is specific enough for an agent to execute
-- [ ] Any assumptions, risks, or dependencies are explicit
-- [ ] No unsupported claims, invented facts, or private/internal references are included
+## Operational Audit & Execution Checklist (`sla-management`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**ITIL 4** — Service Level Management practice; **Zendesk** — SLA Policy Design Guide; **Intercom** — SLA and Business Hours Configuration) and hands off cleanly to `support-tool-stack, cs-playbooks, headless-support, cs-analytics-dashboards, customer-onboarding` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

@@ -1,0 +1,19 @@
+platform: google_ads
+separator: "_"
+campaign_pattern: "{region}_{intent_tier}_{match_group}_{bidding}_{quarter}"
+ad_group_pattern: "{theme}_{match_type}_{icp_segment}"
+utm_rules:
+  utm_source: "google"
+  utm_medium: "cpc"
+  utm_campaign: "{campaign_name_lowercase}"
+  utm_term: "{keyword}"
+  utm_content: "{rsa_variant_id}"
+allowed_intent_tiers:
+  - brand
+  - nonbrand_category
+  - competitor_alt
+  - pmax_nonbrand
+guardrails:
+  pmax_brand_exclusion_required: true
+  days_per_month: 30.44
+  gclid_window_days: 90

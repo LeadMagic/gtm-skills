@@ -1,60 +1,29 @@
 # Sales Navigator Prospecting — Framework Notes
 
-Operational reference for `sales-navigator-prospecting` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Morgan J. Ingram's filter-specific prospecting, LinkedIn Social Selling Index (SSI) methodology, and Richard van der Blom's LinkedIn engagement rules.
 
-## Framework-to-Decision Mapping
+## 1. High-Signal Filter Stacking (Morgan J. Ingram)
 
-**Morgan J. Ingram (AMP Social) — filter-specific prospecting.** Public thesis:
-each Sales Navigator filter is a **signal** that deserves its own message —
-not one recycled script. Core motions: high-intent filter stacks, **insight +
-question** comments on recent posts, 24–48 hour wait before connect, saved-search
-weekly alerts, and multi-thread plays per account. Trained teams at Zoom, HubSpot,
-Snowflake (public positioning). Full filter tables, message library, and weekly
-workflow → `references/morgan-ingram-sales-navigator.md`.
-**LinkedIn SSI Methodology** — professional brand, finding people, engaging with
-insights, building relationships. Use SSI as a diagnostic; Ingram's motion is the
-operational layer on top.
-**Richard van der Blom (Just Connecting)** — when reps also post content, apply
-feed mechanics (dwell time, golden hour, no external links in posts) so profile
-traffic from Sales Nav outreach converts. → `linkedin-algorithm`.
+Raw title + geography searches return noisy, unresponsive lists. Stack **Persona + Timing/Trigger + Activity** filters on every Saved Search:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Audit the Current Motion**: Follow the phase sequence and verify inputs before advancing.
-- 1. Export last 30 days of LinkedIn outreach: message text, filter used (if any),
-- 2. Flag **one-template abuse** — same body copy across unlike filters.
-- 3. Baseline response rate by message variant; set improvement target per filter.
-- **Phase 2: Build High-Intent Saved Searches**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Active executives** — Posted last 30 days + VP/C-suite + ICP geo/industry.
-- 2. **Warm to brand** — Following your company + target titles.
-- 3. **Profile viewers** — Viewed your profile in last 90 days.
-- **Phase 3: Write Filter-Specific Messages**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Executive Engagement (Posted-in-30-Days)**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **One script for every filter.** Wastes the strongest Sales Nav signals;
-2. **Instant connect after comment.** Reads as automation; breaks trust.
-3. **Skipping "viewed your profile" and "following company."** Highest-intent
-4. **No tenure-based plays.** New leaders (< 1 year) and month-6–12 operators
-5. **Sales Nav without profile investment.** Prospects check your profile; empty
-6. **Attribution only in last-touch CRM.** LinkedIn pipeline is often dark
-
-## Artifact Quality Criteria
-
-- [ ] Every saved search has a unique message variant (no generic blast)
-- [ ] Executive motion uses insight+question, not "great post"
-- [ ] 24–48 hour wait between comment and connection request documented
-- [ ] Weekly alert enabled on each saved search
-- [ ] Profile optimized before outreach scales (`social-selling`)
-- [ ] CRM logs filter type for reply-rate analysis
-- [ ] Multi-thread plan exists for tier-1 accounts
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Filter Layer | High-Signal Setting | Why It Matters |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/morgan-ingram-sales-navigator.md` | Domain reference material |
+| **Company Scope** | Headcount band + Industry + HQ/Region | Keeps territory boundaries clean |
+| **Buyer Persona** | `Function` + `Seniority Level` + Boolean `Title` (`"VP Sales" OR "Head of Revenue"`) | Avoids missing non-standard titles |
+| **Trigger / Spotlight** | `Changed jobs in past 90 days` OR `Posted on LinkedIn in past 30 days` | Active users reply `3x–4x` more often than dormant profiles |
+| **Account Growth** | `Department headcount growth >= 10%` or `Senior leadership changes` | Captures active expansion/budget windows |
+
+**List Hygiene Rule:** Keep each Saved Search `< 250` leads so reps can personalize every outreach touch; split larger TAMs by sub-industry or headcount band.
+
+## 2. Multi-Touch Warm-Up Sequence (Before Pitching)
+
+- **Step 1 (Day 1):** Follow + leave 1 substantive comment (`>= 12` words) on a recent prospect post.
+- **Step 2 (Day 2–3):** Send connection request **without a pitch** (or with a 1-line shared-context note, `<= 200` chars).
+- **Step 3 (Day 4+):** Once accepted, open with a relevance-first observation or voice note (`<= 45s`)—never an immediate calendar link dump.
+- **Safety Cap:** Keep weekly connection requests within LinkedIn's safe envelope (`<= 100–120/week` for warmed accounts) to avoid account restrictions.
+
+## Operational Audit & Execution Checklist (`sales-navigator-prospecting`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (How do I actually use Sales Navigator?; Sales Nav isn't generating meetings; Morgan Ingram Sales Navigator playbook) and hands off cleanly to `social-selling, linkedin-algorithm, multi-channel-outreach, list-building, lead-finding, multi-thread-orchestration` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

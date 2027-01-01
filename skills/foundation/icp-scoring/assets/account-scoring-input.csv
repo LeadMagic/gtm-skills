@@ -1,0 +1,7 @@
+account_id,account_name,industry,employees,competitor_lock_in,firmographic_score,technographic_score,behavioral_score,intent_score
+ACC-101,Acme Logistics,Logistics,650,false,92,88,80,85
+ACC-102,Northstar Health,Healthcare Tech,320,false,75,70,60,55
+ACC-103,Vanguard Retail,Retail,180,false,55,50,40,35
+ACC-104,TinyShop LLC,Retail,12,false,30,20,10,10
+ACC-105,LockedIn Corp,SaaS,500,true,90,10,50,40
+ACC-106,LuckyBet Gaming,Gambling,400,false,80,70,60,50

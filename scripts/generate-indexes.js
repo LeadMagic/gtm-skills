@@ -388,6 +388,18 @@ const generatedSharedReferences = packageFiles.filter(
     packageFileKind(file) === "references" &&
     fs.readFileSync(file, "utf8").startsWith("<!-- AUTO-GENERATED shared reference: "),
 ).length;
+const domainScriptCount = packageFiles.filter(
+  (file) =>
+    packageFileKind(file) === "scripts" &&
+    path.basename(file).endsWith(".py") &&
+    path.basename(file) !== "check-output.py" &&
+    !file.includes(`${path.sep}fixtures${path.sep}`),
+).length;
+const goldenFixtureSkillsCount = new Set(
+  packageFiles
+    .filter((file) => file.includes(`${path.sep}scripts${path.sep}fixtures${path.sep}`))
+    .map((file) => path.relative(SKILLS_DIR, file).split(path.sep).slice(0, 2).join("/")),
+).size;
 
 const authorityCounts = new Map();
 for (const s of skills) {
@@ -561,7 +573,7 @@ let readme = `# GTM Agent Skills for Claude Code, Codex, Cursor & GitHub Copilot
 
 **${total} go-to-market (GTM) agent skills across ${categories.length} categories.** Artifact-first GTM playbooks across sales, marketing, RevOps, AI SEO (AEO), PLG, outbound, customer success, and executive leadership—built for **${installerTargets.length} AI coding agents** including Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Windsurf, Goose, Factory Droid, Kiro CLI, Cline, Roo Code, and Universal \`.agents/skills\`.
 
-Every skill ships a complete 4-file triad: \`SKILL.md\`, source-backed \`references/framework-notes.md\`, fillable \`templates/output-template.md\`, and executable \`scripts/check-output.py\` deliverable validator. Across the catalog: **${packageFiles.length} packaged skill files**, **${frameworkAssignments} framework/source assignments**, and **${expertCount} named practitioner entries**—generated and verified directly from disk.
+Every skill ships a complete 4-file triad: \`SKILL.md\`, source-backed \`references/framework-notes.md\`, fillable \`templates/output-template.md\`, and executable \`scripts/check-output.py\` deliverable validator. Flagship skills also ship **${domainScriptCount} offline Python stdlib calculators/linters**, **${packageFileCounts.assets} structured \`assets/\` files** (CSV/SQL/JSON/YAML), and **${goldenFixtureSkillsCount} Tier-2 golden-fixture semantic validators**, organized into **${installerBundles.length} curated role bundles**. Across the catalog: **${packageFiles.length} packaged skill files**, **${frameworkAssignments} framework/source assignments**, and **${expertCount} named practitioner entries**—generated and verified directly from disk.
 
 ${leadMagicLinks}
 
@@ -638,7 +650,9 @@ flowchart LR
 |---|---|---|
 | License | **MIT** (\`Lead Magic Corporation\`) | Often restrictive or unclear |
 | Deliverable structure | **4-file artifact-first triad** per skill | Prose-only markdown prompts |
-| Output validation | **${total} executable \`check-output.py\` scripts** | Manual review only |
+| Output validation | **${total} executable \`check-output.py\` scripts** (${goldenFixtureSkillsCount} Tier-2 golden-fixture validators) | Manual review only |
+| Domain calculators & assets | **${domainScriptCount} offline stdlib calculators/linters** + **${packageFileCounts.assets} \`assets/\` files** | Prose-only guesswork |
+| Curated role bundles | **${installerBundles.length} curated role bundles** via \`./install.sh --bundle <name>\` | All-or-nothing install |
 | Supported agents | **${installerTargets.length} coding agents** + \`.agents/skills\` | Single-tool lock-in |
 | Integrity & CI | **SHA-256 \`skills.lock\`** + SHA-pinned CI | No lockfile or verification |
 | Runtime telemetry | **Zero** (100% local static files + stdlib) | Varies |
@@ -670,7 +684,10 @@ ${startHere}## Exact Catalog Value
 | Reference files | ${packageFileCounts.references} |
 | Template files | ${packageFileCounts.templates} |
 | Script files | ${packageFileCounts.scripts} |
+| Offline domain calculators/linters | ${domainScriptCount} |
+| Tier-2 golden-fixture validator skills | ${goldenFixtureSkillsCount} |
 | Asset files | ${packageFileCounts.assets} |
+| Curated role bundles | ${installerBundles.length} |
 | Other packaged files | ${packageFileCounts.other} |
 | Total packaged skill files | ${packageFiles.length} |
 | Generated shared-reference copies | ${generatedSharedReferences} |

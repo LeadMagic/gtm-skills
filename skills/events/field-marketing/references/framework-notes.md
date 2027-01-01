@@ -1,39 +1,29 @@
 # Field Marketing — Framework Notes
 
-Operational reference for `field-marketing` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Priya Parker's *The Art of Gathering*, ITSMA Account-Based Marketing, and Forrester (SiriusDecisions) Demand Waterfall.
 
-## Framework-to-Decision Mapping
+## 1. Regional Field Format Selection Matrix
 
-- **Priya Parker — The Art of Gathering** — Design executive dinners and roundtables around a purpose and guest mix, with a host who actively facilitates.
-- **ITSMA — Account-Based Marketing** — Build invite lists from target-account tiers and involve account owners in every invitation.
-- **Forrester (SiriusDecisions) — Demand Waterfall** — Track field events by opportunities created and accelerated among invited accounts.
+Field marketing bridges digital demand and enterprise sales velocity across three primary formats:
 
-## Process & Threshold Guardrails
+| Format | Ideal Group Size | Target Stage | Cost / Seat | Expected Pipeline Multiple |
+|---|---|---|---|---|
+| **Executive Roundtable / Dinner** | `10 – 16` ICP buyers | Mid-Funnel / Strategic ABM | `$250 – $500` | `6.0x – 10.0x` spend |
+| **Practitioner Workshop / Roadshow** | `25 – 60` operators | Top/Mid-Funnel | `$100 – $220` | `4.0x – 6.0x` spend |
+| **Partner Co-Hosted Briefing** | `15 – 30` shared accounts | Pipeline Acceleration | `$120 – $250` (split 50/50) | `5.0x – 8.0x` spend |
 
-- **Phase 1: Format Selection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Invite Strategy**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Venue & Experience**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Pipeline Conversion**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Measurement**: Follow the phase sequence and verify inputs before advancing.
+## 2. Sales-Field Alignment & Account Ownership (ITSMA)
 
-## Common Pitfalls to Prevent
+Field events fail when Marketing picks a city without AE territory buy-in:
+- **60/40 Guest Split:** `60%` open target ABM prospects (recruited by AEs/SDRs) + `40%` happy customers/champions (peer social proof—customers sell prospects better than reps).
+- **AE Attendance Quota:** Every participating AE must commit to nominating `>= 10` target accounts and personally confirming `>= 3` seats before event launch.
 
-1. **No pre-event outreach.** Showing up to a conference without booked meetings wastes the investment. Fix: scrape attendee lists, research targets, and book meetings 2-3 weeks before.
-2. **Booth staff without training.** Untrained staff give generic demos and fail to qualify. Fix: train on qualification questions, demo flow, and data entry before the event.
-3. **No post-event follow-up system.** Leads go cold within 48 hours. Fix: Day 1 personalized follow-up, Day 3 value-add, Day 7 soft CTA.
+## 3. Demand Waterfall & Pipeline Acceleration Tracking
 
-## Artifact Quality Criteria
+Measure field marketing on **both** net-new pipeline created and **stage-velocity acceleration** (comparing close rate and days-in-stage for accounts that attended a field event vs. non-attending peer accounts).
 
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
+## Operational Audit & Execution Checklist (`field-marketing`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Priya Parker — The Art of Gathering** — Design executive dinners and roundtables around a purpose and guest mix, with a host who actively facilitates.; **ITSMA — Account-Based Marketing** — Build invite lists from target-account tiers and involve account owners in every invitation.; **Forrester (SiriusDecisions) — Demand Waterfall** — Track field events by opportunities created and accelerated among invited accounts.) and hands off cleanly to `event-driven-outreach, conference-strategy, abm-strategy, pipeline-management, sales-enablement,` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

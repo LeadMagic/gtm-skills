@@ -1,0 +1,7 @@
+commitment_id,account,owner,owner_side,action,due_date,status,source_call_date
+C-101,Acme Logistics,Jesse Ouellette,seller,Send SOC2 Type II report and DPA redline,2026-12-28,completed,2026-12-22
+C-102,Acme Logistics,Maya Chen,buyer,Confirm VP Ops availability for pilot kickoff,2026-12-30,open,2026-12-22
+C-103,Acme Logistics,Jesse Ouellette,seller,Share sandbox API credentials for staging test,2027-01-02,open,2026-12-30
+C-104,Northstar Health,Devon Patel,seller,Deliver 3-year volume pricing options,2026-12-29,completed,2026-12-23
+C-105,Northstar Health,Elena Brooks,buyer,Route security questionnaire to InfoSec lead,2027-01-03,in_progress,2026-12-23
+C-106,Vanguard Retail,Devon Patel,seller,Schedule technical architecture deep-dive,2027-01-05,open,2026-12-30

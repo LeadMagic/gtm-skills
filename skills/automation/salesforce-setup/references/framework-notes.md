@@ -1,43 +1,28 @@
 # Salesforce Setup — Framework Notes
 
-Operational reference for `salesforce-setup` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Salesforce Lead/Account/Contact/Opportunity architecture, Marc Benioff's trust/land-and-expand CRM principles, and Force.com Flows/Validation governance.
 
-## Framework-to-Decision Mapping
+## 1. Lead vs. Contact/Account Architecture
 
-- **Salesforce Architecture — Lead/Account/Contact/Opportunity** — Opportunity stages, forecasting categories, and RevOps object hygiene.
-- **Marc Benioff** — Trust selling, land-and-expand, customer success in CRM
-- **Force.com Platform** — Flows, validation, reporting
+Choosing between classic **Lead-to-Convert** vs. **Contact-First (Account-Based)** depends on your GTM motion:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Object Model**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Opportunity Pipeline**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Lead Management**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Flows Automation**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Reports and Dashboards**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 6: Enrichment Integration**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **Over-customization before process.** Custom objects and fields without a
-2. **No validation rules.** Close dates in the past, $0 opportunities, blank
-3. **Process Builder instead of Flows.** Process Builder is deprecated.
-4. **Lead assignment without enrichment.** Routing an unenriched lead means
-5. **Report sprawl.** 50 reports nobody reads. Build 5-7 dashboards that
-
-## Artifact Quality Criteria
-
-- [ ] Object model: Lead → Account → Contact → Opportunity hierarchy configured
-- [ ] Opportunity stages defined with required fields and validation rules
-- [ ] Lead scoring and assignment rules active
-- [ ] Key Flows automating repetitive tasks
-- [ ] Dashboards for sales, revenue, and data quality
-- [ ] Enrichment: one-direction push, never two-way sync
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Motion | Recommended Architecture | Key Rule |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+| **High-Volume Inbound / SMB** | `Lead` object for unvetted inbound -> Convert to `Account + Contact + Opp` on SQL | Enforce `Duplicate Rules` matching `Lead.Email` against existing `Contact.Email` |
+| **ABM / Enterprise** | Auto-match incoming leads to existing `Account` via `Website Domain` (LeanData/Flow) | Prevents reps from prospecting Contacts inside open customer Accounts as "new Leads" |
+
+## 2. Force.com Flow & Validation Rule Governance
+
+- **One Record-Triggered Flow per Object/Event:** Consolidate scattered `Before-Save` and `After-Save` Flows per object with explicit entry conditions (`ISCHANGED()`) to prevent recursion and CPU timeout (`10,000 ms` limit).
+- **Retire Legacy Automation:** Never mix Workflow Rules, Process Builder, and Flow on the same object; migrate all logic to Flow.
+- **Stage-Gate Validation Rules:** Block `StageName` advancement unless required qualification fields (`Amount`, `CloseDate`, `NextStep`, `Economic_Buyer__c`) are populated—always exempt `System Administrator` / integration users only when explicitly documented.
+
+## 3. Reporting & Land-and-Expand Hygiene (Benioff)
+
+Separate **New Business** vs. **Renewal** vs. **Expansion** `Opportunity RecordTypes` (or `Type` picklist) so ARR reports never double-count flat renewals as new-logo bookings. Track `Parent Account` hierarchies cleanly for enterprise subsidiary rollups.
+
+## Operational Audit & Execution Checklist (`salesforce-setup`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Salesforce Architecture — Lead/Account/Contact/Opportunity** — Opportunity stages, forecasting categories, and RevOps object hygiene.; **Marc Benioff** — Trust selling, land-and-expand, customer success in CRM; **Force.com Platform** — Flows, validation, reporting) and hands off cleanly to `crm-toolkit, crm-integration, pipeline-management, hubspot-setup, attio-setup, hiring-agencies` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

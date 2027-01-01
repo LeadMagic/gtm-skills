@@ -61,19 +61,57 @@
     {
       "id": "marketing-growth",
       "label": "Marketing, PMM & Demand Gen",
-      "description": "Marketing strategy, brand/demand allocation, paid social, webinars, message testing, comparison pages, launches, PR",
+      "description": "Marketing strategy, brand/demand allocation, paid media, webinars, community, message testing, comparison pages, launches, PR",
       "aliases": ["inbound-stack", "category-and-pmm", "buyer-insight"],
       "skills": [
         "demand-gen/marketing-strategy",
         "demand-gen/brand-demand-allocation",
         "demand-gen/paid-social-strategy",
+        "demand-gen/google-ads-playbook",
+        "demand-gen/linkedin-ads-playbook",
         "demand-gen/webinar-strategy",
         "product-marketing/message-testing",
         "product-marketing/comparison-pages",
         "product-marketing/launch-planning",
         "product-marketing/win-loss-analysis",
         "inbound/earned-media-pr",
+        "inbound/community-led-growth",
         "growth/growth-experimentation"
+      ]
+    },
+    {
+      "id": "paid-media-ops",
+      "label": "Paid Media & Performance Ops",
+      "description": "Google Ads, LinkedIn Ads, Meta B2B Ads, creative fatigue analysis, tracking plans, 1P tagging, campaign analytics, MMM",
+      "aliases": ["paid-media", "performance-marketing"],
+      "skills": [
+        "demand-gen/paid-advertising",
+        "demand-gen/paid-social-strategy",
+        "demand-gen/google-ads-playbook",
+        "demand-gen/linkedin-ads-playbook",
+        "demand-gen/meta-b2b-ads-playbook",
+        "creative/ad-creative-strategy",
+        "analytics/tracking-plan",
+        "analytics/1p-tagging-pixels",
+        "analytics/campaign-analytics",
+        "analytics/incrementality-mmm"
+      ]
+    },
+    {
+      "id": "organic-community-gtm",
+      "label": "Organic, Community & Partner GTM",
+      "description": "Reddit GTM, community-led growth, affiliate programs, partner co-marketing, customer marketing, referrals, earned PR, LinkedIn",
+      "aliases": ["community-gtm", "partner-gtm"],
+      "skills": [
+        "inbound/reddit-gtm",
+        "inbound/community-led-growth",
+        "partnerships/affiliate-program-gtm",
+        "partnerships/partnership-strategy",
+        "partnerships/co-marketing",
+        "growth/customer-marketing",
+        "growth/referral-programs",
+        "inbound/earned-media-pr",
+        "inbound/linkedin-algorithm"
       ]
     },
     {
@@ -97,21 +135,42 @@
     {
       "id": "revops-crm",
       "label": "RevOps, CRM & Sales Execution",
-      "description": "GTM ops, CRM hygiene/lifecycle/migration, lead-to-account routing, capacity planning, pipeline, MEDDPICC, Reverse-ETL",
-      "aliases": ["sales-revops-stack", "automation-stack", "enterprise-deals"],
+      "description": "GTM ops, CRM hygiene/lifecycle/migration, routing, behavioral lead scoring, capacity, pipeline, MEDDPICC, post-call, RFPs, deal desk",
+      "aliases": ["sales-revops-stack", "automation-stack"],
       "skills": [
         "gtm-ops/gtm-operations",
         "gtm-ops/crm-data-hygiene",
         "gtm-ops/crm-lifecycle-architecture",
         "gtm-ops/crm-migration-playbook",
         "gtm-ops/lead-to-account-routing",
+        "gtm-ops/behavioral-lead-scoring",
         "gtm-ops/revenue-capacity-planning",
         "sales-revops/pipeline-management",
         "sales-revops/revenue-forecasting",
         "sales-revops/meddpicc-qualification",
+        "sales-revops/post-call-follow-through",
+        "sales-revops/proposal-and-rfp-response",
         "sales-revops/deal-desk",
         "automation/crm-integration",
         "automation/reverse-etl-activation"
+      ]
+    },
+    {
+      "id": "enterprise-deal-execution",
+      "label": "Enterprise Deal Execution",
+      "description": "MEDDPICC qualification, mutual action plans, deal desk, post-call follow-through, RFP/proposal response, SE POV, ROI calculator",
+      "aliases": ["enterprise-deals"],
+      "skills": [
+        "sales-revops/meddpicc-qualification",
+        "sales-revops/mutual-action-plans",
+        "sales-revops/deal-desk",
+        "sales-revops/post-call-follow-through",
+        "sales-revops/proposal-and-rfp-response",
+        "sales-revops/solutions-engineering-pov",
+        "sales-revops/demo-scripts",
+        "sales-revops/objection-handling",
+        "design/roi-calculator",
+        "design/battlecard-builder"
       ]
     },
     {
@@ -151,12 +210,13 @@
     {
       "id": "customer-success",
       "label": "Customer Success & Retention",
-      "description": "Onboarding, CS playbooks & capability model, renewal & NDR, QBRs, SLAs, cancel/save dunning, expansion selling",
+      "description": "Onboarding, CS playbooks & capability model, churn forensics, renewal & NDR, QBRs, SLAs, cancel/save dunning, expansion",
       "aliases": ["cs-stack"],
       "skills": [
         "customer-success/customer-onboarding",
         "customer-success/cs-playbooks",
         "customer-success/cs-capability-model",
+        "customer-success/churn-forensics",
         "customer-success/renewal-and-ndr-management",
         "customer-success/qbr-planning",
         "customer-success/sla-management",

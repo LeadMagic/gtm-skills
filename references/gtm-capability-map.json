@@ -9,16 +9,16 @@
     {"id": "demand-and-content", "skills": ["marketing-strategy", "content-marketing", "seo-strategy"], "experts": ["Chris Walker", "Rand Fishkin"]},
     {"id": "prospecting", "skills": ["lead-finding", "list-building", "signal-scoring"], "experts": ["Morgan J. Ingram"]},
     {"id": "outbound", "skills": ["cold-email-strategy", "cold-calling", "email-deliverability"], "experts": ["Pat Spielmann", "Leslie Venetz"]},
-    {"id": "sales-execution", "skills": ["meeting-prep", "demo-scripts", "objection-handling"], "experts": ["Keenan", "Matthew Dixon"]},
+    {"id": "sales-execution", "skills": ["meeting-prep", "demo-scripts", "objection-handling", "post-call-follow-through"], "experts": ["Keenan", "Matthew Dixon"]},
     {"id": "pipeline-and-forecast", "skills": ["pipeline-management", "revenue-forecasting"], "experts": ["John McMahon", "Dave Kellogg"]},
     {"id": "account-based-gtm", "skills": ["abm-strategy", "account-selection", "multi-thread-orchestration"], "experts": ["Sangram Vajre", "Lars Nilsson"]},
     {"id": "product-led-growth", "skills": ["plg-strategy", "freemium-optimization", "developer-gtm", "free-tool-growth", "signup-flow-cro"], "experts": ["Elena Verna", "Wes Bush", "Dharmesh Shah", "Brian Halligan", "Peep Laja", "Oli Gardner"]},
-    {"id": "customer-success", "skills": ["cs-playbooks", "customer-onboarding", "churn-prevention", "cancel-save-dunning"], "experts": ["Allison Pickens", "Nick Mehta", "Lincoln Murphy", "Patrick Campbell", "Elena Verna"]},
-    {"id": "partnerships", "skills": ["partnership-strategy", "integration-partnerships"], "experts": ["Bob Moore"]},
+    {"id": "customer-success", "skills": ["cs-playbooks", "customer-onboarding", "churn-prevention", "cancel-save-dunning", "churn-forensics"], "experts": ["Allison Pickens", "Nick Mehta", "Lincoln Murphy", "Patrick Campbell", "Elena Verna"]},
+    {"id": "partnerships", "skills": ["partnership-strategy", "integration-partnerships", "affiliate-program-gtm"], "experts": ["Bob Moore"]},
     {"id": "analytics-and-operations", "skills": ["gtm-metrics", "gtm-operations", "tracking-plan", "cohort-retention-analysis", "incrementality-mmm"], "experts": ["Jacco van der Kooij", "Dave Kellogg", "Brian Balfour", "Lenny Rachitsky", "Michael Kaminsky", "Eric Seufert"]},
     {"id": "automation-and-data", "skills": ["crm-integration", "waterfall-enrichment", "clay-automation", "reverse-etl-activation"], "experts": ["Scott Brinker", "Varun Anand", "Benn Stancil"]},
     {"id": "leadership-and-finance", "skills": ["gtm-leadership", "sales-team-building", "financial-modeling", "annual-gtm-okr-planning", "executive-hiring-scorecards", "executive-operating-cadence"], "experts": ["Mark Roberge", "David Skok", "John Doerr", "Christina Wodtke", "Geoff Smart & Randy Street", "Brad Smart", "Colin Bryar & Bill Carr", "Andy Grove"]},
-    {"id": "enterprise-deal-execution", "skills": ["meddpicc-qualification", "mutual-action-plans", "solutions-engineering-pov"], "experts": ["Andy Whyte", "Todd Caponi", "Nate Nasralla", "John Care", "Chris White", "Peter Cohan"]},
+    {"id": "enterprise-deal-execution", "skills": ["meddpicc-qualification", "mutual-action-plans", "solutions-engineering-pov", "proposal-and-rfp-response"], "experts": ["Andy Whyte", "Todd Caponi", "Nate Nasralla", "John Care", "Chris White", "Peter Cohan", "Chris Orlob"]},
     {"id": "renewals-and-ndr", "skills": ["renewal-and-ndr-management"], "experts": ["Lincoln Murphy", "Nick Mehta", "Kristi Faltorusso", "Donna Weber", "Dave Kellogg", "Jacco van der Kooij"]},
     {"id": "ai-usage-monetization", "skills": ["usage-based-ai-pricing"], "experts": ["Madhavan Ramanujam", "Kyle Poyar", "Patrick Campbell"]},
     {"id": "analyst-and-category-strategy", "skills": ["analyst-relations", "category-design-narrative"], "experts": ["Carter Lusher", "Play Bigger", "Geoffrey Moore", "Andy Raskin"]},
@@ -30,6 +30,8 @@
     {"id": "product-discovery-and-ops", "skills": ["product-discovery", "product-operations"], "experts": ["Marty Cagan", "Teresa Torres", "Shreyas Doshi", "Melissa Perri & Denise Tilles", "Matt Mochary"]},
     {"id": "revenue-capacity-planning", "skills": ["revenue-capacity-planning"], "experts": ["Jeff Ignacio", "Stephen G. Diorio & Chris Hummel", "Rosalyn Santa Elena", "Mark Roberge", "Dave Kellogg"]},
     {"id": "technical-seo-and-ai-visibility", "skills": ["ai-visibility-audit", "content-decay-pruning", "pseo-indexation-scaling", "schema-markup"], "experts": ["Rand Fishkin", "Amanda Natividad", "Kevin Indig", "Michael King", "Aleyda Solis", "Eli Schwartz", "Patrick Stox", "Jamie Indigo", "Jarno van Driel", "Martha van Berkel"]},
-    {"id": "crm-architecture-and-hygiene", "skills": ["crm-data-hygiene", "crm-lifecycle-architecture", "crm-migration-playbook", "lead-to-account-routing"], "experts": ["Jeff Ignacio", "Matthew Volm", "Jacco van der Kooij", "Sangram Vajre", "Matt Fisher", "Alina Vandenberghe"]}
+    {"id": "crm-architecture-and-hygiene", "skills": ["crm-data-hygiene", "crm-lifecycle-architecture", "crm-migration-playbook", "lead-to-account-routing", "behavioral-lead-scoring"], "experts": ["Jeff Ignacio", "Matthew Volm", "Jacco van der Kooij", "Sangram Vajre", "Matt Fisher", "Alina Vandenberghe"]},
+    {"id": "paid-media-acquisition", "skills": ["google-ads-playbook", "linkedin-ads-playbook", "meta-b2b-ads-playbook", "paid-advertising", "paid-social-strategy"], "experts": ["Brad Geddes", "Chris Walker", "Jon Lombardo & Peter Weinberg"]},
+    {"id": "community-and-organic-gtm", "skills": ["reddit-gtm", "community-led-growth"], "experts": ["David Spinks", "Patrick Woods & Josh D'Arcy", "Amanda Natividad"]}
   ]
 }

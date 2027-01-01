@@ -101,6 +101,13 @@ Deliver a structured markdown report matching `templates/output-template.md`:
 - `references/framework-notes.md` — Entity graph rules from Jarno van Driel, Schema App, and Google Search Central
 - `templates/output-template.md` — Structured schema blueprint and JSON-LD delivery template
 - `scripts/check-output.py` — Validator enforcing eligibility matrix, >=2 valid parsed JSON-LD blocks with `@context`/`@type`/`@id`, and deprecation guardrails
+- `scripts/fixtures/fail-hollow-skeleton.md` — Supporting execution artifact
+- `scripts/fixtures/fail-invalid-jsonld.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-deprecation-guardrails.md` — Supporting execution artifact
+- `scripts/fixtures/fail-thin-matrix-single-block.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
+- `scripts/jsonld-validator.py` — Supporting execution artifact
+- `assets/schema-org-rules.json` — Supporting execution artifact
 
 ## Related Skills
 

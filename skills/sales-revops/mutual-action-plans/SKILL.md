@@ -89,6 +89,14 @@ Deliver a clean, buyer-ready Markdown MAP matching `templates/output-template.md
 - `references/framework-notes.md` — Backward-scheduling rules, standard enterprise lead-time benchmarks, and worked hypothetical MAP excerpt.
 - `templates/output-template.md` — Buyer-facing Mutual Action Plan template.
 - `scripts/check-output.py` — Deterministic validator checking date ordering, owner completeness, dependencies, and confirmation date.
+- `scripts/fixtures/fail-circular-dependency.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-buyer-owner.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-paper-track.md` — Supporting execution artifact
+- `scripts/fixtures/fail-out-of-order-dates.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
+- `scripts/map-schedule-validator.py` — Supporting execution artifact
+- `assets/enterprise-map-swimlanes.yaml` — Supporting execution artifact
+- `assets/map-milestone-template.csv` — Supporting execution artifact
 
 ## Related Skills
 

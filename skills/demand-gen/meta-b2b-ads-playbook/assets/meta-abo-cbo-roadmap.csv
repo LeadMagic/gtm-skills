@@ -1,0 +1,5 @@
+stage,campaign_type,daily_budget_usd,audience_strategy,min_weekly_events,graduation_rule,kill_rule
+1_validation,ABO,100,1pct_Lookalike_Customers,15,Promote ad set to CBO if >=15 qualified leads at <=1.2x target CPL,Kill ad set if CPL >2.0x target after 1500 impressions
+1_validation,ABO,100,Broad_ICP_US_CA,15,Promote winning creative angles to CBO after 14 days,Kill creative variant if CTR <0.8% after 1500 impressions
+2_consolidation,CBO,250,Consolidated_Winners,50,Unlock Advantage+ once CAPI CRM_SQL_Qualified hits 50/wk,Pause underperforming ad set if CPA >1.5x campaign avg over 7d
+3_scaling,Advantage_Plus,400,Broad_Plus_Customer_Match,50,Increase daily budget <=20% every 4 days while Margin ROAS >=3.0x,Cap spend if frequency >3.5x prospecting or Margin ROAS <2.0x

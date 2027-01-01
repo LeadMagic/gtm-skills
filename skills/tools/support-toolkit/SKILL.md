@@ -116,6 +116,7 @@ This skill includes lightweight artifacts the agent can load on demand:
 - `references/platform-comparison.md` — Intercom vs Zendesk vs Front vs Help Scout
 - `templates/sla-matrix.md` — P1–P4 FRT and resolution targets
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
+- `references/byoai-headless-stack.md` — Supporting execution artifact
 
 ## Related Skills
 

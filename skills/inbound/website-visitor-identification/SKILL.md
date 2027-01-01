@@ -218,6 +218,10 @@ This skill provides operational GTM and privacy-workflow guidance based on publi
 - `references/visitor-id-vendor-comparison.md` — Clearbit, RB2B, 6sense, etc.
 - `templates/visitor-alert-triage-checklist.md` — Slack triage SOP
 - `templates/visitor-id-vendor-eval-scorecard.md` — vendor pilot scorecard
+- `references/dharmesh-shah-hubspot-inbound.md` — Supporting execution artifact
+- `references/gtm-data-exchange-playbook.md` — Supporting execution artifact
+- `references/gtm-security-hygiene-basics.md` — Supporting execution artifact
+- `references/security-questionnaire-deal-guide.md` — Supporting execution artifact
 
 ## Related Skills
 

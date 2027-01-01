@@ -1,0 +1,29 @@
+{
+  "policy_version": "1.0.0",
+  "value_to_promo_ratio": {
+    "value_comments_minimum": 9,
+    "self_reference_maximum": 1
+  },
+  "identity_requirements": {
+    "real_practitioner_account": true,
+    "inline_affiliation_disclosure": true,
+    "include_non_affiliated_alternatives": 2
+  },
+  "prohibited_tactics": [
+    "sockpuppet_accounts",
+    "burner_accounts",
+    "undisclosed_employee_shilling",
+    "coordinated_upvote_brigading",
+    "ban_evasion"
+  ],
+  "scoring_weights": {
+    "icp_density": 0.35,
+    "weekly_active_threads": 0.25,
+    "mod_promo_tolerance": 0.20,
+    "llm_citation_visibility": 0.20
+  },
+  "tier_thresholds": {
+    "go_min_score": 3.6,
+    "caution_min_score": 2.6
+  }
+}

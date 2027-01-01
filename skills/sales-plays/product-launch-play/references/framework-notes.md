@@ -1,39 +1,25 @@
-# Product Launch Play — Framework Notes
+# Product Launch Signal Play — Framework Notes
 
-Operational reference for `product-launch-play` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Force Management Command of the Message, Winning by Design SPICED, and Klue competitive battlecard triggers.
 
-## Framework-to-Decision Mapping
+## 1. Launch Signal Types & Outbound Angles
 
-- **Force Management — Command of the Message** — Build differentiation around required capabilities and proof, so the response to a launch is about outcomes, not features.
-- **Winning by Design — SPICED** — Discovery framework — Situation, Pain, Impact, Critical Event, Decision; the launch creates a critical event to qualify around.
-- **Klue — Competitive battlecards** — Update battlecards within days of a competitor launch so reps have approved talk tracks.
+A competitor's major release, pricing hike, or your own v2.0 feature launch creates a temporary **status-quo disruption window**:
 
-## Process & Threshold Guardrails
+| Launch Trigger | Target Audience | Messaging Angle | Window |
+|---|---|---|---|
+| **Your New Capability Launch** | Past `Closed-Lost (Missing Feature)` opps from last `6–18 mo` | *"You passed in Q1 because we lacked [Feature X]—we just shipped it."* | `14 days` post-GA |
+| **Competitor Pricing Hike / Sunsetting** | Accounts on competitor's affected tier (tech-stack signal) | Transparent TCO comparison + migration SLA | `30–60 days` post-announcement |
+| **Prospect's New Product Launch** | ICP accounts launching a new SKU/tier/region | How your tool supports their new go-to-market complexity | `7–21 days` post-launch |
 
-- **Variant A: Competitor Launch Response**: Follow the phase sequence and verify inputs before advancing.
-- **Variant B: Target Account Product Launch Response**: Follow the phase sequence and verify inputs before advancing.
+## 2. Closed-Lost Re-Engagement Hygiene (Command of the Message)
 
-## Common Pitfalls to Prevent
+Never blast all Closed-Lost deals with a generic newsletter announcement:
+- Filter CRM `Closed Lost Reason = Missing Feature / Product Gap` AND verify the original Champion is still at the account (`detect_job_change`).
+- Reference the **exact date and pain** from the prior evaluation notes (*"When we spoke in March, [Specific Capability] was the blocker for your Q2 rollout..."*) and offer a 10-minute targeted walkthrough of that single capability—not a full re-demo.
 
-1. **Trashing the competitor launch.** 'Their new feature is terrible' burns credibility. Fix: acknowledge the launch neutrally, then offer a nuanced perspective — 'The feature addresses [problem]. Most teams find that [nuanced take].'
-2. **Waiting for the news cycle.** Sending a competitive displacement email two weeks after launch means the prospect already formed their opinion. Fix: rapid response within 48 hours.
-3. **No active-deal triage.** When a competitor launches something new, your existing pipeline is at risk. Fix: immediately identify every open deal where that competitor is involved, brief your champion, and reassess MEDDICC.
-4. **Target account launch = generic congratulations.** The same opener every vendor sends. Fix: connect their launch initiative to a specific operational challenge — 'When companies launch [product type], they typically need [capability]. How are you handling that?'
-5. **Ignoring that launches create new buying committees.** A product launch forms a new team — new decision-makers, new budget, new tool requirements. Fix: map the new initiative's org chart, not the existing one, and reach the people who just got budget.
+## Operational Audit & Execution Checklist (`product-launch-play`)
 
-## Artifact Quality Criteria
-
-- [ ] Both variants covered: Variant A (competitor launch response) and Variant B (target account product launch)
-- [ ] Competitor launch: rapid response window is 24-48 hours — first outreach within that window claims the perspective
-- [ ] Battlecard refresh: updated within 72 hours with what the launch means vs marketing hype, feature comparison, architectural comparison, and customer impact
-- [ ] Active deal outreach: every deal where the competitor is involved gets a champion brief within 48 hours and a MEDDICC competitive position reassessment
-- [ ] Target account launch: outreach connects their product initiative to a supporting capability your product provides for companies launching products
-- [ ] Timing alignment: target account launch = new budget + new team + new workflows — outreach positions your product as part of the ecosystem they're building
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Force Management — Command of the Message** — Build differentiation around required capabilities and proof, so the response to a launch is about outcomes, not features.; **Winning by Design — SPICED** — Discovery framework — Situation, Pain, Impact, Critical Event, Decision; the launch creates a critical event to qualify around.; **Klue — Competitive battlecards** — Update battlecards within days of a competitor launch so reps have approved talk tracks.) and hands off cleanly to `adjacent GTM skills` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

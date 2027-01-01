@@ -1,48 +1,32 @@
 # Social Media Strategy — Framework Notes
 
-Operational reference for `social-media-strategy` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Charlie Hills' B2B distribution, Brendan Gahan's creator-community model, Richard van der Blom's LinkedIn Algorithm Insights, and Jessie Lizak's LinkedIn Live engine.
 
-## Framework-to-Decision Mapping
+## 1. Platform Cadence & Format Allocation
 
-- **Charlie Hills** — social media strategy frameworks for B2B. Multi-channel
-content distribution. Personal brand as growth lever.
-- **Brendan Gahan** — creator economy and social engagement. Community over
-audience.
-- **Richard van der Blom (Just Connecting) — Algorithm Insights Report** —
-rewards: dwell time + completion rate, comment threads (especially author
-replies), saves, native documents (carousels). Punishes: external links in
-post body, hashtag stuffing (posts without hashtags now outperform by
-5-10%), 5+ person tags, over-posting (>1/day), AI-sounding text. Full data
-and format rankings → `linkedin-algorithm`.
-- **Jessie Lizak (Reveting)** — weekly LinkedIn Live as anchor content; repurpose
-into clips, carousels, and feed posts. → `linkedin-live-strategy`.
+| Platform | Target Cadence | Highest-Reach Formats | B2B Goal |
+|---|---|---|---|
+| **LinkedIn (Primary)** | `3–5x / week` (max 1/day) | Native PDF carousels, founder teardowns, short native video | Category authority & dark-social demand |
+| **X / Twitter (Secondary)** | `1–3x / day` | Tactical threads, sharp takes, practitioner replies | Real-time community & dev/founder mindshare |
+| **YouTube** | `1–2x / week` | Screen-share tutorials, customer teardowns | High-intent search & LLM citation |
 
-## Process & Threshold Guardrails
+## 2. Richard van der Blom — LinkedIn Algorithm Guardrails
 
-- **Phase 1: Platform Selection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: LinkedIn Content Strategy**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Social Media Sizing Guide**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Engagement Tactics**: Follow the phase sequence and verify inputs before advancing.
+- **Rewards:** Dwell time + carousel completion (`8–12` slides, `<= 40` words/slide), meaningful comment threads (`>= 10` words, especially author replies within `60 min`), and saves.
+- **Penalties (Avoid):** External links inside the post body (`-40%` to `-60%` reach—place links in first comment or DM trigger), hashtag stuffing (`0–2` max; zero hashtags often outperforms), tagging `5+` non-responding accounts, and posting `> 1x` within `18` hours.
 
-## Common Pitfalls to Prevent
+## 3. Jessie Lizak — LinkedIn Live & Repurposing Engine
 
-1. **Company page as primary** — people follow people, not companies. Founder
-2. **Links in LinkedIn posts** — algorithm severely deprioritizes external
-3. **Inconsistent posting** — posting 5x one week then nothing for 3 weeks
-4. **Broadcasting, not engaging** — posting without commenting on others'
+Anchor each week on one **25–30 minute LinkedIn Live** or practitioner interview, then slice into **5 downstream assets**:
+1. `2` short vertical video clips (`45–75s` with burned-in captions).
+2. `1` native PDF carousel summarizing the 5-step framework.
+3. `1` text-only post highlighting the sharpest contrarian takeaway.
+4. `1` X thread or newsletter blurb.
 
-## Artifact Quality Criteria
+**Anti-Pattern:** Measuring B2B social ROI by raw impressions alone. Track **ICP profile views, inbound DMs, and self-reported attribution** (`"How did you hear about us?"`).
 
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
+## Operational Audit & Execution Checklist (`social-media-strategy`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to Charlie Hills Social Media, Brendan Gahan Creator Economy, "Richard van der Blom (Just Connecting) — LinkedIn Algorithm Insights Report", "Jessie Lizak (Reveting) — LinkedIn Live & livestream content engine" rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (Build a social media strategy; Plan LinkedIn content; What should I post?) and hands off cleanly to `linkedin-algorithm, linkedin-live-strategy, founder-brand, social-selling, content-distribution` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

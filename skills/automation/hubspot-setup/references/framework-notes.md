@@ -1,42 +1,27 @@
-# Hubspot Setup — Framework Notes
+# HubSpot Setup — Framework Notes
 
-Operational reference for `hubspot-setup` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of HubSpot Knowledge Base Lifecycle Stages, HubSpot Academy CRM Setup, and Winning by Design Revenue Architecture.
 
-## Framework-to-Decision Mapping
+## 1. HubSpot Lifecycle Stage Progression Rules
 
-- **HubSpot Knowledge Base — Lifecycle stages** — Define entry criteria for each lifecycle stage and let stages move forward only, so funnel reporting stays trustworthy.
-- **HubSpot Academy — CRM setup** — Configure objects, associations, properties, and pipelines before importing data or building workflows.
-- **Winning by Design — Revenue Architecture** — Bowtie lifecycle model — align sales, marketing, and CS on stage-based outcomes.
+HubSpot's `Lifecycle Stage` property is designed to move **forward only** (`Subscriber -> Lead -> MQL -> SQL -> Opportunity -> Customer -> Evangelist`). Moving stages backward breaks funnel conversion timestamps (`Date entered [Stage]`):
 
-## Process & Threshold Guardrails
+| Lifecycle Stage | Entry Trigger | SLA / Owner | Exit / Disqualification Rule |
+|---|---|---|---|
+| **Lead** | Contact created via import, form, or enrichment | Marketing Ops (automated) | Validated against ICP & suppression list |
+| **MQL** | High-intent hand-raise (Demo/Pricing) OR ICP + intent threshold | SDR (`<= 5 min` speed-to-lead) | Disqualified -> `Lead Status = Unqualified` (keep Lifecycle intact or use `Other`) |
+| **SQL** | Discovery call booked & ICP/Pain confirmed | AE (`24h` acceptance SLA) | Accepted -> creates associated **Deal** |
+| **Opportunity** | Open Deal in Pipeline (`Amount > $0`) | AE | Closed-Won -> `Customer`; Closed-Lost -> `Lead Status = Nurture` |
 
-- **Phase 1: CRM Foundation**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Marketing Hub**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Sales Hub**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Reporting**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Enrichment Integration**: Follow the phase sequence and verify inputs before advancing.
+**Anti-Pattern:** Allowing workflows to overwrite `Lifecycle Stage` backward when a customer downloads a blog PDF. Always gate HubSpot workflows with *"Only set if current stage is earlier"* (or enable HubSpot's native forward-only lifecycle sync).
 
-## Common Pitfalls to Prevent
+## 2. Pipeline & Required Property Gates
 
-1. **No stage criteria.** "We think they're an MQL" creates chaos. Define hard
-2. **Too many required fields.** Reps skip CRM updates when every field is
-3. **Two-way sync with enrichment.** Clay-enriched data should flow to HubSpot,
-4. **Default HubSpot lifecycle stages.** Customize stages to your business.
-5. **No data hygiene cadence.** Quarterly: deduplicate contacts, re-verify
+Keep HubSpot Sales Pipelines lean (`5–7` active stages max). Configure **required properties** on stage transitions:
+- Entering `Qualified to Buy`: `Deal Amount`, `Close Date`, `Primary Pain (SPICED)`.
+- Entering `Decision Maker Bought-In`: `Economic Buyer Contact` associated, `Next Step Date`.
+- Entering `Closed Lost`: `Closed Lost Reason` (controlled dropdown—never free-text only) + `Competitor` (if applicable).
 
-## Artifact Quality Criteria
+## 3. Marketing Contacts vs. Non-Marketing Contacts Billing Guardrail
 
-- [ ] Lifecycle stages defined with clear advancement criteria
-- [ ] Deal pipelines configured with required fields per stage
-- [ ] Lead scoring model active (fit + engagement)
-- [ ] Enrichment integration: one-direction push from Clay to HubSpot
-- [ ] Dashboards built for all three functions (sales, marketing, revops)
-- [ ] Data quality: no duplicate contacts, no missing required fields
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+Set explicit workflows to mark bounced, unsubscribed, and disqualified contacts as **Non-Marketing Contacts** monthly so HubSpot tier overages do not spike SaaS spend.

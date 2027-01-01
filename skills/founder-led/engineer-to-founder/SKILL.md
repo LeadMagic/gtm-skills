@@ -346,6 +346,7 @@ Before delivering, verify:
 - `solo-founder-gtm/references/pmf-testing-playbook.md` — Smoke test methodology
 - `saas-outcomes/references/journey-stage-gates.md` — Company stage gates
 **Cross-skill (PMF → scale):** `solo-founder-gtm/references/pmf-testing-playbook.md`, `solo-founder-gtm/references/pmf-signal-checklist.md`, `solo-founder-gtm/references/scale-readiness-gates.md`
+- `references/lifecycle-skill-index.md` — Supporting execution artifact
 
 ## Related Skills
 

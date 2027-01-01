@@ -1,59 +1,31 @@
 # Founder Comp Playbook — Framework Notes
 
-Operational reference for `founder-comp-playbook` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Jason Lemkin (SaaStr), Mark Roberge, Sam Jacobs (Pavilion), Bridge Group SaaS Benchmarks (2025–2026), Betts Recruiting, and David Skok.
 
-## Framework-to-Decision Mapping
+## 1. Stage-Appropriate GTM Compensation Benchmarks
 
-- **Jason Lemkin.** Founder closes 10–20 deals before first AE. VP Sales before
-~$2M ARR: high failure rate. Don't hire title before motion.
-- **Mark Roberge.** Quota:OTE ~5:1 — if you raise OTE, raise quota proportionally
-or you overpay for under-delivery.
-- **David Skok.** Payroll + S&M as % of ARR must fit unit economics; comp is not
-separate from CAC.
-- **Bridge Group / RepVue (2025–2026).** Candidates arrive with crowdsourced
-attainment data — your posted range must match reality.
-- **Sam Jacobs / Pavilion.** Executive hires expect multi-gate variable and peer
-calibration — not handshake promises.
+Overpaying or under-scoping quota on early sales hires breaks startup runway. Use Bridge Group / Betts / SaaStr medians:
 
-## Process & Threshold Guardrails
+| Role | Base : Variable Split | Target OTE (Mid-Market US) | Quota : OTE Ratio | Expected Ramp |
+|---|---|---|---|---|
+| **Founding AE (`<$2M ARR`)** | `50 / 50` | `$140K – $180K` | `4.0x – 5.0x` | `3 – 4 months` |
+| **Mid-Market AE** | `50 / 50` | `$160K – $210K` | `4.5x – 5.5x` | `4 – 5 months` |
+| **Enterprise AE** | `50 / 50` | `$240K – $320K` | `4.0x – 5.0x` | `6 months` |
+| **Outbound SDR** | `65 / 35` or `70 / 30` | `$75K – $95K` | `8 – 12` SQLs/mo | `2 – 3 months` |
+| **VP Sales (`$2M+ ARR`)** | `50 / 50` | `$280K – $380K` | Team Plan (`1.1x–1.2x` buffer) | `6 months` |
 
-- **Phase 1 — Can You Afford This Hire?**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2 — Set the Range (Before Sourcing)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3 — Value the Package (Show the Math)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4 — Founder Negotiation Levers (Cash Tight)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5 — Candidate Asks (Playbook)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 6 — Executive Hires (VP / CRO)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 7 — Founder Receiving Comp (Advisor / Acqui / Side Role)**: Follow the phase sequence and verify inputs before advancing.
+## 2. Draw Mechanics, Cliffs & Accelerators
 
-## Common Pitfalls to Prevent
+- **Recoverable vs. Non-Recoverable Draw:** Use a **2–3 month non-recoverable ramp draw** (`50%–75%` of target variable) only when onboarding into a proven sales cycle; avoid 6-month guaranteed draws that mask non-performers.
+- **Quota Cliff:** Set a `50%` quarterly/annual attainment floor before variable commission kicks in (or `0.5x` decelerator below `60%`) to prevent paying full OTE for low-margin deals.
+- **Accelerators:** Pay `1.5x` marginal rate from `100%–125%` attainment and `2.0x` above `125%`—never cap top-rep commissions.
 
-1. **Hire before motion.** Comp can't fix unproven product. Fix: founder closes 10–20 first.
-2. **OTE vanity contest.** $180K OTE / $900K quota beats $200K / $2M quota. Fix: show math.
-3. **Equity hand-wave.** "We'll be generous later." Fix: grant numbers in writing.
-4. **Geo bait-and-switch.** Offer remote then cut 20%. Fix: band in JD.
-5. **Skip RepVue check.** Candidates know your reputation. Fix: align posted vs paid.
+## 3. SaaStr Affordability Gate
 
-## Artifact Quality Criteria
+Do not hire a `$300K+` OTE VP Sales until ARR exceeds `$1.5M–$2.0M` and the founder has personally closed `10–20` repeatable ICP deals. Keep total S&M payroll within `<= 35%–45%` of net-new ARR target at Seed/Series A.
 
-- [ ] Payroll % ARR within stage guardrails
-- [ ] Quota:OTE ~5:1 documented
-- [ ] Published JD range matches written offer
-- [ ] Equity FD% and valuation context shared
-- [ ] Ramp schedule in offer
-- [ ] Team attainment disclosed (or first-hire ramp explicit)
-- [ ] Written offer within 48–72h of verbal yes
+## Operational Audit & Execution Checklist (`founder-comp-playbook`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/comp-benchmarks-2026.md` | Domain reference material |
-| Deep-dive reference | `references/comp-by-role-stage.md` | Domain reference material |
-| Deep-dive reference | `references/founder-comp-budget.md` | Domain reference material |
-| Deep-dive reference | `references/founder-negotiation-scripts.md` | Domain reference material |
-| Deep-dive reference | `references/gtm-compensation-strategy.md` | Domain reference material |
-| Supporting template | `templates/founder-counter-offer.md` | Supplemental worksheet |
-| Supporting template | `templates/founder-offer-walkthrough.md` | Supplemental worksheet |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (How much should I pay my first AE?; Candidate wants $20K more — what do I do?; How do I explain our equity grant?) and hands off cleanly to `adjacent GTM skills` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

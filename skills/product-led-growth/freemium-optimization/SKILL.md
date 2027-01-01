@@ -243,6 +243,7 @@ Before delivering, verify:
 - `scripts/check-output.py` — Lightweight deliverable validator
 **Lifecycle (Acquisition → Activation):** `references/activation-playbook.md` · `references/gtm-lifecycle-stages.md` · Pattern 18 in `using-gtm-skills`
 **Canonical lifecycle:** `references/gtm-lifecycle-stages.md` (Acquisition, Activation) · `references/activation-playbook.md` · `references/lifecycle-metrics-by-stage.md`
+- `references/dharmesh-shah-hubspot-inbound.md` — Supporting execution artifact
 
 ## Related Skills
 

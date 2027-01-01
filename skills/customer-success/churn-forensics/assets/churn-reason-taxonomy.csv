@@ -1,0 +1,10 @@
+raw_reason,normalized_root_cause,is_avoidable,is_voluntary,winback_tier,remediation_owner
+Budget,Value Gap / Low Adoption,true,true,Tier 2,Customer Success
+Budget - Low Usage,Value Gap / Low Adoption,true,true,Tier 2,Customer Success
+Budget - Layoffs,Macro / Downsizing,false,true,Tier 2,Account Management
+Setup Stalled,Poor Onboarding,true,true,Tier 1,Onboarding Team
+Missing Feature,Product Gap,true,true,Tier 1,Product Management
+Sponsor Left,Champion Departed,true,true,Tier 1,Account Management
+Bad Fit,Bad-Fit ICP Sale,true,true,Do Not Pursue,Sales Leadership
+Card Failed,Involuntary Payment Failure,true,false,Tier 1,Billing Ops
+Out of Business,Out of Business,false,true,Do Not Pursue,None

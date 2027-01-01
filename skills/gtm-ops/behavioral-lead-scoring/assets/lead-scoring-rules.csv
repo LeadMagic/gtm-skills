@@ -1,0 +1,12 @@
+event_key,intent_tier,base_points,half_life_days,daily_cap,is_disqualifier
+demo_request,high,60,14,1,false
+pricing_page_view,high,25,14,1,false
+roi_calculator_complete,high,30,21,1,false
+case_study_download,medium,15,21,2,false
+webinar_attended,medium,15,30,1,false
+blog_visit,low,3,7,1,false
+email_open,filtered,0,1,0,false
+unsubscribe,negative,-100,90,1,true
+competitor_domain,negative,-999,365,1,true
+freemail_personal,negative,-30,90,1,false
+careers_page_visit,negative,-15,30,1,false

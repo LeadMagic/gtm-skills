@@ -1,0 +1,19 @@
+platform: linkedin_ads
+separator: "_"
+campaign_pattern: "{region}_{abm_tier}_{funnel_stage}_{format}_{quarter}"
+ad_pattern: "{angle}_{hook_id}_{variant}"
+utm_rules:
+  utm_source: "linkedin"
+  utm_medium: "paid_social"
+  utm_campaign: "{campaign_name_lowercase}"
+  utm_content: "{ad_pattern_lowercase}"
+allowed_formats:
+  - thought_leader_ad
+  - document_ad
+  - single_image
+  - video_ad
+  - lead_gen_form
+  - conversation_ad
+forbidden_formats:
+  - text_ad
+  - spotlight_ad

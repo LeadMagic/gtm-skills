@@ -286,6 +286,15 @@ Before delivering, verify:
 - `references/framework-notes.md` — Named frameworks and reference tables
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
+- `scripts/fixtures/fail-missing-dimension.md` — Supporting execution artifact
+- `scripts/fixtures/fail-no-buying-committee.md` — Supporting execution artifact
+- `scripts/fixtures/fail-no-negative-personas.md` — Supporting execution artifact
+- `scripts/fixtures/fail-weights-not-100.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
+- `scripts/icp-account-scorer.py` — Supporting execution artifact
+- `assets/account-scoring-input.csv` — Supporting execution artifact
+- `assets/icp-scoring-weights.csv` — Supporting execution artifact
+- `assets/icp-weights.example.json` — Supporting execution artifact
 
 ## Related Skills
 

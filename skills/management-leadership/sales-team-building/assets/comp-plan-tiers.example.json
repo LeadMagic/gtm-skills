@@ -1,0 +1,12 @@
+{
+  "plan_name": "Mid-Market AE FY2027 Standard",
+  "role": "Account Executive (IC)",
+  "base_salary_usd": 90000,
+  "target_variable_usd": 90000,
+  "ote_usd": 180000,
+  "annual_quota_usd": 900000,
+  "min_quota_to_ote_ratio": 4.0,
+  "max_quota_to_ote_ratio": 6.0,
+  "cliff_threshold_pct": 50.0,
+  "simulation_step_pct": 25
+}

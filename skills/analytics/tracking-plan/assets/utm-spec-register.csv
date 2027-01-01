@@ -1,0 +1,5 @@
+channel,campaign_id,destination_url,owner,status
+google_ads,na_nonbrand_category_q1,https://acme.example.com/demo?utm_source=google&utm_medium=cpc&utm_campaign=na_nonbrand_category_q1&utm_term=revenue_intelligence&utm_content=rsa_v1,demand_gen,active
+linkedin_ads,na_abm_tla_q1,https://acme.example.com/benchmark?utm_source=linkedin&utm_medium=paid_social&utm_campaign=na_abm_tla_q1&utm_content=tla_founder_01,demand_gen,active
+meta_ads,na_retargeting_30d_q1,https://acme.example.com/case-study?utm_source=meta&utm_medium=paid_social&utm_campaign=na_retargeting_30d_q1&utm_content=proof_card_02,growth,active
+lifecycle_email,onboarding_day3_nudge,https://acme.example.com/quickstart?utm_source=customer_io&utm_medium=email&utm_campaign=onboarding_day3_nudge&utm_content=cta_primary,lifecycle,active

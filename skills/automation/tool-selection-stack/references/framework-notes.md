@@ -1,41 +1,32 @@
-# Tool Selection Stack — Framework Notes
+# Tool Selection & Stack Builder — Framework Notes
 
-Operational reference for `tool-selection-stack` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Jen Igartua's stack layering, Jesse Ouellette's lean stack principles, Eric Nowoslawski's agency stack, and HubSpot Academy CRM automation standards.
 
-## Framework-to-Decision Mapping
+## 1. Stack Layering by ARR Stage (Lean Stack Rule)
 
-- **Jen Igartua (Go Nimbly) — Stack layering** — Layer the stack as must-have basics, performance boosters, and delighters; don't buy boosters before basics work.
-- **Jesse Ouellette — Lean stack** — Start with the fewest tools that run the process, and add a tool only when a stable process is bottlenecked.
-- **Eric Nowoslawski — Agency stack** — Cold email infra at scale — 2 inboxes/domain, backup inboxes, Creative Ideas testing.
-- **HubSpot Academy — CRM automation** — Lifecycle stages, object model, and workflow enrollment patterns.
+Adding enterprise tools before product-market fit creates integration debt and unused shelfware. Match stack complexity strictly to ARR stage:
 
-## Process & Threshold Guardrails
+| ARR Stage | CRM | Enrichment & List | Outbound / Sequencing | Target Tool Spend Ceiling |
+|---|---|---|---|---|
+| **Pre-PMF / `<$1M ARR`** | Attio or HubSpot Starter | LeadMagic + manual LinkedIn | 1 sequencer (Instantly/Smartlead) | `< $500/mo` |
+| **Seed–Series A (`$1M–$5M`)** | HubSpot Pro or Attio | Clay + LeadMagic waterfall | Sequencer + lightweight n8n | `1.5% – 2.5%` of ARR |
+| **Series B+ (`$5M–$25M+`)** | Salesforce or HubSpot Ent. | Clay + Warehouse + API enrichment | Enterprise SEP (Outreach/Salesloft) + RevOps | `2.0% – 3.5%` of ARR |
 
-- **Phase 1: Stage Assessment**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Stack by Stage**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Stack Architecture**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Cost Optimization**: Follow the phase sequence and verify inputs before advancing.
+## 2. Jen Igartua — 4-Question Tool Evaluation Gate
 
-## Common Pitfalls to Prevent
+Before approving any new GTM SaaS purchase, require written answers to four gates:
+1. **Process First:** Is the manual workflow already proven and documented? (Never buy software to invent a missing process.)
+2. **System of Record:** Which existing tool is the canonical source of truth, and does the new tool integrate natively without brittle Zapier glue?
+3. **Adoption Owner:** Who owns admin, QA, and enablement (`>= 4 hrs/week` capacity)?
+4. **90-Day Sunset Criterion:** What measurable metric (hours saved, reply lift, data coverage) triggers cancellation at Day 90 if missed?
 
-1. **Buying enterprise tools early** — $25K ZoomInfo at $500K ARR. Start
-2. **Tool overlap** — paying for two sequencers, three enrichment tools.
-3. **No verification in stack** — enrichment without verification means
-4. **Tool as strategy** — tools execute strategy, not define it. Build the
+## 3. Anti-Patterns (Shelfware Prevention)
 
-## Artifact Quality Criteria
+- **Two Tools Doing One Job:** Never run overlapping data vendors without a documented waterfall hierarchy.
+- **Unconnected Point Solutions:** Any tool that cannot sync outcomes back to CRM fails attribution and should be cut at renewal.
 
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
+## Operational Audit & Execution Checklist (`tool-selection-stack`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/gtm-automation-expert-playbook.md` | Domain reference material |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Jen Igartua (Go Nimbly) — Stack layering** — Layer the stack as must-have basics, performance boosters, and delighters; don't buy boosters before basics work.; **Jesse Ouellette — Lean stack** — Start with the fewest tools that run the process, and add a tool only when a stable process is bottlenecked.; **Eric Nowoslawski — Agency stack** — Cold email infra at scale — 2 inboxes/domain, backup inboxes, Creative Ideas testing.) and hands off cleanly to `revops-tech-stack, gtm-tool-cost-model, gtm-spend-management, solo-founder-gtm, clay-automation` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

@@ -1,44 +1,34 @@
-# 1P Tagging Pixels — Framework Notes
+# 1P Tagging & Analytics — Framework Notes
 
-Operational reference for `1p-tagging-pixels` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Google Tag Manager server-side tagging, Meta Conversions API (CAPI), Google Ads Enhanced Conversions, and Google Consent Mode v2.
 
-## Framework-to-Decision Mapping
+## 1. Client-Side vs. Server-Side Tagging Architecture
 
-- **Google Tag Manager — Server-side tagging** — Route tags through a first-party server container so conversion data survives browser restrictions and you control exactly what leaves your domain.
-- **Meta Conversions API** — Send server events alongside the pixel with a shared event_id so Meta deduplicates them and recovers conversions lost to browser blocking.
-- **Google Ads — Enhanced conversions** — Hash first-party customer data (SHA-256) at conversion time to raise match rates without third-party cookies.
-- **Google Consent Mode v2** — Gate tag behavior on the visitor's consent state; required for EEA traffic to keep measurement and remarketing eligible.
+| Dimension | Client-Side GTM | Server-Side GTM (sGTM) | Operational Threshold / Rule |
+|---|---|---|---|
+| **Data Control & PII** | Browser exposes pixels & payloads directly | Server container strips/hashes PII before forwarding | Hash `email`/`phone` with SHA-256 lowercase trimmed prior to dispatch |
+| **Ad-Blocker & ITP Resilience** | 15%–35% signal loss on Safari/ad-blockers | First-party subdomain (`metrics.example.com`) extends cookie TTL | Always map sGTM to a first-party CNAME (`A`/`AAAA` or Cloudflare proxy) |
+| **Page Performance** | Multiple third-party JS scripts hurt LCP/INP | Single first-party stream fans out server-side | Keep total client-side tag blocking `< 50 ms` |
 
-## Process & Threshold Guardrails
+## 2. Deduplication & Event Match Quality (Meta CAPI + Google Enhanced Conversions)
 
-- **Phase 1: Pixel Inventory**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: UTM Architecture**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Server-Side Tagging**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Consent Management**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Identity Resolution**: Follow the phase sequence and verify inputs before advancing.
+When running browser pixels alongside server-side APIs (Meta CAPI / Google Enhanced Conversions), **identical `event_id` deduplication is mandatory** to prevent 2x conversion inflation:
 
-## Common Pitfalls to Prevent
+| Platform | Required Deduplication Key | Match Quality Target | Critical Failure Mode |
+|---|---|---|---|
+| **Meta CAPI** | `event_name` + `event_id` (UUID shared by Pixel & CAPI) | Event Match Quality `>= 7.5 / 10` | Missing `event_id` doubles reported purchases/leads |
+| **Google Ads Enhanced Conversions** | `transaction_id` / `order_id` + SHA-256 `email` | Coverage `>= 85%` of conversions | Hashing un-normalized email (uppercase/whitespace) breaks match |
+| **GA4 Measurement Protocol** | `client_id` + `session_id` | Session stitching `>= 95%` | Missing `session_id` creates `(not set)` / Direct orphan sessions |
 
-1. **Client-side only.** 30-40% of browser events are lost to ad blockers.
-2. **No UTM standardization.** "linkedin", "LinkedIn", "li", "lnkd" are
-3. **Tracking without consent.** GDPR fines up to 4% of global revenue.
-4. **Pixel duplication.** Same pixel fired twice = double-counted conversions.
-5. **3P dependency without 1P transition.** 3P data is dying. 1P data is the
+## 3. Google Consent Mode v2 Guardrails
 
-## Artifact Quality Criteria
+EEA/UK traffic requires explicit Consent Mode v2 signals before firing advertising storage tags:
 
-- [ ] All four major pixels installed (LinkedIn, Meta, Google, TikTok)
-- [ ] GA4 configured with conversion events
-- [ ] UTM taxonomy documented and enforced
-- [ ] Server-side tagging implemented (or roadmap with timeline)
-- [ ] Consent management active for EU traffic
-- [ ] Identity resolution configured for ABM accounts
-- [ ] Conversion event map: every meaningful action tracked
+| Consent Signal | Scope | Default (Pre-Banner) | Post-Accept Behavior |
+|---|---|---|---|
+| `ad_storage` | Advertising cookies | `denied` | `granted` (unlocks remarketing & click-ID cookies) |
+| `analytics_storage` | GA4 measurement cookies | `denied` | `granted` |
+| `ad_user_data` | Sending user data to Google Ads | `denied` | `granted` (required for Enhanced Conversions) |
+| `ad_personalization` | Remarketing / audience lists | `denied` | `granted` |
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+**Anti-Pattern:** Firing CAPI or Enhanced Conversions for `denied` consent users without honoring `gcs`/`gcd` consent flags—this violates GDPR/DMA terms and risks ad-account suspension.

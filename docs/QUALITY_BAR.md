@@ -34,14 +34,15 @@ Last refresh: 2026-09-02.
 `npm run verify` runs:
 
 1. `validate-skills.js` — Agent Skills name/description/500-line rules + GTM authority/process/artifact checks
-2. `audit-artifacts.py` — exact ownership, required-file, substance, portability, and executable-script checks
-3. `audit-references.py` — resolvable reference paths
-4. `materialize-shared-references.py --check` — portable, current skill-local reference dependencies
-5. `generate-skills-lock.py --check` — complete path, byte-size, kind, and SHA-256 coverage
-6. Checker execution — every checker rejects usage errors and unfilled templates
-7. Installer dry-runs — every supported target plus the curated Claude installer
-8. `public-repo-audit.py` — community files and catalog drift
-9. `check-generated.sh` — regenerated README/AGENTS/CLAUDE/taxonomy/lock
+2. `audit-artifacts.py` — exact ownership, required-file, `assets/` format/read-only SQL, substance, portability, and executable-script checks
+3. `audit-domain-scripts.py` — offline stdlib-only AST import check, executable bit, `--help`, and exit-code-`2` refusal smoke tests on domain `scripts/*.py`
+4. `audit-references.py` — resolvable reference paths
+5. `materialize-shared-references.py --check` — portable, current skill-local reference dependencies
+6. `generate-skills-lock.py --check` — complete path, byte-size, kind, and SHA-256 coverage
+7. Checker execution (`audit-checkers.py`) — every checker rejects usage errors, unfilled templates, and headings-only skeletons, and verifies Tier-2 `scripts/fixtures/` (`>=1` `pass-*` -> `0`, `>=2` `fail-*` -> `1`)
+8. Installer dry-runs — every supported target plus the curated Claude installer
+9. `public-repo-audit.py` — community files and catalog drift
+10. `check-generated.sh` — regenerated README/AGENTS/CLAUDE/taxonomy/lock
 
 ## Strategic Bar Going Forward
 

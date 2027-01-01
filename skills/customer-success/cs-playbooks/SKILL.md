@@ -126,6 +126,7 @@ This skill includes lightweight artifacts the agent can load on demand:
 **Canonical lifecycle:** `references/gtm-lifecycle-stages.md` (Engagement, Retention) · `references/lifecycle-metrics-by-stage.md` · the `gtm-metrics` skill (stage-health-scorecard.md)
 **Crisis comms:** `references/crisis-management-playbook.md` · the `gtm-leadership` skill (crisis-customer-email.md) · `crisis-faq-for-support.md`
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
+- `references/gtm-data-exchange-playbook.md` — Supporting execution artifact
 
 ## Implementation Depth
 

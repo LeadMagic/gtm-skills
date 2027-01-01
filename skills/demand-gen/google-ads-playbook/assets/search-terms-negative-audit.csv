@@ -1,0 +1,7 @@
+search_term,campaign,match_type,impressions,clicks,cost_usd,conversions,cpa_usd,action,negative_level,reason
+"best revenue intelligence software",NonBrand_Category_NA,Exact,1420,98,833.00,6,138.83,keep,none,High-intent category match with strong SQL conversion
+"free revenue intelligence tool",NonBrand_Category_NA,Phrase,890,41,287.00,0,0.00,negate,shared_negative_list,Consumer/free-tier intent with zero conversions
+"revenue intelligence jobs remote",NonBrand_Category_NA,Phrase,640,29,195.50,0,0.00,negate,shared_negative_list,Job-seeker intent wasting non-brand budget
+"gong vs chorus pricing",Competitor_Alt_NA,Phrase,510,37,351.50,3,117.17,promote_exact,none,High-intent competitor comparison query
+"revenue operations definition",NonBrand_Category_NA,Phrase,1950,62,403.00,0,0.00,negate,campaign,Top-of-funnel informational query without commercial intent
+"call recording software for sales",NonBrand_Category_NA,Phrase,1120,68,544.00,4,136.00,promote_exact,none,Proven converting non-brand problem query
