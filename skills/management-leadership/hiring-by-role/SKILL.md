@@ -418,6 +418,9 @@ Before delivering, verify:
 - `templates/gtm-engineer-scorecard.md` — full loop + work sample for GTM Engineer
 - `templates/interviewer-questions-gtm.md` — SDR, AE, manager, VP, RevOps, GTM Engineer, CS
 - `templates/candidate-questions-to-ask.md` — both sides; offer-stage + panel
+- `references/experts.md` — Supporting execution artifact
+- `references/gtm-engineer-hiring.md` — Supporting execution artifact
+- `references/pitfalls-index.md` — Supporting execution artifact
 
 ## ⚠️ Disclaimer
 

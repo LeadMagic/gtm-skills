@@ -1,61 +1,32 @@
-# Solo Founder Gtm — Framework Notes
+# Solo Founder GTM — Framework Notes
 
-Operational reference for `solo-founder-gtm` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Winning by Design's GTM Index, Jason Lemkin's SaaStr ACV Thresholds, David Skok's Unit Economics, Sean Ellis's PMF Survey, and Rob Walling's Bootstrap Path.
 
-## Framework-to-Decision Mapping
+## 1. Pre-Hire & PMF Gates (Do Not Scale Too Early)
 
-- **Winning by Design GTM Index** — Self-assess your GTM maturity 1-10 across
-6 models: Revenue, Data, Math, Operating, Growth, GTM. Score below 6: fix
-fundamentals before scaling the team.
-- **SaaStr (Jason Lemkin)** — ACV thresholds. Founder must personally close
-10-20 deals before hiring. VP Sales before $2M ARR: 70% failure rate.
-- **David Skok** — Unit economics. CAC payback, LTV:CAC ratios by stage.
-Bootstrapped SaaS often hits 5-10x LTV:CAC organically.
-- **Sean Ellis** — PMF survey: ≥40% "very disappointed" among active users signals
-must-have product. Run before scaling spend or hires (`pmf-testing-playbook.md`).
-- **Rob Walling (TinySeed/MicroConf).** Bootstrap path: profitable growth,
-acquisition optionality without default VC. See `saas-outcomes/references/bootstrap-vs-vc-paths.md`
-and `saas-outcomes/references/bootstrap-founder-playbook.md`.
-- **Tyler Tringas (Calm Company Fund).** Bootstrapper-friendly capital; profitability
-before blitz — pairs with `saas-outcomes/templates/bootstrap-capital-plan.md`.
+Hiring reps or buying enterprise tools before Product-Market Fit burns runway without fixing conversion:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Stage Assessment**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Tool Stack by Stage**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: AI Agents as Org**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Comp Budget Before First Hire**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Hiring Triggers**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 6: WbD GTM Index Self-Assessment**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Revenue Model:** Is your pricing clear? Do you know your ACV, churn, LTV?
-- 2. **Data Model:** Can you answer "how many qualified leads this month?"
-
-## Common Pitfalls to Prevent
-
-1. **Hiring before the motion works.** If the founder can't close 10-20 deals
-2. **Enterprise tools at startup stage.** $25K ZoomInfo at $500K ARR is capital
-3. **SDR as first hire.** A full-stack AE who can prospect AND close is the
-4. **No AI leverage.** One founder + AI tools outperforms 3 junior hires at
-5. **Skipping self-assessment.** The GTM Index surfaces what's broken before
-
-## Artifact Quality Criteria
-
-- [ ] Revenue stage correctly identified
-- [ ] Tool stack appropriate for stage (not over-buying)
-- [ ] Hiring triggers clear with ARR thresholds
-- [ ] AI agents configured before any hire
-- [ ] GTM Index self-assessment completed
-- [ ] Unit economics calculated (CAC, LTV, payback)
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Gate | Threshold | Verification Method |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/activation-playbook.md` | Domain reference material |
-| Deep-dive reference | `references/gtm-lifecycle-stages.md` | Domain reference material |
-| Deep-dive reference | `references/lifecycle-metrics-by-stage.md` | Domain reference material |
-| Deep-dive reference | `references/pmf-signal-checklist.md` | Domain reference material |
-| Deep-dive reference | `references/pmf-testing-playbook.md` | Domain reference material |
+| **Sean Ellis PMF Test** | `>= 40%` of active users answer *"Very disappointed"* if product vanished | Minimum `30–40` survey responses from ICP users |
+| **Founder Sales Proof (SaaStr)** | `10 – 20` unaffiliated paying customers closed personally by founder | Repeatability across `>= 2` acquisition channels |
+| **Unit Economics Floor (Skok)** | `LTV:CAC >= 3.0x` (bootstrapped target `>= 5.0x`), `Payback <= 12 mo` | Verified via `saas-metrics-calculator` |
+| **WbD GTM Index** | Score `>= 6 / 10` across Revenue, Data, Math, Operating, Growth, GTM | Self-assessment before first GTM hire |
+
+## 2. Lean Tool Stack & AI Leverage by MRR Stage
+
+| MRR Stage | Core Stack | Monthly Tool Budget Cap | Operating Motion |
+|---|---|---|---|
+| **$0 – $10K MRR** | Stripe + Attio/HubSpot Free + Gmail/LinkedIn | `< $150 / mo` | Founder manual outreach, communities, 1:1 onboarding |
+| **$10K – $40K MRR** | CRM + LeadMagic + 1 Sequencer + Analytics | `< $450 / mo` | Semi-automated signal outbound + founder content |
+| **$40K – $100K MRR** | CRM + Clay/n8n + Sequencer + Headless Support | `< $1,200 / mo` | First Founding AE or Contractor SDR; AI handles enrichment & L1 support |
+
+## 3. Bootstrapper Capital Rules (Rob Walling)
+
+Protect cash-flow profitability (`<= 20%` of MRR in paid experiments without proven payback) and avoid high-fixed-cost annual SaaS contracts until retention (`GRR >= 90%`) is proven over `>= 6` months.
+
+## Operational Audit & Execution Checklist (`solo-founder-gtm`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to Winning by Design GTM Index, SaaStr ACV Thresholds, David Skok Unit Economics, Sean Ellis PMF Survey, Rob Walling Bootstrap Path rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (How do I do GTM as a solo founder?; Build my bootstrapped sales stack; When should I hire my first salesperson?) and hands off cleanly to `founder-comp-playbook, sales-team-building, founder-brand, tool-selection-stack, saas-metrics-calculator, gtm-tool-cost-model, gtm-spend-management, saas-outcomes, financial-modeling` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

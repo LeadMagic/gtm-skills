@@ -369,6 +369,9 @@ Load `references/cro-enterprise-strategy.md` for full checklists. Summary:
 - `templates/resignation-conversation-script.md` — manager receiving notice
 - `templates/resignation-handoff-checklist.md` — pipeline + account transfer
 - `templates/exit-interview-questions.md` — HR / skip-level exit interview
+- `references/experts.md` — Supporting execution artifact
+- `references/gtm-data-exchange-playbook.md` — Supporting execution artifact
+- `references/pitfalls-index.md` — Supporting execution artifact
 
 ## Related Skills
 

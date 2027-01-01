@@ -191,6 +191,9 @@ Social selling playbook with profile optimization checklist, DM sequences
 - `references/b2b-influencer-measurement.md` — Dark social, influencer ROI, UTM limits
 - the `customer-marketing` skill (influencer-partnership-scorecard.md) — Creator evaluation
 - `references/randy-seidl-relationship-selling.md` — Enterprise relationship map, Three Plays, trust scorecard (canonical)
+- `references/chris-walker-mental-models.md` — Supporting execution artifact
+- `references/gtm-lifecycle-stages.md` — Supporting execution artifact
+- `references/morgan-ingram-sales-navigator.md` — Supporting execution artifact
 
 ## Related Skills
 

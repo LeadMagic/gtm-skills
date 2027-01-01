@@ -1,56 +1,34 @@
-# Saas Metrics Calculator — Framework Notes
+# SaaS Metrics Calculator — Framework Notes
 
-Operational reference for `saas-metrics-calculator` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of David Skok's SaaS Metrics 2.0, Jason Lemkin / David Sacks' Burn Multiple, Bessemer's Rule of 40, SaaS Capital, KeyBanc, and Meritech Capital benchmarks.
 
-## Framework-to-Decision Mapping
+## 1. Canonical SaaS Formulas & Bridge Reconciliation
 
-- **David Skok (forEntrepreneurs).** LTV:CAC, CAC payback, fully loaded S&M —
-canonical formulas for diligence.
-- **Jason Lemkin / David Sacks.** Burn multiple = net burn ÷ net new ARR;
-primary capital-efficiency gate at Series A+. → `references/david-sacks-saas-metrics.md`
-- **Bessemer Cloud Atlas.** Rule of 40, stage benchmarks, PLG essays.
-→ `references/bessemer-cloud-atlas.md`
-- **SaaS Capital / KeyBanc.** Stage benchmarks for private B2B SaaS.
-- **Meritech Capital.** Public SaaS cohort — implied ARR, Rule of 40 composition, NRR medians. `references/meritech-saas-benchmarks.md`. Reconcile private vs public → `references/benchmark-reconciliation.md`.
+Every SaaS metrics report must reconcile the **Cohort ARR Bridge** before computing retention or unit-economics ratios:
 
-## Process & Threshold Guardrails
+\[
+\text{Ending Retained ARR} = \text{Beginning ARR} + \text{Expansion ARR} - \text{Contraction ARR} - \text{Churned ARR}
+\]
 
-- **Phase 1: Input Collection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Calculation**: Follow the phase sequence and verify inputs before advancing.
-- 1. Revenue & Growth (MRR, ARR, ARPA, ARR/Employee)
-- 2. Retention & Health (Churn, NRR, GRR, Quick Ratio)
-- 3. Efficiency & Unit Economics (LTV, CAC, LTV:CAC, CAC Payback, Magic Number,
-- **Phase 3: Stage-Aware Benchmarking**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Diagnosis and Recommendations**: Follow the phase sequence and verify inputs before advancing.
-- 1. **If Churn > 2% monthly:** Fix retention before scaling growth. High churn
+*(New-Logo ARR is reported separately and **excluded** from GRR and NRR.)*
 
-## Common Pitfalls to Prevent
+| Metric | Exact Formula | Healthy Benchmark (`$1M–$10M ARR`) | Red Flag |
+|---|---|---|---|
+| **GRR (%)** | `(Begin - Con - Churn) / Begin × 100` | `88% – 94%` | `< 82%` (leaky bucket) |
+| **NRR (%)** | `(Begin + Exp - Con - Churn) / Begin × 100` | `105% – 120%` | `< 95%` |
+| **GM-Adjusted CAC Payback** | `S&M_(t-1) / (New MRR × GM%)` | `<= 12 – 15 months` | `> 20 months` |
+| **LTV : CAC** | `(ACV × GM% / Annual Churn) / CAC` | `>= 3.0x – 5.0x` | `< 2.5x` |
+| **Magic Number** | `(Net New ARR_q × 4) / S&M_(q-1)` | `>= 0.75 – 1.0+` | `< 0.5` |
+| **Burn Multiple** | `Net Burn_q / Net New ARR_q` | `< 1.5x` | `> 2.5x` |
 
-1. **Raw-revenue LTV.** Using total revenue instead of contribution margin.
-2. **Under-counting CAC.** "Our CAC is $200" but you only counted ad spend,
-3. **Mixing time periods.** Using last month's spend but this quarter's new
-4. **Company-wide averages hiding problems.** Your enterprise segment might
-5. **Ignoring the Burn Multiple.** Growth at all costs is dead. A company growing
-6. **Annualizing monthly churn wrong.** Monthly churn of 2% ≠ 24% annual churn.
+## 2. Anti-Patterns (Bad Math to Reject)
 
-## Artifact Quality Criteria
+- **Blended NRR with New Logos:** Counting new-logo ARR inside NRR hides gross churn.
+- **Unloaded CAC:** Dividing ad spend only by customers while omitting AE/SDR salaries, commissions, and GTM tools understates true CAC by `40%–65%`.
+- **Gross-Revenue LTV:** Computing LTV without multiplying by `Gross Margin %` inflates LTV:CAC on services-heavy or AI-token-heavy products.
 
-- [ ] Output matches the user's stated request
-- [ ] Named frameworks or sources are reflected in the recommendation
-- [ ] The deliverable is specific enough for an agent to execute
-- [ ] Any assumptions, risks, or dependencies are explicit
-- [ ] No unsupported claims, invented facts, or private/internal references are included
+## Operational Audit & Execution Checklist (`saas-metrics-calculator`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/benchmark-reconciliation.md` | Domain reference material |
-| Deep-dive reference | `references/bessemer-cloud-atlas.md` | Domain reference material |
-| Deep-dive reference | `references/bookings-billings-revenue-matrix.md` | Domain reference material |
-| Deep-dive reference | `references/david-sacks-saas-metrics.md` | Domain reference material |
-| Deep-dive reference | `references/gtm-lifecycle-stages.md` | Domain reference material |
-| Supporting template | `templates/mrr-bridge-template.md` | Supplemental worksheet |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**David Skok (forEntrepreneurs).** LTV:CAC, CAC payback, fully loaded S&M —; **Jason Lemkin / David Sacks.** Burn multiple = net burn ÷ net new ARR;; **Bessemer Cloud Atlas.** Rule of 40, stage benchmarks, PLG essays.) and hands off cleanly to `financial-modeling, gtm-metrics, pricing-strategy, churn-prevention, expansion-selling, board-meeting-prep, saas-outcomes, exiting-company` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

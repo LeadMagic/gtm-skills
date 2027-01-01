@@ -1,42 +1,30 @@
 # Events Planning — Framework Notes
 
-Operational reference for `events-planning` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Priya Parker's *The Art of Gathering*, Paul Graham's *Do Things That Don't Scale*, and Forrester (SiriusDecisions) Demand Waterfall.
 
-## Framework-to-Decision Mapping
+## 1. Priya Parker — Purpose-First Gathering Design
 
-- **Priya Parker — The Art of Gathering** — Start from a specific purpose and a curated guest list; the format follows the purpose, not the venue.
-- **Paul Graham — Do Things That Don't Scale** — Early on, small hand-run events (dinners, meetups) create deeper relationships than large sponsorships.
-- **Forrester (SiriusDecisions) — Demand Waterfall** — Measure events by the pipeline stages they create and accelerate, not by attendance.
+Events fail when built around generic networking ("SaaS Happy Hour") instead of a sharp, exclusionary **gathering purpose**:
 
-## Process & Threshold Guardrails
+| Design Element | Weak Default | High-Signal Standard |
+|---|---|---|---|
+| **Guest Curation** | Open RSVP ("Anyone in B2B") | Curated peer cohort (e.g., `12–16` Series B+ VP RevOps only) |
+| **Format & Seating** | Standing open bar with loud music | Seated roundtable / Chatham House Rule teardown |
+| **Host Role** | Passive sponsor watching from corner | Active moderator enforcing 1-minute intros & zero-pitch norm |
 
-- **Phase 1: Event Format Selection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Budget Planning**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Promotion Timeline**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Attendee-to-Pipeline Conversion**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Event ROI Formula**: Follow the phase sequence and verify inputs before advancing.
+## 2. Operational Timeline & Attrition Buffer
 
-## Common Pitfalls to Prevent
+B2B free events suffer `35% – 50%` no-show rates without structured confirmation loops:
+- **T-28 Days:** Lock venue, AV, and `100%` of anchor guest invitations (`2.0x` target seat count for free events).
+- **T-7 Days:** Personal 1:1 calendar-hold confirmation from the executive host.
+- **T-24 Hours:** SMS/email logistics reminder with exact dietary/entry details (cuts no-shows to `< 15%`).
 
-1. **Event without pipeline goal.** "Let's host a dinner" without a target
-2. **No post-event follow-up.** Conversations at events die without follow-up
-3. **Sponsoring the wrong conference.** A $25K sponsorship where your ICP
-4. **Webinar as product pitch.** Nobody attends a webinar to hear a sales
-5. **Measuring vanity metrics.** "200 attendees" means nothing if zero become
+## 3. Paul Graham — Unscalable Founder Touchpoints & Waterfall Handoff
 
-## Artifact Quality Criteria
+At `<$3M ARR`, founder-hosted `8`-person dinners beat `$40K` trade-show booths. Log every attendee in CRM under a dedicated `Campaign` with `Registered`, `Attended`, and `No-Show` member statuses so post-event follow-up matches actual attendance.
 
-- [ ] Event format selected based on ICP and goals
-- [ ] Budget allocated with 15% contingency
-- [ ] Promotion timeline: 8-week lead for major events
-- [ ] Target account list identified for 1:1 meetings
-- [ ] CRM tracking: all conversations logged within 24 hours
-- [ ] Post-event ROI tracked for 6-12 months
+## Operational Audit & Execution Checklist (`events-planning`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Priya Parker — The Art of Gathering** — Start from a specific purpose and a curated guest list; the format follows the purpose, not the venue.; **Paul Graham — Do Things That Don't Scale** — Early on, small hand-run events (dinners, meetups) create deeper relationships than large sponsorships.; **Forrester (SiriusDecisions) — Demand Waterfall** — Measure events by the pipeline stages they create and accelerate, not by attendance.) and hands off cleanly to `marketing-strategy, launch-planning, content-distribution` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

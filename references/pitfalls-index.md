@@ -1,6 +1,6 @@
 # GTM Skills — Common Pitfalls Index
 
-Auto-generated from skill `## Common Pitfalls` sections. **1189 pitfalls** across **244** skills (244 total). Regenerate: `npm run build`.
+Auto-generated from skill `## Common Pitfalls` sections. **1217 pitfalls** across **254** skills (254 total). Regenerate: `npm run build`.
 
 Agents: load the source skill for full context, fixes, and quality checks — this index is for discovery and cross-skill pattern matching.
 
@@ -430,6 +430,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 
 ## customer-success
 
+### churn-forensics (`churn-forensics`)
+
+- **Accepting "Budget" at face value.** — *Fix:* Audit usage 90 days pre-churn; if DAU/MAU < 20%, reclassify as `Value Gap / Low Adoption`.
+- **Conflating Logo Churn with GRR.** — *Fix:* Always report both; losing 10 SMB logos may only be 2% ARR churn, or losing 1 enterprise logo may be 12% ARR churn.
+- **Mixing New-Logo ARR into NRR.** — *Fix:* Exclude new-logo bookings from the retention bridge.
+
 ### cs-analytics-dashboards (`cs-analytics-dashboards`)
 
 - **Health score without action.** — "Customer is at 38" without "here's the specific 3-step save play" is useless. Fix: Every health band maps to a specific playbook. Green → expansion. Yellow → engagement. Orange → intervention. Red → save.
@@ -519,6 +525,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Measuring paid syndication on CPL alone.** — A $55 CPL from NetLine looks expensive next to a $20 CPM awareness campaign — until you compare cost-per-SQO (~5% lead-to-SQO for syndication vs ~2% for paid social). Fix: always report lead-to-SQO alongside CPL; gate budget decisions on pipeline yield.
 - **Bare link drops in communities.** — Reddit, LinkedIn groups, and Slack communities suppress or remove posts that are pure promotional links. Fix: follow Simmonds' community-first rule — contribute value to the thread first; share the asset as a resource in response to an existing question.
 
+### google-ads-playbook (`google-ads-playbook`)
+
+- **Running Performance Max without Brand Exclusions.** — PMax cannibalizes branded search and inflates blended ROAS while starving net-new pipeline. Fix: attach Brand Exclusion lists and constrain URL expansion.
+- **Optimizing bidding to PageView or raw form fills.** — Smart Bidding chases cheap clicks and junk leads instead of revenue. Fix: sync `gclid` Offline Conversion Imports for SQL/Opportunity and Closed-Won stages.
+- **Mixing Brand, Non-Brand, and Competitor intent in one campaign.** — Masks true non-brand CAC and distorts Quality Score diagnostics. Fix: separate campaigns by intent tier and mine search-term negatives weekly.
+
 ### lead-magnets (`lead-magnets`)
 
 - **Gating something nobody wants.** — "Download our company overview PDF" is not a lead magnet — it's a brochure. Fix: Would you give YOUR email for this? If you hesitate, prospects will bounce.
@@ -528,6 +540,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Magnet disconnected from product.** — A lead magnet about "10 best coffee shops in Boston" generates leads who like coffee, not your B2B SaaS product. Fix: The magnet must naturally bridge to your product's value proposition.
 - **Building instead of testing.** — Spending $15K and 6 weeks on a calculator before validating demand. Fix: Test with a manual version first (spreadsheet, consultant gives you the output). If people use the manual version, build the tool.
 
+### linkedin-ads-playbook (`linkedin-ads-playbook`)
+
+- **Leaving Audience Expansion or LinkedIn Audience Network enabled.** — Bleeds budget onto out-of-ICP titles and low-quality mobile placements. Fix: disable both on all B2B campaigns.
+- **Using legacy Text Ads or single-format Lead Gen campaigns.** — Drives low CTRs and misses out-of-market buying-committee reach. Fix: pair Thought Leader and Document Ads with Video/Single Image and high-intent Lead Gen Forms.
+- **Measuring LinkedIn on last-touch form fills alone.** — Ignores 95:5 dark-social influence and over-indexes on cheap clicks. Fix: track account penetration (`%`), frequency caps, and `li_fat_id` CAPI/CRM pipeline.
+
 ### marketing-strategy (`marketing-strategy`)
 
 - **No strategy, just tactics.** — "Let's post on LinkedIn and run some ads" without a channel mix and budget is a tactic list, not a strategy.
@@ -535,13 +553,17 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Marketing-sales misalignment.** — Marketing measured on MQLs, sales measured on closed revenue. Different incentives, different behaviors. Align on pipeline generated, not leads.
 - **Brand as an afterthought.** — Brand is the thing that makes outbound reply rates go up, paid CPC go down, and win rates increase. Invest before you need it.
 
+### meta-b2b-ads-playbook (`meta-b2b-ads-playbook`)
+
+- **Scaling Advantage+ before validating creative angles in ABO.** — Wastes spend on unvetted hooks and starves winning ad sets. Fix: graduate angles from ABO only after hitting target CPL/CPA with sufficient conversion volume.
+- **Missing `event_id` deduplication between Pixel and CAPI.** — Double-counts conversions and corrupts Meta bidding optimization. Fix: pass identical `event_name` and `event_id` from browser Pixel and server CAPI, maintaining EMQ >= 6.0.
+- **Unqualified Instant Lead Forms.** — Floods SDRs with personal emails and non-ICP submissions. Fix: require 2–3 qualifying questions and work-email filtering before routing to CRM.
+
 ### paid-advertising (`paid-advertising`)
 
-- **LinkedIn as the only platform.** — LinkedIn gets you targeting but misses intent capture (Google) and retargeting (Meta). Run all three.
-- **Not enough budget to test.** — LinkedIn at $1K/mo won't produce meaningful data. Minimum $3K/mo for 6-8 weeks to validate.
-- **B2C metrics for B2B.** — Cost per lead is meaningless if those leads don't become pipeline. Measure cost per opportunity and revenue.
-- **No retargeting.** — 97% of first-time visitors don't convert. Retargeting captures the other 97%.
-- **Creative fatigue.** — Same ad for 6 weeks burns out. Rotate creative every 2-3 weeks. Test multiple variants simultaneously.
+- **Optimizing on platform-reported CPL instead of CRM pipeline.** — Inflates spend on low-intent channels while starving high-converting programs. Fix: evaluate every channel on Cost per SQL, Blended CAC, and Margin-Adjusted ROAS.
+- **Spreading small budgets (<$3K/month/platform) across too many channels.** — Prevents algorithms from exiting the learning phase. Fix: concentrate spend on 1–2 primary platforms until unit economics stabilize.
+- **Skipping server-side conversion syncs.** — Browser-only pixels lose 20–40% of conversions to ad blockers and ITP. Fix: enforce Google `gclid` OCI, LinkedIn CAPI + `li_fat_id`, and Meta CAPI `event_id` deduplication.
 
 ### paid-social-strategy (`paid-social-strategy`)
 
@@ -1062,6 +1084,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 
 ## gtm-ops
 
+### behavioral-lead-scoring (`behavioral-lead-scoring`)
+
+- **Scoring email opens as +5.** — *Fix:* Set email opens to `0` due to Apple MPP pre-fetching.
+- **Allowing 20 blog visits to equal 1 demo request.** — *Fix:* Cap low-intent events per day and apply 7-day half-life decay.
+- **1D point thresholds.** — *Fix:* Require both Fit (`A/B`) AND Behavior (`>=40`) in the 2D matrix.
+
 ### campaign-governance (`campaign-governance`)
 
 - **No naming conventions.** — Campaign names like `webinar_final_v2` make attribution impossible. Fix: enforce `[Date]-[Segment]-[Channel]-[Content]-[Version]` via CRM validation.
@@ -1143,6 +1171,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 
 ## inbound
 
+### community-led-growth (`community-led-growth`)
+
+- **Letting SDRs scrape the member list for outbound.** — Destroys peer trust overnight. *Fix:* Enforce a strict zero cold-DM rule and consent-gated CQL routing.
+- **Inflating ROI by counting every customer deal as "community-sourced".** — CFOs reject blended numbers. *Fix:* Separate sourced (first-touch/self-reported) from influenced pipeline and report retention delta separately.
+- **Launching with 20 empty channels.** — *Fix:* Start with 4–5 high-signal channels until weekly active contributors exceed 50.
+
 ### content-marketing (`content-marketing`)
 
 - **Content without conversion paths.** — A blog post with 10K views and no CTA is a branding expense, not a growth asset. Every piece converts.
@@ -1192,6 +1226,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Pitch theater.** — Product demos dressed as conversations kill comment depth.
 - **AI voice on repurposed posts.** — Draft with AI, edit for human voice — AI-sounding feed copy is penalized in van der Blom's data.
 - **Measuring only viewer count.** — Comment quality, DMs, and 30-day meetings matter more than peak live attendance.
+
+### reddit-gtm (`reddit-gtm`)
+
+- **Using burner accounts or "friendly" upvotes to seed threads.** — Reddit's anti-evil operations and subreddit mods detect device/IP/pattern clustering quickly, resulting in sitewide domain blacklists. *Fix:* Enforce strict transparent identity and zero vote manipulation.
+- **Dropping UTM links in every comment.** — Mods treat UTM-heavy comments as spam. *Fix:* Deliver zero-click answers and measure via self-reported attribution.
+- **Treating every subreddit identically.** — `r/sysadmin` has very different norms from `r/SaaS`. *Fix:* Score mod friction per subreddit before engaging.
 
 ### sales-navigator-prospecting (`sales-navigator-prospecting`)
 
@@ -1544,6 +1584,12 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 
 ## partnerships
 
+### affiliate-program-gtm (`affiliate-program-gtm`)
+
+- **Offering "30% lifetime recurring" without modeling payback.** — In Year 3, you pay 30% margin on renewals the affiliate had zero role in retaining. *Fix:* Cap recurring commissions at 12 months or step down after Year 1.
+- **Letting coupon sites claim 40% of organic checkouts.** — Users searching `"[Brand] promo code"` at checkout were already buying. *Fix:* Exclude coupon aggregators and strip extension-injected cookies.
+- **Paying on gross ARR before refunds.** — *Fix:* Reconcile payouts strictly against net cash collected after a 30-day hold.
+
 ### co-marketing (`co-marketing`)
 
 - **Skipping research.** — Building output without understanding the specific context. Fix: always gather required inputs before producing deliverables.
@@ -1844,6 +1890,18 @@ Master router: the `using-gtm-skills` skill · Expert catalog: `references/exper
 - **Handoff to CS is an email.** — CS starts blind, churn risk spikes. Fix: structured handoff package with SPICED summary and success criteria.
 - **Too many stages.** — More than 9 stages creates CRM friction without accuracy gains. Fix: consolidate admin-heavy stages; keep 5–7 for consultative.
 - **Process without enablement.** — Reps know the stages but lack talk tracks. Fix: load `sales-enablement` to build playbook assets per stage.
+
+### post-call-follow-through (`post-call-follow-through`)
+
+- **Turning polite buyer nods into "agreed decisions".** — *Fix:* Only list a decision if the buyer explicitly confirmed it in the transcript; otherwise place it under Open Questions.
+- **Dateless action items ("Follow up next week").** — *Fix:* Convert every relative phrase into an explicit `YYYY-MM-DD` date and named owner.
+- **Auto-sending follow-up emails or silently mutating CRM.** — *Fix:* Always route through a reviewable diff and draft queue (`n8n-transcript-to-draft-followup.json (in the `post-call-follow-through` skill)`).
+
+### proposal-and-rfp-response (`proposal-and-rfp-response`)
+
+- **Sending a quote after a single feature demo.** — *Fix:* Enforce the Discovery-Readiness Gate; issue a Discovery Gap List first.
+- **Omitting SOW Non-Goals.** — *Fix:* List 3+ explicit exclusions so implementation does not absorb free custom work.
+- **Discount or term math errors in commercial tables.** — *Fix:* Run `proposal-rfp-math-check.py (in the `proposal-and-rfp-response` skill)` before export.
 
 ### revenue-forecasting (`revenue-forecasting`)
 

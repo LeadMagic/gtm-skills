@@ -1,0 +1,4 @@
+cohort_id,tier,customers,monthly_arpa,gross_collected_12m,discounts_12m,refunds_12m,commission_rate_pct,months_paid
+c_newsletter_q3,Standard,12,250,36000,1800,1200,20,12
+c_youtube_q3,Premier,18,300,64800,3240,1800,22,12
+c_consultant_q3,Standard,8,450,43200,2160,900,20,12

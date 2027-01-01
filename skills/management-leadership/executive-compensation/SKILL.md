@@ -235,6 +235,8 @@ Do not pay CRO on bookings alone when GAAP revenue trails contracts.
 - `templates/executive-offer-package.md` — offer + comp + equity summary
 - `templates/board-comp-memo.md` — board approval format
 **Cross-skill:** CRO variable gates align with `saas-outcomes/references/exit-metrics-matrix.md` (NRR, Rule of 40, burn multiple)
+- `references/benchmark-reconciliation.md` — Supporting execution artifact
+- `references/comp-benchmarks.md` — Supporting execution artifact
 
 ## Related Skills
 

@@ -1,0 +1,5 @@
+domain,registrar,dns_host,spf_status,dkim_status,dmarc_status,inbox_count,warmup_start_date,daily_cap_per_inbox,pool,status
+getdockpulse.com,Cloudflare Registrar,Cloudflare,verified,verified,p=none,2,2026-12-01,40,active,healthy
+dockpulsehq.com,Cloudflare Registrar,Cloudflare,verified,verified,p=none,2,2026-12-01,40,active,healthy
+trydockpulse.com,Porkbun,Cloudflare,verified,verified,p=none,2,2026-12-15,25,warming,ramping
+dockpulseteam.com,Porkbun,Cloudflare,verified,verified,p=none,2,2026-12-20,15,backup,warming

@@ -354,6 +354,7 @@ Before delivering, verify:
 - `references/framework-notes.md` — Named frameworks and reference tables
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
+- `references/byoai-headless-stack.md` — Supporting execution artifact
 
 ## Related Skills
 

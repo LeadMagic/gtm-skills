@@ -1,0 +1,6 @@
+affiliate_id,publisher_type,clicks_30d,conversions_30d,brand_bid_flag,coupon_hijack_flag,self_referral_flag,ftc_disclosure_ok,status
+aff_101,B2B Newsletter,840,14,false,false,false,true,Approved
+aff_102,Practitioner YouTube,1250,19,false,false,false,true,Approved
+aff_103,Coupon Aggregator,4100,22,true,true,false,false,Suspended
+aff_104,RevOps Consultant,210,7,false,false,false,true,Approved
+aff_105,Individual Account,12,2,false,false,true,true,Clawback

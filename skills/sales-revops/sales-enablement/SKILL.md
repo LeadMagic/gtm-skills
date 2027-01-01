@@ -177,6 +177,9 @@ Sales enablement package:
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
 - `references/force-management-playbook.md` — Repo root: Command of the Message, alignment cadence
+- `references/brent-adamson-challenger.md` — Supporting execution artifact
+- `references/experts.md` — Supporting execution artifact
+- `references/peter-cohan-great-demo.md` — Supporting execution artifact
 
 ## Related Skills
 

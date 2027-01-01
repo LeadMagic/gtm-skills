@@ -422,12 +422,20 @@ Before delivering, verify:
 ## Execution Artifacts
 
 - `references/framework-notes.md` — named frameworks, citation anchors, and operating assumptions
+- `templates/output-template.md` — copy-paste deliverable structure for the user
+- `scripts/check-output.py` — Tier-2 deliverable validator with UTM and funnel checks
 - `references/cdp-implementation.md` — CDP implementation patterns
 - `references/event-taxonomy.md` — Event naming and governance reference
-- `templates/output-template.md` — copy-paste deliverable structure for the user
-- `scripts/check-output.py` — local checklist validator for required sections
+- `scripts/utm-validator.py` — stdlib `urllib.parse` UTM governance validator against `assets/utm-governance-policy.json`
+- `assets/utm-governance-policy.json` — allowed `utm_medium` enum, lowercase regex, and required UTM parameters
+- `assets/utm-spec-register.csv` — sample campaign URL register for UTM validation
 This skill includes lightweight artifacts the agent can load on demand:
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
+- `scripts/fixtures/fail-bad-utm.md` — Supporting execution artifact
+- `scripts/fixtures/fail-math-or-schema.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-section.md` — Supporting execution artifact
+- `scripts/fixtures/fail-placeholders.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
 
 ## Related Skills
 

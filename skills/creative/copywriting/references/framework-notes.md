@@ -1,45 +1,26 @@
 # Copywriting — Framework Notes
 
-Operational reference for `copywriting` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Joanna Wiebe's Copyhackers conversion copywriting, Eugene Schwartz's 5 Awareness Levels, Robert Cialdini's Persuasion Principles, and Neville Medhora's Kopywriting Kourse.
 
-## Framework-to-Decision Mapping
+## 1. Eugene Schwartz — 5 Awareness Levels & Headline Matching
 
-- **Joanna Wiebe (Copyhackers)** — conversion copywriting. Start with the
-prospect's problem, not your product. "What's in it for me?" answered
-in the first 3 seconds.
-- **Eugene Schwartz** — 5 awareness levels: Unaware, Problem-Aware,
-Solution-Aware, Product-Aware, Most Aware. Match copy to awareness.
-- **Robert Cialdini** — 7 persuasion principles: reciprocity, commitment,
-social proof, authority, liking, scarcity, unity.
-- **Neville Medhora (Kopywriting Kourse)** — practical frameworks. AIDA,
-PAS, features-to-benefits transformation.
+Never pitch a product to a problem-aware reader, and never over-educate a most-aware buyer:
 
-## Process & Threshold Guardrails
+| Awareness Level | Reader State | Headline Job | Primary Framework |
+|---|---|---|---|
+| **Unaware** | Doesn't recognize the cost/risk yet | Call out surprising stat, shift, or hidden cost | Story / Disruptive Hook |
+| **Problem-Aware** | Feels the pain, doesn't know solutions exist | Mirror exact VoC pain in first 3 seconds | **PAS** (Problem-Agitation-Solution) |
+| **Solution-Aware** | Knows category exists, comparing approaches | Contrast your mechanism vs. status quo | **BAB** (Before-After-Bridge) |
+| **Product-Aware** | Knows your product, evaluating fit/risk | Handle top objection + quantify proof | **4Ps** (Promise-Picture-Proof-Push) |
+| **Most Aware** | Ready to buy, needs commercial nudge | Clear offer, price, guarantee, CTA | Direct Offer + Urgency |
 
-- **Phase 1: Intake**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Framework Selection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Headline Writing**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Body Copy**: Follow the phase sequence and verify inputs before advancing.
+## 2. Joanna Wiebe (Copyhackers) — Conversion Copy Rules
 
-## Common Pitfalls to Prevent
+- **"Rule of One":** Every page or email serves **one** reader, **one** big idea, **one** core promise, and **one** primary CTA.
+- **Voice-of-Customer (VoC) Extraction:** Pull exact phrasing from Gong call transcripts, G2 reviews, and support tickets rather than inventing internal jargon ("synergistic platform").
+- **So-What / Features-to-Benefits Test:** Every feature bullet must pass `"which means you can [quantified outcome]"`.
 
-1. **Writing for everyone** — copy that appeals to "business leaders"
-2. **Feature lists without benefits** — "10GB storage" meaningless.
-3. **Multiple CTAs** — each additional CTA reduces conversion. One
-4. **Jargon** — "leverage synergistic solutions" convinces no one.
+## 3. Cialdini Persuasion Guardrails & Anti-Patterns
 
-## Artifact Quality Criteria
-
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- Deploy **Social Proof** (named peers in the exact ICP vertical), **Authority** (benchmark data/certifications), and **Reciprocity** (ungated diagnostic/template) without fake scarcity (`"Only 2 seats left!"` on SaaS).
+- **Readability Threshold:** Keep hero subheads `<= 20` words, paragraph length `<= 3` lines, and Flesch-Kincaid grade `<= 8` for high-velocity scanning.

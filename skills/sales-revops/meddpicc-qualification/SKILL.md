@@ -96,6 +96,15 @@ Deliver a structured Markdown scorecard matching `templates/output-template.md`:
 - `references/framework-notes.md` — Detailed scoring rubric, Champion test protocol, and worked hypothetical scorecard excerpt.
 - `templates/output-template.md` — Fillable MEDDPICC Evidence Scorecard template.
 - `scripts/check-output.py` — Deterministic validator checking all 8 dimensions, citations, roles, dates, and gate logic.
+- `references/transcript-evidence-protocol.md` — Supporting execution artifact
+- `scripts/fixtures/fail-advance-open-eb.md` — Supporting execution artifact
+- `scripts/fixtures/fail-eb-equals-champion.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-dimensions.md` — Supporting execution artifact
+- `scripts/fixtures/fail-unquoted-confirmed.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
+- `scripts/meddpicc-risk-scorer.py` — Supporting execution artifact
+- `assets/deal-inspection-scorecard.csv` — Supporting execution artifact
+- `assets/meddpicc-evidence.schema.json` — Supporting execution artifact
 
 ## Related Skills
 

@@ -1,0 +1,16 @@
+{
+  "required_params": ["utm_source", "utm_medium", "utm_campaign"],
+  "optional_params": ["utm_content", "utm_term"],
+  "param_regex": "^[a-z0-9_.-]+$",
+  "allowed_mediums": [
+    "cpc",
+    "paid_social",
+    "email",
+    "organic_social",
+    "referral",
+    "partner",
+    "display",
+    "video"
+  ],
+  "forbidden_pii_params": ["email", "phone", "first_name", "last_name", "ssn"]
+}

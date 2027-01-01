@@ -1,0 +1,11 @@
+{
+  "policy_version": "1.0.0",
+  "commission_base": "net_cash_collected",
+  "refund_hold_days": 30,
+  "cookie_window_days": 60,
+  "gross_margin_pct": 80.0,
+  "max_cac_payback_months": 6.0,
+  "max_commission_to_gross_profit_pct": 30.0,
+  "recurring_duration_cap_months": 12,
+  "platform_fee_per_conversion_usd": 15.0
+}

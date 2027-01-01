@@ -1,0 +1,10 @@
+milestone_id,swimlane,milestone,start_date,due_date,depends_on,buyer_owner,seller_owner,exit_artifact,target_go_live,status
+M1,Alignment,Executive alignment & scope sign-off,2027-01-02,2027-01-06,None,Maya Chen (VP Ops),Jesse Ouellette (AE),Signed scope summary email,2027-02-01,completed
+M2,Technical,Technical validation & staging readout,2027-01-07,2027-01-13,M1,Marcus Reid (IT),Devon Patel (SE),Signed POV readout checklist,2027-02-01,in_progress
+M3,Commercial,Commercial proposal & tier approval,2027-01-14,2027-01-17,M2,Maya Chen (VP Ops),Jesse Ouellette (AE),Approved pricing tier email,2027-02-01,planned
+P1,Paper Process,Security review & SOC2 sign-off,2027-01-14,2027-01-20,M2,Marcus Reid (IT),Security Lead,InfoSec approval ticket,2027-02-01,planned
+P2,Paper Process,Privacy & DPA review,2027-01-14,2027-01-21,M2,Elena Vance (Legal),Legal Counsel,Countersigned DPA redline,2027-02-01,planned
+P3,Paper Process,Legal MSA redlines,2027-01-18,2027-01-24,M3,Elena Vance (Legal),Legal Counsel,Clean execution-ready MSA,2027-02-01,planned
+P4,Paper Process,Procurement & PO issuance,2027-01-25,2027-01-28,P1;P3,Procurement Lead,Deal Desk,Approved PO number,2027-02-01,planned
+P5,Paper Process,Final signature & order form,2027-01-29,2027-01-30,P1;P2;P3;P4,Maya Chen (VP Ops),Jesse Ouellette (AE),Executed order form,2027-02-01,planned
+M4,Onboarding,Production go-live & kickoff,2027-01-31,2027-02-01,P5,Maya Chen (VP Ops),CSM Lead,Production workspace live,2027-02-01,planned

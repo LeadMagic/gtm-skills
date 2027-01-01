@@ -158,6 +158,8 @@ workflow, and creative asset tracker.
 - `references/framework-notes.md` — Named frameworks and reference tables
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
+- `scripts/creative-fatigue-analyzer.py` — Analyzes weekly ad metrics CSV for CTR decay, CPM creep, and frequency fatigue (`fresh` / `monitor` / `fatigued` / `kill`)
+- `assets/ad-creative-test-log.csv` — Sample weekly creative performance log for fatigue analysis
 
 ## Related Skills
 

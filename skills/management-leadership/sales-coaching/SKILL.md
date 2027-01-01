@@ -254,11 +254,11 @@ Run `scripts/check-output.py` before delivery.
 
 ## Execution Artifacts
 
-| File | Use |
-|---|---|
 | `references/framework-notes.md` | Framework anchors for coaching recommendations |
 | `templates/output-template.md` | Deliverable structure |
 | `scripts/check-output.py` | Validator |
+| File | Use |
+|---|---|
 | `references/reks-diagnostic.md` | REKS layer signals and fixes |
 | `references/deal-review-guide.md` | MEDDICC inspection flow |
 | `references/call-coaching-rubric.md` | Call scoring dimensions |
@@ -274,6 +274,8 @@ Run `scripts/check-output.py` before delivery.
 | `templates/deal-review-scorecard.md` | MEDDICC deal review |
 | `templates/call-coaching-form.md` | Per-call feedback |
 | `templates/coaching-plan-30-day.md` | Underperformer plan |
+- `references/chris-walker-mental-models.md` — Supporting execution artifact
+- `references/experts.md` — Supporting execution artifact
 
 ## Related Skills
 

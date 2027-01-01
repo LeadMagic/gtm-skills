@@ -104,6 +104,7 @@ This skill includes lightweight artifacts the agent can load on demand:
 - the `clay-loops-toolkit` skill — clay-loops-toolkit signal cadences
 - `references/gtm-experts-outbound-index.md` — expert router
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
+- `references/eric-nowoslawski-outbound.md` — Supporting execution artifact
 
 ## Implementation Depth
 

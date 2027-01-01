@@ -1,6 +1,6 @@
 # GTM Skills — Master Skill Index
 
-One-page map of **244 skills** across **25 categories**. Load `foundation/using-gtm-skills` first for patterns and workflows.
+One-page map of **254 skills** across **25 categories**. Load `foundation/using-gtm-skills` first for patterns and workflows.
 
 **Master router:** `skills/foundation/using-gtm-skills/SKILL.md`
 
@@ -8,7 +8,7 @@ One-page map of **244 skills** across **25 categories**. Load `foundation/using-
 
 | Index | Path | Use when |
 |---|---|---|
-| Expert catalog | `references/experts.md` | Named practitioner lookup (181 entries) |
+| Expert catalog | `references/experts.md` | Named practitioner lookup (185 entries) |
 | Outbound experts | `references/gtm-experts-outbound-index.md` | Cold email + discovery routing |
 | Cold calling experts | `references/cold-calling-experts-index.md` | Phone-first outbound |
 | Automation playbooks | `references/automation-playbook-index.md` | Clay, n8n, sequencing, LeadMagic (38 playbooks) |
@@ -111,12 +111,13 @@ Vibe marketing, AI content/video, copywriting, growth hacks. **Start skill:** `v
 | `vibe-coding` | AI-powered development for GTM — vibe coding workflows using v0, Cursor, Claude Code, Lov… |
 | `vibe-marketing` | AI-powered marketing at scale — vibe marketing workflows for rapid content generation, cr… |
 
-### Customer Success (`customer-success/`) — 9 skills
+### Customer Success (`customer-success/`) — 10 skills
 
 Onboarding, CS playbooks, SLAs, headless support. **Start skill:** `customer-onboarding`
 
 | Skill | One-line |
 |---|---|
+| `churn-forensics` | Use after customer cancellations or quarterly retention reviews to run post-cancellation… |
 | `cs-analytics-dashboards` | Build customer success analytics dashboards — NPS, CSAT, CES, customer health scores, chu… |
 | `cs-capability-model` | Design a scalable Customer Success operating model using the 7 CS Capabilities RACI matri… |
 | `cs-playbooks` | Build customer success playbooks — onboarding, health scoring, CSQLs, expansion plays, QB… |
@@ -127,7 +128,7 @@ Onboarding, CS playbooks, SLAs, headless support. **Start skill:** `customer-onb
 | `sla-management` | Design and manage customer support SLAs — service level agreements, ticket priority matri… |
 | `support-tool-stack` | Customer support platform selection, setup, and optimization — Intercom, Zendesk, Front,… |
 
-### Demand Generation (`demand-gen/`) — 8 skills
+### Demand Generation (`demand-gen/`) — 11 skills
 
 Webinars, podcasts, paid social, syndication. **Start skill:** `webinar-strategy`
 
@@ -135,9 +136,12 @@ Webinars, podcasts, paid social, syndication. **Start skill:** `webinar-strategy
 |---|---|
 | `brand-demand-allocation` | Allocate B2B SaaS marketing budget between brand building and demand activation using the… |
 | `content-syndication` | Plans content syndication across paid and organic channels: content atomization with Ross… |
+| `google-ads-playbook` | B2B Google Ads operating playbook covering intent-tiered Search campaigns, Performance Ma… |
 | `lead-magnets` | Create lead magnets that convert qualified buyers: calculators, checklists, teardown offe… |
+| `linkedin-ads-playbook` | B2B LinkedIn Ads operating system covering matched-audience and buying-committee sizing,… |
 | `marketing-strategy` | Build complete B2B marketing strategies — channel mix, budget allocation, content strateg… |
-| `paid-advertising` | Build and manage paid advertising campaigns across B2B platforms — LinkedIn Ads, Google A… |
+| `meta-b2b-ads-playbook` | Use when launching, auditing, or scaling B2B Meta Ads. Covers ABO audience/angle validati… |
+| `paid-advertising` | Cross-platform B2B paid media allocator and governance hub across Google Ads, LinkedIn Ad… |
 | `paid-social-strategy` | Builds a B2B paid social plan across LinkedIn, Meta, and TikTok: platform selection, audi… |
 | `podcast-gtm` | Turns podcast guesting into a GTM channel: show targeting, booking pitches, interview pre… |
 | `webinar-strategy` | Plans demand-gen webinars: topic selection, speaker sourcing, promotion cadence, run-of-s… |
@@ -236,12 +240,13 @@ Referrals, expansion, churn prevention, reviews. **Start skill:** `expansion-sel
 | `referral-programs` | Design customer and partner referral programs — 3-tier comp structure, double-sided incen… |
 | `review-platforms` | B2B review site strategy — G2, Capterra, TrustRadius, Gartner Peer Insights, and Product… |
 
-### GTM Operations (`gtm-ops/`) — 11 skills
+### GTM Operations (`gtm-ops/`) — 12 skills
 
 RevOps stack, spend, PM/RACI, campaign governance. **Start skill:** `gtm-operations`
 
 | Skill | One-line |
 |---|---|
+| `behavioral-lead-scoring` | Use when designing or auditing a behavioral/engagement MQL scoring model that pairs with… |
 | `campaign-governance` | Sets campaign governance: naming conventions, UTM standards, campaign hierarchy, launch R… |
 | `crm-data-hygiene` | Use when cleaning duplicate CRM records, standardizing picklists, or setting up field-lev… |
 | `crm-lifecycle-architecture` | Use when designing a platform-agnostic B2B CRM data model, canonical object ERD, or reven… |
@@ -254,18 +259,20 @@ RevOps stack, spend, PM/RACI, campaign governance. **Start skill:** `gtm-operati
 | `revops-tech-stack` | Design, audit, and consolidate the RevOps technology stack — CRM, enrichment, sequencing,… |
 | `vendor-contracts` | Vendor contracts, MSAs, DPAs, and procurement for B2B SaaS — master service agreements, s… |
 
-### Inbound & PLG-adjacent (`inbound/`) — 9 skills
+### Inbound & PLG-adjacent (`inbound/`) — 11 skills
 
 Content marketing, triage, landing pages, LinkedIn algorithm + Live, Sales Navigator, social selling, visitor ID. **Start skill:** `linkedin-algorithm`
 
 | Skill | One-line |
 |---|---|
+| `community-led-growth` | Use when designing an owned B2B peer community (Slack, Circle, Discord) or structuring no… |
 | `content-marketing` | Build content marketing strategies that generate pipeline — SEO/AEO optimization, pillar… |
 | `earned-media-pr` | Use when planning earned media outreach, scoring announcement newsworthiness, building a… |
 | `inbound-triage` | Design inbound lead triage workflows — demo form qualification, MQL to SQL routing, autom… |
 | `landing-pages` | Audit and optimize landing pages for conversion — hero/offer/proof/CTA patterns, CRO audi… |
 | `linkedin-algorithm` | Optimize LinkedIn organic reach using Richard van der Blom's Algorithm Insights Report (J… |
 | `linkedin-live-strategy` | Launch and scale B2B LinkedIn Live using Jessie Lizak's Reveting playbook — weekly livest… |
+| `reddit-gtm` | Use when designing an ethical, durable B2B Reddit go-to-market motion, vetting subreddits… |
 | `sales-navigator-prospecting` | Run LinkedIn Sales Navigator prospecting using Morgan J. Ingram's AMP playbook — high-int… |
 | `social-selling` | Build a LinkedIn social selling strategy — Sales Navigator, DM sequences, content-to-conv… |
 | `website-visitor-identification` | Design website visitor identification and deanonymization programs — company vs person-le… |
@@ -335,12 +342,13 @@ Cold email, calling, deliverability, domains, replies. **Start skill:** `cold-em
 | `reply-handling` | Classifies and automates responses to cold email replies using an 8-category taxonomy, au… |
 | `sending-platforms` | Compares, selects, and configures cold email sending platforms: Smartlead, Instantly, Sal… |
 
-### Partnerships (`partnerships/`) — 4 skills
+### Partnerships (`partnerships/`) — 5 skills
 
 Co-marketing, integrations, partner strategy. **Start skill:** `partnership-strategy`
 
 | Skill | One-line |
 |---|---|
+| `affiliate-program-gtm` | Use when designing or auditing a B2B cash-commission affiliate program—setting net-cash c… |
 | `co-marketing` | Plans co-marketing campaigns with partners: joint webinars, co-branded content, audience… |
 | `integration-partnerships` | Builds go-to-market for technology integration partnerships: partner selection, integrati… |
 | `partner-programs` | Design partner programs for startups: partner ICP, co-marketing offers, referral mechanic… |
@@ -400,7 +408,7 @@ Funding, hiring, job change, earnings plays. **Start skill:** `funding-signal-pl
 | `job-change-play` | Runs outbound triggered by contact job changes: champion tracking, new-role outreach, and… |
 | `product-launch-play` | Runs outbound triggered by product launches, either a competitor launch or a target accou… |
 
-### Sales & RevOps (`sales-revops/`) — 12 skills
+### Sales & RevOps (`sales-revops/`) — 14 skills
 
 Pipeline, demos, deal desk, enablement, objections. **Start skill:** `pipeline-management`
 
@@ -414,6 +422,8 @@ Pipeline, demos, deal desk, enablement, objections. **Start skill:** `pipeline-m
 | `mutual-action-plans` | Use when building a buyer-facing Mutual Action Plan (MAP), aligning post-demo evaluation… |
 | `objection-handling` | Build comprehensive objection handling playbooks — 6-category taxonomy, AER framework, ba… |
 | `pipeline-management` | Design and manage B2B sales processes using Winning by Design's GTM Playbook Kit — stage… |
+| `post-call-follow-through` | Use after any discovery, demo, executive, or CS call when turning a pasted or exported tr… |
+| `proposal-and-rfp-response` | Use when building a champion-forwardable B2B proposal, Statement of Work (SOW), or RFP re… |
 | `revenue-forecasting` | Build an evidence-based B2B revenue forecast with category definitions, opportunity-level… |
 | `sales-enablement` | Create sales collateral that reps actually use — pitch decks, one-pagers, battlecards, ob… |
 | `solutions-engineering-pov` | Use when scoping, executing, or governing a B2B technical Proof of Value (POV) or Proof o… |

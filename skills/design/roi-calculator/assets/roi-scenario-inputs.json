@@ -1,0 +1,22 @@
+{
+  "prospect_name": "Northstar Logistics",
+  "discount_rate_pct": 10.0,
+  "horizon_years": 3,
+  "annual_solution_cost_usd": 48000,
+  "implementation_cost_year0_usd": 12000,
+  "baseline_annual_problem_cost_usd": 360000,
+  "scenarios": {
+    "conservative": {
+      "realization_pct": 35.0,
+      "ramp_year1_factor": 0.70
+    },
+    "base": {
+      "realization_pct": 55.0,
+      "ramp_year1_factor": 0.85
+    },
+    "best": {
+      "realization_pct": 75.0,
+      "ramp_year1_factor": 1.00
+    }
+  }
+}

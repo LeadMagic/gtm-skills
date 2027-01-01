@@ -1,52 +1,29 @@
 # Battlecard Builder — Framework Notes
 
-Operational reference for `battlecard-builder` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Klue's FIA (Fact -> Impact -> Act) & COMP-ACT frameworks, Force Management's Defensible Differentiators, and Todd Caponi's Transparency Sale.
 
-## Framework-to-Decision Mapping
+## 1. Klue FIA Framework — 10-Second Call-Usable Structure
 
-- **Klue FIA Framework** — Fact → Impact → Act. The industry standard for
-battlecard structure. Fact: the competitive insight. Impact: why it matters.
-Act: what the rep says or does.
-- **Klue COMP-ACT Framework** — extended framework for deeper competitive intel.
-- **Force Management Command of the Message** — Defensible Differentiators.
-Battlecards should map to the VMF's differentiator framework.
+A rep in a live discovery call cannot read a 6-page competitive dossier. Every competitive claim must fit the **FIA** triad:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Card Type Selection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: FIA Structure**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Per-Competitor Package**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Why We Win** (3-5 cards) — your strongest advantages
-- 2. **Why We Lose** (2-3 cards) — honest about where they win, with counters
-- 3. **Objection Handling** (5-10 objections) — FIA structure per objection
-- 4. **Pricing Card** — transparent comparison
-- 5. **Quick Dismiss** — one-page summary for fast reference
-- **Phase 4: Talk Track Principles**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **Feature comparison instead of talk tracks.** A table of features is a
-2. **No proof points.** "We're better at X" without evidence loses to
-3. **Trashing the competitor.** "They're terrible" makes you look defensive.
-4. **Stale pricing.** A battlecard with 6-month-old pricing is worse than
-5. **Too long.** Reps cannot read a 3-page document during a call. One card
-6. **One card for all competitors.** Different competitors attack from different
-
-## Artifact Quality Criteria
-
-- [ ] Complete set per competitor (Why We Win, Why We Lose, Objections, Pricing, Quick Dismiss)
-- [ ] Every card has FIA structure
-- [ ] Talk tracks are conversation-ready, not feature comparison tables
-- [ ] Proof points are specific and verifiable
-- [ ] Acknowledges competitor strengths honestly
-- [ ] Pricing comparison is accurate and current
-- [ ] Rep can use any card within 10 seconds of glancing at it
-- [ ] Updated within last 90 days
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Component | Purpose | Example |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+| **Fact** | Verifiable, objective product/market truth (pricing model, architecture, G2 trend) | *"Competitor X charges per tracked seat plus a 20% annual platform fee."* |
+| **Impact** | Why that fact hurts the buyer's business outcome or TCO | *"At 150 seats, their total cost scales 2.4x faster than active usage."* |
+| **Act** | Exact trap-setting question or talk track for the rep | *"Ask: 'How does your team budget for seasonal contractors or read-only stakeholders?'"* |
+
+## 2. Force Management — Defensible Differentiators & Landmines
+
+Never compete on a generic feature checklist. Map `3` **Defensible Differentiators** that satisfy **Only We** criteria (`True` + `Provable` + `Valuable to Buyer`):
+- **Trap-Setting Questions:** Frame questions around capabilities the buyer needs that the competitor lacks architecturally—without naming or bashing the competitor directly.
+
+## 3. Todd Caponi — Transparency Sale ("Why We Lose" Honesty)
+
+- **Own Your Weaknesses First:** Every battlecard must include an honest **"Where They Win / Where We Lose"** card. When a rep proactively concedes a non-critical limitation (*"If you need an on-prem Windows desktop client, they're built for that—we're cloud-native"*), buyer trust spikes and win rates rise.
+- **90-Day Freshness SLA:** Stale pricing or deprecated competitor features destroy rep credibility. Audit and re-verify every battlecard quarterly against G2, changelog releases, and win/loss transcripts.
+
+## Operational Audit & Execution Checklist (`battlecard-builder`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to Klue FIA Framework, Klue COMP-ACT Framework, Force Management Command of the Message Differentiator Mapping, Todd Caponi Transparency Sale rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (Build a battlecard against [competitor]; Create competitive battlecards for our team; Prepare for a deal where [competitor] is involved) and hands off cleanly to `competitive-intel, objection-handling, sales-enablement, pitch-deck-builder` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

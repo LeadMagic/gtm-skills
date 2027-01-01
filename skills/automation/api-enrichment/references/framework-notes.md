@@ -1,49 +1,32 @@
-# Api Enrichment — Framework Notes
+# API Enrichment — Framework Notes
 
-Operational reference for `api-enrichment` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of REST API idempotency/retry standards, DAMA-DMBOK data quality dimensions, and async webhook patterns.
 
-## Framework-to-Decision Mapping
+## 1. Idempotency, Rate Limits & Retry Contracts
 
-### REST API Best Practices — Idempotency and Retries
-Any bulk enrichment job needs idempotent writes and retry-safe requests. A retry should never create duplicate contacts, duplicate CRM notes, or duplicate sequence enrollment.
-### DAMA-DMBOK — Data Quality Dimensions
-Provider waterfalls improve coverage and cost control by trying the best-fit source first, then falling back only when needed. This avoids paying multiple providers for the same field.
-### Data Quality Management — Source Priority and Freshness
-Fields need source attribution and timestamps. A title from two years ago should not override a title returned yesterday. Freshness and source priority are part of the data model.
-### Webhook Integration Patterns
-Async jobs should call back when complete instead of forcing the client to poll. Webhooks need signature verification, retry handling, and event deduplication.
+Enrichment pipelines must survive partial failures and 429/5xx responses without creating duplicate CRM records or double-billing credits:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Define the Enrichment Contract**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Build the Request Model**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Design the Provider Waterfall**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Implement Reliability Controls**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Monitor the Pipeline**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **Looping over contacts without idempotency.** Retries create duplicates. Fix: idempotency keys and upserts.
-2. **Calling all providers every time.** Costs explode. Fix: waterfall by stop condition.
-3. **Overwriting rep-owned fields.** Enrichment corrupts active deals. Fix: field ownership rules.
-4. **Silent failures.** Missing data looks like no match. Fix: explicit error states and dead-letter queue.
-5. **No freshness rule.** Old data overwrites newer CRM data. Fix: compare timestamps and source priority.
-6. **Polling huge jobs.** Polling wastes compute and API calls. Fix: signed webhooks with retry handling.
-
-## Artifact Quality Criteria
-
-- [ ] Every field has source attribution
-- [ ] Retry logic is idempotent
-- [ ] Provider calls stop when required fields are found
-- [ ] CRM writes cannot duplicate records
-- [ ] Rate limits and cost ceilings are defined
-- [ ] Webhooks include verification and dedupe
-- [ ] Monitoring covers coverage, cost, errors, latency, and CRM writes
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Pattern | Implementation Standard | Failure Mode Prevented |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+| **Idempotency Key** | Hash of `(canonical_record_id + provider + enrichment_version + 30d_bucket)` | Duplicate credit spend on job retries |
+| **Exponential Backoff + Jitter** | Base `1s`, factor `2x`, max `64s`, max `5` retries on `429`/`502`/`503` | Thundering-herd API lockouts |
+| **Circuit Breaker** | Trip after `5` consecutive `5xx` or `401`/`402` errors; alert `#revops-alerts` | Silent overnight batch failure |
+| **Batch Chunking** | `50 – 100` records per bulk request with `<= 80%` of vendor RPS ceiling | Timeout & memory exhaustion |
+
+## 2. DAMA-DMBOK Field-Level Freshness & Source Priority
+
+Never let a stale aggregator overwrite a fresher or human-verified CRM field:
+
+| Priority Tier | Source Type | TTL (Freshness Window) | Overwrite Rule |
+|---|---|---|---|
+| **Tier 1 (Locked)** | Human-verified AE/CSM edit or signed contract | `365 days` | Never overwrite automatically |
+| **Tier 2 (Primary)** | Direct B2B email/profile waterfall (e.g., LeadMagic) | `90 days` | Overwrites Tier 3 or blank fields only |
+| **Tier 3 (Fallback)** | Secondary firmographic/scrape provider | `180 days` | Fill-if-blank only (`COALESCE` pattern) |
+
+**Stamp every enriched field** with `<field>_source` and `<field>_updated_at` (ISO-8601) so downstream routing knows when to re-verify.
+
+## 3. Async Webhook Verification & Security
+
+- Verify HMAC-SHA256 webhook signatures on every callback before parsing JSON.
+- Deduplicate webhook deliveries via `delivery_id` stored in a short-TTL cache (`>= 24 hours`).
+- Process payloads asynchronously via a queue worker (`202 Accepted` in `< 200 ms`) so CRM rate limits never cause webhook timeouts.

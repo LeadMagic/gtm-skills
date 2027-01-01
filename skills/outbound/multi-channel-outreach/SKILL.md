@@ -183,6 +183,9 @@ Conditional Rules:
 - `references/framework-notes.md` — Named frameworks and reference tables
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
+- `references/jeb-blount-prospecting.md` — Supporting execution artifact
+- `references/lemlist-guillaume-outbound.md` — Supporting execution artifact
+- `references/ryan-reisert-cold-calling.md` — Supporting execution artifact
 
 ## Related Skills
 

@@ -251,6 +251,8 @@ No live outbound until:
 - `references/ronen-pessar-cold-calling.md` — ColdCall-Market Fit gate
 - `references/tom-slocum-cold-calling.md` — 3×3 + sell-the-meeting
 **Canonical lifecycle:** `references/gtm-lifecycle-stages.md` (Revenue Team Lifecycle) · the `gtm-metrics` skill (lifecycle-monitoring-dashboard.md) (Ramp panel) · `references/lifecycle-metrics-by-stage.md` (ramp metrics)
+- `references/benchmark-reconciliation.md` — Supporting execution artifact
+- `references/tito-bohrt-sdr-science.md` — Supporting execution artifact
 
 ## Related Skills
 

@@ -1,0 +1,6 @@
+req_id,category,requirement,status,owner,evidence_or_note
+RFP-01,Security,SOC 2 Type II report available under NDA,Compliant,Security Team,Current 2026 report hosted in Trust Center
+RFP-02,Identity,SAML 2.0 SSO with Okta and Entra ID,Compliant,Solutions Engineering,Native GA integration with SCIM provisioning
+RFP-03,Data,EU and US regional data residency selection,Compliant,Platform Ops,Selectable at workspace provisioning
+RFP-04,Integration,Bi-directional SAP S/4HANA connector,Partial,Solutions Engineering,Requires middleware webhook bridge (2-week scope)
+RFP-05,Reporting,Custom PDF board-pack scheduler,Roadmap,Product Management,Targeted for Q2 2027 release

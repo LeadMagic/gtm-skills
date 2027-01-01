@@ -1,42 +1,30 @@
 # Brand Kit — Framework Notes
 
-Operational reference for `brand-kit` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Marty Neumeier's *The Brand Gap*, David Aaker's Brand Identity Model, and April Dunford's *Obviously Awesome*.
 
-## Framework-to-Decision Mapping
+## 1. Marty Neumeier — Charismatic Brand & Differentiation
 
-- **Marty Neumeier — The Brand Gap** — A brand is the customer's gut feeling; the kit must bridge strategy and execution so every asset produces the same feeling.
-- **David Aaker — Brand identity model** — Define core and extended brand identity before choosing visuals so design decisions trace back to positioning.
-- **April Dunford — Obviously Awesome** — Positioning — competitive alternatives, differentiated value, target segment.
+A brand is not a logo—it is a customer's gut feeling about your product. Pass Neumeier's **Onlyness Statement** before designing visual tokens:
 
-## Process & Threshold Guardrails
+> *"Our [product/category] is the ONLY [offering] that [primary differentiator] for [target ICP] in [market/era] who [core urgency]."*
 
-- **Phase 1: Logo Design**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Color Palette**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Typography**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Voice and Tone**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Asset Templates**: Follow the phase sequence and verify inputs before advancing.
+## 2. Visual Identity & Accessibility Thresholds
 
-## Common Pitfalls to Prevent
+Every B2B brand kit must ship concrete, machine-usable tokens rather than subjective moodboards:
 
-1. **Logo without an icon variant.** You need a square icon for favicons,
-2. **Too many colors.** More than 5 colors dilutes brand recognition. Primary
-3. **Voice as "professional."** Every company claims to be professional. Be
-4. **No banned words list.** Without explicit prohibitions, "leverage" and
-5. **Templates that nobody uses.** If templates require a designer to operate,
-
-## Artifact Quality Criteria
-
-- [ ] Logo in all variants (primary, icon, wordmark, color variants)
-- [ ] Color palette documented with hex codes
-- [ ] Typography defined with fonts and type scale
-- [ ] Voice guidelines with do's, don'ts, and banned words
-- [ ] Asset templates created
-- [ ] All brand elements work on light AND dark backgrounds
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Element | Specification Standard | Guardrail |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+| **Color Palette** | Primary (1), Secondary (1), Neutral scale (5–7), Semantic (Success/Warn/Error) | Text contrast `>= 4.5:1` (WCAG 2.1 AA) for body; `>= 3.0:1` for large headings |
+| **Typography** | Max `2` font families (Display/Heading + Body/UI) + Monospace for code/data | Minimum `16px` body size, `1.5` line-height for web readability |
+| **Logo Lockups** | Full horizontal, stacked, icon-only mark, monochrome dark & light SVGs | Minimum clearspace = `1x` height of logomark |
+| **Verbal Tone (Aaker)** | 3–4 personality traits paired with explicit **"We are X, never Y"** boundaries | Ban vague adjectives ("innovative, seamless, cutting-edge") |
+
+## 3. April Dunford — Positioning-to-Brand Alignment
+
+Visual polish cannot rescue muddled positioning. Lock **Competitive Alternatives -> Unique Attributes -> Value -> Target Customer -> Market Category** before finalizing brand copy, hero visuals, or sales collateral templates.
+
+## Operational Audit & Execution Checklist (`brand-kit`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Marty Neumeier — The Brand Gap** — A brand is the customer's gut feeling; the kit must bridge strategy and execution so every asset produces the same feeling.; **David Aaker — Brand identity model** — Define core and extended brand identity before choosing visuals so design decisions trace back to positioning.; **April Dunford — Obviously Awesome** — Positioning — competitive alternatives, differentiated value, target segment.) and hands off cleanly to `design-system-gtm, graphic-design-gtm, pitch-deck-builder, ui-ux-gtm` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

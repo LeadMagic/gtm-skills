@@ -1,0 +1,5 @@
+tier_id,min_stacked_discount_pct,max_stacked_discount_pct,min_realized_margin_pct,approver_role,required_give_get,sla_hours
+T1,0,10,70,AE Self-Serve,Standard Net-30 Annual,0
+T2,10.01,20,62,Sales Manager,Multi-year or Annual Upfront,4
+T3,20.01,30,52,VP Sales & Deal Desk,3-Year Term + Case Study + Net-15,24
+T4,30.01,100,0,CFO / Executive Committee,Written Executive Justification + Margin Floor Exception,48

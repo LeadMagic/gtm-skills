@@ -191,6 +191,7 @@ with method named), diligence gaps, 24-month timeline, scorecard summary.
 - `templates/valuation-sensitivity-table.md` — ARR, EBITDA, DCF, hold vs sell
 - `templates/earn-out-term-sheet-review.md` — founder worksheet for LOI/term sheet
 **Cross-skill artifacts:** `saas-outcomes/references/exit-potential-scorecard.md`, `saas-outcomes/references/exit-metrics-matrix.md`, `saas-outcomes/references/bootstrap-founder-playbook.md`, `financial-modeling/references/unit-economics-exit-bridge.md`, `references/benchmark-reconciliation.md`
+- `references/experts.md` — Supporting execution artifact
 
 ## Related Skills
 

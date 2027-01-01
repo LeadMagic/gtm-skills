@@ -115,9 +115,9 @@ Produce a research pack containing:
 
 - `references/framework-notes.md` — Research methods, source links, and evidence rules
 - `templates/output-template.md` — Complete decision-oriented research pack
+- `scripts/check-output.py` — Research-pack completeness validator
 - `templates/interview-guide.md` — Behavior-led switch interview guide
 - `templates/research-repository.csv` — Structured evidence and quote repository
-- `scripts/check-output.py` — Research-pack completeness validator
 
 ## Related Skills
 

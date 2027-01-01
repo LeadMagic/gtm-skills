@@ -157,8 +157,10 @@ Start from `templates/output-template.md`. Open `references/complete-playbook.md
 
 ## Execution Artifacts
 
-- `references/complete-playbook.md` — Detailed sequence patterns, expert maps, examples, and benchmarks
 - `references/framework-notes.md` — Framework index and authority routing
+- `templates/output-template.md` — Deliverable shell
+- `scripts/check-output.py` — Lightweight deliverable validator
+- `references/complete-playbook.md` — Detailed sequence patterns, expert maps, examples, and benchmarks
 - `references/deliverability-primer.md` — Deliverability fundamentals
 - `references/email-frameworks.md` — Cold-email copy frameworks and rules
 - `references/becc-holland-playbook.md` — Diagnostic selling and relevance guidance
@@ -168,8 +170,15 @@ Start from `templates/output-template.md`. Open `references/complete-playbook.md
 - `references/eric-nowoslawski-outbound.md` — Infrastructure and unit-economics guidance
 - `references/leslie-venetz-buyer-first-outbound.md` — Buyer-first segmentation and channel audit
 - `references/expert-frameworks.md` — Additional authority notes
-- `templates/output-template.md` — Deliverable shell
-- `scripts/check-output.py` — Lightweight deliverable validator
+- `references/cold-calling-experts-index.md` — Supporting execution artifact
+- `references/experts.md` — Supporting execution artifact
+- `references/gtm-data-exchange-playbook.md` — Supporting execution artifact
+- `references/gtm-experts-outbound-index.md` — Supporting execution artifact
+- `references/gtm-security-hygiene-basics.md` — Supporting execution artifact
+- `references/joey-gilkey-bucketing.md` — Supporting execution artifact
+- `references/lars-nilsson-absd.md` — Supporting execution artifact
+- `references/randy-seidl-relationship-selling.md` — Supporting execution artifact
+- `references/ryan-reisert-cold-calling.md` — Supporting execution artifact
 
 ## Related Skills
 

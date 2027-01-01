@@ -215,6 +215,7 @@ Deliver based on request:
 | `references/platform-setup-index.md` | Skill routing table |
 | `references/benioff-enterprise-playbook.md` | V2MOM, trust, land-expand, CS in CRM |
 | `templates/land-expand-account-plan.md` | Account expansion whitespace |
+- `references/benioff-v2mom-guide.md` — Supporting execution artifact
 
 ## Related Skills
 

@@ -283,6 +283,10 @@ Before delivering, verify:
 - `references/justin-michael-sales-borg.md` — Sales Borg TQ, SDR benchmarks, bot orchestration (canonical)
 - `references/force-management-playbook.md` — Repo root: alignment cadence, reporting structures, pod economics worksheet
 **Cross-skill artifacts:** `solo-founder-gtm/references/scale-readiness-gates.md`, `solo-founder-gtm/references/when-not-to-scale.md`, `saas-outcomes/references/journey-stage-gates.md`, `gtm-spend-management/references/spend-governance.md`
+- `references/benchmark-reconciliation.md` — Supporting execution artifact
+- `scripts/comp-payout-simulator.py` — Supporting execution artifact
+- `assets/comp-accelerator-tiers.csv` — Supporting execution artifact
+- `assets/comp-plan-tiers.example.json` — Supporting execution artifact
 
 ## Related Skills
 

@@ -1,0 +1,5 @@
+question_order,field_name,question_prompt,allowed_values,routing_rule
+1,work_email,What is your work email address?,valid_corporate_email,Reject free-mail domains for enterprise demo queue
+2,company_headcount,How many employees work at your company?,1-10|11-50|51-250|251+,Disqualify 1-10 to self-serve nurture; route 51+ to AE
+3,role_seniority,Which best describes your role?,VP_or_Director|Manager|IC_or_Student,Route IC_or_Student to content nurture; VP/Dir/Mgr to SDR
+4,buying_timeline,When are you evaluating a solution?,Evaluating_Now|Next_Quarter|Just_Researching,Fast-track Evaluating_Now to instant calendar booking

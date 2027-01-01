@@ -1,0 +1,36 @@
+item_id,category,severity,status,notes
+LI-01,Targeting,critical,pass,Audience Expansion disabled on all ICP and ABM campaigns
+LI-02,Targeting,critical,pass,LinkedIn Audience Network disabled for B2B ICP control
+LI-03,Targeting,high,pass,Customer exclusion list synced from CRM
+LI-04,Targeting,high,pass,Employee and competitor domains excluded
+LI-05,Targeting,high,pass,ABM matched audiences exceed 300-member minimum
+LI-06,Targeting,medium,pass,Cold ICP audience sized between 20k and 150k members
+LI-07,Targeting,medium,pass,Job Function plus Seniority used instead of narrow Job Titles where needed
+LI-08,Targeting,low,pass,Profile language matches campaign landing page language
+LI-09,Formats,high,pass,Thought Leader Ads active for cold/ABM demand creation
+LI-10,Formats,high,pass,Document Ads deployed for mid-funnel gated/ungated assets
+LI-11,Formats,medium,pass,Single Image and Video Ads follow 1:1 or 4:5 mobile-first specs
+LI-12,Formats,critical,pass,Legacy Text Ads and Spotlight Ads excluded from media plan
+LI-13,Formats,medium,pass,Lead Gen Forms limited to 3-4 fields with work email
+LI-14,Formats,medium,pass,Video ads include burned-in captions and 3-second hook
+LI-15,Creative,high,pass,Minimum 3-5 active ad variants per campaign
+LI-16,Creative,medium,pass,Creative rotated every 21-28 days
+LI-17,Creative,high,pass,30-day frequency kept within 2.0-8.0x band
+LI-18,Creative,medium,pass,Audience penetration tracked monthly (target 20-60%)
+LI-19,Bidding,high,pass,Manual CPC or Max Delivery matched to campaign objective
+LI-20,Bidding,medium,pass,Daily budgets sized to avoid early-day capping
+LI-21,Bidding,medium,pass,80/20 split between proven campaigns and creative/audience tests
+LI-22,Bidding,low,pass,Automated bidding tested only after 15+ monthly conversions
+LI-23,Tracking,critical,pass,LinkedIn Insight Tag deployed sitewide behind consent banner
+LI-24,Tracking,critical,pass,LinkedIn Conversions API (CAPI) active with eventId deduplication
+LI-25,Tracking,critical,pass,li_fat_id captured on landing pages and persisted to CRM
+LI-26,Tracking,high,pass,CRM SQL and Closed-Won offline conversions synced daily
+LI-27,Tracking,high,pass,UTMs follow lowercase naming convention (utm_source=linkedin)
+LI-28,Tracking,medium,pass,Retargeting pools segmented by 30/90/180-day windows
+LI-29,Tracking,medium,pass,Lead Gen Form webhook mapped directly to CRM campaign ID
+LI-30,ABM,high,pass,Account lists aligned to abm-1-to-1 / abm-1-to-few / abm-1-to-many tiers
+LI-31,ABM,medium,pass,Sales/SDR team receives real-time alerts on high-engagement accounts
+LI-32,ABM,medium,pass,Open-opportunity accounts excluded from cold awareness campaigns
+LI-33,LandingPage,high,pass,Landing page message matches ad hook and loads under 2.5s LCP
+LI-34,LandingPage,medium,pass,Self-reported attribution field included on demo forms
+LI-35,Governance,low,pass,Weekly search/company-demographic report audited for non-ICP bleed

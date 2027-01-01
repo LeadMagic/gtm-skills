@@ -1,57 +1,27 @@
 # Clay Automation — Framework Notes
 
-Operational reference for `clay-automation` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of DAMA-DMBOK data quality, Ziellab 3-Waterfall Architecture, GTME Pulse templates, Eric Nowoslawski's Crawl-Walk-Run & GEX stack, and Jen Igartua's RevOps automation maturity model.
 
-## Framework-to-Decision Mapping
+## 1. Jen Igartua — Data Before AI & Maturity Levels (0–4)
 
-Clay workflow design follows patterns from DAMA-DMBOK data-quality dimensions,
-Ziellab (3 separate waterfalls: company, email, phone), and GTME Pulse
-(10 production templates tested at $5M-$100M ARR companies).
-The core principle: Clay is a routing engine, not a CRM. Enriched data
-lives in your CRM; Clay processes it en route.
-- **Eric Nowoslawski — Crawl Walk Run (Growth Engine X).** Roll out Clay
-automation in phases: **Crawl** — manual campaigns for 5–10 companies (no AI);
-**Walk** — system prompt with business context + manual examples, review first
-50 outputs; **Run** — automate in Clay → Smartlead/SEP with Supabase for block
-lists. Default campaign type: **Creative Ideas** (3 constrained capabilities per
-prospect). Playbook → `references/eric-nowoslawski-outbound.md`.
+Never layer Claygent AI prompts on top of unverified or un-deduplicated company records:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Table Architecture**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Waterfall Configuration**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Claygent Configuration**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: CRM Push**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Credit Optimization**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Qualify first, enrich deep later.** Run ICP filters before expensive
-- 2. **Credit caps per row.** Set max 5-6 credits per row. If a contact
-- 3. **Native integrations over HTTP API.** Clay's native provider integrations
-
-## Common Pitfalls to Prevent
-
-1. **One giant table.** Combining company and person data wastes credits
-2. **Enriching before filtering.** Running $0.15-0.40/contact enrichment on
-3. **Claygent guessing emails.** Without explicit "do not guess" instructions,
-4. **Two-way CRM sync.** Clay-to-CRM should be one direction. CRM-to-Clay
-5. **Clay as permanent storage.** Clay is a workspace. Push to CRM, archive
-6. **No credit caps.** Without caps, a single row can chew through 15+ credits.
-
-## Artifact Quality Criteria
-
-- [ ] Company and person tables separated
-- [ ] Waterfalls configured with conditional fallback logic
-- [ ] Claygent prompts explicitly prohibit guessing
-- [ ] CRM push uses clay_status property gating
-- [ ] Credit caps set per row
-- [ ] Test batch (50 rows) validated before scaling
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Maturity Level | Scope | Gate Before Advancing |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/automation-playbook-index.md` | Domain reference material |
-| Deep-dive reference | `references/eric-nowoslawski-outbound.md` | Domain reference material |
-| Deep-dive reference | `references/gtm-automation-expert-playbook.md` | Domain reference material |
+| **Level 0–1 (Manual / Basic)** | Clean CSV import + domain normalization + dedupe | `100%` unique `company_domain` keys |
+| **Level 2 (Deterministic Waterfalls)** | Firmographic, email, and mobile waterfalls | Email bounce `< 2%` on test batch (`100` rows) |
+| **Level 3 (AI Research / Claygent)** | Structured JSON extraction from pricing/careers/10-K | `>= 90%` schema parse rate on `25`-row sample |
+| **Level 4 (Signal Loops & CRM Sync)** | Webhook-driven triggers + `clay_status` CRM push | Idempotent upsert verified in sandbox |
+
+## 2. Ziellab 3-Waterfall Architecture & Credit Guardrails
+
+Split enrichment into **three dedicated tables/waterfalls** rather than one bloated 80-column table:
+1. **Company Qualification Table:** Enrich firmographics, headcount, and ICP score **first**. Drop `Skip` / non-ICP domains before spending a single people-enrichment credit.
+2. **Contact Discovery & Work Email Waterfall:** Run LeadMagic -> fallback providers **only** on qualified `Tier 1/2` accounts. Require `valid` verification (never push `unknown`/`catch-all` without separate routing).
+3. **Phone / Signal Table:** Run mobile lookup only for high-intent or Tier 1 outbound accounts.
+
+## 3. CRM Push & `clay_status` Hygiene
+
+- Every CRM push column must use **Lookup -> Update or Create** (upsert on `domain` or `email`)—never blind `Create` actions.
+- Write a `clay_status` property (`Enriched`, `Skipped_Non_ICP`, `Validation_Failed`, `Pushed_2026_11`) back to the table and CRM for auditability.
+- **Test-10 Rule (Eric Nowoslawski):** Always run new Claygent prompts and HTTP columns on `10` rows, inspect every cell, and fix JSON/rate-limit errors before running on `1,000+` rows.

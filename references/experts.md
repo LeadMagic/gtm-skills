@@ -3203,6 +3203,66 @@ Founder-specific comp (payroll % ARR, offer walkthrough, negotiation scripts) �
 
 ---
 
+### Brad Geddes — AdAlysis
+
+**Role:** Co-founder, AdAlysis; Author of *Advanced Google AdWords*
+**Domain:** Google Ads search-term mining, Quality Score diagnostics, and structured ad testing
+
+**Public Channels**
+- 🔗 [adalysis.com](https://adalysis.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/bradgeddes/)
+
+**Key Frameworks:** Search-Term Mining & Intent Tiering · Quality Score Diagnostics · Structured Ad Testing
+
+**Skills:** `google-ads-playbook`
+
+---
+
+### David Spinks — CMX / Bevy
+
+**Role:** Co-founder, CMX; VP of Community, Bevy; Author of *The Business of Belonging*
+**Domain:** Community-led growth, community ROI measurement, and B2B community operations
+
+**Public Channels**
+- 🔗 [davidspinks.com](https://davidspinks.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/davidspinks/)
+
+**Key Frameworks:** SPACES Model (Support, Product, Acquisition, Contribution, Engagement, Success)
+
+**Skills:** `community-led-growth`
+
+---
+
+### Patrick Woods & Josh D'Arcy — Orbit Model
+
+**Role:** Co-founders, Orbit
+**Domain:** Community member segmentation, developer/community gravity, and dark-funnel engagement scoring
+
+**Public Channels**
+- 🔗 [orbitmodel.com](https://orbitmodel.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/patrickwoods/)
+
+**Key Frameworks:** Orbit Model (Gravity, Reach, Love) · Community Engagement Levels
+
+**Skills:** `community-led-growth`
+
+---
+
+### Chris Orlob — pclub.io
+
+**Role:** Co-founder & CEO, pclub.io (former Head of Growth & Sr. Director of Product Marketing, Gong)
+**Domain:** Enterprise discovery, champion-forwardable business cases, and data-backed deal execution
+
+**Public Channels**
+- 🔗 [pclub.io](https://www.pclub.io/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/chrisorlob/)
+
+**Key Frameworks:** Champion-Forwardable Executive Summary · Gong Data-Backed Sales Execution
+
+**Skills:** `proposal-and-rfp-response`
+
+---
+
 ## Index by Skill Cluster
 
 | Cluster | Lead experts |

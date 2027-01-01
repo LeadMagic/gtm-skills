@@ -111,6 +111,8 @@ Before delivering, verify:
 - `references/framework-notes.md` — named frameworks, citation anchors, and operating assumptions
 - `templates/output-template.md` — copy-paste deliverable structure for the user
 - `scripts/check-output.py` — local checklist validator for required sections
+- `scripts/retargeting-window-planner.py` — validates 7/14/30/90-day retargeting pool sizes, overlap, exclusions, and weekly frequency
+- `assets/retargeting-pool-matrix.csv` — sample 7/14/30/90-day retargeting pool configuration matrix
 This skill includes lightweight artifacts the agent can load on demand:
 - `references/chris-walker-mental-models.md` — Repo root: demand creation, paid social philosophy
 Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.

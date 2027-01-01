@@ -299,6 +299,8 @@ Before delivering, verify:
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
 - `references/dave-gerhardt-exit-five.md` — Exit Five B2B brand voice
+- `references/chris-walker-mental-models.md` — Supporting execution artifact
+- `references/dharmesh-shah-hubspot-inbound.md` — Supporting execution artifact
 
 ## Related Skills
 

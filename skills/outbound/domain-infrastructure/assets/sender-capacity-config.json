@@ -1,0 +1,9 @@
+{
+  "target_meetings": 25,
+  "reply_rate": 0.04,
+  "positive_reply_rate": 0.35,
+  "meeting_book_rate": 0.50,
+  "inboxes_per_domain": 2,
+  "daily_cap_per_inbox": 40,
+  "sending_days_per_month": 22
+}

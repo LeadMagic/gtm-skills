@@ -254,8 +254,8 @@ function hasProcessSection(content, skillName) {
   return false;
 }
 
-const CHECKABLE_EXT = /\.(?:md|py|js|csv|json)$/;
-const BACKTICK_PATH = /^(?:\.\.\/|references|templates|scripts|assets|skills)\/[A-Za-z0-9._/-]+\.(?:md|py|js|csv|json)$/;
+const CHECKABLE_EXT = /\.(?:md|py|js|csv|json|sql|yaml|yml|html|txt)$/;
+const BACKTICK_PATH = /^(?:\.\.\/|references|templates|scripts|assets|skills)\/[A-Za-z0-9._/-]+\.(?:md|py|js|csv|json|sql|yaml|yml|html|txt)$/;
 
 // Extract reference targets from a SKILL.md body: markdown links and
 // backtick-quoted repo paths. Shared contract with scripts/audit-references.py.
@@ -555,14 +555,18 @@ for (const skill of skills) {
       for (const entry of fs.readdirSync(current, { withFileTypes: true })) {
         const absolute = path.join(current, entry.name);
         if (entry.isDirectory()) {
+          if (entry.name === '__pycache__') continue;
           pending.push(absolute);
-        } else if (entry.name !== '.DS_Store') {
+        } else if (entry.name !== '.DS_Store' && !entry.name.endsWith('.pyc')) {
           const relative = path.relative(skillDir, absolute).replace(/\\/g, '/');
           const supportContent = fs.readFileSync(absolute, 'utf8');
           if (supportContent.startsWith('<!-- AUTO-GENERATED shared reference: ')) continue;
           for (const outside of pathsOutsideSkill(supportContent, absolute, skillDir)) {
             console.error(`❌ ${skillId}: ${relative} points outside the skill folder ('${outside}'); installed skills must be self-contained`);
             errors++; skillErrors++;
+          }
+          if (relative.startsWith('scripts/fixtures/') || relative.startsWith('assets/fixtures/')) {
+            continue;
           }
           if (!execArtifacts.includes(relative)) {
             console.error(`❌ ${skillId}: Execution Artifacts must list '${relative}'`);

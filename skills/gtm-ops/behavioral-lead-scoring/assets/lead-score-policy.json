@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "decay_model": "exponential_half_life",
+  "formula": "base_points * (0.5 ** (days_elapsed / half_life_days))",
+  "noise_filters": {
+    "ignore_email_opens_mpp": true,
+    "min_click_delay_seconds": 2
+  },
+  "thresholds": {
+    "fast_track_min_behavior": 65,
+    "standard_min_behavior": 40,
+    "eligible_fit_tiers": ["A", "B"]
+  },
+  "recycle_policy": {
+    "recycle_after_business_days": 14,
+    "score_cooldown_multiplier": 0.5
+  }
+}

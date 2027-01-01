@@ -1,0 +1,5 @@
+rate_card_id,creator_handle,channel,followers,median_impressions,recent_engagement_rates_pct,target_cpm_usd,expected_conversions,max_target_cac_usd
+cr_01,@revops_maya,LinkedIn,28000,18500,3.2;3.6;11.8;3.4;3.1;3.5,65,4,600
+cr_02,@devops_dan,YouTube,42000,24000,4.5;4.2;4.8;14.0;4.4;4.6,80,6,750
+cr_03,@saas_brief,Newsletter,19000,11500,2.8;3.0;2.9;3.1;2.7;3.0,70,3,500
+cr_04,@growth_leah,LinkedIn,12500,6200,1.6;1.8;9.5;1.7;1.5;1.9,55,1,450

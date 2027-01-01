@@ -1,15 +1,15 @@
 {
   "version": "2.0.0",
   "repository": "LeadMagic/gtm-skills",
-  "generated_at": "2027-01-01T02:35:08+00:00",
-  "total_skills": 244,
-  "total_files": 1535,
+  "generated_at": "2027-01-01T03:53:33+00:00",
+  "total_skills": 254,
+  "total_files": 1767,
   "file_counts": {
-    "entrypoints": 244,
-    "references": 706,
-    "templates": 341,
-    "scripts": 244,
-    "assets": 0,
+    "entrypoints": 254,
+    "references": 719,
+    "templates": 354,
+    "scripts": 385,
+    "assets": 55,
     "other": 0
   },
   "skills": {
@@ -55,8 +55,8 @@
         "account-selection",
         "SKILL.md"
       ],
-      "sha256": "a992e50fd9e3f868dace407790bb3464868b2bdf72b530a89cafd9cce9905818",
-      "size_bytes": 7398
+      "sha256": "56cede8c6b48a96a2b1bd2b1758ede9d4b59181c254529b3cd451c4bc49bb76e",
+      "size_bytes": 7468
     },
     "abm/multi-thread-orchestration": {
       "path": [
@@ -136,8 +136,8 @@
         "gtm-metrics",
         "SKILL.md"
       ],
-      "sha256": "5d73c3b09c8ee7a71bd7a10beaf47c75795e45d4beb8292b6eb0f379c1c7fd8c",
-      "size_bytes": 30110
+      "sha256": "d38377d2aa2efb635930ff03d54c6642153ab62421102d47e0a80fe3d211679b",
+      "size_bytes": 30496
     },
     "analytics/gtm-system-architecture": {
       "path": [
@@ -172,8 +172,8 @@
         "tracking-plan",
         "SKILL.md"
       ],
-      "sha256": "17ab24fe0a58636b3aa4d093577ed914daf76d4b9d343e5d0dab36edafba8bcc",
-      "size_bytes": 20185
+      "sha256": "485644983cfcaadc7c9cbb4a88c74ecb451bb8a7656edb90b6f653098a33606b",
+      "size_bytes": 20891
     },
     "automation/ai-sdr-setup": {
       "path": [
@@ -208,8 +208,8 @@
         "clay-automation",
         "SKILL.md"
       ],
-      "sha256": "f5d96e0ba6c8cd772d27c9099702b0f625b7be6d08984d806627cdf9a6237699",
-      "size_bytes": 8676
+      "sha256": "ebc2452f71cc6eeb7da10783088c3a4a199de072dd67ef3f47652eaab3c91ec7",
+      "size_bytes": 8754
     },
     "automation/crm-integration": {
       "path": [
@@ -235,8 +235,8 @@
         "mcp-setup",
         "SKILL.md"
       ],
-      "sha256": "ed8c634ce1f0d1bd5b46b965305010afc320c4aa0c3edd1b6b19c792088c5a3a",
-      "size_bytes": 7303
+      "sha256": "f709555aec95e716b6ba57393e730c4c68c3aee9a276d16994c389854789987b",
+      "size_bytes": 7376
     },
     "automation/n8n-automation": {
       "path": [
@@ -244,8 +244,8 @@
         "n8n-automation",
         "SKILL.md"
       ],
-      "sha256": "4067b6c3f7677fa92c7cffbba24743e3ff80e2cdf462f6da2b0252cfd11c59b5",
-      "size_bytes": 7394
+      "sha256": "51dd781a974e04f4d2977aa709c192aa86c17b0733139c3046754bb61aaa2664",
+      "size_bytes": 7472
     },
     "automation/reverse-etl-activation": {
       "path": [
@@ -298,8 +298,8 @@
         "aeo-strategy",
         "SKILL.md"
       ],
-      "sha256": "a3b410450016a9357dab83720af05a2ad144f34f16f82146d1d6f516732d62c3",
-      "size_bytes": 8742
+      "sha256": "7baba4a27bd3075deff5c4e7c9f768b490e4dce752bcab0471677c4109c74a98",
+      "size_bytes": 8821
     },
     "content-seo/ai-visibility-audit": {
       "path": [
@@ -334,8 +334,8 @@
         "content-led-growth",
         "SKILL.md"
       ],
-      "sha256": "eff55cfabca170ba33c534f4debe6a72f1fca0f7360b077496e9a32693d5baab",
-      "size_bytes": 13244
+      "sha256": "a8a111e53cc4972988f9fa9eb0bd7f96cac3eaa3629d687cf2b0b68690b8e92e",
+      "size_bytes": 13405
     },
     "content-seo/faq-seo": {
       "path": [
@@ -379,8 +379,8 @@
         "schema-markup",
         "SKILL.md"
       ],
-      "sha256": "26aa7a7b840ae98ff6133a712cf356e1510967e4e87802d4d4c493e1bfcd278a",
-      "size_bytes": 7147
+      "sha256": "9832377ebe5e9dd7cba0db1ee4b4b45500d8d54685b0422d7854d641330205ea",
+      "size_bytes": 7690
     },
     "content-seo/seo-strategy": {
       "path": [
@@ -388,8 +388,8 @@
         "seo-strategy",
         "SKILL.md"
       ],
-      "sha256": "b59827548ea92643abd12a21d85dc7a23bdc7723a3e631d591783e9efc270e66",
-      "size_bytes": 7056
+      "sha256": "cd2523aabec6fbc93a21b4a5aff81db761518d67fd472801155c4770b2ff6a30",
+      "size_bytes": 7135
     },
     "content-seo/technical-seo-audit": {
       "path": [
@@ -406,8 +406,8 @@
         "ad-creative-strategy",
         "SKILL.md"
       ],
-      "sha256": "3fb725bd1ef40c31ccbd45c819eb5392d26547058aa28c5ff29f691c15b3af8d",
-      "size_bytes": 7025
+      "sha256": "a46ab2bf3ac5ef3b3b1880a22a66159d5ffb731b7ac872cf6c21957066a8ace7",
+      "size_bytes": 7293
     },
     "creative/ai-content-creation": {
       "path": [
@@ -499,6 +499,15 @@
       "sha256": "1f2e642c9cc97724d415ee4ec83b116596593c9040875d42374fa78633e0df6e",
       "size_bytes": 15022
     },
+    "customer-success/churn-forensics": {
+      "path": [
+        "customer-success",
+        "churn-forensics",
+        "SKILL.md"
+      ],
+      "sha256": "849cb7e4343b300dde989f60c5b59ebf28e47f124f987938d2a2591bd5ab85b4",
+      "size_bytes": 6988
+    },
     "customer-success/cs-analytics-dashboards": {
       "path": [
         "customer-success",
@@ -523,8 +532,8 @@
         "cs-playbooks",
         "SKILL.md"
       ],
-      "sha256": "38f81dc54269ec6e8be893c59ff7e0494654d2a94acae6941e43d15b5876797d",
-      "size_bytes": 8975
+      "sha256": "d81811facd3dc2a83c72e23647fd3733486c9bb6901cd665e50b42d412fb0ba5",
+      "size_bytes": 9054
     },
     "customer-success/customer-onboarding": {
       "path": [
@@ -532,8 +541,8 @@
         "customer-onboarding",
         "SKILL.md"
       ],
-      "sha256": "13270376cb3aa86c79d259693914dfed5a8af0d977d84585c8dc01bd8c867c13",
-      "size_bytes": 16505
+      "sha256": "4e2f7cae51c4fa666ddda8b172d3a93fb2fcd9dbff6110caaabc94db29d9a5bd",
+      "size_bytes": 16675
     },
     "customer-success/headless-support": {
       "path": [
@@ -577,8 +586,8 @@
         "support-tool-stack",
         "SKILL.md"
       ],
-      "sha256": "957a70750433e16306323776f109134a5853c4d44d68e5306d300d4f4a8727b8",
-      "size_bytes": 15789
+      "sha256": "c95ef632cc8197aa560f57f4750cba2fa7582a9c4f714a16bc7cf73e997ddc39",
+      "size_bytes": 15862
     },
     "demand-gen/brand-demand-allocation": {
       "path": [
@@ -598,6 +607,15 @@
       "sha256": "19773a44343ed5c34c5e232c33f99fb1f251d27358d5ea5925c41dc878fad881",
       "size_bytes": 14182
     },
+    "demand-gen/google-ads-playbook": {
+      "path": [
+        "demand-gen",
+        "google-ads-playbook",
+        "SKILL.md"
+      ],
+      "sha256": "a524a59e33f9d8a2f6442f38d609d5f9b93975fe9a4446c006b497b06858b4e3",
+      "size_bytes": 9624
+    },
     "demand-gen/lead-magnets": {
       "path": [
         "demand-gen",
@@ -606,6 +624,15 @@
       ],
       "sha256": "81e23b150d22471703ff74d6f889fda142dff46ea189aca9864adeb01f2955d9",
       "size_bytes": 10808
+    },
+    "demand-gen/linkedin-ads-playbook": {
+      "path": [
+        "demand-gen",
+        "linkedin-ads-playbook",
+        "SKILL.md"
+      ],
+      "sha256": "4f50383c7d98748bb31eaa01f25681d8a0d61eb8289a1c542a92d853c358c0fa",
+      "size_bytes": 8339
     },
     "demand-gen/marketing-strategy": {
       "path": [
@@ -616,14 +643,23 @@
       "sha256": "3aa9530dcf4aca237e37bc9792e919bfd8345486038a36f28b27490abd8508f9",
       "size_bytes": 7627
     },
+    "demand-gen/meta-b2b-ads-playbook": {
+      "path": [
+        "demand-gen",
+        "meta-b2b-ads-playbook",
+        "SKILL.md"
+      ],
+      "sha256": "d8cb10c14e056983fa37aebafbb585597871eda3fb51d390af416b2828833430",
+      "size_bytes": 8253
+    },
     "demand-gen/paid-advertising": {
       "path": [
         "demand-gen",
         "paid-advertising",
         "SKILL.md"
       ],
-      "sha256": "db1953a25d70467e2069205cf1b82c009166a33cec7f770a9daabf987f365306",
-      "size_bytes": 8219
+      "sha256": "a9f2685e26fe1dd4e511a5713a0c97f92554e470d8da2696d2a407d7872ff234",
+      "size_bytes": 8169
     },
     "demand-gen/paid-social-strategy": {
       "path": [
@@ -631,8 +667,8 @@
         "paid-social-strategy",
         "SKILL.md"
       ],
-      "sha256": "b19fc2ebe617a4955dc4a3c6a13390f11e66025c2598acb56c219aaf2866b2a0",
-      "size_bytes": 7837
+      "sha256": "a67e08458f360c07d44fb6aac8bc3aaf2e4354654c97d24c93a9c4e684d27175",
+      "size_bytes": 8077
     },
     "demand-gen/podcast-gtm": {
       "path": [
@@ -712,8 +748,8 @@
         "roi-calculator",
         "SKILL.md"
       ],
-      "sha256": "86fda4076fc9b1b93a5f1a1a02d7677a29c4fa9f27b05f78e6e14c10dbafaec1",
-      "size_bytes": 11629
+      "sha256": "2d6e3573ca29fcc6b0442f37de17a7e327dc8b60caa5adf2a86e60cff1da42ef",
+      "size_bytes": 12161
     },
     "design/ui-ux-gtm": {
       "path": [
@@ -802,8 +838,8 @@
         "icp-scoring",
         "SKILL.md"
       ],
-      "sha256": "de562d8cdc3b4f42c43197106278b97e0cd1c47c6ebfb66301ba05c01f52cfa8",
-      "size_bytes": 18096
+      "sha256": "2a22bbafb5d0b5b37139542ddebc5133890902f31b30adc6c7adf7990ef11530",
+      "size_bytes": 18772
     },
     "foundation/icp-targeting-tiers": {
       "path": [
@@ -856,8 +892,8 @@
         "using-gtm-skills",
         "SKILL.md"
       ],
-      "sha256": "398f86c0bad608fd8ace42ddd6c6f4e1480775a5798b35117844bf249a98dc35",
-      "size_bytes": 8110
+      "sha256": "917123a9ed2e216cc7e8041902d01e0d84a1b0e8177822acb916aff0b15ab99b",
+      "size_bytes": 8184
     },
     "founder-led/advisor-recruitment": {
       "path": [
@@ -928,8 +964,8 @@
         "engineer-to-founder",
         "SKILL.md"
       ],
-      "sha256": "26ff97f582d6bdeac2b49afc0730b1fb28da89cfd395a3ffa8ee7a685e00647c",
-      "size_bytes": 17276
+      "sha256": "22598ed3ebfccafeb5df16066d0b4dd1fa7ecfa800f3284eebb7d720d74db445",
+      "size_bytes": 17350
     },
     "founder-led/equity-management": {
       "path": [
@@ -946,8 +982,8 @@
         "exiting-company",
         "SKILL.md"
       ],
-      "sha256": "49dc59b1b59ad2c1c88db08dda26c57a86a77f39b75c7ca41c0c84bb0c01e1c9",
-      "size_bytes": 10170
+      "sha256": "84259b4ea9905dbdf4e0ade55ff80bc1047e28fac19b4d83e0e1f1feeacb6c2c",
+      "size_bytes": 10230
     },
     "founder-led/financial-modeling": {
       "path": [
@@ -955,8 +991,8 @@
         "financial-modeling",
         "SKILL.md"
       ],
-      "sha256": "b8da53ef9f993a11271edc3346c02c08951ae78b6073388c78b8b6a52b694c31",
-      "size_bytes": 19845
+      "sha256": "e78314a018f57a0ccaf7e575fa10c0786b85e33a07a99cbdfacb38d3b25fc9a4",
+      "size_bytes": 20000
     },
     "founder-led/first-hires-playbook": {
       "path": [
@@ -973,8 +1009,8 @@
         "founder-brand",
         "SKILL.md"
       ],
-      "sha256": "a150b09c4d2aa9362d0427051cc773fcfaf19d5bdcf620df9a25064d9ea884b0",
-      "size_bytes": 9153
+      "sha256": "d0c7627f5838a8495c43fe7b8247862e2e7e34aa1728b2a1815b9eef8e24af34",
+      "size_bytes": 9232
     },
     "founder-led/founder-comp-playbook": {
       "path": [
@@ -991,8 +1027,8 @@
         "founder-sales",
         "SKILL.md"
       ],
-      "sha256": "d9fe970e4ae1d9ac0c49083ffd7715f024c1ab5f13f9799414f1db2a8c4f0233",
-      "size_bytes": 13058
+      "sha256": "aea98dc30281c79c7eadf236d0afc846e234688bc6e1c890f9d83ed8eb75281c",
+      "size_bytes": 13145
     },
     "founder-led/fundraising-strategy": {
       "path": [
@@ -1045,8 +1081,8 @@
         "saas-metrics-calculator",
         "SKILL.md"
       ],
-      "sha256": "f5d4d31822d3c226e5501578ec689cf4c900b2d724ed62a6f1df4276754c0be3",
-      "size_bytes": 13604
+      "sha256": "5933398386d948def46b639b8cfaecb2a2afde1dfdaf08ddfc76fdd1c80be201",
+      "size_bytes": 14285
     },
     "founder-led/saas-outcomes": {
       "path": [
@@ -1054,8 +1090,8 @@
         "saas-outcomes",
         "SKILL.md"
       ],
-      "sha256": "c9c03bbc52c05f258d195aa1ff3ec9539c5f87e3d7d4eb89eaf764553b88f3b5",
-      "size_bytes": 14954
+      "sha256": "44e7a1c40bc4cced5e88d2498a66d0f5a9655ef80422c240f5945c5016126318",
+      "size_bytes": 15234
     },
     "founder-led/security-assessments": {
       "path": [
@@ -1135,8 +1171,8 @@
         "customer-marketing",
         "SKILL.md"
       ],
-      "sha256": "70d6cd3681dbca64bb6ce5fb8e1e303f25051e47cc071db9144d703ad94e37ce",
-      "size_bytes": 10281
+      "sha256": "7740d70d19e84610b3fddd322811b617b5d360183a60ac82b6effcad3817db07",
+      "size_bytes": 10644
     },
     "growth/expansion-selling": {
       "path": [
@@ -1144,8 +1180,8 @@
         "expansion-selling",
         "SKILL.md"
       ],
-      "sha256": "875e31bea732df097b8feba173c98a45f07df0875662ffd0002ea347ac88f754",
-      "size_bytes": 10229
+      "sha256": "9237a315d9dd52102d49291d2026e9a51c82da85e7789593a2877ca155728e8c",
+      "size_bytes": 10388
     },
     "growth/growth-experimentation": {
       "path": [
@@ -1182,6 +1218,15 @@
       ],
       "sha256": "82335ab799f0e1dc9529de8643e8b6f91a4d14d225508688adf2e90db36d500c",
       "size_bytes": 6408
+    },
+    "gtm-ops/behavioral-lead-scoring": {
+      "path": [
+        "gtm-ops",
+        "behavioral-lead-scoring",
+        "SKILL.md"
+      ],
+      "sha256": "5f0bb29105f75cabf67a3b129a44de3c52d45dcd3695a2ee411290f5221bc56c",
+      "size_bytes": 7169
     },
     "gtm-ops/campaign-governance": {
       "path": [
@@ -1225,8 +1270,8 @@
         "gtm-operations",
         "SKILL.md"
       ],
-      "sha256": "aaf443e33f2e86ad40a7174d4e2368f7997d7475d6c3ba6c1529a1251ccc9bfd",
-      "size_bytes": 15394
+      "sha256": "822f6713ab994ebb70077d62c0ceced4cdfbce76b189ede28af342a135bf8b59",
+      "size_bytes": 15472
     },
     "gtm-ops/gtm-spend-management": {
       "path": [
@@ -1234,8 +1279,8 @@
         "gtm-spend-management",
         "SKILL.md"
       ],
-      "sha256": "bd5b82ef8064f364e289157e5bea9bea6976ba51733a76dc5f19ef2f4f6764be",
-      "size_bytes": 10168
+      "sha256": "52cafb38f5386181be1b9ed1ce5e5c7b06eb3d56db5f43b32689b19ec200c16e",
+      "size_bytes": 10332
     },
     "gtm-ops/gtm-tool-cost-model": {
       "path": [
@@ -1261,8 +1306,8 @@
         "revenue-capacity-planning",
         "SKILL.md"
       ],
-      "sha256": "2a52b642748b8b39bb5dcea7a8888610f44ec5f98b8eca64445b8688353afc3b",
-      "size_bytes": 7991
+      "sha256": "e6a26c99c96a2ad7cbce5a742931a78ba8ce19ff19dee03f9d08f7c359c4e32d",
+      "size_bytes": 8535
     },
     "gtm-ops/revops-tech-stack": {
       "path": [
@@ -1270,8 +1315,8 @@
         "revops-tech-stack",
         "SKILL.md"
       ],
-      "sha256": "ab83b81d37f3bcf508526144fcdddddd0be47456530e9f208a6a51c1c3434b2d",
-      "size_bytes": 14321
+      "sha256": "676d8999f9d9de823c06714e7e6dc21e498203f2a513a2fec81773064c8911f6",
+      "size_bytes": 14401
     },
     "gtm-ops/vendor-contracts": {
       "path": [
@@ -1281,6 +1326,15 @@
       ],
       "sha256": "79ea014c6024962d67bc8afcb601d937b09e566afc53fec0a1fe9abce9dda383",
       "size_bytes": 13029
+    },
+    "inbound/community-led-growth": {
+      "path": [
+        "inbound",
+        "community-led-growth",
+        "SKILL.md"
+      ],
+      "sha256": "f3e1d574dd22619809fe45316b2848a6983fee4cdcbef21f28d935d992fc544e",
+      "size_bytes": 8098
     },
     "inbound/content-marketing": {
       "path": [
@@ -1306,8 +1360,8 @@
         "inbound-triage",
         "SKILL.md"
       ],
-      "sha256": "a79e597e5d6c8f3c50ff7973c9cec9037e5098e503cd382ded6f33528d9e9624",
-      "size_bytes": 8259
+      "sha256": "d0ed29931ac2c6c112a8acbef75e1131fc7e62cca9f565f0a4a120fda0dbbba2",
+      "size_bytes": 8420
     },
     "inbound/landing-pages": {
       "path": [
@@ -1315,8 +1369,8 @@
         "landing-pages",
         "SKILL.md"
       ],
-      "sha256": "109c32b63e7a8d3a0575e898c9c73e231710afba47e4e1ec53ee344fe60a0eac",
-      "size_bytes": 6008
+      "sha256": "a170ec0bc2db04b893f2705c295535c35331db0f0a811a7b10042f6cca391f7c",
+      "size_bytes": 6150
     },
     "inbound/linkedin-algorithm": {
       "path": [
@@ -1324,8 +1378,8 @@
         "linkedin-algorithm",
         "SKILL.md"
       ],
-      "sha256": "7100187ec18704250980e41358466a109d378af0a6061f634fbc40b7ead10a5f",
-      "size_bytes": 9457
+      "sha256": "5f67155fe9343d3ee6b22d98911c9de8b619a8f7a318dd43696ebfb1eece7567",
+      "size_bytes": 9695
     },
     "inbound/linkedin-live-strategy": {
       "path": [
@@ -1335,6 +1389,15 @@
       ],
       "sha256": "d8c5cf93150455f22388734d52027b1380535b518ba6e9a39167cee13941e880",
       "size_bytes": 8385
+    },
+    "inbound/reddit-gtm": {
+      "path": [
+        "inbound",
+        "reddit-gtm",
+        "SKILL.md"
+      ],
+      "sha256": "62d1c1478c18eea621b56f4f07040769af3afb8bf8e8614ef1854073cc7d4ebb",
+      "size_bytes": 9592
     },
     "inbound/sales-navigator-prospecting": {
       "path": [
@@ -1351,8 +1414,8 @@
         "social-selling",
         "SKILL.md"
       ],
-      "sha256": "09d05e80482112f3c265cd23f91dbe647e65d269d23618ffbc5ff57322d83beb",
-      "size_bytes": 9961
+      "sha256": "9c6b47b047a5cd0776f032c913ee7f841ef1c9f42e0ff0cc46f9cff020d7b91e",
+      "size_bytes": 10195
     },
     "inbound/website-visitor-identification": {
       "path": [
@@ -1360,8 +1423,8 @@
         "website-visitor-identification",
         "SKILL.md"
       ],
-      "sha256": "d1b0dc597c9d4ba6a55df32ea23f49e2f6483f3111b630deeb3de656383b098a",
-      "size_bytes": 9904
+      "sha256": "e5c229c87a68dc3509291bc16f84215be4af396ffe0dbb1bd54440fecc85b3bc",
+      "size_bytes": 10231
     },
     "leadmagic/leadmagic-bulk-enrichment": {
       "path": [
@@ -1477,8 +1540,8 @@
         "executive-compensation",
         "SKILL.md"
       ],
-      "sha256": "7d50b003b943ea1d96d3312b3a48f39ef17ecf1ef8d16db4b8833b07cdcd6b75",
-      "size_bytes": 11005
+      "sha256": "8fe9d9cb0bcc0f1347ca832970f58b0590e10e21ba4619e6468e5e8bcf4c984f",
+      "size_bytes": 11150
     },
     "management-leadership/executive-hiring-scorecards": {
       "path": [
@@ -1504,8 +1567,8 @@
         "gtm-leadership",
         "SKILL.md"
       ],
-      "sha256": "9dd90c7c9f3b43367072df011f1ce2cd5118812645232dcd66102be78e1c0fa8",
-      "size_bytes": 20262
+      "sha256": "7e923e58c697cf274729d457987d02cc7efaf225d09219e11ffecd3dda4466e3",
+      "size_bytes": 20468
     },
     "management-leadership/gtm-recruiting": {
       "path": [
@@ -1522,8 +1585,8 @@
         "gtm-role-descriptions",
         "SKILL.md"
       ],
-      "sha256": "04f49e09c5562bbc98ad15bf4b4fc566972c0f6cefbb6497cda3fdf7a391b22c",
-      "size_bytes": 14261
+      "sha256": "8ca0e76bc361ee757f3f98214e757671d9ea0dac2b72ab3123727c55cf94e2f5",
+      "size_bytes": 14413
     },
     "management-leadership/hiring-by-role": {
       "path": [
@@ -1531,8 +1594,8 @@
         "hiring-by-role",
         "SKILL.md"
       ],
-      "sha256": "e5dff7619264b1e92eeefc29a74168fcb6f54ce6cbf78d51a1fdd2be8bfebd42",
-      "size_bytes": 19861
+      "sha256": "c0807e555f9224325a0bd4e53878797aaa79c3dd638515e544b02ae22a2e2d60",
+      "size_bytes": 20060
     },
     "management-leadership/job-posting-strategy": {
       "path": [
@@ -1567,8 +1630,8 @@
         "revenue-team-onboarding",
         "SKILL.md"
       ],
-      "sha256": "bdb08ecfbb24675a5a1b228dce58ab4a86b79ca4bbe660817c9d76575988aa61",
-      "size_bytes": 11806
+      "sha256": "11c46113e372b93acca2c8ebe9232479b12693ffe7fa27e2de84ed89dbcc7599",
+      "size_bytes": 11958
     },
     "management-leadership/sales-coaching": {
       "path": [
@@ -1576,8 +1639,8 @@
         "sales-coaching",
         "SKILL.md"
       ],
-      "sha256": "a7c003b22b4b1a9302dd8fb410242d0de19e3b6ac8e391682a04d817542c7f45",
-      "size_bytes": 13176
+      "sha256": "f51e3c3550f14e5d95b56028807df81dba4519ce85ef2b6a4dc9909e0317e5a8",
+      "size_bytes": 13315
     },
     "management-leadership/sales-team-building": {
       "path": [
@@ -1585,8 +1648,8 @@
         "sales-team-building",
         "SKILL.md"
       ],
-      "sha256": "92e21bdda6f86c219ee2c9a878ff22c495ad7fdddee7bfe4b89173ed203a5bf2",
-      "size_bytes": 16518
+      "sha256": "a373b07b6263c7ee237d157f270cd5d48a171cdcaba40be4b267f42da0f3fe03",
+      "size_bytes": 16812
     },
     "management-leadership/team-management": {
       "path": [
@@ -1612,8 +1675,8 @@
         "cold-email-copywriting",
         "SKILL.md"
       ],
-      "sha256": "6925a6a1d23bfbd2c65307527efa4ee275a636706c9e48d2864e2ca70f3b9212",
-      "size_bytes": 19995
+      "sha256": "df574514363e650b6a64ead0c76ba87de2041b536ea70ad94ab12c225c3beeeb",
+      "size_bytes": 20593
     },
     "outbound/cold-email-strategy": {
       "path": [
@@ -1621,8 +1684,8 @@
         "cold-email-strategy",
         "SKILL.md"
       ],
-      "sha256": "2009a8ceab017504718507008ff3a947a29404dc8c9aed8de3ecd5b90ddb8ae7",
-      "size_bytes": 10081
+      "sha256": "42e466490b963cb75af916e3d6644729e717ef5915ecdbf211d48bcc91ea139f",
+      "size_bytes": 10765
     },
     "outbound/deliverability-monitoring": {
       "path": [
@@ -1639,8 +1702,8 @@
         "domain-infrastructure",
         "SKILL.md"
       ],
-      "sha256": "b20a368aafad512ce15f41db1f42f863b3f7124a6568c049d111bdb1d61a6bff",
-      "size_bytes": 22639
+      "sha256": "ca19ace43f6273ccabef4a2354327952920af9ae6a018afc594ef2cfada847c2",
+      "size_bytes": 23081
     },
     "outbound/email-deliverability": {
       "path": [
@@ -1666,8 +1729,8 @@
         "multi-channel-outreach",
         "SKILL.md"
       ],
-      "sha256": "82ba6c32e574854cfa701d84b28b1d1890d9fc3a8b41350c6438bf65c77bf30c",
-      "size_bytes": 8347
+      "sha256": "fe906359b8ac531467c6a1774c6b4cf038434805bb268a90071e576f9baa8407",
+      "size_bytes": 8579
     },
     "outbound/rb2b-outbound-triggers": {
       "path": [
@@ -1695,6 +1758,15 @@
       ],
       "sha256": "780ae7a16afa48d69a30d89b0bf6dc6b89340121af6538f3ba4b6e2374f7bcc8",
       "size_bytes": 18755
+    },
+    "partnerships/affiliate-program-gtm": {
+      "path": [
+        "partnerships",
+        "affiliate-program-gtm",
+        "SKILL.md"
+      ],
+      "sha256": "9d2f9c62e911072ee62bedc7bf9a47f93b37f9fe9994b253b61e0321260bc2da",
+      "size_bytes": 8437
     },
     "partnerships/co-marketing": {
       "path": [
@@ -1765,8 +1837,8 @@
         "freemium-optimization",
         "SKILL.md"
       ],
-      "sha256": "0e2127a46bb4d6a2c8df850e7f712c1b8408bbdbc50cfdf7f2aee29e26183e31",
-      "size_bytes": 13013
+      "sha256": "34007d0d098cd3fa315818657414b4969d3915ef7b17973ee61f9e1695b70552",
+      "size_bytes": 13095
     },
     "product-led-growth/plg-strategy": {
       "path": [
@@ -1819,7 +1891,7 @@
         "customer-research",
         "SKILL.md"
       ],
-      "sha256": "9609f9ff9616a84cc41b0c5d0cb817f21efbc52102896d2c3502a8944596dfcb",
+      "sha256": "1c4d7677b8345353a47e0164a12d4051f9c0eb6d2d277ec7a3728edd59e21177",
       "size_bytes": 7317
     },
     "product-marketing/launch-planning": {
@@ -1846,7 +1918,7 @@
         "win-loss-analysis",
         "SKILL.md"
       ],
-      "sha256": "46253c95d94f0690951d4f18d533e58515cc336b9f1080dd4167c5ef23c96eb5",
+      "sha256": "9123abcf0b942c9e0b9539d9531c7537bfd6c4be1a11d11ecd5e2ba72e9354d8",
       "size_bytes": 6655
     },
     "prospecting/contact-verification": {
@@ -1981,8 +2053,8 @@
         "deal-desk",
         "SKILL.md"
       ],
-      "sha256": "3a0b758cc62436e2e155007ad83d6806d140840d3efba802d35680c3dff3ef49",
-      "size_bytes": 8201
+      "sha256": "0b32e255ca9e1973a3724ae43345201622bd4e0dc26a84a6dd2c87f6a025b578",
+      "size_bytes": 9028
     },
     "sales-revops/demo-scripts": {
       "path": [
@@ -1999,8 +2071,8 @@
         "meddpicc-qualification",
         "SKILL.md"
       ],
-      "sha256": "2d223a4fc313bd53c03277b160c0a12d1330c5bd2a9a9b92e34727e6c345c238",
-      "size_bytes": 7889
+      "sha256": "ee3d8a2c5f6444f4fc90d047ef3bc43cbdb256d9c3d7acf2c2026b9aa8f706e5",
+      "size_bytes": 8586
     },
     "sales-revops/meeting-prep": {
       "path": [
@@ -2008,8 +2080,8 @@
         "meeting-prep",
         "SKILL.md"
       ],
-      "sha256": "ff9112dcf7eacf92108b1eab4e9126144caf9b9305e1e36e0074932ec41d6586",
-      "size_bytes": 9079
+      "sha256": "f67462bdd7c2a758484972eac054c17ea6d4ea9223c9e3521607f1e5da501c38",
+      "size_bytes": 9139
     },
     "sales-revops/mutual-action-plans": {
       "path": [
@@ -2017,8 +2089,8 @@
         "mutual-action-plans",
         "SKILL.md"
       ],
-      "sha256": "8fdd44554823f4109d95ac0daa1ae29aeb7263be34cdb93fe2b3b9b366e19261",
-      "size_bytes": 6837
+      "sha256": "30ab6b75bd80da6b474a67ddc306afcaabf26bfe560ce4e67e74f0d683570aae",
+      "size_bytes": 7458
     },
     "sales-revops/objection-handling": {
       "path": [
@@ -2038,13 +2110,31 @@
       "sha256": "ae92fedfac04b497e57d8de1d18de0ac605151acaf965b3afe268f080b937399",
       "size_bytes": 17688
     },
+    "sales-revops/post-call-follow-through": {
+      "path": [
+        "sales-revops",
+        "post-call-follow-through",
+        "SKILL.md"
+      ],
+      "sha256": "492f9aa3f706762a735e790ba53e8ccb18f93586188998d33ab0f6184620ec81",
+      "size_bytes": 8089
+    },
+    "sales-revops/proposal-and-rfp-response": {
+      "path": [
+        "sales-revops",
+        "proposal-and-rfp-response",
+        "SKILL.md"
+      ],
+      "sha256": "5ba767c8914cc2b7a6d5eb9fa7e4ddc63d9fbe7246eff7aebc8b852031540591",
+      "size_bytes": 6963
+    },
     "sales-revops/revenue-forecasting": {
       "path": [
         "sales-revops",
         "revenue-forecasting",
         "SKILL.md"
       ],
-      "sha256": "b0ad840ea9cc0ca26b246288f2f59c62d382cdc832bc77457219c40b55d3a49c",
+      "sha256": "436a71cd1c8720848ba778bb00d61f5db9492a897da0c519befea89fa43c5ca3",
       "size_bytes": 6888
     },
     "sales-revops/sales-enablement": {
@@ -2053,8 +2143,8 @@
         "sales-enablement",
         "SKILL.md"
       ],
-      "sha256": "905fc311f782ad7ac8787eb64aeb3ff21d9883851f037418f5d60a79beb49e75",
-      "size_bytes": 8613
+      "sha256": "cf1d15e03303aa98828e72c51895e705c4a74c34dff2c4cee085fd2c2df33cee",
+      "size_bytes": 8825
     },
     "sales-revops/solutions-engineering-pov": {
       "path": [
@@ -2116,8 +2206,8 @@
         "crm-toolkit",
         "SKILL.md"
       ],
-      "sha256": "63125cefeff8abb304a4bb29f5872e78bfad8389d446872b0e055590680e50de",
-      "size_bytes": 9228
+      "sha256": "d59b7058ef89ee87d00ea2d80cc4aa0559f237ad1e712ed3073bb87fbfbacd10",
+      "size_bytes": 9300
     },
     "tools/hubspot-sequences": {
       "path": [
@@ -2125,8 +2215,8 @@
         "hubspot-sequences",
         "SKILL.md"
       ],
-      "sha256": "70efdf8ea925289d8c7621299e23316adfb22f3e8b0e9ba3d5e5895906bf1aa7",
-      "size_bytes": 6800
+      "sha256": "65f09bc50bbb1e3fe4a2ea9608fd11dca34005d391e3862bdc092de7ae43fa0c",
+      "size_bytes": 6957
     },
     "tools/instantly-sequences": {
       "path": [
@@ -2152,8 +2242,8 @@
         "lemlist-setup",
         "SKILL.md"
       ],
-      "sha256": "3015708924914a3c460ce7580b9f7c7151ec488e0f3d4c2a1146777be1881004",
-      "size_bytes": 7290
+      "sha256": "089dc9a26f4ebb413231c82c2c82eaaf38c60565981165d4a02d50d154134042",
+      "size_bytes": 7355
     },
     "tools/n8n-toolkit": {
       "path": [
@@ -2179,8 +2269,8 @@
         "salesloft-cadences",
         "SKILL.md"
       ],
-      "sha256": "1567187989000e1db1fe514342d1f8c5bb409d4e0b822cdc6d54ee6a26b3b89d",
-      "size_bytes": 7141
+      "sha256": "a49abefadcb91d2c52ba53bd96a115b52139d32f96401864ed85cb6825c47606",
+      "size_bytes": 7219
     },
     "tools/sequencing-toolkit": {
       "path": [
@@ -2206,8 +2296,8 @@
         "support-toolkit",
         "SKILL.md"
       ],
-      "sha256": "7e210389ad5cf7334a4f34c47eebd416fdf7d149f3c7648b4d0f93b3a4f6841a",
-      "size_bytes": 5951
+      "sha256": "d9f395df0512367ade4327bf364c714ea1a163a39738245d291b6f145e976edc",
+      "size_bytes": 6024
     }
   },
   "artifacts": {
@@ -2217,8 +2307,8 @@
       "kind": "entrypoints"
     },
     "skills/abm/abm-1-to-1/references/framework-notes.md": {
-      "sha256": "e43e564e7f3dbf1393b1aa97b820e98e489b1ecdeaf2a296174fd71304687acf",
-      "size_bytes": 2990,
+      "sha256": "e5f12f70feb28ba514e67740f78e935289310e55d311ea28282f3e9327f1d07d",
+      "size_bytes": 2726,
       "kind": "references"
     },
     "skills/abm/abm-1-to-1/scripts/check-output.py": {
@@ -2297,8 +2387,8 @@
       "kind": "templates"
     },
     "skills/abm/account-selection/SKILL.md": {
-      "sha256": "a992e50fd9e3f868dace407790bb3464868b2bdf72b530a89cafd9cce9905818",
-      "size_bytes": 7398,
+      "sha256": "56cede8c6b48a96a2b1bd2b1758ede9d4b59181c254529b3cd451c4bc49bb76e",
+      "size_bytes": 7468,
       "kind": "entrypoints"
     },
     "skills/abm/account-selection/references/framework-notes.md": {
@@ -2412,8 +2502,8 @@
       "kind": "entrypoints"
     },
     "skills/analytics/1p-tagging-pixels/references/framework-notes.md": {
-      "sha256": "a38b26ada69e75ee9bc320282a5eee0c0b076ccab602adf858c45740591937a0",
-      "size_bytes": 2647,
+      "sha256": "913d18d0c94d7f642f66212436a6aaa19df5721862f41efbd5682fec367a850c",
+      "size_bytes": 2678,
       "kind": "references"
     },
     "skills/analytics/1p-tagging-pixels/scripts/check-output.py": {
@@ -2432,8 +2522,8 @@
       "kind": "entrypoints"
     },
     "skills/analytics/a-b-testing/references/framework-notes.md": {
-      "sha256": "c7649ed1a89f53e0ad1a977c1606f7cd3e5f3c31e937843a88a045fded58563a",
-      "size_bytes": 6866,
+      "sha256": "43a17df58804571b05e9f8a7fff1a69dcd1c56255a5c9d9b73dc1d1f81b941c0",
+      "size_bytes": 2179,
       "kind": "references"
     },
     "skills/analytics/a-b-testing/scripts/check-output.py": {
@@ -2452,8 +2542,8 @@
       "kind": "entrypoints"
     },
     "skills/analytics/attribution/references/framework-notes.md": {
-      "sha256": "88ec474f923dc2aa7ce88be785825b1b0d7551e350bdaf5c806a17d07274d098",
-      "size_bytes": 6231,
+      "sha256": "fc3b8b1ab82a381fe0d053fad1a2138335fd80d9e65123a2fe319c7612def5f6",
+      "size_bytes": 2256,
       "kind": "references"
     },
     "skills/analytics/attribution/scripts/check-output.py": {
@@ -2472,8 +2562,8 @@
       "kind": "entrypoints"
     },
     "skills/analytics/campaign-analytics/references/framework-notes.md": {
-      "sha256": "2a4106b75b01237c0318e8003900bf1a15036e809a9d2f5ea6d2bfb9fa124cbd",
-      "size_bytes": 6293,
+      "sha256": "4cdc20905a8d5893f8e7729f172651fe8efe32793b3401cded0c55a6e0a09703",
+      "size_bytes": 2093,
       "kind": "references"
     },
     "skills/analytics/campaign-analytics/scripts/check-output.py": {
@@ -2512,8 +2602,8 @@
       "kind": "entrypoints"
     },
     "skills/analytics/event-analytics/references/framework-notes.md": {
-      "sha256": "3d61bcbc493a4d3d40391e09a9360a65a021e13cc5c9fa5e73f22596b26141ec",
-      "size_bytes": 2556,
+      "sha256": "432728a617baa7e9f4dd4e92cb489583b9a00eb2b060d6ad3d721aba494adabb",
+      "size_bytes": 2160,
       "kind": "references"
     },
     "skills/analytics/event-analytics/scripts/check-output.py": {
@@ -2527,8 +2617,8 @@
       "kind": "templates"
     },
     "skills/analytics/gtm-metrics/SKILL.md": {
-      "sha256": "5d73c3b09c8ee7a71bd7a10beaf47c75795e45d4beb8292b6eb0f379c1c7fd8c",
-      "size_bytes": 30110,
+      "sha256": "d38377d2aa2efb635930ff03d54c6642153ab62421102d47e0a80fe3d211679b",
+      "size_bytes": 30496,
       "kind": "entrypoints"
     },
     "skills/analytics/gtm-metrics/references/activation-playbook.md": {
@@ -2572,8 +2662,8 @@
       "kind": "references"
     },
     "skills/analytics/gtm-metrics/references/framework-notes.md": {
-      "sha256": "8ca50698f926804c263a4f63aac97d21296c08674926ccb932a6b461899973d9",
-      "size_bytes": 9662,
+      "sha256": "1ba350afd08c1dc8f357fc7d69208561c707f099e84ca3c20fa24ec504ac4e3d",
+      "size_bytes": 2137,
       "kind": "references"
     },
     "skills/analytics/gtm-metrics/references/gtm-lifecycle-stages.md": {
@@ -2672,8 +2762,8 @@
       "kind": "entrypoints"
     },
     "skills/analytics/proactive-alerts/references/framework-notes.md": {
-      "sha256": "559a72566e22e826156bb8d82f7481292d9e044bcbffd9bbe0c565c667f87860",
-      "size_bytes": 2459,
+      "sha256": "b6c0075fb493e8c836c9fbe2a774e471bd5177a5c423a3410f1e01cd7cfc786c",
+      "size_bytes": 2689,
       "kind": "references"
     },
     "skills/analytics/proactive-alerts/scripts/check-output.py": {
@@ -2687,9 +2777,19 @@
       "kind": "templates"
     },
     "skills/analytics/tracking-plan/SKILL.md": {
-      "sha256": "17ab24fe0a58636b3aa4d093577ed914daf76d4b9d343e5d0dab36edafba8bcc",
-      "size_bytes": 20185,
+      "sha256": "485644983cfcaadc7c9cbb4a88c74ecb451bb8a7656edb90b6f653098a33606b",
+      "size_bytes": 20891,
       "kind": "entrypoints"
+    },
+    "skills/analytics/tracking-plan/assets/utm-governance-policy.json": {
+      "sha256": "deafe5577be291cb42dd5bdc22898eeb9e030789abddb6daff3736a93ec4e0b9",
+      "size_bytes": 386,
+      "kind": "assets"
+    },
+    "skills/analytics/tracking-plan/assets/utm-spec-register.csv": {
+      "sha256": "4f03b5008cc66e92eb217b2d18d094cb2e5bbdaf3ed78730407f48584a422615",
+      "size_bytes": 799,
+      "kind": "assets"
     },
     "skills/analytics/tracking-plan/references/cdp-implementation.md": {
       "sha256": "21307293d21d81301164a95f3717fc255a64c193fc3d87d70adf1e011a92aedd",
@@ -2707,8 +2807,38 @@
       "kind": "references"
     },
     "skills/analytics/tracking-plan/scripts/check-output.py": {
-      "sha256": "bf81034fadfd33d46a15fe2ab8650e3e6c99ffe099ccff8cf93e41fa21dafd96",
-      "size_bytes": 3810,
+      "sha256": "f7559ee98ebfdb79d0ba65150c5abf17f559dfbbddaa04521b31b362ffec2326",
+      "size_bytes": 5784,
+      "kind": "scripts"
+    },
+    "skills/analytics/tracking-plan/scripts/fixtures/fail-bad-utm.md": {
+      "sha256": "2e768026ce066ed25af29f109d1be66a43739734eea16b991f3cf53274b9ccad",
+      "size_bytes": 992,
+      "kind": "scripts"
+    },
+    "skills/analytics/tracking-plan/scripts/fixtures/fail-math-or-schema.md": {
+      "sha256": "fe030cf235379cbd322b5c48a24fff270b210be71509d66494b3e5dcdbc9d68b",
+      "size_bytes": 817,
+      "kind": "scripts"
+    },
+    "skills/analytics/tracking-plan/scripts/fixtures/fail-missing-section.md": {
+      "sha256": "3be3b02df9c71fe31eb688a2b49e2824514aec63e2c06713e93964fc75b9697a",
+      "size_bytes": 705,
+      "kind": "scripts"
+    },
+    "skills/analytics/tracking-plan/scripts/fixtures/fail-placeholders.md": {
+      "sha256": "20a718432c9b6e551f8245d9b378629784999930084eab607f467a3881a0d3f9",
+      "size_bytes": 664,
+      "kind": "scripts"
+    },
+    "skills/analytics/tracking-plan/scripts/fixtures/pass-example.md": {
+      "sha256": "f1000b5161fb51c0d466b46c814fceeb57a751ebf0eba8d66442d78f66d7b0d5",
+      "size_bytes": 4049,
+      "kind": "scripts"
+    },
+    "skills/analytics/tracking-plan/scripts/utm-validator.py": {
+      "sha256": "4b50316b26f5a4fe2fff4afa9d5b769a63593edeae643153b677ed4efbece2f3",
+      "size_bytes": 5287,
       "kind": "scripts"
     },
     "skills/analytics/tracking-plan/templates/output-template.md": {
@@ -2722,8 +2852,8 @@
       "kind": "entrypoints"
     },
     "skills/automation/ai-sdr-setup/references/framework-notes.md": {
-      "sha256": "04d76bd65b32233fc643bef65be0c8c153f9a21ad7dc21c00297b1e4c7624f0e",
-      "size_bytes": 4495,
+      "sha256": "8600127981154d62b57d225e3c1dcc8077b87815bbeeae23c64844480e1a1f4f",
+      "size_bytes": 2284,
       "kind": "references"
     },
     "skills/automation/ai-sdr-setup/references/justin-michael-sales-borg.md": {
@@ -2747,8 +2877,8 @@
       "kind": "entrypoints"
     },
     "skills/automation/api-enrichment/references/framework-notes.md": {
-      "sha256": "a143ed6b4aa85a7226617cf4d0c43deffe1f5051c5a6c128cbbedd9e1e4c081c",
-      "size_bytes": 3102,
+      "sha256": "2baaef48ddae8b7f97774afdc3c660a50f1bf00be9a0a89e7458c95429f88758",
+      "size_bytes": 2118,
       "kind": "references"
     },
     "skills/automation/api-enrichment/scripts/check-output.py": {
@@ -2767,8 +2897,8 @@
       "kind": "entrypoints"
     },
     "skills/automation/attio-setup/references/framework-notes.md": {
-      "sha256": "006a19f84872fe0ad5e87bd1ec1bb170cbed082d5e8eace4713e0bd0eead6ac6",
-      "size_bytes": 2256,
+      "sha256": "c537be40b97cfa3f8b574a2c0dc728ddca600b338fa2840c6c75cd144bac94d7",
+      "size_bytes": 3109,
       "kind": "references"
     },
     "skills/automation/attio-setup/scripts/check-output.py": {
@@ -2782,8 +2912,8 @@
       "kind": "templates"
     },
     "skills/automation/clay-automation/SKILL.md": {
-      "sha256": "f5d96e0ba6c8cd772d27c9099702b0f625b7be6d08984d806627cdf9a6237699",
-      "size_bytes": 8676,
+      "sha256": "ebc2452f71cc6eeb7da10783088c3a4a199de072dd67ef3f47652eaab3c91ec7",
+      "size_bytes": 8754,
       "kind": "entrypoints"
     },
     "skills/automation/clay-automation/references/automation-playbook-index.md": {
@@ -2797,8 +2927,8 @@
       "kind": "references"
     },
     "skills/automation/clay-automation/references/framework-notes.md": {
-      "sha256": "14adf383bb1c5531b3374d0434a071805c73468383533bafa664fd80c0dc17e4",
-      "size_bytes": 3268,
+      "sha256": "eb364dc59006100b8ac44ce84f71bcb37fd389bc716f5b14d2cde544ab355ecf",
+      "size_bytes": 2199,
       "kind": "references"
     },
     "skills/automation/clay-automation/references/gtm-automation-expert-playbook.md": {
@@ -2822,8 +2952,8 @@
       "kind": "entrypoints"
     },
     "skills/automation/crm-integration/references/framework-notes.md": {
-      "sha256": "3d218adfac934d22f41f6648503cd7af01e54ecda80da6924adf2057cf597e7c",
-      "size_bytes": 2962,
+      "sha256": "aa5dbf882382fd570edf6ea87913b07c48c1e951d9dd35ca3491ba10838ecebe",
+      "size_bytes": 2087,
       "kind": "references"
     },
     "skills/automation/crm-integration/scripts/check-output.py": {
@@ -2842,8 +2972,8 @@
       "kind": "entrypoints"
     },
     "skills/automation/hubspot-setup/references/framework-notes.md": {
-      "sha256": "6431ebfecce777cf703ae7cab67fd179e93746102a577b98c0eb0ee8162368d4",
-      "size_bytes": 2409,
+      "sha256": "b77031169ede0d952ded7fc5278fbc25b42ce1a8a3641285b91f3c4b81e9158e",
+      "size_bytes": 2146,
       "kind": "references"
     },
     "skills/automation/hubspot-setup/scripts/check-output.py": {
@@ -2857,8 +2987,8 @@
       "kind": "templates"
     },
     "skills/automation/mcp-setup/SKILL.md": {
-      "sha256": "ed8c634ce1f0d1bd5b46b965305010afc320c4aa0c3edd1b6b19c792088c5a3a",
-      "size_bytes": 7303,
+      "sha256": "f709555aec95e716b6ba57393e730c4c68c3aee9a276d16994c389854789987b",
+      "size_bytes": 7376,
       "kind": "entrypoints"
     },
     "skills/automation/mcp-setup/references/byoai-headless-stack.md": {
@@ -2867,8 +2997,8 @@
       "kind": "references"
     },
     "skills/automation/mcp-setup/references/framework-notes.md": {
-      "sha256": "d0115865cb2426f3598771a1172f8f978d914686037211815ae29fc93c45d3db",
-      "size_bytes": 3186,
+      "sha256": "2d16735e3445a87d1e61378c38675d9d7086bcd246ed1e2f6d6fc08c57c9f4c5",
+      "size_bytes": 2129,
       "kind": "references"
     },
     "skills/automation/mcp-setup/scripts/check-output.py": {
@@ -2882,8 +3012,8 @@
       "kind": "templates"
     },
     "skills/automation/n8n-automation/SKILL.md": {
-      "sha256": "4067b6c3f7677fa92c7cffbba24743e3ff80e2cdf462f6da2b0252cfd11c59b5",
-      "size_bytes": 7394,
+      "sha256": "51dd781a974e04f4d2977aa709c192aa86c17b0733139c3046754bb61aaa2664",
+      "size_bytes": 7472,
       "kind": "entrypoints"
     },
     "skills/automation/n8n-automation/references/automation-playbook-index.md": {
@@ -2892,8 +3022,8 @@
       "kind": "references"
     },
     "skills/automation/n8n-automation/references/framework-notes.md": {
-      "sha256": "471fe4bd3fa0e2d5b4c202caac474b5521368fa8542aad10cb23fbf6bb3962ab",
-      "size_bytes": 2336,
+      "sha256": "01e90014f96530adfcb000cecefb46ed588b33276eecc74b6a9099971cfcfb86",
+      "size_bytes": 3162,
       "kind": "references"
     },
     "skills/automation/n8n-automation/references/gtm-automation-expert-playbook.md": {
@@ -2942,8 +3072,8 @@
       "kind": "entrypoints"
     },
     "skills/automation/salesforce-setup/references/framework-notes.md": {
-      "sha256": "689cfb2f1200e303d1796f4c52b9b78c8d3cd5269605986f2250f1cfd99b29db",
-      "size_bytes": 2322,
+      "sha256": "a7bb83ac9494062b97d43f7d388014f7a20ff070d83875c8cde2abd8a15ea02d",
+      "size_bytes": 2859,
       "kind": "references"
     },
     "skills/automation/salesforce-setup/scripts/check-output.py": {
@@ -2982,8 +3112,8 @@
       "kind": "entrypoints"
     },
     "skills/automation/tool-selection-stack/references/framework-notes.md": {
-      "sha256": "7770364e72a54dc21ce310bbc84528983ef1aaf5a04b08363daabfc89c1d0e36",
-      "size_bytes": 2353,
+      "sha256": "ed7fae4770133976da527c4827f6c2d99463d69fa161e23afe8f4eb914a483ec",
+      "size_bytes": 3127,
       "kind": "references"
     },
     "skills/automation/tool-selection-stack/references/gtm-automation-expert-playbook.md": {
@@ -3007,8 +3137,8 @@
       "kind": "entrypoints"
     },
     "skills/automation/waterfall-enrichment/references/framework-notes.md": {
-      "sha256": "3a4615ed5c65833172159afdaaa0c501b75e6cc9d650d773d6269e13aa82105d",
-      "size_bytes": 2461,
+      "sha256": "6b775b4228e0d1e460392d7bf477d068eb52771095352771f49512a133aa2585",
+      "size_bytes": 2055,
       "kind": "references"
     },
     "skills/automation/waterfall-enrichment/scripts/check-output.py": {
@@ -3022,8 +3152,8 @@
       "kind": "templates"
     },
     "skills/content-seo/aeo-strategy/SKILL.md": {
-      "sha256": "a3b410450016a9357dab83720af05a2ad144f34f16f82146d1d6f516732d62c3",
-      "size_bytes": 8742,
+      "sha256": "7baba4a27bd3075deff5c4e7c9f768b490e4dce752bcab0471677c4109c74a98",
+      "size_bytes": 8821,
       "kind": "entrypoints"
     },
     "skills/content-seo/aeo-strategy/references/chris-walker-mental-models.md": {
@@ -3117,8 +3247,8 @@
       "kind": "templates"
     },
     "skills/content-seo/content-led-growth/SKILL.md": {
-      "sha256": "eff55cfabca170ba33c534f4debe6a72f1fca0f7360b077496e9a32693d5baab",
-      "size_bytes": 13244,
+      "sha256": "a8a111e53cc4972988f9fa9eb0bd7f96cac3eaa3629d687cf2b0b68690b8e92e",
+      "size_bytes": 13405,
       "kind": "entrypoints"
     },
     "skills/content-seo/content-led-growth/references/chris-walker-mental-models.md": {
@@ -3247,9 +3377,14 @@
       "kind": "templates"
     },
     "skills/content-seo/schema-markup/SKILL.md": {
-      "sha256": "26aa7a7b840ae98ff6133a712cf356e1510967e4e87802d4d4c493e1bfcd278a",
-      "size_bytes": 7147,
+      "sha256": "9832377ebe5e9dd7cba0db1ee4b4b45500d8d54685b0422d7854d641330205ea",
+      "size_bytes": 7690,
       "kind": "entrypoints"
+    },
+    "skills/content-seo/schema-markup/assets/schema-org-rules.json": {
+      "sha256": "0fc3435c98732ebc7ea246f840fadbdc2eee6d14992eae2f1db4573a0db8806c",
+      "size_bytes": 672,
+      "kind": "assets"
     },
     "skills/content-seo/schema-markup/references/framework-notes.md": {
       "sha256": "b1002afb11a6218e95cd390241ed02b714eb33ad3704afcc766a70b215514071",
@@ -3257,8 +3392,38 @@
       "kind": "references"
     },
     "skills/content-seo/schema-markup/scripts/check-output.py": {
-      "sha256": "c04cd18a5d4a300fe732dd8a74802c73ea05c098801bd8f2e74579d5fb50e009",
-      "size_bytes": 5592,
+      "sha256": "c1f722ea7a10edc7d867d68df447eccedac06f956e5d46cf21b39924bb7df19a",
+      "size_bytes": 5488,
+      "kind": "scripts"
+    },
+    "skills/content-seo/schema-markup/scripts/fixtures/fail-hollow-skeleton.md": {
+      "sha256": "1b68d949e0c42417f69459055f623c284507bbbe00102a67e72d8b253916fd9f",
+      "size_bytes": 266,
+      "kind": "scripts"
+    },
+    "skills/content-seo/schema-markup/scripts/fixtures/fail-invalid-jsonld.md": {
+      "sha256": "e55f08b9c2ceff513144c1f09c6d8ec951c0402bbecc8cb44a9062975b5d31a3",
+      "size_bytes": 1430,
+      "kind": "scripts"
+    },
+    "skills/content-seo/schema-markup/scripts/fixtures/fail-missing-deprecation-guardrails.md": {
+      "sha256": "3f84413abcb228476e8c1bd3b6ff8b84ffd6bd06f988a8de2bea213b0dba7106",
+      "size_bytes": 1392,
+      "kind": "scripts"
+    },
+    "skills/content-seo/schema-markup/scripts/fixtures/fail-thin-matrix-single-block.md": {
+      "sha256": "5fc57d315bd0dd034a8358414816802fe8d045d0b410abae3787252fb4624426",
+      "size_bytes": 1009,
+      "kind": "scripts"
+    },
+    "skills/content-seo/schema-markup/scripts/fixtures/pass-example.md": {
+      "sha256": "621d3aee920bac00ac8b391fe316001d34d23b1991f9b328adb628b636e4e90e",
+      "size_bytes": 3727,
+      "kind": "scripts"
+    },
+    "skills/content-seo/schema-markup/scripts/jsonld-validator.py": {
+      "sha256": "77e1315b8a79ca1203f2acd88ae946ff6e04c781d4bd763cfc7412b00af6c003",
+      "size_bytes": 6182,
       "kind": "scripts"
     },
     "skills/content-seo/schema-markup/templates/output-template.md": {
@@ -3267,8 +3432,8 @@
       "kind": "templates"
     },
     "skills/content-seo/seo-strategy/SKILL.md": {
-      "sha256": "b59827548ea92643abd12a21d85dc7a23bdc7723a3e631d591783e9efc270e66",
-      "size_bytes": 7056,
+      "sha256": "cd2523aabec6fbc93a21b4a5aff81db761518d67fd472801155c4770b2ff6a30",
+      "size_bytes": 7135,
       "kind": "entrypoints"
     },
     "skills/content-seo/seo-strategy/references/chris-walker-mental-models.md": {
@@ -3317,18 +3482,28 @@
       "kind": "templates"
     },
     "skills/creative/ad-creative-strategy/SKILL.md": {
-      "sha256": "3fb725bd1ef40c31ccbd45c819eb5392d26547058aa28c5ff29f691c15b3af8d",
-      "size_bytes": 7025,
+      "sha256": "a46ab2bf3ac5ef3b3b1880a22a66159d5ffb731b7ac872cf6c21957066a8ace7",
+      "size_bytes": 7293,
       "kind": "entrypoints"
     },
+    "skills/creative/ad-creative-strategy/assets/ad-creative-test-log.csv": {
+      "sha256": "164572932f82d822dd907b6a3e5bd62a16061cfe2599dccec99e9d7be7d119b0",
+      "size_bytes": 514,
+      "kind": "assets"
+    },
     "skills/creative/ad-creative-strategy/references/framework-notes.md": {
-      "sha256": "3b33900c0bdd2cc2ac368648d5862f64fe671cea965fae27db6f390eac6245d6",
-      "size_bytes": 2472,
+      "sha256": "d12f967a685375e1ff6f2145cff891e65a9c839913291c1ffa9518e24aefceb1",
+      "size_bytes": 2571,
       "kind": "references"
     },
     "skills/creative/ad-creative-strategy/scripts/check-output.py": {
       "sha256": "e380d7782408f68c7c4bb059f3a865081affdf59296e4becfc7e0bb8f66f030c",
       "size_bytes": 856,
+      "kind": "scripts"
+    },
+    "skills/creative/ad-creative-strategy/scripts/creative-fatigue-analyzer.py": {
+      "sha256": "3f0f64bbafa17b200b80e76d46e57c60fb4ab08f80bf9b434f91c8b22fcce342",
+      "size_bytes": 5960,
       "kind": "scripts"
     },
     "skills/creative/ad-creative-strategy/templates/output-template.md": {
@@ -3402,8 +3577,8 @@
       "kind": "entrypoints"
     },
     "skills/creative/copywriting/references/framework-notes.md": {
-      "sha256": "02b608425bc2f9c3442156b7cf54b551aee9039c526031a2f3cc0ac184225622",
-      "size_bytes": 2189,
+      "sha256": "2e963100593bb5f2b1fe22c0740e7151e6013dd7c7f6a67d0f8b42a2551d3c38",
+      "size_bytes": 2131,
       "kind": "references"
     },
     "skills/creative/copywriting/scripts/check-output.py": {
@@ -3462,8 +3637,8 @@
       "kind": "entrypoints"
     },
     "skills/creative/social-media-strategy/references/framework-notes.md": {
-      "sha256": "2057b7e4f9eb7af02385d739fac1594e7e7d796d25ac0b6d1d99440bbcb4e236",
-      "size_bytes": 2518,
+      "sha256": "325f5c34ed7bf05ef82ca72b00b1d82a095a00240f385dfa0423f66538c2f204",
+      "size_bytes": 2933,
       "kind": "references"
     },
     "skills/creative/social-media-strategy/scripts/check-output.py": {
@@ -3536,6 +3711,71 @@
       "size_bytes": 2371,
       "kind": "templates"
     },
+    "skills/customer-success/churn-forensics/SKILL.md": {
+      "sha256": "849cb7e4343b300dde989f60c5b59ebf28e47f124f987938d2a2591bd5ab85b4",
+      "size_bytes": 6988,
+      "kind": "entrypoints"
+    },
+    "skills/customer-success/churn-forensics/assets/churn-cohort-input.csv": {
+      "sha256": "30210ea9c16874c6c927a011a04e330c30aa2d5f4d4d36f0ddd9cf8b91fb7ea0",
+      "size_bytes": 931,
+      "kind": "assets"
+    },
+    "skills/customer-success/churn-forensics/assets/churn-reason-taxonomy.csv": {
+      "sha256": "8689b997e79ab0d4905359ed3fe194ee076c1da111bf20e192b4f04f0b3c19f0",
+      "size_bytes": 699,
+      "kind": "assets"
+    },
+    "skills/customer-success/churn-forensics/assets/nrr-bridge-mrr-movements.sql": {
+      "sha256": "3e9c403d9b2c7ce3a2ba8020107738392cb587a686e7b3ef8cc64c52432dc1f7",
+      "size_bytes": 1148,
+      "kind": "assets"
+    },
+    "skills/customer-success/churn-forensics/references/framework-notes.md": {
+      "sha256": "8335d7ea4f57e1f3c4e1b6cbfe3a739f7166cac67f2c90eaef3bfe687be18c85",
+      "size_bytes": 2285,
+      "kind": "references"
+    },
+    "skills/customer-success/churn-forensics/scripts/check-output.py": {
+      "sha256": "263bfacea96b8b0ce7e2584f867336cb6c68b9fdd98e9648ef1d09dfb328563a",
+      "size_bytes": 4393,
+      "kind": "scripts"
+    },
+    "skills/customer-success/churn-forensics/scripts/churn-cohort-forensics.py": {
+      "sha256": "8a817133561d7ac957324ef701cce0456a245d46fdd8ea1f275af6d53328f846",
+      "size_bytes": 6820,
+      "kind": "scripts"
+    },
+    "skills/customer-success/churn-forensics/scripts/fixtures/fail-bridge-math.md": {
+      "sha256": "cfe4b82d96ad271c017280295a905b5803d4304487babb369879545303e037bf",
+      "size_bytes": 909,
+      "kind": "scripts"
+    },
+    "skills/customer-success/churn-forensics/scripts/fixtures/fail-budget-only.md": {
+      "sha256": "3a2ab43981bb088316732296ce9110baae2ad041ac2a8027a7444ceacb6e2ba1",
+      "size_bytes": 877,
+      "kind": "scripts"
+    },
+    "skills/customer-success/churn-forensics/scripts/fixtures/fail-grr-mismatch.md": {
+      "sha256": "5239829f8b10bb7afaae762ce340d64dd0bc96f02766d84bbf6d6a62f08a09d7",
+      "size_bytes": 892,
+      "kind": "scripts"
+    },
+    "skills/customer-success/churn-forensics/scripts/fixtures/fail-no-avoidable-split.md": {
+      "sha256": "d2a2e1d15aa800c26fbf3ff7d8808f5267ff3db44f6d1d99a43044666c396dc1",
+      "size_bytes": 888,
+      "kind": "scripts"
+    },
+    "skills/customer-success/churn-forensics/scripts/fixtures/pass-example.md": {
+      "sha256": "80a8418dba919036aa7d5670b08dc731924a18ee0e7527adb3007b07370037b8",
+      "size_bytes": 2484,
+      "kind": "scripts"
+    },
+    "skills/customer-success/churn-forensics/templates/output-template.md": {
+      "sha256": "7c0f089fbe0c37f63515b1ce7dc7778d1b11aab97a0bec01c65bd9c65a203a05",
+      "size_bytes": 2042,
+      "kind": "templates"
+    },
     "skills/customer-success/cs-analytics-dashboards/SKILL.md": {
       "sha256": "526f2d3db2760d705a2e9b70589a3c2ee2fbc8af6db02ce3cfa50d30868ca6aa",
       "size_bytes": 13426,
@@ -3587,8 +3827,8 @@
       "kind": "templates"
     },
     "skills/customer-success/cs-playbooks/SKILL.md": {
-      "sha256": "38f81dc54269ec6e8be893c59ff7e0494654d2a94acae6941e43d15b5876797d",
-      "size_bytes": 8975,
+      "sha256": "d81811facd3dc2a83c72e23647fd3733486c9bb6901cd665e50b42d412fb0ba5",
+      "size_bytes": 9054,
       "kind": "entrypoints"
     },
     "skills/customer-success/cs-playbooks/references/crisis-management-playbook.md": {
@@ -3632,8 +3872,8 @@
       "kind": "templates"
     },
     "skills/customer-success/customer-onboarding/SKILL.md": {
-      "sha256": "13270376cb3aa86c79d259693914dfed5a8af0d977d84585c8dc01bd8c867c13",
-      "size_bytes": 16505,
+      "sha256": "4e2f7cae51c4fa666ddda8b172d3a93fb2fcd9dbff6110caaabc94db29d9a5bd",
+      "size_bytes": 16675,
       "kind": "entrypoints"
     },
     "skills/customer-success/customer-onboarding/references/activation-playbook.md": {
@@ -3697,8 +3937,8 @@
       "kind": "references"
     },
     "skills/customer-success/headless-support/references/framework-notes.md": {
-      "sha256": "d3856632ca1e191aed5721b0225a4f6227633788dbe52d61089854514ef25b48",
-      "size_bytes": 2828,
+      "sha256": "75643bb52042b513b243df6b8077618387135d07b830cfda6251d87b0cdda6e2",
+      "size_bytes": 2128,
       "kind": "references"
     },
     "skills/customer-success/headless-support/scripts/check-output.py": {
@@ -3757,8 +3997,8 @@
       "kind": "entrypoints"
     },
     "skills/customer-success/sla-management/references/framework-notes.md": {
-      "sha256": "e329b0bc46c09033f22e5a3b162a9602a542320117090b0cdffcecc37190f4b5",
-      "size_bytes": 2369,
+      "sha256": "49c2e3c936fe803b28347b45a7da7b2084761309d35603fbff938a5fb33ade29",
+      "size_bytes": 2851,
       "kind": "references"
     },
     "skills/customer-success/sla-management/scripts/check-output.py": {
@@ -3772,8 +4012,8 @@
       "kind": "templates"
     },
     "skills/customer-success/support-tool-stack/SKILL.md": {
-      "sha256": "957a70750433e16306323776f109134a5853c4d44d68e5306d300d4f4a8727b8",
-      "size_bytes": 15789,
+      "sha256": "c95ef632cc8197aa560f57f4750cba2fa7582a9c4f714a16bc7cf73e997ddc39",
+      "size_bytes": 15862,
       "kind": "entrypoints"
     },
     "skills/customer-success/support-tool-stack/references/byoai-headless-stack.md": {
@@ -3836,14 +4076,84 @@
       "size_bytes": 1773,
       "kind": "templates"
     },
+    "skills/demand-gen/google-ads-playbook/SKILL.md": {
+      "sha256": "a524a59e33f9d8a2f6442f38d609d5f9b93975fe9a4446c006b497b06858b4e3",
+      "size_bytes": 9624,
+      "kind": "entrypoints"
+    },
+    "skills/demand-gen/google-ads-playbook/assets/naming-convention.yaml": {
+      "sha256": "b7d4d242d7b05b95aa96e58f95e581937d7df2d08f4a8ad1224122d8d8e3beae",
+      "size_bytes": 513,
+      "kind": "assets"
+    },
+    "skills/demand-gen/google-ads-playbook/assets/offline-conversion-sync-gclid.sql": {
+      "sha256": "7b754ca49a1fa6d0171217893934e0c573612cecf4cb591fd2b85c0ac24a4a35",
+      "size_bytes": 856,
+      "kind": "assets"
+    },
+    "skills/demand-gen/google-ads-playbook/assets/ppc-scenario-inputs.json": {
+      "sha256": "6b80ba56eb701bc2322c3169950151ae40e72c5e46286fedb029ed31e788fe18",
+      "size_bytes": 157,
+      "kind": "assets"
+    },
+    "skills/demand-gen/google-ads-playbook/assets/search-terms-negative-audit.csv": {
+      "sha256": "b4b3bd4cce9679ea2eb7862ac8fa7b8268d3175f1438a2c5b7f89edb03871f20",
+      "size_bytes": 1013,
+      "kind": "assets"
+    },
+    "skills/demand-gen/google-ads-playbook/references/framework-notes.md": {
+      "sha256": "484f5b71aef6a0cfbbb34c76442eff64a87094264767d88fe7b64f0567401f04",
+      "size_bytes": 4167,
+      "kind": "references"
+    },
+    "skills/demand-gen/google-ads-playbook/scripts/check-output.py": {
+      "sha256": "11c0ed148e2ae86c6678c9cfc33c69ddfabf41b98458f9a6a9b9e7c294be729e",
+      "size_bytes": 6876,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/google-ads-playbook/scripts/fixtures/fail-domain-rule.md": {
+      "sha256": "2598b118f99a700530a27bdc97624da08532043712ad1544c6ddfcdae53c8b7f",
+      "size_bytes": 1761,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/google-ads-playbook/scripts/fixtures/fail-math-or-schema.md": {
+      "sha256": "3b02b4a9bd8210bdbe0524e3a9a8988287dfb34c0483e81d735e7e42bce4815a",
+      "size_bytes": 1757,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/google-ads-playbook/scripts/fixtures/fail-missing-section.md": {
+      "sha256": "0ec3a501b7dd9d316961a88dff689f2d8575aea641df2f91d2d6d6a539ff58ca",
+      "size_bytes": 1634,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/google-ads-playbook/scripts/fixtures/fail-placeholders.md": {
+      "sha256": "a1a306edbc861a4b36f6054adfedb9d186fb612bb6361ee2d2447507c37ac8c1",
+      "size_bytes": 1666,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/google-ads-playbook/scripts/fixtures/pass-example.md": {
+      "sha256": "1766e17d9a78724a6f18567d10d104f59880a2d64ccd5e113f6d97e8938d472d",
+      "size_bytes": 3961,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/google-ads-playbook/scripts/ppc-forecast.py": {
+      "sha256": "3956c619a0acb263880ffe6bfefddba2c868e2a2e3422d604c5cf239f59c157e",
+      "size_bytes": 6944,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/google-ads-playbook/templates/output-template.md": {
+      "sha256": "68dab0a0d7b910d76f16b9d7896eb6c7810193622f6c89e86a090828a961f7a7",
+      "size_bytes": 3466,
+      "kind": "templates"
+    },
     "skills/demand-gen/lead-magnets/SKILL.md": {
       "sha256": "81e23b150d22471703ff74d6f889fda142dff46ea189aca9864adeb01f2955d9",
       "size_bytes": 10808,
       "kind": "entrypoints"
     },
     "skills/demand-gen/lead-magnets/references/framework-notes.md": {
-      "sha256": "ca155e1ff7b2a512c49f2fd95c02c6159fb56e5a4851e641283623832118a43c",
-      "size_bytes": 2565,
+      "sha256": "e4bb6ffe8027a771da9cf41e4208dbe21d15553b23db1bf00d387d1f90d47dfa",
+      "size_bytes": 2749,
       "kind": "references"
     },
     "skills/demand-gen/lead-magnets/scripts/check-output.py": {
@@ -3856,14 +4166,89 @@
       "size_bytes": 2185,
       "kind": "templates"
     },
+    "skills/demand-gen/linkedin-ads-playbook/SKILL.md": {
+      "sha256": "4f50383c7d98748bb31eaa01f25681d8a0d61eb8289a1c542a92d853c358c0fa",
+      "size_bytes": 8339,
+      "kind": "entrypoints"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/assets/linkedin-ads-audit-35.csv": {
+      "sha256": "da97d6a0829fc050d06e6d86128a3485866e38e7afec5cafa194f0decbcf7c9b",
+      "size_bytes": 2929,
+      "kind": "assets"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/assets/linkedin-campaign-architecture.json": {
+      "sha256": "d007376cb88008ce920e33e05d85fbf7563a70861196413158d0bc6e7ba5d9e6",
+      "size_bytes": 777,
+      "kind": "assets"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/assets/linkedin-conversion-spec.json": {
+      "sha256": "a3eb89f3e87550fde44e8141f15e30f00c8b58f88b396283e2880cb88a72108e",
+      "size_bytes": 712,
+      "kind": "assets"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/assets/naming-convention.yaml": {
+      "sha256": "13889be9cf7fab70cdd8096ce83f9a1071a34f99f7ea32db8b906ded4de707fa",
+      "size_bytes": 473,
+      "kind": "assets"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/assets/offline-conversion-sync-li.sql": {
+      "sha256": "44ac30659100c45e53b0186bffc74539d5da96431acc9bb4fdee253745093225",
+      "size_bytes": 1025,
+      "kind": "assets"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/references/framework-notes.md": {
+      "sha256": "7dd50692db60d163a1dff4aea1fcdf113af0a64ff49224d09ad35993787a677b",
+      "size_bytes": 3219,
+      "kind": "references"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/scripts/check-output.py": {
+      "sha256": "e3f61126c14a45e430981f52317664add8b6771ce4e6f557f0c49aa8434441b5",
+      "size_bytes": 5003,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/scripts/fixtures/fail-domain-rule.md": {
+      "sha256": "2104e37f89f40f36297b4de1239ab0f39619ed02c134ef0f9010c92df3bf307b",
+      "size_bytes": 1257,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/scripts/fixtures/fail-math-or-schema.md": {
+      "sha256": "341c137597efdcb7cb4bb0591a295650f161969939d23691111b67215e98eb8f",
+      "size_bytes": 1252,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/scripts/fixtures/fail-missing-section.md": {
+      "sha256": "75dcd143d307ac64b77907a9d056158b86cbc9e3700a5a3eaf624afa582eb076",
+      "size_bytes": 1098,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/scripts/fixtures/fail-placeholders.md": {
+      "sha256": "47e7af2fbb48f187d9b27fc1df582c27604e09b78830158bec669811faec6b08",
+      "size_bytes": 1246,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/scripts/fixtures/pass-example.md": {
+      "sha256": "4fd764dc0ba5abd3a60105cee197bdeb8303249e034d6c546f8961792f8504ff",
+      "size_bytes": 3116,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/scripts/linkedin-ads-audit.py": {
+      "sha256": "d8d4771f8798ef5b95ac757e64a9f4403e707a055b4f55622317e82697de75c1",
+      "size_bytes": 6266,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/linkedin-ads-playbook/templates/output-template.md": {
+      "sha256": "72d8eef33eef6b7b9782f8b1e8c074a8271c0f8e45c5818cf41e8346afa4f92a",
+      "size_bytes": 2699,
+      "kind": "templates"
+    },
     "skills/demand-gen/marketing-strategy/SKILL.md": {
       "sha256": "3aa9530dcf4aca237e37bc9792e919bfd8345486038a36f28b27490abd8508f9",
       "size_bytes": 7627,
       "kind": "entrypoints"
     },
     "skills/demand-gen/marketing-strategy/references/framework-notes.md": {
-      "sha256": "099678282d9dce2cef6d499b3408c69a9ae713c5da59bbb1437f379409306284",
-      "size_bytes": 2405,
+      "sha256": "cfe156feb4f3e8c75c3c9d58208e9129713c1cefc19c3f3ca1558bf5b6241ea5",
+      "size_bytes": 3124,
       "kind": "references"
     },
     "skills/demand-gen/marketing-strategy/scripts/check-output.py": {
@@ -3876,30 +4261,145 @@
       "size_bytes": 2138,
       "kind": "templates"
     },
-    "skills/demand-gen/paid-advertising/SKILL.md": {
-      "sha256": "db1953a25d70467e2069205cf1b82c009166a33cec7f770a9daabf987f365306",
-      "size_bytes": 8219,
+    "skills/demand-gen/meta-b2b-ads-playbook/SKILL.md": {
+      "sha256": "d8cb10c14e056983fa37aebafbb585597871eda3fb51d390af416b2828833430",
+      "size_bytes": 8253,
       "kind": "entrypoints"
     },
+    "skills/demand-gen/meta-b2b-ads-playbook/assets/lead-form-qualification-rubric.csv": {
+      "sha256": "cb242597c7d0cea43ce7985540c17ca7407e042903a1d5616b6c29b5454aba3c",
+      "size_bytes": 625,
+      "kind": "assets"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/assets/meta-abo-cbo-roadmap.csv": {
+      "sha256": "6f70f3346fb31513a1d396a1381be9724c16df4015fcf7ca57d6afcefe99d558",
+      "size_bytes": 775,
+      "kind": "assets"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/assets/meta-capi-event-spec.json": {
+      "sha256": "e6fa44d1cd7246029e61340ad97de309fa55dbdbf4bef56f34b84b2355e45f60",
+      "size_bytes": 915,
+      "kind": "assets"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/assets/naming-convention.yaml": {
+      "sha256": "2da20b99329f7aa98068231febf964a7b3b439d7cdcb4c43aff54261781b54c9",
+      "size_bytes": 475,
+      "kind": "assets"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/assets/offline-conversion-sync-meta.sql": {
+      "sha256": "bad568cfc36fb205d95bb19049e51ca0c88e25b661cc0215cb8a7cfee4ecda0c",
+      "size_bytes": 968,
+      "kind": "assets"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/references/framework-notes.md": {
+      "sha256": "60404a69580d0be5a1fed11986e5210216839a71288936c58c5c79fa7b792c25",
+      "size_bytes": 2988,
+      "kind": "references"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/scripts/check-output.py": {
+      "sha256": "05967c129a3734a0fb563d4f1db1243a4a32e7c5bb3e7fc5f5dab7558b834d2a",
+      "size_bytes": 6195,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/scripts/fixtures/fail-domain-rule.md": {
+      "sha256": "b95b12ba44c4c1c3370cceb14d69560c92ef2d39e628ee05d6561fdeb05a5ce1",
+      "size_bytes": 1225,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/scripts/fixtures/fail-math-or-schema.md": {
+      "sha256": "0525499d94c20e36598c981e45c818760e0ba884799f202d99a2626919cceb98",
+      "size_bytes": 1216,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/scripts/fixtures/fail-missing-section.md": {
+      "sha256": "d742f8a77960bacf135e16b00f76fffb83f6571061f20b8e89d13686c676cbcc",
+      "size_bytes": 1093,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/scripts/fixtures/fail-placeholders.md": {
+      "sha256": "e66d6abf5c70e65323465bdc07d5f1f8300bdbac4edfcf32d2f4978981bc09a1",
+      "size_bytes": 1218,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/scripts/fixtures/pass-example.md": {
+      "sha256": "926fc350a8402c33f2fa5787d9a0cdd61acfd3002a323f09608fcbcfb1ed5f84",
+      "size_bytes": 3311,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/scripts/meta-roas-capi-check.py": {
+      "sha256": "e3e405b2e1c52284f2b16ac537025d657216c93c7a8fcfbb4c70ba9886362916",
+      "size_bytes": 6039,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/meta-b2b-ads-playbook/templates/output-template.md": {
+      "sha256": "3759209d76d0d16a02c08507f65f1818d03c0430ddc3274970e7131904d00f95",
+      "size_bytes": 2892,
+      "kind": "templates"
+    },
+    "skills/demand-gen/paid-advertising/SKILL.md": {
+      "sha256": "a9f2685e26fe1dd4e511a5713a0c97f92554e470d8da2696d2a407d7872ff234",
+      "size_bytes": 8169,
+      "kind": "entrypoints"
+    },
+    "skills/demand-gen/paid-advertising/assets/channel-budget-scenarios.csv": {
+      "sha256": "c455e3ca926042b29975d42dd02b015a9eabbc0a4c20e700ed266d87e2a2dfb1",
+      "size_bytes": 215,
+      "kind": "assets"
+    },
     "skills/demand-gen/paid-advertising/references/framework-notes.md": {
-      "sha256": "315d30f9739c5a1c9a686d28eac8aac8fa244db12ddf6a22957a1967d9511751",
-      "size_bytes": 2667,
+      "sha256": "00d0dfee0ed36090b18042f103e363123d8b5dd3b7de0d463a732135bb467538",
+      "size_bytes": 3413,
       "kind": "references"
     },
     "skills/demand-gen/paid-advertising/scripts/check-output.py": {
-      "sha256": "f206066bbdf6d79804d381df0dfb96ebcc362b05159ca2578e6d9be0aa476533",
-      "size_bytes": 3796,
+      "sha256": "fe45668654148fef81a2dce68096c03271ecc2f9df73880fa05f6812e3e90f1a",
+      "size_bytes": 5840,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/paid-advertising/scripts/fixtures/fail-domain-rule.md": {
+      "sha256": "e478457dcd3dbf8d57d363a39d8e84bae437071e1399be8270c974930a3458cc",
+      "size_bytes": 1547,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/paid-advertising/scripts/fixtures/fail-math-or-schema.md": {
+      "sha256": "1e804b948f45e3c0b58883171885e45a3095c5b47646b4745fabb3d7ee2b25cb",
+      "size_bytes": 1470,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/paid-advertising/scripts/fixtures/fail-missing-section.md": {
+      "sha256": "c8bdda07acc183926f6943e41bc9a6f95c15431ae31d1164d77899f3f7185d19",
+      "size_bytes": 1353,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/paid-advertising/scripts/fixtures/fail-placeholders.md": {
+      "sha256": "6ec0ac574dc4e4bab2a3e8058322025f52057c509e3149d83fdbe65e47ef0246",
+      "size_bytes": 1470,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/paid-advertising/scripts/fixtures/pass-example.md": {
+      "sha256": "bf2d5bfa83254f1692ef7f05e94bed7aba629e13422a83c04b56fd298b3851e7",
+      "size_bytes": 2855,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/paid-advertising/scripts/paid-media-roas-scenarios.py": {
+      "sha256": "c71a0051243ccebb9f34b0f1f35615c5f57c41c963db961407927284a115c285",
+      "size_bytes": 5899,
       "kind": "scripts"
     },
     "skills/demand-gen/paid-advertising/templates/output-template.md": {
-      "sha256": "9941e794be1c378ee2e0a396bb1d0f84f317b33b3405a91259f92e36879ddb1a",
-      "size_bytes": 958,
+      "sha256": "f7f7e12088d635c2b20bb70d61021b58d4b60672c6c16dd2c9493d35f9319b40",
+      "size_bytes": 2441,
       "kind": "templates"
     },
     "skills/demand-gen/paid-social-strategy/SKILL.md": {
-      "sha256": "b19fc2ebe617a4955dc4a3c6a13390f11e66025c2598acb56c219aaf2866b2a0",
-      "size_bytes": 7837,
+      "sha256": "a67e08458f360c07d44fb6aac8bc3aaf2e4354654c97d24c93a9c4e684d27175",
+      "size_bytes": 8077,
       "kind": "entrypoints"
+    },
+    "skills/demand-gen/paid-social-strategy/assets/retargeting-pool-matrix.csv": {
+      "sha256": "109e34cddb5317c3f221d06b243b4c9a262d1d489bef95084b347bdd827a3d16",
+      "size_bytes": 478,
+      "kind": "assets"
     },
     "skills/demand-gen/paid-social-strategy/references/chris-walker-mental-models.md": {
       "sha256": "3d95b72af8461afdec90ba68e623b6e2f9e2cb75e6a2e5edd09c96ab391f212e",
@@ -3907,13 +4407,18 @@
       "kind": "references"
     },
     "skills/demand-gen/paid-social-strategy/references/framework-notes.md": {
-      "sha256": "df17fcf5883e12bce19d9ef2bfc14495bee581d6dcfee01bb85a20667189310f",
-      "size_bytes": 2539,
+      "sha256": "5206acaf4f0f3b79edd80b6b95fa45b43a82a9483206cf55c021dd338838f6a8",
+      "size_bytes": 5297,
       "kind": "references"
     },
     "skills/demand-gen/paid-social-strategy/scripts/check-output.py": {
       "sha256": "2dfa2d9d2b44be033db0f30229c65f0dad49169503c60746d7a1fb655945d463",
       "size_bytes": 3821,
+      "kind": "scripts"
+    },
+    "skills/demand-gen/paid-social-strategy/scripts/retargeting-window-planner.py": {
+      "sha256": "affd557dfbf19ebe7b4459dae40c900e3018c84a51e1116b16eb52d0cbf6f416",
+      "size_bytes": 5667,
       "kind": "scripts"
     },
     "skills/demand-gen/paid-social-strategy/templates/output-template.md": {
@@ -3982,8 +4487,8 @@
       "kind": "entrypoints"
     },
     "skills/design/battlecard-builder/references/framework-notes.md": {
-      "sha256": "c42e34c284aab0fa60e4e1f5e43eeeac52909980b8ff386f717b7fed9557855a",
-      "size_bytes": 2760,
+      "sha256": "c48b46d57965a6a770713bf384f400e80500354e1fa2c2501ceb44a471634eca",
+      "size_bytes": 2906,
       "kind": "references"
     },
     "skills/design/battlecard-builder/scripts/check-output.py": {
@@ -4002,8 +4507,8 @@
       "kind": "entrypoints"
     },
     "skills/design/brand-kit/references/framework-notes.md": {
-      "sha256": "68f901b1c4b214ea5b3da277a51123ca4c678d415d5b9c632eeab426c29f6d8b",
-      "size_bytes": 2315,
+      "sha256": "e721e01065f0c6bf806e3996ebdf8bd47780e9f9d95933e089e4d651534034e4",
+      "size_bytes": 2848,
       "kind": "references"
     },
     "skills/design/brand-kit/scripts/check-output.py": {
@@ -4022,8 +4527,8 @@
       "kind": "entrypoints"
     },
     "skills/design/case-study-builder/references/framework-notes.md": {
-      "sha256": "c8dfba50ae12ff0a70d29c83db747493720487abe74a16b68923a2e481de2362",
-      "size_bytes": 2387,
+      "sha256": "a6a3a10b757030a344fadde2f636be011494c8cf98a9edbedd78214e7391046f",
+      "size_bytes": 2985,
       "kind": "references"
     },
     "skills/design/case-study-builder/scripts/check-output.py": {
@@ -4042,8 +4547,8 @@
       "kind": "entrypoints"
     },
     "skills/design/design-system-gtm/references/framework-notes.md": {
-      "sha256": "cb832c851550203a54a7c2eb4db119761334bf2785a613c47e12d6f66cabf2b8",
-      "size_bytes": 3045,
+      "sha256": "b5c5cb6d1bd511e815b3c5ac20a99bc0766fe3758494a285b8d87ac5a6a04b70",
+      "size_bytes": 2990,
       "kind": "references"
     },
     "skills/design/design-system-gtm/scripts/check-output.py": {
@@ -4062,8 +4567,8 @@
       "kind": "entrypoints"
     },
     "skills/design/one-pager-builder/references/framework-notes.md": {
-      "sha256": "b76bde50bca9fb32bb26d380c4cc34d832d1353c4ca817356ca483aacb7213fd",
-      "size_bytes": 2722,
+      "sha256": "51df2f13904ba4b4a774467b623d5042f74b07121a99010069c65f15e1ab32d9",
+      "size_bytes": 2905,
       "kind": "references"
     },
     "skills/design/one-pager-builder/scripts/check-output.py": {
@@ -4082,8 +4587,8 @@
       "kind": "entrypoints"
     },
     "skills/design/pitch-deck-builder/references/framework-notes.md": {
-      "sha256": "5dca8921dc78874e78c9bff1d1c2438939b6362f5c3da4f5eb5ec559ef2af34c",
-      "size_bytes": 2778,
+      "sha256": "497c645cf66726ce3f24fd9a05a1734192d188b6431b749e2c74a6297d8c5bae",
+      "size_bytes": 2053,
       "kind": "references"
     },
     "skills/design/pitch-deck-builder/scripts/check-output.py": {
@@ -4097,18 +4602,53 @@
       "kind": "templates"
     },
     "skills/design/roi-calculator/SKILL.md": {
-      "sha256": "86fda4076fc9b1b93a5f1a1a02d7677a29c4fa9f27b05f78e6e14c10dbafaec1",
-      "size_bytes": 11629,
+      "sha256": "2d6e3573ca29fcc6b0442f37de17a7e327dc8b60caa5adf2a86e60cff1da42ef",
+      "size_bytes": 12161,
       "kind": "entrypoints"
     },
+    "skills/design/roi-calculator/assets/roi-scenario-inputs.json": {
+      "sha256": "c6f41b708c76456297d0404b535dcc9ae3e89d25213d68328786e7e4d7c3a65f",
+      "size_bytes": 502,
+      "kind": "assets"
+    },
     "skills/design/roi-calculator/references/framework-notes.md": {
-      "sha256": "778687cc6db4842acb17556dd6a2951e127109ba7620b92830ac2f8120b1831e",
-      "size_bytes": 2772,
+      "sha256": "af62fa452bff4e5f1f3bcd845cd41e866dcc90f52235cb30ccb084baed94929c",
+      "size_bytes": 2942,
       "kind": "references"
     },
     "skills/design/roi-calculator/scripts/check-output.py": {
-      "sha256": "73cf57785aec69ece61dbd716f6f10650307edaf79a34b8991dffe06a39eeb68",
-      "size_bytes": 3790,
+      "sha256": "aee9007a25033a1f0822c816faae7d9a8e41e3ac36ff61843cbb1a51088f9c6a",
+      "size_bytes": 4695,
+      "kind": "scripts"
+    },
+    "skills/design/roi-calculator/scripts/fixtures/fail-hollow-skeleton.md": {
+      "sha256": "288fac1089a210694a18ce2fb3fa3466fabf7b56efdb2c3b73839f8bc2f26aeb",
+      "size_bytes": 129,
+      "kind": "scripts"
+    },
+    "skills/design/roi-calculator/scripts/fixtures/fail-missing-sections.md": {
+      "sha256": "6498cb13582cbdd03c0cebffd3d46667e0f7ce989eea6c92e55a6ff9d943cf27",
+      "size_bytes": 406,
+      "kind": "scripts"
+    },
+    "skills/design/roi-calculator/scripts/fixtures/fail-missing-sources.md": {
+      "sha256": "cf505d32e52bdb063dd38e87a939fa2f361d237764558f56127818f1afab4db5",
+      "size_bytes": 601,
+      "kind": "scripts"
+    },
+    "skills/design/roi-calculator/scripts/fixtures/fail-single-scenario-only.md": {
+      "sha256": "0c171d49d0f61098f1aad08dcdbef792d6b49b8e58c038d4192006e29d113c36",
+      "size_bytes": 831,
+      "kind": "scripts"
+    },
+    "skills/design/roi-calculator/scripts/fixtures/pass-example.md": {
+      "sha256": "2ac76e1b3238d9166d620fa3b9311de6da3d938bc1d3bff638f77f1b93cd5a35",
+      "size_bytes": 2227,
+      "kind": "scripts"
+    },
+    "skills/design/roi-calculator/scripts/roi-scenario-engine.py": {
+      "sha256": "60e8a7ac9e11d56118be19a1a952b2170eeaea1f9e2f7e13107dd75d6fec0025",
+      "size_bytes": 5388,
       "kind": "scripts"
     },
     "skills/design/roi-calculator/templates/output-template.md": {
@@ -4122,8 +4662,8 @@
       "kind": "entrypoints"
     },
     "skills/design/ui-ux-gtm/references/framework-notes.md": {
-      "sha256": "cfa0c4d25fc65bbad5c122819357110d7b2f1c8922a064bc859b0641b8b6f007",
-      "size_bytes": 2885,
+      "sha256": "edce8a5cf708c1c61446359925e3143f52f387f501875e09e90c7a3225cba36b",
+      "size_bytes": 2064,
       "kind": "references"
     },
     "skills/design/ui-ux-gtm/scripts/check-output.py": {
@@ -4142,8 +4682,8 @@
       "kind": "entrypoints"
     },
     "skills/events/conference-strategy/references/framework-notes.md": {
-      "sha256": "9c90a012576fee5edb95ec9c52c370fa3141066c0f960addfc0eb5c6bad5df14",
-      "size_bytes": 2859,
+      "sha256": "18ca5019b2d8a716cbc57800c249b720f151cda24c9c9aa5a543e39143a75d7d",
+      "size_bytes": 3011,
       "kind": "references"
     },
     "skills/events/conference-strategy/scripts/check-output.py": {
@@ -4162,8 +4702,8 @@
       "kind": "entrypoints"
     },
     "skills/events/event-driven-outreach/references/framework-notes.md": {
-      "sha256": "ff53c3c23c856248956e1ecb33789930939a37681617cae9bca17cc75e437c8a",
-      "size_bytes": 2510,
+      "sha256": "c691a316a71f987cf31f54ec7951161ea56da40133319a735e653a2053645ff7",
+      "size_bytes": 2867,
       "kind": "references"
     },
     "skills/events/event-driven-outreach/scripts/check-output.py": {
@@ -4182,8 +4722,8 @@
       "kind": "entrypoints"
     },
     "skills/events/events-planning/references/framework-notes.md": {
-      "sha256": "3361dc8ca2ac4eb94033dcf7d44ce83e148fda4752674f1127a553da2868af08",
-      "size_bytes": 2360,
+      "sha256": "c03db5d8dcf0e873341172ff38137e4e3f8e3149137947fc3ce8dbcc0fe69e17",
+      "size_bytes": 2740,
       "kind": "references"
     },
     "skills/events/events-planning/scripts/check-output.py": {
@@ -4202,8 +4742,8 @@
       "kind": "entrypoints"
     },
     "skills/events/field-marketing/references/framework-notes.md": {
-      "sha256": "5d39354e5e80a3982222d6a2a09e310a77816f0e64c0c9e56203ae10d8ce9708",
-      "size_bytes": 2413,
+      "sha256": "b272b94276b67d0fc846c240066ab2b291c750f66ebfa096ccd928af61faddcf",
+      "size_bytes": 2786,
       "kind": "references"
     },
     "skills/events/field-marketing/scripts/check-output.py": {
@@ -4297,9 +4837,24 @@
       "kind": "templates"
     },
     "skills/foundation/icp-scoring/SKILL.md": {
-      "sha256": "de562d8cdc3b4f42c43197106278b97e0cd1c47c6ebfb66301ba05c01f52cfa8",
-      "size_bytes": 18096,
+      "sha256": "2a22bbafb5d0b5b37139542ddebc5133890902f31b30adc6c7adf7990ef11530",
+      "size_bytes": 18772,
       "kind": "entrypoints"
+    },
+    "skills/foundation/icp-scoring/assets/account-scoring-input.csv": {
+      "sha256": "e6155beb333b1738e2707ff89a4b6b73eaa1957e8b464f5bbc608e298e556608",
+      "size_bytes": 454,
+      "kind": "assets"
+    },
+    "skills/foundation/icp-scoring/assets/icp-scoring-weights.csv": {
+      "sha256": "e3d0b199ad564570b8368fd4be4d9730c1862a868f905ed6775e76692650ef04",
+      "size_bytes": 467,
+      "kind": "assets"
+    },
+    "skills/foundation/icp-scoring/assets/icp-weights.example.json": {
+      "sha256": "4d48f1e0333846d400badd42156a42c5da0f70069d87002bcff37c0b8b9c52d3",
+      "size_bytes": 390,
+      "kind": "assets"
     },
     "skills/foundation/icp-scoring/references/framework-notes.md": {
       "sha256": "4d3728c0cac10d38c709e16fba90f9d61573b8a6fa1700df1861d21ac8b3215f",
@@ -4307,8 +4862,38 @@
       "kind": "references"
     },
     "skills/foundation/icp-scoring/scripts/check-output.py": {
-      "sha256": "c1c0a187f430cb1e6ae879a86d737b532c1840d41a65c20fd64e8f1d44f42d78",
-      "size_bytes": 833,
+      "sha256": "52f9eadd64319e4cddff0cab86c729ab186081555136b118a4b59482f050bb81",
+      "size_bytes": 3105,
+      "kind": "scripts"
+    },
+    "skills/foundation/icp-scoring/scripts/fixtures/fail-missing-dimension.md": {
+      "sha256": "ccbca05a680d5ba04e826c9d76c03b5680810f7a9bb58efb8c87e985d7b51c23",
+      "size_bytes": 841,
+      "kind": "scripts"
+    },
+    "skills/foundation/icp-scoring/scripts/fixtures/fail-no-buying-committee.md": {
+      "sha256": "8b9992519c2b2e58efd1fe565d8a75a230f98688c096218eb48cde86edde5ef7",
+      "size_bytes": 731,
+      "kind": "scripts"
+    },
+    "skills/foundation/icp-scoring/scripts/fixtures/fail-no-negative-personas.md": {
+      "sha256": "41716d6551f6283a9fb5db91b383520e973259b5491c905cb54938a69e35663a",
+      "size_bytes": 700,
+      "kind": "scripts"
+    },
+    "skills/foundation/icp-scoring/scripts/fixtures/fail-weights-not-100.md": {
+      "sha256": "e205a2f0ea165c22fcc35275a6c753fc3bc68a6531c4c005c94370a6c7122aa3",
+      "size_bytes": 879,
+      "kind": "scripts"
+    },
+    "skills/foundation/icp-scoring/scripts/fixtures/pass-example.md": {
+      "sha256": "8bd09b5e7cd40ac568b029bbd452f12a13a6e965506472a8af8c3a8ec513c738",
+      "size_bytes": 2109,
+      "kind": "scripts"
+    },
+    "skills/foundation/icp-scoring/scripts/icp-account-scorer.py": {
+      "sha256": "68fc84c85a8dbf79aeabca34495c47ae96856590cf6ce3d1f3223e89215ad513",
+      "size_bytes": 6062,
       "kind": "scripts"
     },
     "skills/foundation/icp-scoring/templates/output-template.md": {
@@ -4322,8 +4907,8 @@
       "kind": "entrypoints"
     },
     "skills/foundation/icp-targeting-tiers/references/framework-notes.md": {
-      "sha256": "a9adb2ecf4cb737ae66db5797c6aa7cc3740e897ca549ea9258c813efffa4225",
-      "size_bytes": 2871,
+      "sha256": "7171533bb16e5ad4fe111e2840dc7d4fc60369f2f6b417e615acfdcfa87fa21c",
+      "size_bytes": 2602,
       "kind": "references"
     },
     "skills/foundation/icp-targeting-tiers/references/icp-tiering-cheatsheet.md": {
@@ -4422,8 +5007,8 @@
       "kind": "templates"
     },
     "skills/foundation/using-gtm-skills/SKILL.md": {
-      "sha256": "398f86c0bad608fd8ace42ddd6c6f4e1480775a5798b35117844bf249a98dc35",
-      "size_bytes": 8110,
+      "sha256": "917123a9ed2e216cc7e8041902d01e0d84a1b0e8177822acb916aff0b15ab99b",
+      "size_bytes": 8184,
       "kind": "entrypoints"
     },
     "skills/foundation/using-gtm-skills/references/complete-usage-guide.md": {
@@ -4432,8 +5017,8 @@
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/references/experts.md": {
-      "sha256": "30a4517206f50f16202a2c554f6046b5370c7787895550f05403cf1a698024c5",
-      "size_bytes": 177501,
+      "sha256": "c2281c487971647277f59454fcf191d26856e64ee0065fb2ca33501641232d31",
+      "size_bytes": 179402,
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/references/framework-notes.md": {
@@ -4447,13 +5032,13 @@
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/references/pitfalls-index.md": {
-      "sha256": "32bc6bf94534368158ab301b957756aadf76d92cf9fdae8a0a42636556d2bf62",
-      "size_bytes": 231556,
+      "sha256": "87a3a3536426b539fc2abf50ddb860942a60a1ab06bddd0378ba34879a61ee52",
+      "size_bytes": 237426,
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/references/skill-index-master.md": {
-      "sha256": "07e4a3972e01ea9017adaa03cec6abd68afc23d4b86f789c994a0ce2ae8fb981",
-      "size_bytes": 35587,
+      "sha256": "94fc9d4e58fd27bc5cc2238a4de63b83087db05b86e8c6c068bcc43653998f78",
+      "size_bytes": 36806,
       "kind": "references"
     },
     "skills/foundation/using-gtm-skills/scripts/check-output.py": {
@@ -4512,8 +5097,8 @@
       "kind": "entrypoints"
     },
     "skills/founder-led/building-saas/references/framework-notes.md": {
-      "sha256": "a7f0cc08d0c88bc06b744dedb935b47d627c52a17ca0f1e79b50cfea50888d07",
-      "size_bytes": 2160,
+      "sha256": "f810748339217c3c8d683c7c0ab630b5b682d70228a8265c63c0d3135f682c14",
+      "size_bytes": 2656,
       "kind": "references"
     },
     "skills/founder-led/building-saas/scripts/check-output.py": {
@@ -4612,8 +5197,8 @@
       "kind": "templates"
     },
     "skills/founder-led/engineer-to-founder/SKILL.md": {
-      "sha256": "26ff97f582d6bdeac2b49afc0730b1fb28da89cfd395a3ffa8ee7a685e00647c",
-      "size_bytes": 17276,
+      "sha256": "22598ed3ebfccafeb5df16066d0b4dd1fa7ecfa800f3284eebb7d720d74db445",
+      "size_bytes": 17350,
       "kind": "entrypoints"
     },
     "skills/founder-led/engineer-to-founder/references/framework-notes.md": {
@@ -4657,8 +5242,8 @@
       "kind": "templates"
     },
     "skills/founder-led/exiting-company/SKILL.md": {
-      "sha256": "49dc59b1b59ad2c1c88db08dda26c57a86a77f39b75c7ca41c0c84bb0c01e1c9",
-      "size_bytes": 10170,
+      "sha256": "84259b4ea9905dbdf4e0ade55ff80bc1047e28fac19b4d83e0e1f1feeacb6c2c",
+      "size_bytes": 10230,
       "kind": "entrypoints"
     },
     "skills/founder-led/exiting-company/references/benchmark-reconciliation.md": {
@@ -4677,8 +5262,8 @@
       "kind": "references"
     },
     "skills/founder-led/exiting-company/references/experts.md": {
-      "sha256": "dc3a81d75447c6da61b015b687ab7c50d5b626f9180d85dadd965a63c287cfb3",
-      "size_bytes": 177451,
+      "sha256": "98b99d002a87486634370f63a5fe53348250ec59f0ceb412ff62ba5305613c1f",
+      "size_bytes": 179352,
       "kind": "references"
     },
     "skills/founder-led/exiting-company/references/framework-notes.md": {
@@ -4722,8 +5307,8 @@
       "kind": "templates"
     },
     "skills/founder-led/financial-modeling/SKILL.md": {
-      "sha256": "b8da53ef9f993a11271edc3346c02c08951ae78b6073388c78b8b6a52b694c31",
-      "size_bytes": 19845,
+      "sha256": "e78314a018f57a0ccaf7e575fa10c0786b85e33a07a99cbdfacb38d3b25fc9a4",
+      "size_bytes": 20000,
       "kind": "entrypoints"
     },
     "skills/founder-led/financial-modeling/references/benchmark-reconciliation.md": {
@@ -4802,8 +5387,8 @@
       "kind": "templates"
     },
     "skills/founder-led/founder-brand/SKILL.md": {
-      "sha256": "a150b09c4d2aa9362d0427051cc773fcfaf19d5bdcf620df9a25064d9ea884b0",
-      "size_bytes": 9153,
+      "sha256": "d0c7627f5838a8495c43fe7b8247862e2e7e34aa1728b2a1815b9eef8e24af34",
+      "size_bytes": 9232,
       "kind": "entrypoints"
     },
     "skills/founder-led/founder-brand/references/adam-robinson-founder-brand.md": {
@@ -4812,8 +5397,8 @@
       "kind": "references"
     },
     "skills/founder-led/founder-brand/references/framework-notes.md": {
-      "sha256": "23644adb163cf8bc65c0a0be85f37a81ade9fee761f47415b890054108806aa7",
-      "size_bytes": 3273,
+      "sha256": "03ed8865196fa574bc5fa2ca4fb6f3136145c1659954587948ad8329c62794a3",
+      "size_bytes": 2845,
       "kind": "references"
     },
     "skills/founder-led/founder-brand/references/jessie-lizak-linkedin-live.md": {
@@ -4857,8 +5442,8 @@
       "kind": "references"
     },
     "skills/founder-led/founder-comp-playbook/references/framework-notes.md": {
-      "sha256": "b2b2e58287fe6314e9cae1a4093c04ec017cb3b758154efe9b508a8ce9cf4c00",
-      "size_bytes": 3540,
+      "sha256": "543ee39d87a7ddb3ed3fa6b5748376f4532df5a28848cd272fcdb3b5d8f7053e",
+      "size_bytes": 2657,
       "kind": "references"
     },
     "skills/founder-led/founder-comp-playbook/references/gtm-compensation-strategy.md": {
@@ -4887,8 +5472,8 @@
       "kind": "templates"
     },
     "skills/founder-led/founder-sales/SKILL.md": {
-      "sha256": "d9fe970e4ae1d9ac0c49083ffd7715f024c1ab5f13f9799414f1db2a8c4f0233",
-      "size_bytes": 13058,
+      "sha256": "aea98dc30281c79c7eadf236d0afc846e234688bc6e1c890f9d83ed8eb75281c",
+      "size_bytes": 13145,
       "kind": "entrypoints"
     },
     "skills/founder-led/founder-sales/references/anthony-iannarino-sales-discipline.md": {
@@ -4927,8 +5512,8 @@
       "kind": "references"
     },
     "skills/founder-led/fundraising-strategy/references/framework-notes.md": {
-      "sha256": "0e3166a1058349e3c1e909331950dc0bb3c8d82e1ee6531b61058d92db3f644c",
-      "size_bytes": 3683,
+      "sha256": "3477d3c94dcdbd4ec27a9e41a91cbf610c746116746761f91bba99df18a6fb67",
+      "size_bytes": 2751,
       "kind": "references"
     },
     "skills/founder-led/fundraising-strategy/references/gtm-budget-playbook.md": {
@@ -4987,8 +5572,8 @@
       "kind": "entrypoints"
     },
     "skills/founder-led/hiring-contractors/references/framework-notes.md": {
-      "sha256": "afee744418e1c235cb01286da5f36923db83877f74275f205746a0e432d22755",
-      "size_bytes": 2671,
+      "sha256": "b1f725e960eaff10792f0e8a3f4376d4926ea649beed462ddd5a879a5f18650a",
+      "size_bytes": 3140,
       "kind": "references"
     },
     "skills/founder-led/hiring-contractors/scripts/check-output.py": {
@@ -5012,8 +5597,8 @@
       "kind": "references"
     },
     "skills/founder-led/investor-updates/references/framework-notes.md": {
-      "sha256": "99fffe302e4193cfc7936a1f3b6765d23d4e16b2296eae120492980d8310c0c6",
-      "size_bytes": 2601,
+      "sha256": "f1c75a0bd3f8115ec80c0cf51948cf2a36e6be9d1a443fee871ebce73125ce99",
+      "size_bytes": 2563,
       "kind": "references"
     },
     "skills/founder-led/investor-updates/references/saas-pr-crisis-experts.md": {
@@ -5052,9 +5637,14 @@
       "kind": "templates"
     },
     "skills/founder-led/saas-metrics-calculator/SKILL.md": {
-      "sha256": "f5d4d31822d3c226e5501578ec689cf4c900b2d724ed62a6f1df4276754c0be3",
-      "size_bytes": 13604,
+      "sha256": "5933398386d948def46b639b8cfaecb2a2afde1dfdaf08ddfc76fdd1c80be201",
+      "size_bytes": 14285,
       "kind": "entrypoints"
+    },
+    "skills/founder-led/saas-metrics-calculator/assets/saas-metrics-input.csv": {
+      "sha256": "403c5000a1a0512e7af2d38a8d5a0e59cd24ff63c2b80a6d369925351803c45a",
+      "size_bytes": 237,
+      "kind": "assets"
     },
     "skills/founder-led/saas-metrics-calculator/references/benchmark-reconciliation.md": {
       "sha256": "e9c57f71fe6f6f1b41d1fd7cb7af025eba5277b73e72cf069024094774981e58",
@@ -5077,8 +5667,8 @@
       "kind": "references"
     },
     "skills/founder-led/saas-metrics-calculator/references/framework-notes.md": {
-      "sha256": "bd30e5d267ff21b98228b2c767ff13b279ea82f1cf5f26d9269986f42c3cc087",
-      "size_bytes": 3433,
+      "sha256": "106abd50b199b5917253ca7b8c7cfbf9c8e0bc3ce76bbcd41709ade95426b8de",
+      "size_bytes": 2702,
       "kind": "references"
     },
     "skills/founder-led/saas-metrics-calculator/references/gtm-lifecycle-stages.md": {
@@ -5107,8 +5697,38 @@
       "kind": "references"
     },
     "skills/founder-led/saas-metrics-calculator/scripts/check-output.py": {
-      "sha256": "d5facdeff2420ad770a783de6477b24e324cdf2a8e4f8877f41a33737226d251",
-      "size_bytes": 869,
+      "sha256": "9c6fe9a7bc44e14f58211f732278fab01a14f02ef520a8c1191a46b3a53242ba",
+      "size_bytes": 5541,
+      "kind": "scripts"
+    },
+    "skills/founder-led/saas-metrics-calculator/scripts/fixtures/fail-broken-nrr-bridge.md": {
+      "sha256": "f6e1477e50a8a5648110562c41acde90f73d57d20ef169d0459d23785018836f",
+      "size_bytes": 1016,
+      "kind": "scripts"
+    },
+    "skills/founder-led/saas-metrics-calculator/scripts/fixtures/fail-hollow-skeleton.md": {
+      "sha256": "14e9ffce8c2f52ef10bf7271addabf9717ea222fe6582afea1db7ba162f6cc54",
+      "size_bytes": 138,
+      "kind": "scripts"
+    },
+    "skills/founder-led/saas-metrics-calculator/scripts/fixtures/fail-missing-metrics.md": {
+      "sha256": "a19acb07a8215ab618906b9ff48b184e55384f8128d7e49a23430832db67fddb",
+      "size_bytes": 648,
+      "kind": "scripts"
+    },
+    "skills/founder-led/saas-metrics-calculator/scripts/fixtures/fail-missing-sections.md": {
+      "sha256": "890463b982cdd4b1ef355e06cff20d2044fcf68f6b53f639d3c503346dd2ea4b",
+      "size_bytes": 228,
+      "kind": "scripts"
+    },
+    "skills/founder-led/saas-metrics-calculator/scripts/fixtures/pass-example.md": {
+      "sha256": "f5a3fe73152607fa9052a4b72cdfe85724cef341297ed8563535cea28105d1e9",
+      "size_bytes": 2063,
+      "kind": "scripts"
+    },
+    "skills/founder-led/saas-metrics-calculator/scripts/saas-unit-economics.py": {
+      "sha256": "6afd88f583917bc92d13cfdcfb9c26f950243c2e924182993fc9a663c8655fdf",
+      "size_bytes": 6534,
       "kind": "scripts"
     },
     "skills/founder-led/saas-metrics-calculator/templates/mrr-bridge-template.md": {
@@ -5122,8 +5742,8 @@
       "kind": "templates"
     },
     "skills/founder-led/saas-outcomes/SKILL.md": {
-      "sha256": "c9c03bbc52c05f258d195aa1ff3ec9539c5f87e3d7d4eb89eaf764553b88f3b5",
-      "size_bytes": 14954,
+      "sha256": "44e7a1c40bc4cced5e88d2498a66d0f5a9655ef80422c240f5945c5016126318",
+      "size_bytes": 15234,
       "kind": "entrypoints"
     },
     "skills/founder-led/saas-outcomes/references/activation-playbook.md": {
@@ -5167,8 +5787,8 @@
       "kind": "references"
     },
     "skills/founder-led/saas-outcomes/references/experts.md": {
-      "sha256": "af4bf8090226a83fbf04a0a734cd6c78d59c170db133dfda08dcee382ac7b433",
-      "size_bytes": 177201,
+      "sha256": "b85e26aa3cce08e48d7b8ba9f45b27fdd536f151a369968e07d3d81b23c06a35",
+      "size_bytes": 179102,
       "kind": "references"
     },
     "skills/founder-led/saas-outcomes/references/framework-notes.md": {
@@ -5287,8 +5907,8 @@
       "kind": "references"
     },
     "skills/founder-led/solo-founder-gtm/references/framework-notes.md": {
-      "sha256": "0d97d46ed34f04eff037c32235bb6ea7e08d86432d29ed450f15be2d068f17c5",
-      "size_bytes": 3651,
+      "sha256": "7cf1cef40482b538ce577210c143969a62d9c42d9a309fe187a0c004df3215d6",
+      "size_bytes": 2934,
       "kind": "references"
     },
     "skills/founder-led/solo-founder-gtm/references/gtm-lifecycle-stages.md": {
@@ -5442,9 +6062,14 @@
       "kind": "templates"
     },
     "skills/growth/customer-marketing/SKILL.md": {
-      "sha256": "70d6cd3681dbca64bb6ce5fb8e1e303f25051e47cc071db9144d703ad94e37ce",
-      "size_bytes": 10281,
+      "sha256": "7740d70d19e84610b3fddd322811b617b5d360183a60ac82b6effcad3817db07",
+      "size_bytes": 10644,
       "kind": "entrypoints"
+    },
+    "skills/growth/customer-marketing/assets/creator-rate-card.csv": {
+      "sha256": "c47d840363528e50c13df1c923b6fbf202e387dee94dae8eafce8da8198c19b0",
+      "size_bytes": 440,
+      "kind": "assets"
     },
     "skills/growth/customer-marketing/references/advocacy-program.md": {
       "sha256": "df9b085a49e9cde308cce32b97bac3254d682f1a16d8d87e604c9bf5f63fdcc4",
@@ -5476,6 +6101,11 @@
       "size_bytes": 6265,
       "kind": "references"
     },
+    "skills/growth/customer-marketing/references/creator-rate-negotiation.md": {
+      "sha256": "1be5c9eadf2f584895e93ff1e3c8d9dd353077bad4cc64851aee371cd51721b3",
+      "size_bytes": 2799,
+      "kind": "references"
+    },
     "skills/growth/customer-marketing/references/crisis-management-playbook.md": {
       "sha256": "bc31b0b48d0d1323d74406259c5536ea0e858ad9b7e349ccce9d015a224900a9",
       "size_bytes": 10685,
@@ -5499,6 +6129,11 @@
     "skills/growth/customer-marketing/scripts/check-output.py": {
       "sha256": "089e1dd116af1fd9e8afa34810b0003793e24e14c60e36eab34df4e3d9c3be46",
       "size_bytes": 3832,
+      "kind": "scripts"
+    },
+    "skills/growth/customer-marketing/scripts/creator-rate-calc.py": {
+      "sha256": "088a2070855abe39b57107fd5cafda4e2a5aaf09706764bf5867d49c46d90631",
+      "size_bytes": 6651,
       "kind": "scripts"
     },
     "skills/growth/customer-marketing/templates/b2b-influencer-program-brief.md": {
@@ -5527,8 +6162,8 @@
       "kind": "templates"
     },
     "skills/growth/expansion-selling/SKILL.md": {
-      "sha256": "875e31bea732df097b8feba173c98a45f07df0875662ffd0002ea347ac88f754",
-      "size_bytes": 10229,
+      "sha256": "9237a315d9dd52102d49291d2026e9a51c82da85e7789593a2877ca155728e8c",
+      "size_bytes": 10388,
       "kind": "entrypoints"
     },
     "skills/growth/expansion-selling/references/benchmark-reconciliation.md": {
@@ -5592,8 +6227,8 @@
       "kind": "entrypoints"
     },
     "skills/growth/growth-experimentation/references/framework-notes.md": {
-      "sha256": "db319bc8beddac7c7f094b853d477aa482ca2c48469b270cf7c3bcec1ef4204a",
-      "size_bytes": 2589,
+      "sha256": "862538deddd0efc76045cbb7b50b064670baa3faaaebb5c3b0c8495fe9c9e297",
+      "size_bytes": 2622,
       "kind": "references"
     },
     "skills/growth/growth-experimentation/scripts/check-output.py": {
@@ -5706,6 +6341,76 @@
       "size_bytes": 1012,
       "kind": "templates"
     },
+    "skills/gtm-ops/behavioral-lead-scoring/SKILL.md": {
+      "sha256": "5f0bb29105f75cabf67a3b129a44de3c52d45dcd3695a2ee411290f5221bc56c",
+      "size_bytes": 7169,
+      "kind": "entrypoints"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/assets/lead-events-sample.csv": {
+      "sha256": "432d9a5a12671ae6194cb97a3db3bc9f62d3c1a8cb9f348a59d49fd4412063a0",
+      "size_bytes": 591,
+      "kind": "assets"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/assets/lead-score-policy.json": {
+      "sha256": "cc28f30a5a58ca5fa64175488a9c994ffec64b69ae987770dae416a6c1bc9558",
+      "size_bytes": 464,
+      "kind": "assets"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/assets/lead-scoring-rules.csv": {
+      "sha256": "afbd7f7dc38b426c7f15c630265c057696ff704e642a121b630d4301c48ef3c1",
+      "size_bytes": 489,
+      "kind": "assets"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/assets/routing-sla-matrix.csv": {
+      "sha256": "dfbbfc03da7ca3371677f3bc9094642cda5b22afd01cd1a26228c7721cb10d32",
+      "size_bytes": 410,
+      "kind": "assets"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/references/framework-notes.md": {
+      "sha256": "557fec63f4adbb62f79a44d6e9c323f80587a6ed44e3159000fd35175fc0813c",
+      "size_bytes": 2529,
+      "kind": "references"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/scripts/check-output.py": {
+      "sha256": "61564fbb803ce3a1f86692d474dcf171c4ea293cc5f83c760ae7d74bc15e0769",
+      "size_bytes": 3327,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/scripts/fixtures/fail-incomplete-2d-matrix.md": {
+      "sha256": "c26cfcabb401dfdb8e0c8e7b1ba55ad51208165eeb550a536ebfbf1d27f6ee01",
+      "size_bytes": 1018,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/scripts/fixtures/fail-no-decay-formula.md": {
+      "sha256": "b44061387c5b0f081bdc96299757993da4c68554c4b8afd7bf8f7815ab4bb125",
+      "size_bytes": 1053,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/scripts/fixtures/fail-no-mpp-filter.md": {
+      "sha256": "913196b3861cea5555f499575d8e5bd5e6de8aa49414f84d265b64a1418b8474",
+      "size_bytes": 1082,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/scripts/fixtures/fail-no-negative-rules.md": {
+      "sha256": "a4c02cdaaa179d269375d3a7daa88b61ada758fe6fcad98112a26d477b664504",
+      "size_bytes": 1003,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/scripts/fixtures/pass-example.md": {
+      "sha256": "4fb9a1486d779ef98f2d9c08e3ea805efb06b252a3e246d97fe2af1bec324638",
+      "size_bytes": 2196,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/scripts/lead-score-calculator.py": {
+      "sha256": "735f58260512e57adbdd97371c0ca9a11b800ea4f49b2c440987d1d9b801e775",
+      "size_bytes": 7725,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/behavioral-lead-scoring/templates/output-template.md": {
+      "sha256": "68e25ebd934fd320aeb27d7eb0b846bbf9102e977eb993798f70c5c5860f3f17",
+      "size_bytes": 2188,
+      "kind": "templates"
+    },
     "skills/gtm-ops/campaign-governance/SKILL.md": {
       "sha256": "9946bb58213115188880335b298d3f0ddae1d1337d8b584f62e62ad3a325d398",
       "size_bytes": 9995,
@@ -5812,8 +6517,8 @@
       "kind": "templates"
     },
     "skills/gtm-ops/gtm-operations/SKILL.md": {
-      "sha256": "aaf443e33f2e86ad40a7174d4e2368f7997d7475d6c3ba6c1529a1251ccc9bfd",
-      "size_bytes": 15394,
+      "sha256": "822f6713ab994ebb70077d62c0ceced4cdfbce76b189ede28af342a135bf8b59",
+      "size_bytes": 15472,
       "kind": "entrypoints"
     },
     "skills/gtm-ops/gtm-operations/references/clickup-gtm-workspace.md": {
@@ -5892,8 +6597,8 @@
       "kind": "templates"
     },
     "skills/gtm-ops/gtm-spend-management/SKILL.md": {
-      "sha256": "bd5b82ef8064f364e289157e5bea9bea6976ba51733a76dc5f19ef2f4f6764be",
-      "size_bytes": 10168,
+      "sha256": "52cafb38f5386181be1b9ed1ce5e5c7b06eb3d56db5f43b32689b19ec200c16e",
+      "size_bytes": 10332,
       "kind": "entrypoints"
     },
     "skills/gtm-ops/gtm-spend-management/references/bookings-billings-revenue-matrix.md": {
@@ -6022,9 +6727,14 @@
       "kind": "templates"
     },
     "skills/gtm-ops/revenue-capacity-planning/SKILL.md": {
-      "sha256": "2a52b642748b8b39bb5dcea7a8888610f44ec5f98b8eca64445b8688353afc3b",
-      "size_bytes": 7991,
+      "sha256": "e6a26c99c96a2ad7cbce5a742931a78ba8ce19ff19dee03f9d08f7c359c4e32d",
+      "size_bytes": 8535,
       "kind": "entrypoints"
+    },
+    "skills/gtm-ops/revenue-capacity-planning/assets/territory-balance-sheet.csv": {
+      "sha256": "a8ea655755ba0db30cf486d81f52c8e9604c7e1bdef94515ce0de6126853220f",
+      "size_bytes": 360,
+      "kind": "assets"
     },
     "skills/gtm-ops/revenue-capacity-planning/references/framework-notes.md": {
       "sha256": "8f33c978c98038eac646de80a33ba6ee9c8a6a2e09df803272d8b754e83e320e",
@@ -6036,14 +6746,44 @@
       "size_bytes": 4387,
       "kind": "scripts"
     },
+    "skills/gtm-ops/revenue-capacity-planning/scripts/fixtures/fail-hollow-skeleton.md": {
+      "sha256": "800fc5ed1bc77de203bc300e5b687227fe25e23ffe1796acc7e01934b5f6da66",
+      "size_bytes": 302,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/revenue-capacity-planning/scripts/fixtures/fail-missing-peas.md": {
+      "sha256": "d06503107242521c17c87edcc3bb9048dccf0e3f7befb20a1666a49d5948804c",
+      "size_bytes": 837,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/revenue-capacity-planning/scripts/fixtures/fail-missing-pipeline-bridge.md": {
+      "sha256": "104c1c095af940ef2c9664750a4e36a983293e1b985c9be321017ec1382c1d04",
+      "size_bytes": 843,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/revenue-capacity-planning/scripts/fixtures/fail-naive-headcount-quota.md": {
+      "sha256": "d61523e4b258f95dc8a9d4851f1a022faf4e7318082b9bbee01e70dd9884dcbf",
+      "size_bytes": 963,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/revenue-capacity-planning/scripts/fixtures/pass-example.md": {
+      "sha256": "d2e25cb6095906aeda4d263f14dbbe9ce4225f8f21beb43308a5462c7f0a60c6",
+      "size_bytes": 3504,
+      "kind": "scripts"
+    },
+    "skills/gtm-ops/revenue-capacity-planning/scripts/territory-quota-planner.py": {
+      "sha256": "0ac708adbc8c742434a7ecd0d1679c31b9ced86a038181657e561346bd8312da",
+      "size_bytes": 7226,
+      "kind": "scripts"
+    },
     "skills/gtm-ops/revenue-capacity-planning/templates/output-template.md": {
       "sha256": "2e4b5350a5898897b5fdf232c4e073b9ca9c89befafc3a25f614b9687c78daba",
       "size_bytes": 3277,
       "kind": "templates"
     },
     "skills/gtm-ops/revops-tech-stack/SKILL.md": {
-      "sha256": "ab83b81d37f3bcf508526144fcdddddd0be47456530e9f208a6a51c1c3434b2d",
-      "size_bytes": 14321,
+      "sha256": "676d8999f9d9de823c06714e7e6dc21e498203f2a513a2fec81773064c8911f6",
+      "size_bytes": 14401,
       "kind": "entrypoints"
     },
     "skills/gtm-ops/revops-tech-stack/references/framework-notes.md": {
@@ -6099,6 +6839,66 @@
     "skills/gtm-ops/vendor-contracts/templates/output-template.md": {
       "sha256": "eb5042fcf1bac3ab20d806c217014023a18d026b33e2875b91a2c77cc65aa1c1",
       "size_bytes": 1955,
+      "kind": "templates"
+    },
+    "skills/inbound/community-led-growth/SKILL.md": {
+      "sha256": "f3e1d574dd22619809fe45316b2848a6983fee4cdcbef21f28d935d992fc544e",
+      "size_bytes": 8098,
+      "kind": "entrypoints"
+    },
+    "skills/inbound/community-led-growth/assets/community-health-scorecard.csv": {
+      "sha256": "83dabf74299a7557bde734a26f4ba4b015214b9b03415c6fe53a56e4fb7e8174",
+      "size_bytes": 541,
+      "kind": "assets"
+    },
+    "skills/inbound/community-led-growth/references/framework-notes.md": {
+      "sha256": "b9fa6bdb8c79ac74cfa39400e29a9a451dcba4d13bbd0ae2d120b8bd7a0de9bf",
+      "size_bytes": 3616,
+      "kind": "references"
+    },
+    "skills/inbound/community-led-growth/scripts/check-output.py": {
+      "sha256": "8d926d168875efa68fcd2480f38dfd26a285db493eb44d2698bd14bdfe7a795b",
+      "size_bytes": 4872,
+      "kind": "scripts"
+    },
+    "skills/inbound/community-led-growth/scripts/community-pipeline-attribution.py": {
+      "sha256": "93b52ca268e8acdca2c2787589a713cf8c42deaa470d89138fb49b10bc904dc1",
+      "size_bytes": 7924,
+      "kind": "scripts"
+    },
+    "skills/inbound/community-led-growth/scripts/fixtures/fail-blended-attribution.md": {
+      "sha256": "75ef5e6ce5d7a82464608f6697769ac2bc45f201ec57b29fbd17dd824d892680",
+      "size_bytes": 1365,
+      "kind": "scripts"
+    },
+    "skills/inbound/community-led-growth/scripts/fixtures/fail-extractive-cold-dm.md": {
+      "sha256": "568252027bb6831a2e7916ad3542b33d9a6d361dda1025c63ae74fe49d6ccd0f",
+      "size_bytes": 1335,
+      "kind": "scripts"
+    },
+    "skills/inbound/community-led-growth/scripts/fixtures/fail-hollow-skeleton.md": {
+      "sha256": "59da9b02b2a772febe661b5dbcf460d6be3740b3bf5022902817471ee1c8c781",
+      "size_bytes": 311,
+      "kind": "scripts"
+    },
+    "skills/inbound/community-led-growth/scripts/fixtures/fail-missing-sections.md": {
+      "sha256": "d2feab52bd4fe26067412a7fc7aa9b7831754001835c01adc4d2e13844cc04b1",
+      "size_bytes": 750,
+      "kind": "scripts"
+    },
+    "skills/inbound/community-led-growth/scripts/fixtures/pass-example.md": {
+      "sha256": "dcc13c2aaad921495497d2777f54f8a048baf9eac044444f3a104be38bd17102",
+      "size_bytes": 3528,
+      "kind": "scripts"
+    },
+    "skills/inbound/community-led-growth/templates/community-charter-template.md": {
+      "sha256": "05609d1c46e0157642212c411d91123908d32b6cf7a37eb7f543aff3817bda38",
+      "size_bytes": 1188,
+      "kind": "templates"
+    },
+    "skills/inbound/community-led-growth/templates/output-template.md": {
+      "sha256": "cfd83bb7dfd17f5f24ceec88e3d6c02f01208503d440b8f7955fb63f869ff55a",
+      "size_bytes": 2675,
       "kind": "templates"
     },
     "skills/inbound/content-marketing/SKILL.md": {
@@ -6162,8 +6962,8 @@
       "kind": "templates"
     },
     "skills/inbound/inbound-triage/SKILL.md": {
-      "sha256": "a79e597e5d6c8f3c50ff7973c9cec9037e5098e503cd382ded6f33528d9e9624",
-      "size_bytes": 8259,
+      "sha256": "d0ed29931ac2c6c112a8acbef75e1131fc7e62cca9f565f0a4a120fda0dbbba2",
+      "size_bytes": 8420,
       "kind": "entrypoints"
     },
     "skills/inbound/inbound-triage/references/chris-walker-mental-models.md": {
@@ -6192,8 +6992,8 @@
       "kind": "templates"
     },
     "skills/inbound/landing-pages/SKILL.md": {
-      "sha256": "109c32b63e7a8d3a0575e898c9c73e231710afba47e4e1ec53ee344fe60a0eac",
-      "size_bytes": 6008,
+      "sha256": "a170ec0bc2db04b893f2705c295535c35331db0f0a811a7b10042f6cca391f7c",
+      "size_bytes": 6150,
       "kind": "entrypoints"
     },
     "skills/inbound/landing-pages/references/dharmesh-shah-hubspot-inbound.md": {
@@ -6202,8 +7002,8 @@
       "kind": "references"
     },
     "skills/inbound/landing-pages/references/experts.md": {
-      "sha256": "2e288043e8831003b250bfa891cc9b2dabb0dee2f604993a289907944865a607",
-      "size_bytes": 177501,
+      "sha256": "017802af2febe2b82486827af5ab80346a7c25503391d84a87a3a09cb2906c8c",
+      "size_bytes": 179402,
       "kind": "references"
     },
     "skills/inbound/landing-pages/references/framework-notes.md": {
@@ -6222,8 +7022,8 @@
       "kind": "templates"
     },
     "skills/inbound/linkedin-algorithm/SKILL.md": {
-      "sha256": "7100187ec18704250980e41358466a109d378af0a6061f634fbc40b7ead10a5f",
-      "size_bytes": 9457,
+      "sha256": "5f67155fe9343d3ee6b22d98911c9de8b619a8f7a318dd43696ebfb1eece7567",
+      "size_bytes": 9695,
       "kind": "entrypoints"
     },
     "skills/inbound/linkedin-algorithm/references/adam-robinson-founder-brand.md": {
@@ -6237,8 +7037,8 @@
       "kind": "references"
     },
     "skills/inbound/linkedin-algorithm/references/framework-notes.md": {
-      "sha256": "2e5860bfc3080d37f2a13f4b33e0aec51f7770bc88f94bab14a798ca217a4e95",
-      "size_bytes": 4231,
+      "sha256": "4580f50502f6cefc89f0653465dbf0b579d35b8542dae57c7bcee9465dfe645a",
+      "size_bytes": 2608,
       "kind": "references"
     },
     "skills/inbound/linkedin-algorithm/references/jessie-lizak-linkedin-live.md": {
@@ -6267,8 +7067,8 @@
       "kind": "entrypoints"
     },
     "skills/inbound/linkedin-live-strategy/references/framework-notes.md": {
-      "sha256": "7ee134dba9658aed6510f58e0c56efc3a37e27cda8e420cdef8320885a1d54e6",
-      "size_bytes": 3712,
+      "sha256": "b3cf89a8c9aa0a11c24182ff363e390b991a99ed334b8f3a53e37241d1716e13",
+      "size_bytes": 2439,
       "kind": "references"
     },
     "skills/inbound/linkedin-live-strategy/references/jessie-lizak-linkedin-live.md": {
@@ -6286,14 +7086,74 @@
       "size_bytes": 1276,
       "kind": "templates"
     },
+    "skills/inbound/reddit-gtm/SKILL.md": {
+      "sha256": "62d1c1478c18eea621b56f4f07040769af3afb8bf8e8614ef1854073cc7d4ebb",
+      "size_bytes": 9592,
+      "kind": "entrypoints"
+    },
+    "skills/inbound/reddit-gtm/assets/reddit-contribution-rules.json": {
+      "sha256": "bd4297e7a7aa18fbd6bec447f7fbd1742833b7ad8dc624025e0c7002e18005b4",
+      "size_bytes": 702,
+      "kind": "assets"
+    },
+    "skills/inbound/reddit-gtm/assets/subreddit-vetting-matrix.csv": {
+      "sha256": "674696ca3611b794c64ccfe347227612f21537d36b16a5dfeded82fb35a0d5a7",
+      "size_bytes": 599,
+      "kind": "assets"
+    },
+    "skills/inbound/reddit-gtm/references/framework-notes.md": {
+      "sha256": "013d832bf5f36adda2859a55b4620498f5a3b298bc1eda48ce37dca322f0f770",
+      "size_bytes": 4735,
+      "kind": "references"
+    },
+    "skills/inbound/reddit-gtm/scripts/check-output.py": {
+      "sha256": "8d64eeba8fbe053e9816c63939d9867c22adfe66d0b76fa8bcd747c29c7ae3de",
+      "size_bytes": 6172,
+      "kind": "scripts"
+    },
+    "skills/inbound/reddit-gtm/scripts/fixtures/fail-deceptive-seeding.md": {
+      "sha256": "cb9d6c60505d7129c207372250678cd513c361aa711c23cb4b78c14b66ff193f",
+      "size_bytes": 2334,
+      "kind": "scripts"
+    },
+    "skills/inbound/reddit-gtm/scripts/fixtures/fail-hollow-skeleton.md": {
+      "sha256": "55bfcfae6f2a8f8b9096ec036902760664bfc7a4c0c2d9aeb60468ba9c83ebb7",
+      "size_bytes": 324,
+      "kind": "scripts"
+    },
+    "skills/inbound/reddit-gtm/scripts/fixtures/fail-missing-attribution-or-vetting.md": {
+      "sha256": "e80838dce4d335cad46e855c833fe9e4bad328036da5b25d8804f985d5ab19b5",
+      "size_bytes": 1576,
+      "kind": "scripts"
+    },
+    "skills/inbound/reddit-gtm/scripts/fixtures/fail-missing-sections.md": {
+      "sha256": "2157f45dbf028e28f65110fdb4b8361244be80d26950e2c742e9ddbe59d3f4e2",
+      "size_bytes": 1029,
+      "kind": "scripts"
+    },
+    "skills/inbound/reddit-gtm/scripts/fixtures/pass-example.md": {
+      "sha256": "2fd218e1b7866cb08bb23480b9a828270eadfdf318e03448f16be02ce2e97890",
+      "size_bytes": 3938,
+      "kind": "scripts"
+    },
+    "skills/inbound/reddit-gtm/scripts/subreddit-fit-scorer.py": {
+      "sha256": "3af1ec29471f199dfdfbfb3243cb33cb8d93a890de9e7156325f462e5fc3bbc8",
+      "size_bytes": 6080,
+      "kind": "scripts"
+    },
+    "skills/inbound/reddit-gtm/templates/output-template.md": {
+      "sha256": "e8e380b1027baea8271ed6cdb283135a201eb3f24478db3d24d4499202b6281b",
+      "size_bytes": 3058,
+      "kind": "templates"
+    },
     "skills/inbound/sales-navigator-prospecting/SKILL.md": {
       "sha256": "f31f0637306535c0ea22ffdeaff52f8a68ac1236c38991c8f1fdbbff33dfd222",
       "size_bytes": 7859,
       "kind": "entrypoints"
     },
     "skills/inbound/sales-navigator-prospecting/references/framework-notes.md": {
-      "sha256": "8c3f2fee54f5e955bb12defc7b6344dfae14c12c1d2001d7b350273eca2a7aa8",
-      "size_bytes": 3600,
+      "sha256": "895321248557cee1cb0db0814d171faaf52581e3fc83ce008895b08d9de53ebf",
+      "size_bytes": 2691,
       "kind": "references"
     },
     "skills/inbound/sales-navigator-prospecting/references/morgan-ingram-sales-navigator.md": {
@@ -6312,8 +7172,8 @@
       "kind": "templates"
     },
     "skills/inbound/social-selling/SKILL.md": {
-      "sha256": "09d05e80482112f3c265cd23f91dbe647e65d269d23618ffbc5ff57322d83beb",
-      "size_bytes": 9961,
+      "sha256": "9c6b47b047a5cd0776f032c913ee7f841ef1c9f42e0ff0cc46f9cff020d7b91e",
+      "size_bytes": 10195,
       "kind": "entrypoints"
     },
     "skills/inbound/social-selling/references/aneesh-wishly-b2b-influencer.md": {
@@ -6367,8 +7227,8 @@
       "kind": "templates"
     },
     "skills/inbound/website-visitor-identification/SKILL.md": {
-      "sha256": "d1b0dc597c9d4ba6a55df32ea23f49e2f6483f3111b630deeb3de656383b098a",
-      "size_bytes": 9904,
+      "sha256": "e5c229c87a68dc3509291bc16f84215be4af396ffe0dbb1bd54440fecc85b3bc",
+      "size_bytes": 10231,
       "kind": "entrypoints"
     },
     "skills/inbound/website-visitor-identification/references/dharmesh-shah-hubspot-inbound.md": {
@@ -6447,8 +7307,8 @@
       "kind": "references"
     },
     "skills/leadmagic/leadmagic-bulk-enrichment/references/framework-notes.md": {
-      "sha256": "2b73931124722512b672743b214bf31d8aa41fbecc3e5c8347de0b8b49b17541",
-      "size_bytes": 3378,
+      "sha256": "c8a3d384464dcd20589d247fd25bc95f8287aaf5582260184411828a879c0eba",
+      "size_bytes": 2564,
       "kind": "references"
     },
     "skills/leadmagic/leadmagic-bulk-enrichment/references/gtm-experts-outbound-index.md": {
@@ -6572,8 +7432,8 @@
       "kind": "references"
     },
     "skills/leadmagic/leadmagic-job-change/references/framework-notes.md": {
-      "sha256": "4a73e6a5f6032b2816bfd549a291fea349736d2f79f7e02c66b94e7f7411189e",
-      "size_bytes": 3582,
+      "sha256": "f856a1d7a982908297a7be4e41268c964dfde675171315e88db4899f0b6ad2db",
+      "size_bytes": 2544,
       "kind": "references"
     },
     "skills/leadmagic/leadmagic-job-change/references/gtm-experts-outbound-index.md": {
@@ -6617,8 +7477,8 @@
       "kind": "references"
     },
     "skills/leadmagic/leadmagic-mcp/references/framework-notes.md": {
-      "sha256": "ab72a62bd1118eeca473d5a27cb646fb307d032372518765fab434fc5c42c182",
-      "size_bytes": 3348,
+      "sha256": "45c8c7a32f343cc1579feb0eaa3d777b1073043b9dd1103c57fa2ef1b8a9c500",
+      "size_bytes": 2435,
       "kind": "references"
     },
     "skills/leadmagic/leadmagic-mcp/references/gtm-experts-outbound-index.md": {
@@ -6652,8 +7512,8 @@
       "kind": "entrypoints"
     },
     "skills/leadmagic/leadmagic-waterfall/references/framework-notes.md": {
-      "sha256": "7e13ce394523335a6f43cfc72859d4aa43a56c69d4e37d059f8f7df2fd564ec6",
-      "size_bytes": 2727,
+      "sha256": "bad13026b9a0d26672b178409b0897de6d1519c7eb6b87367fb75cf3953af58b",
+      "size_bytes": 2666,
       "kind": "references"
     },
     "skills/leadmagic/leadmagic-waterfall/references/gtm-experts-outbound-index.md": {
@@ -6877,8 +7737,8 @@
       "kind": "templates"
     },
     "skills/management-leadership/executive-compensation/SKILL.md": {
-      "sha256": "7d50b003b943ea1d96d3312b3a48f39ef17ecf1ef8d16db4b8833b07cdcd6b75",
-      "size_bytes": 11005,
+      "sha256": "8fe9d9cb0bcc0f1347ca832970f58b0590e10e21ba4619e6468e5e8bcf4c984f",
+      "size_bytes": 11150,
       "kind": "entrypoints"
     },
     "skills/management-leadership/executive-compensation/references/benchmark-reconciliation.md": {
@@ -6997,8 +7857,8 @@
       "kind": "templates"
     },
     "skills/management-leadership/gtm-leadership/SKILL.md": {
-      "sha256": "9dd90c7c9f3b43367072df011f1ce2cd5118812645232dcd66102be78e1c0fa8",
-      "size_bytes": 20262,
+      "sha256": "7e923e58c697cf274729d457987d02cc7efaf225d09219e11ffecd3dda4466e3",
+      "size_bytes": 20468,
       "kind": "entrypoints"
     },
     "skills/management-leadership/gtm-leadership/references/benioff-v2mom-guide.md": {
@@ -7027,8 +7887,8 @@
       "kind": "references"
     },
     "skills/management-leadership/gtm-leadership/references/experts.md": {
-      "sha256": "c27d739b3e790c3ac8ce852c22c423a5b0e325e3df9721aa44637448994a1c94",
-      "size_bytes": 177251,
+      "sha256": "2dc852c208ef2d927406a967879a5a090a4ac1ac878947f83fba01ed87ca56d4",
+      "size_bytes": 179152,
       "kind": "references"
     },
     "skills/management-leadership/gtm-leadership/references/force-management-playbook.md": {
@@ -7047,8 +7907,8 @@
       "kind": "references"
     },
     "skills/management-leadership/gtm-leadership/references/pitfalls-index.md": {
-      "sha256": "32bc6bf94534368158ab301b957756aadf76d92cf9fdae8a0a42636556d2bf62",
-      "size_bytes": 231556,
+      "sha256": "87a3a3536426b539fc2abf50ddb860942a60a1ab06bddd0378ba34879a61ee52",
+      "size_bytes": 237426,
       "kind": "references"
     },
     "skills/management-leadership/gtm-leadership/references/resignation-playbook.md": {
@@ -7192,8 +8052,8 @@
       "kind": "templates"
     },
     "skills/management-leadership/gtm-role-descriptions/SKILL.md": {
-      "sha256": "04f49e09c5562bbc98ad15bf4b4fc566972c0f6cefbb6497cda3fdf7a391b22c",
-      "size_bytes": 14261,
+      "sha256": "8ca0e76bc361ee757f3f98214e757671d9ea0dac2b72ab3123727c55cf94e2f5",
+      "size_bytes": 14413,
       "kind": "entrypoints"
     },
     "skills/management-leadership/gtm-role-descriptions/references/benchmark-reconciliation.md": {
@@ -7297,13 +8157,13 @@
       "kind": "templates"
     },
     "skills/management-leadership/hiring-by-role/SKILL.md": {
-      "sha256": "e5dff7619264b1e92eeefc29a74168fcb6f54ce6cbf78d51a1fdd2be8bfebd42",
-      "size_bytes": 19861,
+      "sha256": "c0807e555f9224325a0bd4e53878797aaa79c3dd638515e544b02ae22a2e2d60",
+      "size_bytes": 20060,
       "kind": "entrypoints"
     },
     "skills/management-leadership/hiring-by-role/references/experts.md": {
-      "sha256": "30a4517206f50f16202a2c554f6046b5370c7787895550f05403cf1a698024c5",
-      "size_bytes": 177501,
+      "sha256": "c2281c487971647277f59454fcf191d26856e64ee0065fb2ca33501641232d31",
+      "size_bytes": 179402,
       "kind": "references"
     },
     "skills/management-leadership/hiring-by-role/references/framework-notes.md": {
@@ -7327,8 +8187,8 @@
       "kind": "references"
     },
     "skills/management-leadership/hiring-by-role/references/pitfalls-index.md": {
-      "sha256": "32bc6bf94534368158ab301b957756aadf76d92cf9fdae8a0a42636556d2bf62",
-      "size_bytes": 231556,
+      "sha256": "87a3a3536426b539fc2abf50ddb860942a60a1ab06bddd0378ba34879a61ee52",
+      "size_bytes": 237426,
       "kind": "references"
     },
     "skills/management-leadership/hiring-by-role/scripts/check-output.py": {
@@ -7417,8 +8277,8 @@
       "kind": "templates"
     },
     "skills/management-leadership/revenue-team-onboarding/SKILL.md": {
-      "sha256": "bdb08ecfbb24675a5a1b228dce58ab4a86b79ca4bbe660817c9d76575988aa61",
-      "size_bytes": 11806,
+      "sha256": "11c46113e372b93acca2c8ebe9232479b12693ffe7fa27e2de84ed89dbcc7599",
+      "size_bytes": 11958,
       "kind": "entrypoints"
     },
     "skills/management-leadership/revenue-team-onboarding/references/benchmark-reconciliation.md": {
@@ -7432,8 +8292,8 @@
       "kind": "references"
     },
     "skills/management-leadership/revenue-team-onboarding/references/framework-notes.md": {
-      "sha256": "19d947d5e7920f8b57a65ac410ec44c1812841086e702af7056993d85a07d5cc",
-      "size_bytes": 5454,
+      "sha256": "ca7a4adf467fcb470090dd2047d30ab0ea7797eaf9519afbc646039089b0f2b0",
+      "size_bytes": 2683,
       "kind": "references"
     },
     "skills/management-leadership/revenue-team-onboarding/references/gtm-data-exchange-playbook.md": {
@@ -7527,8 +8387,8 @@
       "kind": "templates"
     },
     "skills/management-leadership/sales-coaching/SKILL.md": {
-      "sha256": "a7c003b22b4b1a9302dd8fb410242d0de19e3b6ac8e391682a04d817542c7f45",
-      "size_bytes": 13176,
+      "sha256": "f51e3c3550f14e5d95b56028807df81dba4519ce85ef2b6a4dc9909e0317e5a8",
+      "size_bytes": 13315,
       "kind": "entrypoints"
     },
     "skills/management-leadership/sales-coaching/references/call-coaching-rubric.md": {
@@ -7557,8 +8417,8 @@
       "kind": "references"
     },
     "skills/management-leadership/sales-coaching/references/experts.md": {
-      "sha256": "b13d43f08cf2cb956b7cfb0b20834c4022e3f6462d0107f02539179505c125fb",
-      "size_bytes": 177351,
+      "sha256": "1ef081645b623b02ba3772b7f85dda0a098f972b726cf534f4009dc53498d0d4",
+      "size_bytes": 179252,
       "kind": "references"
     },
     "skills/management-leadership/sales-coaching/references/founder-coaching.md": {
@@ -7632,9 +8492,19 @@
       "kind": "templates"
     },
     "skills/management-leadership/sales-team-building/SKILL.md": {
-      "sha256": "92e21bdda6f86c219ee2c9a878ff22c495ad7fdddee7bfe4b89173ed203a5bf2",
-      "size_bytes": 16518,
+      "sha256": "a373b07b6263c7ee237d157f270cd5d48a171cdcaba40be4b267f42da0f3fe03",
+      "size_bytes": 16812,
       "kind": "entrypoints"
+    },
+    "skills/management-leadership/sales-team-building/assets/comp-accelerator-tiers.csv": {
+      "sha256": "befeab110f21039a6c00e085727843f821a48e4687d451793811280f13165516",
+      "size_bytes": 191,
+      "kind": "assets"
+    },
+    "skills/management-leadership/sales-team-building/assets/comp-plan-tiers.example.json": {
+      "sha256": "448d65197e4f4f11d95c952d18ca5c1b209ebbdfbf39e9332ee30a552ab377d6",
+      "size_bytes": 324,
+      "kind": "assets"
     },
     "skills/management-leadership/sales-team-building/references/benchmark-reconciliation.md": {
       "sha256": "802b2798da993d22ffd07256c4b314711eb0bdff66448bdaf91f2829ef5a9eb2",
@@ -7689,6 +8559,11 @@
     "skills/management-leadership/sales-team-building/scripts/check-output.py": {
       "sha256": "6bb9103fa44a0a64be213347709267e0ed9b20c76099791e2e1e480c1469c839",
       "size_bytes": 1135,
+      "kind": "scripts"
+    },
+    "skills/management-leadership/sales-team-building/scripts/comp-payout-simulator.py": {
+      "sha256": "31d2fa66d8101d435b28494e6570430b97430c5a7cb7bc06ae1ec4debcfc80ea",
+      "size_bytes": 8265,
       "kind": "scripts"
     },
     "skills/management-leadership/sales-team-building/templates/output-template.md": {
@@ -7767,9 +8642,14 @@
       "kind": "templates"
     },
     "skills/outbound/cold-email-copywriting/SKILL.md": {
-      "sha256": "6925a6a1d23bfbd2c65307527efa4ee275a636706c9e48d2864e2ca70f3b9212",
-      "size_bytes": 19995,
+      "sha256": "df574514363e650b6a64ead0c76ba87de2041b536ea70ad94ab12c225c3beeeb",
+      "size_bytes": 20593,
       "kind": "entrypoints"
+    },
+    "skills/outbound/cold-email-copywriting/assets/outbound-tone-rules.yaml": {
+      "sha256": "d4394174f2ee581991d9ce3a8e2fb08f1ed043229955898d80aeccdffc7292a0",
+      "size_bytes": 611,
+      "kind": "assets"
     },
     "skills/outbound/cold-email-copywriting/references/becc-holland-playbook.md": {
       "sha256": "38b583d1c0182e367afa578d698b9e48166031e33a7fde5a6291d9fe2efcd2b6",
@@ -7827,8 +8707,38 @@
       "kind": "references"
     },
     "skills/outbound/cold-email-copywriting/scripts/check-output.py": {
-      "sha256": "b93c8aa36712932be39325e931e1d476970778a9eafd18c1e5f56f43053d2880",
-      "size_bytes": 880,
+      "sha256": "59dff4c7227cceb384dfef9b2b6b27795105e1b02cbaee2462b3d5cb7c84979c",
+      "size_bytes": 2609,
+      "kind": "scripts"
+    },
+    "skills/outbound/cold-email-copywriting/scripts/cold-email-lint.py": {
+      "sha256": "e6819009d789e3273527bf47c95e8dc0a38d229aa297638040081a907bdf581c",
+      "size_bytes": 5728,
+      "kind": "scripts"
+    },
+    "skills/outbound/cold-email-copywriting/scripts/fixtures/fail-duplicate-touch.md": {
+      "sha256": "e974e27798a2af5c28855bc18631da0d09caeb65f44986947d26718d97c5cae5",
+      "size_bytes": 817,
+      "kind": "scripts"
+    },
+    "skills/outbound/cold-email-copywriting/scripts/fixtures/fail-spam-slop.md": {
+      "sha256": "cba2b628b8b9991c6ad745e537976fcc17078b2f40a074a2ce5835ab3e0ae552",
+      "size_bytes": 652,
+      "kind": "scripts"
+    },
+    "skills/outbound/cold-email-copywriting/scripts/fixtures/fail-too-long.md": {
+      "sha256": "a056c64685cd350956e821ad61aaf0b8daa88b65b412ef21ea7806c6fcdb2ed1",
+      "size_bytes": 1590,
+      "kind": "scripts"
+    },
+    "skills/outbound/cold-email-copywriting/scripts/fixtures/fail-unresolved-tokens.md": {
+      "sha256": "1d6162245dde61cd072e5b8e993901e3df225cad463d340c3f4011ab0dd1aed0",
+      "size_bytes": 612,
+      "kind": "scripts"
+    },
+    "skills/outbound/cold-email-copywriting/scripts/fixtures/pass-example.md": {
+      "sha256": "f0004b7ac6624bd2271c827d0720d86261bd4d3a3b0a013a590517b3e5bddae0",
+      "size_bytes": 2059,
       "kind": "scripts"
     },
     "skills/outbound/cold-email-copywriting/templates/output-template.md": {
@@ -7837,8 +8747,8 @@
       "kind": "templates"
     },
     "skills/outbound/cold-email-strategy/SKILL.md": {
-      "sha256": "2009a8ceab017504718507008ff3a947a29404dc8c9aed8de3ecd5b90ddb8ae7",
-      "size_bytes": 10081,
+      "sha256": "42e466490b963cb75af916e3d6644729e717ef5915ecdbf211d48bcc91ea139f",
+      "size_bytes": 10765,
       "kind": "entrypoints"
     },
     "skills/outbound/cold-email-strategy/references/becc-holland-playbook.md": {
@@ -7877,8 +8787,8 @@
       "kind": "references"
     },
     "skills/outbound/cold-email-strategy/references/experts.md": {
-      "sha256": "f644d844ae0447686cb0a4834ab82ac8394fe582887110795f12d614b5b16a80",
-      "size_bytes": 177301,
+      "sha256": "0b1372470ede72302bb6bde1c51e1bfcda10e48a7aaf46aae055758bddaa1c8f",
+      "size_bytes": 179202,
       "kind": "references"
     },
     "skills/outbound/cold-email-strategy/references/framework-notes.md": {
@@ -7957,8 +8867,8 @@
       "kind": "entrypoints"
     },
     "skills/outbound/deliverability-monitoring/references/framework-notes.md": {
-      "sha256": "59175ad42f787184616580bc407a01893976d79bb40bd8ae37263d3a37adfe8c",
-      "size_bytes": 6334,
+      "sha256": "d0458ddee81dbefb45ad84926b0c49d6660491a110c3e8e5a04d08367a0d26f5",
+      "size_bytes": 2929,
       "kind": "references"
     },
     "skills/outbound/deliverability-monitoring/scripts/check-output.py": {
@@ -7972,9 +8882,19 @@
       "kind": "templates"
     },
     "skills/outbound/domain-infrastructure/SKILL.md": {
-      "sha256": "b20a368aafad512ce15f41db1f42f863b3f7124a6568c049d111bdb1d61a6bff",
-      "size_bytes": 22639,
+      "sha256": "ca19ace43f6273ccabef4a2354327952920af9ae6a018afc594ef2cfada847c2",
+      "size_bytes": 23081,
       "kind": "entrypoints"
+    },
+    "skills/outbound/domain-infrastructure/assets/outbound-domain-tracker.csv": {
+      "sha256": "a9a9a394c5f2827be16eddb8697011374fc562f616b2e5abd18d28d15a07e640",
+      "size_bytes": 519,
+      "kind": "assets"
+    },
+    "skills/outbound/domain-infrastructure/assets/sender-capacity-config.json": {
+      "sha256": "898ca2e0d7fc43036fc4ecd19861bf09056ada9cef5e529698b2035eb60a6807",
+      "size_bytes": 198,
+      "kind": "assets"
     },
     "skills/outbound/domain-infrastructure/references/deliverability-primer.md": {
       "sha256": "7691ed925ddd743c93140ebd94ec51ac8ef3c8e0785ec6acbe379bec6a332181",
@@ -7987,8 +8907,8 @@
       "kind": "references"
     },
     "skills/outbound/domain-infrastructure/references/framework-notes.md": {
-      "sha256": "3e6d7879d7eeeb65b2b1082af4b25bbfba328203cf5401bda5aa77db70cb9854",
-      "size_bytes": 4747,
+      "sha256": "86d28f88383481126eb03f691c3e3095a74e27fdedbbb77d1734ecb3dd76e529",
+      "size_bytes": 5447,
       "kind": "references"
     },
     "skills/outbound/domain-infrastructure/references/output-artifacts.md": {
@@ -8004,6 +8924,11 @@
     "skills/outbound/domain-infrastructure/scripts/check-output.py": {
       "sha256": "db5b9593c75e5dd508da21fc29d683de347b190e0b2bfd4e2af6ed616093d041",
       "size_bytes": 3702,
+      "kind": "scripts"
+    },
+    "skills/outbound/domain-infrastructure/scripts/outbound-capacity-calc.py": {
+      "sha256": "bca82b17c248226a136cde3c4e29a1e628b6acf56cbcf21d095461f970e8ca00",
+      "size_bytes": 5939,
       "kind": "scripts"
     },
     "skills/outbound/domain-infrastructure/templates/output-template.md": {
@@ -8032,8 +8957,8 @@
       "kind": "references"
     },
     "skills/outbound/email-deliverability/references/framework-notes.md": {
-      "sha256": "578c8297eb7e219c1766d7d8bca2218f4e7526a4a8b27b9354327e05293840fb",
-      "size_bytes": 5451,
+      "sha256": "4c7cb83d6e4ee1f232ac55174f05327b7a08b706a7bd5983420eaefa3e674eea",
+      "size_bytes": 3010,
       "kind": "references"
     },
     "skills/outbound/email-deliverability/references/output-artifacts.md": {
@@ -8082,8 +9007,8 @@
       "kind": "templates"
     },
     "skills/outbound/multi-channel-outreach/SKILL.md": {
-      "sha256": "82ba6c32e574854cfa701d84b28b1d1890d9fc3a8b41350c6438bf65c77bf30c",
-      "size_bytes": 8347,
+      "sha256": "fe906359b8ac531467c6a1774c6b4cf038434805bb268a90071e576f9baa8407",
+      "size_bytes": 8579,
       "kind": "entrypoints"
     },
     "skills/outbound/multi-channel-outreach/references/framework-notes.md": {
@@ -8142,8 +9067,8 @@
       "kind": "entrypoints"
     },
     "skills/outbound/reply-handling/references/framework-notes.md": {
-      "sha256": "a6f8f852ab5a5d73311b163ff11ae8b0c791c19662b4b2086384f60b6451dc7b",
-      "size_bytes": 4852,
+      "sha256": "4057f1af2c9305e0e38c1a7ff8586fbf1d6cae26371b4997432513b9654cf605",
+      "size_bytes": 2758,
       "kind": "references"
     },
     "skills/outbound/reply-handling/references/reply-funnel-reference.md": {
@@ -8177,8 +9102,8 @@
       "kind": "references"
     },
     "skills/outbound/sending-platforms/references/framework-notes.md": {
-      "sha256": "d86044dc833b18eccbed75562c51bdb1002096e2a0f1463381a243ccf9967cb3",
-      "size_bytes": 4085,
+      "sha256": "d00627b407b3e999ecd62206c6e604c7f032e442320095e56e424812c9ab6134",
+      "size_bytes": 2838,
       "kind": "references"
     },
     "skills/outbound/sending-platforms/references/platform-comparison.md": {
@@ -8196,14 +9121,79 @@
       "size_bytes": 3187,
       "kind": "templates"
     },
+    "skills/partnerships/affiliate-program-gtm/SKILL.md": {
+      "sha256": "9d2f9c62e911072ee62bedc7bf9a47f93b37f9fe9994b253b61e0321260bc2da",
+      "size_bytes": 8437,
+      "kind": "entrypoints"
+    },
+    "skills/partnerships/affiliate-program-gtm/assets/affiliate-commission-policy.json": {
+      "sha256": "52b2472d0bea89c44ba0fb675f58c83441bbab14d24525f5a47b535eecc50f94",
+      "size_bytes": 318,
+      "kind": "assets"
+    },
+    "skills/partnerships/affiliate-program-gtm/assets/affiliate-commission-tiers.csv": {
+      "sha256": "c69565ced85b5b7ff30138972c437d4802015861db181709edc79dbdfbac4f76",
+      "size_bytes": 272,
+      "kind": "assets"
+    },
+    "skills/partnerships/affiliate-program-gtm/assets/affiliate-fraud-audit.csv": {
+      "sha256": "6b41fa206c582b27835ed22e4f5824e966c1d8584fef080a3d49ae4702407720",
+      "size_bytes": 457,
+      "kind": "assets"
+    },
+    "skills/partnerships/affiliate-program-gtm/references/framework-notes.md": {
+      "sha256": "1f3b40e0ad0afd5ee50f2effd7fcd0b96570c449bba7b795bd2b7177539f6eb9",
+      "size_bytes": 3292,
+      "kind": "references"
+    },
+    "skills/partnerships/affiliate-program-gtm/scripts/affiliate-commission-calc.py": {
+      "sha256": "384c104630e784fa943effa507233ef970b60cef62a81f5f80c2c5619b6fa698",
+      "size_bytes": 8426,
+      "kind": "scripts"
+    },
+    "skills/partnerships/affiliate-program-gtm/scripts/check-output.py": {
+      "sha256": "2e89f5898d6ea95f932750be957e808855e32b4f994cac7c9ce061a4117c1c89",
+      "size_bytes": 4515,
+      "kind": "scripts"
+    },
+    "skills/partnerships/affiliate-program-gtm/scripts/fixtures/fail-hollow-skeleton.md": {
+      "sha256": "f193d7eb43e8fb12524244d18f69170e2cc551955343e8993a621fc8720d3ad9",
+      "size_bytes": 316,
+      "kind": "scripts"
+    },
+    "skills/partnerships/affiliate-program-gtm/scripts/fixtures/fail-missing-fraud-controls.md": {
+      "sha256": "43073a05957e77374ed45ac39518b922596be664405f4ba42622ae837788466b",
+      "size_bytes": 1351,
+      "kind": "scripts"
+    },
+    "skills/partnerships/affiliate-program-gtm/scripts/fixtures/fail-missing-sections.md": {
+      "sha256": "c034cc221a3d563ff4276e0696bdc3624b2d6a958527d87f487dceaa21eb0b39",
+      "size_bytes": 627,
+      "kind": "scripts"
+    },
+    "skills/partnerships/affiliate-program-gtm/scripts/fixtures/fail-unguarded-payback.md": {
+      "sha256": "6ec8dd071877bbdf5a0bea8314b6a1a46c6cad0a75eaba273869232ef3ade2b5",
+      "size_bytes": 1265,
+      "kind": "scripts"
+    },
+    "skills/partnerships/affiliate-program-gtm/scripts/fixtures/pass-example.md": {
+      "sha256": "30fcd0c9d399d6342ddbba55b01d816afa21cf43e3d9143cafd7e20fe9868951",
+      "size_bytes": 3248,
+      "kind": "scripts"
+    },
+    "skills/partnerships/affiliate-program-gtm/templates/output-template.md": {
+      "sha256": "6bbace3dc4eb4bfa8103ddd2f02d09d117af30b01a9268dde2d3a6e3093c215a",
+      "size_bytes": 2735,
+      "kind": "templates"
+    },
     "skills/partnerships/co-marketing/SKILL.md": {
       "sha256": "efca1c307a924e1e26278077e070671215845ccd50000b30ba7fe6eeebba56cd",
       "size_bytes": 7518,
       "kind": "entrypoints"
     },
     "skills/partnerships/co-marketing/references/framework-notes.md": {
-      "sha256": "fc30fefaec3ed78af24c8911e68b44a9666231cfb87ff1516f4c4b0081132415",
-      "size_bytes": 2484,
+      "sha256": "e72c0d73707800eda03eee9975c6e1b238691a6080237fd3b26efc099ac420ed",
+      "size_bytes": 3208,
       "kind": "references"
     },
     "skills/partnerships/co-marketing/scripts/check-output.py": {
@@ -8222,8 +9212,8 @@
       "kind": "entrypoints"
     },
     "skills/partnerships/integration-partnerships/references/framework-notes.md": {
-      "sha256": "60638848d388e46253d91d1bddff92a7fa3f443c9abf57b388fd876e1d996438",
-      "size_bytes": 2447,
+      "sha256": "7664e97f1e9c42325d44f0aca7c28f4186b2b893a992e0d7b5fe89daf6158744",
+      "size_bytes": 3077,
       "kind": "references"
     },
     "skills/partnerships/integration-partnerships/scripts/check-output.py": {
@@ -8262,8 +9252,8 @@
       "kind": "entrypoints"
     },
     "skills/partnerships/partnership-strategy/references/framework-notes.md": {
-      "sha256": "a64ddfc1ab85b78b40e8b7d56c6e4d15ab6d00b02fe161717bc7c5b84b3f3300",
-      "size_bytes": 2459,
+      "sha256": "ce530aae4c078ea5454b88c095a16885187987bc35fc16ab10b6b3315b99d0ab",
+      "size_bytes": 3125,
       "kind": "references"
     },
     "skills/partnerships/partnership-strategy/scripts/check-output.py": {
@@ -8342,8 +9332,8 @@
       "kind": "templates"
     },
     "skills/product-led-growth/freemium-optimization/SKILL.md": {
-      "sha256": "0e2127a46bb4d6a2c8df850e7f712c1b8408bbdbc50cfdf7f2aee29e26183e31",
-      "size_bytes": 13013,
+      "sha256": "34007d0d098cd3fa315818657414b4969d3915ef7b17973ee61f9e1695b70552",
+      "size_bytes": 13095,
       "kind": "entrypoints"
     },
     "skills/product-led-growth/freemium-optimization/references/activation-playbook.md": {
@@ -8392,8 +9382,8 @@
       "kind": "references"
     },
     "skills/product-led-growth/plg-strategy/references/framework-notes.md": {
-      "sha256": "be5c5db177522aaa6a55e5882e4349329de8ba90d86001b485d311d7928bcccf",
-      "size_bytes": 2820,
+      "sha256": "793f0673affc4ad61efed3ebbfda846d52856228562a02fde597c7773716df09",
+      "size_bytes": 2768,
       "kind": "references"
     },
     "skills/product-led-growth/plg-strategy/references/kyle-poyar-growth-unhinged.md": {
@@ -8492,7 +9482,7 @@
       "kind": "templates"
     },
     "skills/product-marketing/customer-research/SKILL.md": {
-      "sha256": "9609f9ff9616a84cc41b0c5d0cb817f21efbc52102896d2c3502a8944596dfcb",
+      "sha256": "1c4d7677b8345353a47e0164a12d4051f9c0eb6d2d277ec7a3728edd59e21177",
       "size_bytes": 7317,
       "kind": "entrypoints"
     },
@@ -8562,7 +9552,7 @@
       "kind": "templates"
     },
     "skills/product-marketing/win-loss-analysis/SKILL.md": {
-      "sha256": "46253c95d94f0690951d4f18d533e58515cc336b9f1080dd4167c5ef23c96eb5",
+      "sha256": "9123abcf0b942c9e0b9539d9531c7537bfd6c4be1a11d11ecd5e2ba72e9354d8",
       "size_bytes": 6655,
       "kind": "entrypoints"
     },
@@ -8822,8 +9812,8 @@
       "kind": "entrypoints"
     },
     "skills/sales-plays/hiring-signal-play/references/framework-notes.md": {
-      "sha256": "eb2e0982f8219570e602eb11aed09e4fdac5f0efab2d7754a9edc3648bd54773",
-      "size_bytes": 3645,
+      "sha256": "77d30b1ca301aca1c357459248259311ca56eaff35ae98fd244cb2d4aed095de",
+      "size_bytes": 3014,
       "kind": "references"
     },
     "skills/sales-plays/hiring-signal-play/scripts/check-output.py": {
@@ -8842,8 +9832,8 @@
       "kind": "entrypoints"
     },
     "skills/sales-plays/job-change-play/references/framework-notes.md": {
-      "sha256": "73349997aaffcb8158f806a3784842370fb3e7ea4651801ce17b56e46e873d90",
-      "size_bytes": 3733,
+      "sha256": "e00f46a48d509f050225110e53d3a5c0e849daf31c165ea6e9bf99d87d3ae289",
+      "size_bytes": 2794,
       "kind": "references"
     },
     "skills/sales-plays/job-change-play/scripts/check-output.py": {
@@ -8862,8 +9852,8 @@
       "kind": "entrypoints"
     },
     "skills/sales-plays/product-launch-play/references/framework-notes.md": {
-      "sha256": "812897f02f49ae7144b24c94a77d0902402d5e170f321bccf65c7b68e079da91",
-      "size_bytes": 3487,
+      "sha256": "52bfc0d8373a6bc277a74228cb116bf27e433f363afe06398ff3a66f5bdb8a49",
+      "size_bytes": 2702,
       "kind": "references"
     },
     "skills/sales-plays/product-launch-play/scripts/check-output.py": {
@@ -8907,9 +9897,19 @@
       "kind": "templates"
     },
     "skills/sales-revops/deal-desk/SKILL.md": {
-      "sha256": "3a0b758cc62436e2e155007ad83d6806d140840d3efba802d35680c3dff3ef49",
-      "size_bytes": 8201,
+      "sha256": "0b32e255ca9e1973a3724ae43345201622bd4e0dc26a84a6dd2c87f6a025b578",
+      "size_bytes": 9028,
       "kind": "entrypoints"
+    },
+    "skills/sales-revops/deal-desk/assets/discount-approval-matrix.csv": {
+      "sha256": "6e18661416b9497b7e2797d5c6c1e4bf797b27af33c7444cd78f67d521dc3012",
+      "size_bytes": 408,
+      "kind": "assets"
+    },
+    "skills/sales-revops/deal-desk/assets/security-evidence-pack-index.csv": {
+      "sha256": "63c373be6b42228b7c5921fa614d34ef6ab8790bd38bdef9015fc7f0b78e42f7",
+      "size_bytes": 557,
+      "kind": "assets"
     },
     "skills/sales-revops/deal-desk/references/benchmark-reconciliation.md": {
       "sha256": "802b2798da993d22ffd07256c4b314711eb0bdff66448bdaf91f2829ef5a9eb2",
@@ -8917,13 +9917,13 @@
       "kind": "references"
     },
     "skills/sales-revops/deal-desk/references/experts.md": {
-      "sha256": "090d7aab16d374755ab4558848173f5c8e92f9f72f2a05be81dc8b3eb83d9dfe",
-      "size_bytes": 177301,
+      "sha256": "ea068761e8810858cda7ce65e541a3868163a991d8218b14c81c9e3eac2a6caf",
+      "size_bytes": 179202,
       "kind": "references"
     },
     "skills/sales-revops/deal-desk/references/framework-notes.md": {
-      "sha256": "d060afa586e8553e773b8f67f4ae3d9b840c42ff4798251affb4d616acec2f6f",
-      "size_bytes": 3272,
+      "sha256": "3c316b962ae58841e796f0ad66719b0f06d5e8c04cb3ed407594bfcf956c650e",
+      "size_bytes": 6013,
       "kind": "references"
     },
     "skills/sales-revops/deal-desk/references/gtm-data-exchange-playbook.md": {
@@ -8936,14 +9936,49 @@
       "size_bytes": 6798,
       "kind": "references"
     },
+    "skills/sales-revops/deal-desk/references/procurement-gauntlet-playbook.md": {
+      "sha256": "29b9528161c1b61019696dea2d0e59d7836f74df55c8e1c8ee1c4dca506559fb",
+      "size_bytes": 1890,
+      "kind": "references"
+    },
     "skills/sales-revops/deal-desk/references/security-questionnaire-deal-guide.md": {
       "sha256": "990f8641bad3920f6ac005a04d6a252beff6e80d333fe5c303a5c0db242b3e73",
       "size_bytes": 5196,
       "kind": "references"
     },
     "skills/sales-revops/deal-desk/scripts/check-output.py": {
-      "sha256": "9819581adcaedd2d586e49903e15261a05063bcf73df731b9df18807af2c2af7",
-      "size_bytes": 3791,
+      "sha256": "bb4379e57dd27babdd2c7980d4e6dd651dcb0cd46679730c7c89a160d0f5354a",
+      "size_bytes": 2685,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/deal-desk/scripts/fixtures/fail-missing-quality-check.md": {
+      "sha256": "024fb3a9013c51ce9afb873c0136a0f78e6df07ea34e585e0493058f52ce7f45",
+      "size_bytes": 483,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/deal-desk/scripts/fixtures/fail-no-approval-tier.md": {
+      "sha256": "bbd21891ba5aa5f3a086604b7d255d3cc23ec4f902442c9796fc1df8088f8236",
+      "size_bytes": 471,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/deal-desk/scripts/fixtures/fail-no-give-get.md": {
+      "sha256": "7ade43ab4109fbaa200540022564472409e40bd35e99fe0b36f015a696a5c9fd",
+      "size_bytes": 599,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/deal-desk/scripts/fixtures/fail-no-numbers.md": {
+      "sha256": "8050ee0f2ab230c7e2607d1a28577f03ba26409a6d615ae3c74bcc42f7e254d3",
+      "size_bytes": 461,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/deal-desk/scripts/fixtures/pass-example.md": {
+      "sha256": "8d5e1aea73398540a6588df52f0c70adf329d73c061000682a1ee1fd74d3174e",
+      "size_bytes": 1760,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/deal-desk/scripts/pricing-margin-impact.py": {
+      "sha256": "2055224e55363c2c6f6950c4e77df26eb79c289605fb8471b04508a3f1653e39",
+      "size_bytes": 5695,
       "kind": "scripts"
     },
     "skills/sales-revops/deal-desk/templates/business-case.md": {
@@ -8972,8 +10007,8 @@
       "kind": "entrypoints"
     },
     "skills/sales-revops/demo-scripts/references/framework-notes.md": {
-      "sha256": "ea4002dc3b53400fdf51cbb316a8fb772c653a5de384a69ce7d1fdec9c8dedf3",
-      "size_bytes": 3683,
+      "sha256": "d01f3786af96604162efa802eea775ffbcd93f5430b0fbad3ec253d9a22ba1ce",
+      "size_bytes": 2495,
       "kind": "references"
     },
     "skills/sales-revops/demo-scripts/references/peter-cohan-great-demo.md": {
@@ -9012,18 +10047,63 @@
       "kind": "templates"
     },
     "skills/sales-revops/meddpicc-qualification/SKILL.md": {
-      "sha256": "2d223a4fc313bd53c03277b160c0a12d1330c5bd2a9a9b92e34727e6c345c238",
-      "size_bytes": 7889,
+      "sha256": "ee3d8a2c5f6444f4fc90d047ef3bc43cbdb256d9c3d7acf2c2026b9aa8f706e5",
+      "size_bytes": 8586,
       "kind": "entrypoints"
+    },
+    "skills/sales-revops/meddpicc-qualification/assets/deal-inspection-scorecard.csv": {
+      "sha256": "dc61cecadeb160545e8052fd794bedb271bb2251cffdee97f80bd23da7bfc91c",
+      "size_bytes": 1198,
+      "kind": "assets"
+    },
+    "skills/sales-revops/meddpicc-qualification/assets/meddpicc-evidence.schema.json": {
+      "sha256": "eb5b1552399831f02f26c6aafa91adb966402215cd9a8b24f7110aabc53bff35",
+      "size_bytes": 1040,
+      "kind": "assets"
     },
     "skills/sales-revops/meddpicc-qualification/references/framework-notes.md": {
       "sha256": "22363cb9cd36f93d4e5595428cc3ba863d819c9ec73dacc6ef9d2a11fc20d833",
       "size_bytes": 3147,
       "kind": "references"
     },
+    "skills/sales-revops/meddpicc-qualification/references/transcript-evidence-protocol.md": {
+      "sha256": "ed5be94c70ae8f10f6a77fbbb5089d323147ca8fa33b69f875daddcbf87dd2ae",
+      "size_bytes": 2099,
+      "kind": "references"
+    },
     "skills/sales-revops/meddpicc-qualification/scripts/check-output.py": {
       "sha256": "3370a6691976a43e5b81a08f1940a9cd4d459fb16abf34165d246918b3c12322",
       "size_bytes": 4972,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/meddpicc-qualification/scripts/fixtures/fail-advance-open-eb.md": {
+      "sha256": "47844f8bc46db4b7ef90b12635901d8d12fd4b5d15503c7bb16020bf9ba38c24",
+      "size_bytes": 1483,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/meddpicc-qualification/scripts/fixtures/fail-eb-equals-champion.md": {
+      "sha256": "fbcce84a6822c9befded77916decd90620ccea92836cdb10daa6cb7109ad4052",
+      "size_bytes": 1474,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/meddpicc-qualification/scripts/fixtures/fail-missing-dimensions.md": {
+      "sha256": "7db8a28c2d8c1d4f5fdef6dcb3595a50f6930c4d4786e04b1d97cec282986555",
+      "size_bytes": 1224,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/meddpicc-qualification/scripts/fixtures/fail-unquoted-confirmed.md": {
+      "sha256": "3be0ee4293d5f695a904b12f03962f87d81138b9452e97e32033a94f606d9697",
+      "size_bytes": 1501,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/meddpicc-qualification/scripts/fixtures/pass-example.md": {
+      "sha256": "9b945724919ac11256e49f6d41d3a14fb51ce753cb8a647b72a001f60a57a2eb",
+      "size_bytes": 2564,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/meddpicc-qualification/scripts/meddpicc-risk-scorer.py": {
+      "sha256": "647fab29e107a520fb7b92c8bb09a95672f5f84e80ed2fdf041400859c0fd7ce",
+      "size_bytes": 5616,
       "kind": "scripts"
     },
     "skills/sales-revops/meddpicc-qualification/templates/output-template.md": {
@@ -9032,18 +10112,18 @@
       "kind": "templates"
     },
     "skills/sales-revops/meeting-prep/SKILL.md": {
-      "sha256": "ff9112dcf7eacf92108b1eab4e9126144caf9b9305e1e36e0074932ec41d6586",
-      "size_bytes": 9079,
+      "sha256": "f67462bdd7c2a758484972eac054c17ea6d4ea9223c9e3521607f1e5da501c38",
+      "size_bytes": 9139,
       "kind": "entrypoints"
     },
     "skills/sales-revops/meeting-prep/references/experts.md": {
-      "sha256": "19f5785a6a8d519d53fe0b061c6264f42dce0527b6307435f52bac72e58a32e3",
-      "size_bytes": 177551,
+      "sha256": "363ba1a6d88991d2438602290a4784843fdd6ba2476b67d6b7f5e50a901b3fe0",
+      "size_bytes": 179452,
       "kind": "references"
     },
     "skills/sales-revops/meeting-prep/references/framework-notes.md": {
-      "sha256": "8f6220742634df2bfe14f1e5bf47f22d88b5d52e428632be838ce3e0abbd2277",
-      "size_bytes": 4105,
+      "sha256": "fa8d6bfdb527fad441ddaa21645e4c6c94970c1c0e6fa0bc6e973dd2f9837834",
+      "size_bytes": 2738,
       "kind": "references"
     },
     "skills/sales-revops/meeting-prep/references/keenan-gap-selling.md": {
@@ -9062,9 +10142,19 @@
       "kind": "templates"
     },
     "skills/sales-revops/mutual-action-plans/SKILL.md": {
-      "sha256": "8fdd44554823f4109d95ac0daa1ae29aeb7263be34cdb93fe2b3b9b366e19261",
-      "size_bytes": 6837,
+      "sha256": "30ab6b75bd80da6b474a67ddc306afcaabf26bfe560ce4e67e74f0d683570aae",
+      "size_bytes": 7458,
       "kind": "entrypoints"
+    },
+    "skills/sales-revops/mutual-action-plans/assets/enterprise-map-swimlanes.yaml": {
+      "sha256": "1fd7ee1f08aec46062bae6db698e2e1976124d369d1d5a85489af2a59d64c744",
+      "size_bytes": 700,
+      "kind": "assets"
+    },
+    "skills/sales-revops/mutual-action-plans/assets/map-milestone-template.csv": {
+      "sha256": "2b10dc7578694b532db73f8a605cdeb3c378a198eebf5c44dee97b602dd706f6",
+      "size_bytes": 1480,
+      "kind": "assets"
     },
     "skills/sales-revops/mutual-action-plans/references/framework-notes.md": {
       "sha256": "0540e8cccd53ba9c9ac86757a240d892a0446c12c472e7e13336fb268b634b1d",
@@ -9074,6 +10164,36 @@
     "skills/sales-revops/mutual-action-plans/scripts/check-output.py": {
       "sha256": "8642ed75e1f939960439fa3b2f25557cddcc72c145b5b563d60288fbd77638d6",
       "size_bytes": 5851,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/mutual-action-plans/scripts/fixtures/fail-circular-dependency.md": {
+      "sha256": "463db9b9a73affcba9dddfef9e03f29f32fbcd35d398fed361f1452746ca925d",
+      "size_bytes": 1708,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/mutual-action-plans/scripts/fixtures/fail-missing-buyer-owner.md": {
+      "sha256": "451bf369a5f963cb53fe4a8f6b671bfd65bae539e67aee6258b62998c3341b79",
+      "size_bytes": 1592,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/mutual-action-plans/scripts/fixtures/fail-missing-paper-track.md": {
+      "sha256": "385bdd2fd8840ae182bb3b3e042ef102e75468e6f3057db417c5e85d4af2cb7e",
+      "size_bytes": 1256,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/mutual-action-plans/scripts/fixtures/fail-out-of-order-dates.md": {
+      "sha256": "cd7241a58c9b358c82c0c36b527a34610b70afa69c014f6d7e78e0ff108280f8",
+      "size_bytes": 1710,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/mutual-action-plans/scripts/fixtures/pass-example.md": {
+      "sha256": "9ebffbbd47f8448cf7c520381e7f244af036ba11d6bd883d2a98db86f75808bd",
+      "size_bytes": 2225,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/mutual-action-plans/scripts/map-schedule-validator.py": {
+      "sha256": "c8399e9a6577ef2da4541e9c19e72a19294360c1838070a1b8587b16f74ecfa6",
+      "size_bytes": 4699,
       "kind": "scripts"
     },
     "skills/sales-revops/mutual-action-plans/templates/output-template.md": {
@@ -9151,8 +10271,138 @@
       "size_bytes": 1893,
       "kind": "templates"
     },
+    "skills/sales-revops/post-call-follow-through/SKILL.md": {
+      "sha256": "492f9aa3f706762a735e790ba53e8ccb18f93586188998d33ab0f6184620ec81",
+      "size_bytes": 8089,
+      "kind": "entrypoints"
+    },
+    "skills/sales-revops/post-call-follow-through/assets/commitment-ledger.csv": {
+      "sha256": "75652208c6d53320a1903d4d6086e933db2c61dea602d4013ee90b1cc29ba72b",
+      "size_bytes": 767,
+      "kind": "assets"
+    },
+    "skills/sales-revops/post-call-follow-through/assets/n8n-transcript-to-draft-followup.json": {
+      "sha256": "a3c88e6024cb72aba3dddc6f5f77d2ec74988326e7d4fe6b6b2f941ea1a888a1",
+      "size_bytes": 3577,
+      "kind": "assets"
+    },
+    "skills/sales-revops/post-call-follow-through/references/framework-notes.md": {
+      "sha256": "a0811d606a05fe32028ede5498c60958f8dbf98286a2e8c80a3cf1cc8819305f",
+      "size_bytes": 4016,
+      "kind": "references"
+    },
+    "skills/sales-revops/post-call-follow-through/scripts/check-output.py": {
+      "sha256": "1844d0cebdd5b7617f1c36b1732fc4214abc9024dc634286f0572a8969f2d234",
+      "size_bytes": 5167,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/post-call-follow-through/scripts/commitment-ledger.py": {
+      "sha256": "8703a0dd43b3625e5e43585210f21db89d3330d9bda928ad76e4ee5dddb615b0",
+      "size_bytes": 6963,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/post-call-follow-through/scripts/fixtures/fail-ai-slop-opener.md": {
+      "sha256": "a1923ba21882742df17ca6361dd2947b0141bb1543704ae46d70a5ba9f638fad",
+      "size_bytes": 992,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/post-call-follow-through/scripts/fixtures/fail-missing-crm-diff.md": {
+      "sha256": "91e52ee5b0916751c8695566e031a2e869c92691763bb33ae0ffd7a8f201e940",
+      "size_bytes": 790,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/post-call-follow-through/scripts/fixtures/fail-missing-owner-date.md": {
+      "sha256": "11bb01b301d6caf71d0b1a6598fc807d66099e5a4eb059661ac6a33e11494e16",
+      "size_bytes": 952,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/post-call-follow-through/scripts/fixtures/fail-no-evidence.md": {
+      "sha256": "55afb5231382de8183354f35bc7df98f0fbf6a2d2ee70d9cf6b0924851c49c82",
+      "size_bytes": 963,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/post-call-follow-through/scripts/fixtures/pass-example.md": {
+      "sha256": "7161c1315c7e20b37ee7cbae306ff225fde56c556a56d550094915caa69e6bc2",
+      "size_bytes": 2884,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/post-call-follow-through/templates/output-template.md": {
+      "sha256": "0e72636dc05f29734d8d5e05a0f08bc27db8d4b65aaec2ecb9b5bff122743ecc",
+      "size_bytes": 2553,
+      "kind": "templates"
+    },
+    "skills/sales-revops/post-call-follow-through/templates/recap-email-template.md": {
+      "sha256": "9495fe2430101cf9e3692b33ba5b54b08253ad7149aaa0b58bc3566a2430e3b5",
+      "size_bytes": 691,
+      "kind": "templates"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/SKILL.md": {
+      "sha256": "5ba767c8914cc2b7a6d5eb9fa7e4ddc63d9fbe7246eff7aebc8b852031540591",
+      "size_bytes": 6963,
+      "kind": "entrypoints"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/assets/rfp-bid-no-bid-scorecard.csv": {
+      "sha256": "22db8b065393478970e97f4d7e37f6b0fd70dfa21d41b54f33c03ee1ea8eba5e",
+      "size_bytes": 524,
+      "kind": "assets"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/assets/rfp-compliance-matrix.csv": {
+      "sha256": "17e4dc7b6e509062bbe4b3e80a18e4474e97200a54cbf68ccb6edb8f9c08eab9",
+      "size_bytes": 668,
+      "kind": "assets"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/references/framework-notes.md": {
+      "sha256": "91111b30ed740565a0d97575681be26e4f5f9a17fa6e50cd1cc5f5eabd2d195d",
+      "size_bytes": 2894,
+      "kind": "references"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/scripts/check-output.py": {
+      "sha256": "6d57a8034c95537361a28f404a299380a7759f0938aa26c7d52fb72b89e908cf",
+      "size_bytes": 5338,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/scripts/fixtures/fail-line-math.md": {
+      "sha256": "f1e0437504648991c1bdb47a9fa0149bd2f2729532720e7cbf5e14c15d3aa775",
+      "size_bytes": 1120,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/scripts/fixtures/fail-missing-compliance.md": {
+      "sha256": "065d229697a0fcc86530dec2809244f491c732d100f863a0d42f633bcfe795bc",
+      "size_bytes": 819,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/scripts/fixtures/fail-missing-nongoals.md": {
+      "sha256": "c61ba34a95ba65fcf1178d09e634e78f5976ba97a83147f0b2f5902d94b548a4",
+      "size_bytes": 1026,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/scripts/fixtures/fail-tcv-mismatch.md": {
+      "sha256": "1315fccd2254a7a1c67ed7ac8cca75def901ecf9a3055ba16a6f9efba71cded6",
+      "size_bytes": 1184,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/scripts/fixtures/pass-example.md": {
+      "sha256": "d7896bd633d421e63796b115a45297a7a71ea6fdd743746c2d5ea2c7165c5b9f",
+      "size_bytes": 2529,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/scripts/proposal-rfp-math-check.py": {
+      "sha256": "27728684af0e51aac8ee7cf925fb852be827d924f3d923380e84007f95ba4269",
+      "size_bytes": 7960,
+      "kind": "scripts"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/templates/output-template.md": {
+      "sha256": "83a53556b84b7eb45b38957a9c084fe8e35330ece9ebaedb6914e4bdc2d2f17f",
+      "size_bytes": 2238,
+      "kind": "templates"
+    },
+    "skills/sales-revops/proposal-and-rfp-response/templates/proposal-sow-template.md": {
+      "sha256": "942ddb43dde7a954696b818ce428969d61f6b6decfda0b77022dd5266c27f87d",
+      "size_bytes": 1033,
+      "kind": "templates"
+    },
     "skills/sales-revops/revenue-forecasting/SKILL.md": {
-      "sha256": "b0ad840ea9cc0ca26b246288f2f59c62d382cdc832bc77457219c40b55d3a49c",
+      "sha256": "436a71cd1c8720848ba778bb00d61f5db9492a897da0c519befea89fa43c5ca3",
       "size_bytes": 6888,
       "kind": "entrypoints"
     },
@@ -9182,8 +10432,8 @@
       "kind": "templates"
     },
     "skills/sales-revops/sales-enablement/SKILL.md": {
-      "sha256": "905fc311f782ad7ac8787eb64aeb3ff21d9883851f037418f5d60a79beb49e75",
-      "size_bytes": 8613,
+      "sha256": "cf1d15e03303aa98828e72c51895e705c4a74c34dff2c4cee085fd2c2df33cee",
+      "size_bytes": 8825,
       "kind": "entrypoints"
     },
     "skills/sales-revops/sales-enablement/references/brent-adamson-challenger.md": {
@@ -9192,8 +10442,8 @@
       "kind": "references"
     },
     "skills/sales-revops/sales-enablement/references/experts.md": {
-      "sha256": "8fe4ed3eec9e67bae99c877ae55871020e1741a02cb1da920e46a0771855a5f8",
-      "size_bytes": 177401,
+      "sha256": "b438426eddaefee419106ef62353180965b902a83b0aaad96f78e683757a4f7f",
+      "size_bytes": 179302,
       "kind": "references"
     },
     "skills/sales-revops/sales-enablement/references/force-management-playbook.md": {
@@ -9247,8 +10497,8 @@
       "kind": "entrypoints"
     },
     "skills/sales-revops/transparency-selling/references/framework-notes.md": {
-      "sha256": "ab1683abec426e9ea17be1dbedcfcf7a2d24f21be4889ac296cc29e100faffbf",
-      "size_bytes": 2637,
+      "sha256": "04f08d29ce8372782dea75d953c516f1fd355ecdee9606c4d8cf63bc1af54dd8",
+      "size_bytes": 2841,
       "kind": "references"
     },
     "skills/sales-revops/transparency-selling/scripts/check-output.py": {
@@ -9402,8 +10652,8 @@
       "kind": "templates"
     },
     "skills/tools/crm-toolkit/SKILL.md": {
-      "sha256": "63125cefeff8abb304a4bb29f5872e78bfad8389d446872b0e055590680e50de",
-      "size_bytes": 9228,
+      "sha256": "d59b7058ef89ee87d00ea2d80cc4aa0559f237ad1e712ed3073bb87fbfbacd10",
+      "size_bytes": 9300,
       "kind": "entrypoints"
     },
     "skills/tools/crm-toolkit/references/attio-blueprint.md": {
@@ -9472,8 +10722,8 @@
       "kind": "templates"
     },
     "skills/tools/hubspot-sequences/SKILL.md": {
-      "sha256": "70efdf8ea925289d8c7621299e23316adfb22f3e8b0e9ba3d5e5895906bf1aa7",
-      "size_bytes": 6800,
+      "sha256": "65f09bc50bbb1e3fe4a2ea9608fd11dca34005d391e3862bdc092de7ae43fa0c",
+      "size_bytes": 6957,
       "kind": "entrypoints"
     },
     "skills/tools/hubspot-sequences/references/enrichment-enrollment-gate.md": {
@@ -9487,8 +10737,8 @@
       "kind": "references"
     },
     "skills/tools/hubspot-sequences/references/framework-notes.md": {
-      "sha256": "fd696a057e5d3893a2adaead28e4f5d9a2e0a6d5ede55561dba572586286c554",
-      "size_bytes": 2876,
+      "sha256": "0d35fb53a6524537cc8396401b158137f03a1cc42a0816a7e3fb227226f80c5d",
+      "size_bytes": 3112,
       "kind": "references"
     },
     "skills/tools/hubspot-sequences/references/gtm-experts-outbound-index.md": {
@@ -9542,8 +10792,8 @@
       "kind": "references"
     },
     "skills/tools/instantly-sequences/references/framework-notes.md": {
-      "sha256": "394522b958deee8f56bacacd75c06541f835bc51d235bfd5f9faf2087e72543a",
-      "size_bytes": 2857,
+      "sha256": "6fd51512932ab4c13fddbcd5e7dbff633f02c033f34a21ae7d2b4579d774fff9",
+      "size_bytes": 2861,
       "kind": "references"
     },
     "skills/tools/instantly-sequences/references/gtm-experts-outbound-index.md": {
@@ -9597,8 +10847,8 @@
       "kind": "templates"
     },
     "skills/tools/lemlist-setup/SKILL.md": {
-      "sha256": "3015708924914a3c460ce7580b9f7c7151ec488e0f3d4c2a1146777be1881004",
-      "size_bytes": 7290,
+      "sha256": "089dc9a26f4ebb413231c82c2c82eaaf38c60565981165d4a02d50d154134042",
+      "size_bytes": 7355,
       "kind": "entrypoints"
     },
     "skills/tools/lemlist-setup/references/clay-enrollment-handoff.md": {
@@ -9727,8 +10977,8 @@
       "kind": "templates"
     },
     "skills/tools/salesloft-cadences/SKILL.md": {
-      "sha256": "1567187989000e1db1fe514342d1f8c5bb409d4e0b822cdc6d54ee6a26b3b89d",
-      "size_bytes": 7141,
+      "sha256": "a49abefadcb91d2c52ba53bd96a115b52139d32f96401864ed85cb6825c47606",
+      "size_bytes": 7219,
       "kind": "entrypoints"
     },
     "skills/tools/salesloft-cadences/references/enrichment-enrollment-gate.md": {
@@ -9822,8 +11072,8 @@
       "kind": "references"
     },
     "skills/tools/smartlead-workflows/references/framework-notes.md": {
-      "sha256": "19bcdb07e5957e1c1b6c87f2557aa94ad6f8c56be4905f0cd1aa045cc578dedf",
-      "size_bytes": 2876,
+      "sha256": "4d6de0b4fb14c6253ec01d482e40cb78ebbcaa70714c13bc7345b12847132f3a",
+      "size_bytes": 2910,
       "kind": "references"
     },
     "skills/tools/smartlead-workflows/references/gtm-experts-outbound-index.md": {
@@ -9852,8 +11102,8 @@
       "kind": "templates"
     },
     "skills/tools/support-toolkit/SKILL.md": {
-      "sha256": "7e210389ad5cf7334a4f34c47eebd416fdf7d149f3c7648b4d0f93b3a4f6841a",
-      "size_bytes": 5951,
+      "sha256": "d9f395df0512367ade4327bf364c714ea1a163a39738245d291b6f145e976edc",
+      "size_bytes": 6024,
       "kind": "entrypoints"
     },
     "skills/tools/support-toolkit/references/byoai-headless-stack.md": {

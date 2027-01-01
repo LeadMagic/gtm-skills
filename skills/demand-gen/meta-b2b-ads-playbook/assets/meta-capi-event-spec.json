@@ -1,0 +1,37 @@
+{
+  "capi_spec": {
+    "deduplication_enabled": true,
+    "deduplication_key": "event_id",
+    "target_emq": 7.5,
+    "events": [
+      {
+        "event_name": "Lead",
+        "action_source": "website",
+        "requires_event_id": true,
+        "match_keys": ["em", "ph", "fbp", "fbc", "external_id"]
+      },
+      {
+        "event_name": "CRM_SQL_Qualified",
+        "action_source": "system_generated",
+        "requires_event_id": true,
+        "match_keys": ["em", "fbp", "fbc", "external_id"]
+      },
+      {
+        "event_name": "CRM_Closed_Won",
+        "action_source": "system_generated",
+        "requires_event_id": true,
+        "match_keys": ["em", "ph", "fbp", "fbc", "external_id"]
+      }
+    ]
+  },
+  "economics": {
+    "monthly_spend": 10000,
+    "cpm": 22.0,
+    "ctr": 0.014,
+    "lp_cvr": 0.055,
+    "sql_rate": 0.30,
+    "win_rate": 0.20,
+    "acv": 18000,
+    "gross_margin": 0.80
+  }
+}

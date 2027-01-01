@@ -1,0 +1,17 @@
+platform: meta_ads
+separator: "_"
+campaign_pattern: "{region}_{stage}_{bidding}_{objective}_{quarter}"
+ad_set_pattern: "{audience_type}_{exclusion_tag}_{placement}"
+ad_pattern: "{angle}_{format}_{hook_id}"
+utm_rules:
+  utm_source: "meta"
+  utm_medium: "paid_social"
+  utm_campaign: "{campaign_name_lowercase}"
+  utm_content: "{ad_pattern_lowercase}"
+allowed_bidding_stages:
+  - abo
+  - cbo
+  - advantage_plus
+capi_requirements:
+  deduplication_key: "event_id"
+  min_emq: 6.0

@@ -158,6 +158,8 @@ CRO audit report:
 - `references/framework-notes.md` — Named frameworks and reference tables
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
+- `references/dharmesh-shah-hubspot-inbound.md` — Supporting execution artifact
+- `references/experts.md` — Supporting execution artifact
 
 ## Related Skills
 

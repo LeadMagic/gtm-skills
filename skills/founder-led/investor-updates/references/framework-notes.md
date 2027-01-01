@@ -1,50 +1,26 @@
 # Investor Updates — Framework Notes
 
-Operational reference for `investor-updates` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of the YC Investor Update Template, Jason Lemkin's SaaStr Board Deck, and David Skok's VC Dashboard.
 
-## Framework-to-Decision Mapping
+## 1. Monthly Cadence & Consistent Structure (YC Standard)
 
-- **YC Investor Update Template** — Consistent monthly structure
-- **Jason Lemkin (SaaStr)** — Board metrics: growth, burn multiple, NRR
-- **David Skok** — VC dashboard metrics (LTV:CAC, payback)
+Send on the **same day every month** (e.g., 5th business day after month-close), `<= 500` words, scannable in `< 3 minutes`. Silence during hard months erodes investor trust faster than bad numbers:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Monthly Update Structure**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Writing Principles**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Board Deck (quarterly)**: Follow the phase sequence and verify inputs before advancing.
-- 1. Strategy review (are we on track?)
-- 2. Financial performance (vs plan, vs prior quarter)
-- 3. Product roadmap (what shipped, what's next)
-- 4. GTM review (pipeline, conversion, CAC, payback)
-- 5. Team update (org chart, gaps, hiring plan)
-- **Phase 4: Crisis & Incident Investor Comms**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Fundraising Narrative**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **Hiding problems.** Investors find out anyway. Problems you communicate
-2. **No asks.** Investors want to feel useful. If you never ask for anything,
-3. **Sending only when things are good.** The months you don't want to send
-4. **Dense walls of text.** Nobody reads 5-page updates. One page. Metrics
-5. **Inconsistent format.** Different structure every month means investors
-
-## Artifact Quality Criteria
-
-- [ ] Headline communicates the most important thing this month
-- [ ] All key metrics present (MRR, churn, customers, cash, runway)
-- [ ] Wins are specific and quantified
-- [ ] Challenges are honest (not sugar-coated)
-- [ ] Asks are specific and actionable
-- [ ] Update fits on one page (or one screen)
-- [ ] Sent on time (first week of the month)
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Section | Required Content | Length Cap |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/crisis-management-playbook.md` | Domain reference material |
-| Deep-dive reference | `references/saas-pr-crisis-experts.md` | Domain reference material |
+| **1. TL;DR Headline** | Top 2 wins + top 1 challenge | `2–3` sentences |
+| **2. Core Metrics Table** | MRR/ARR, MoM & YoY %, Net Burn, Cash Balance, Runway (mo), NRR/GRR | `6–8` rows max |
+| **3. Highlights (Wins)** | Product ships, key logo wins, strategic hires | `3` bullets |
+| **4. Lowlights & Course Corrections** | Missed targets, churn spike, root cause + exact fix | `2–3` bullets |
+| **5. Specific Asks** | Named customer intros, candidate profiles, investor referrals | `2–3` concrete asks |
+
+## 2. SaaStr & David Skok — Crisis & Board Deck Discipline
+
+- **5-Slide Core Board Pack:** 1. Executive Summary & Cash/Runway -> 2. ARR Bridge (`Begin + New + Exp - Con - Churn = End`) -> 3. Unit Economics (`CAC Payback`, `Magic Number`, `Burn Multiple`) -> 4. Product/GTM Priorities -> 5. Strategic Discussion (spend `60%` of board time here, not reading slides).
+- **Crisis / Outage Update Rule:** Communicate within `24–48 hours` with **Facts -> Customer Impact -> Root Cause -> Remediation -> Cash/Churn Impact**—never spin or hide bad news.
+
+## Operational Audit & Execution Checklist (`investor-updates`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to YC Investor Update Template, Jason Lemkin SaaStr Board Deck, David Skok VC Dashboard rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**YC Investor Update Template** — Consistent monthly structure; **Jason Lemkin (SaaStr)** — Board metrics: growth, burn multiple, NRR; **David Skok** — VC dashboard metrics (LTV:CAC, payback)) and hands off cleanly to `saas-metrics-calculator, building-saas, exiting-company, financial-modeling, fundraising-strategy` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

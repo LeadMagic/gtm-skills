@@ -192,7 +192,7 @@ Before provisioning, research the domain landscape:
 
 Determine how many domains and mailboxes are needed:
 
-Base formula: `mailboxes_needed = ceil(daily_target_volume / 40)`
+Base formula: `mailboxes_needed = ceil(daily_target_volume / 40)` (or run `scripts/outbound-capacity-calc.py --config assets/sender-capacity-config.json` to model meetings -> sends -> domains -> 4-week warmup ramp).
 
 Explanation: 40 emails/day per mailbox is the recommended safe volume for
 sustained sending. You can push to 50 but it leaves no headroom. Using 40
@@ -382,7 +382,7 @@ Deliver a complete infrastructure plan:
 2. **Mailbox Inventory:** Every mailbox with email address, provider, plan,
    sending limit, and integration status.
 
-3. **DNS Configuration Map:** Per-domain DNS records (SPF, DKIM, DMARC, MX,
+3. **DNS Configuration Map:** Per-domain DNS records (SPF, DKIM, DMARC,
    tracking CNAME) in copy-paste format for the DNS console.
 
 4. **Rotation Schedule:** Daily sending allocation per mailbox with time
@@ -476,6 +476,9 @@ Use `references/provider-decision-matrix.md` when the task requires provider com
 - `references/framework-notes.md` — Framework index and authority routing
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
+- `scripts/outbound-capacity-calc.py` — Offline capacity & 4-week warmup ramp calculator (`--config`, `--json`)
+- `assets/outbound-domain-tracker.csv` — Domain, DNS auth, inbox count, and warmup pool tracker
+- `assets/sender-capacity-config.json` — Sample capacity & conversion rate config
 - `references/eric-nowoslawski-outbound.md` — Inbox/domain ratio, backup capacity, scale math (Eric Nowoslawski)
 - `references/deliverability-primer.md` — Deliverability fundamentals
 - `references/output-artifacts.md` — Extended output tables and inventories

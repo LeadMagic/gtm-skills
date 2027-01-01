@@ -265,6 +265,10 @@ Deliver based on request:
 - `templates/bootstrap-capital-plan.md` — monthly burn, tool cap, hire gates
 **Canonical lifecycle:** `references/gtm-lifecycle-stages.md` (founder ↔ customer overlay) · `references/activation-playbook.md` · the `gtm-metrics` skill (stage-health-scorecard.md) · `references/lifecycle-metrics-by-stage.md`
 **Cross-skill artifacts:** `solo-founder-gtm/references/pmf-signal-checklist.md`, `solo-founder-gtm/references/scale-readiness-gates.md`, `exiting-company/references/buyer-readiness-checklist.md`, `exiting-company/templates/exit-readiness-scorecard.md`, `exiting-company/templates/valuation-sensitivity-table.md`, `financial-modeling/references/unit-economics-exit-bridge.md`, `saas-metrics-calculator/references/metric-definitions-exit-weight.md`, `fundraising-strategy/references/vc-milestone-gates.md`
+- `references/benchmark-reconciliation.md` — Supporting execution artifact
+- `references/crm-selection.md` — Supporting execution artifact
+- `references/experts.md` — Supporting execution artifact
+- `references/meritech-saas-benchmarks.md` — Supporting execution artifact
 
 ## Related Skills
 

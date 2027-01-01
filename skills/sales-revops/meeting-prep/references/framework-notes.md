@@ -1,68 +1,32 @@
 # Meeting Prep — Framework Notes
 
-Operational reference for `meeting-prep` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Winning by Design SPICED, Keenan's Gap Selling, Andy Whyte & Force Management's MEDDICC, SPIN Selling, and Gartner's Challenger Sale.
 
-## Framework-to-Decision Mapping
+## 1. 15-Minute Pre-Call Research & Hypothesis Stack
 
-- **Winning by Design — SPICED.** Situation, Pain, Impact, Critical Event,
-Decision — progressive discovery in Connect and Discovery stages. Critical
-Event is the urgency gate: no CE, no timeline.
-- **Keenan — Gap Selling.** Problem Centric™ discovery: map Current State
-(situation, problem, impact, root cause, emotions) → Future State → Gap.
-Spend ~25% of cycle on diagnosis; build Problem Identification Chart before
-calls. Anti-pattern: **happy ears** — validate impact, don't assume yes.
-Full playbook → `references/keenan-gap-selling.md`.
-- **Andy Whyte — MEDDICC (MEDDICC.com).** Seven dimensions scored 0/1/2 with
-evidence: Metrics, Economic Buyer, Decision Criteria, Decision Process,
-Identify Pain, Champion, Competition. "Always Be Qualifying" — re-score after
-every interaction. Champion must pass four tests before Proposal.
-- **Force Management — MEDDICC Methodology.** Source framework for enterprise
-qualification; Whyte's scorecard operationalizes it for deal inspection.
-- **Huthwaite — SPIN.** Question flow for conversational discovery — complements
-SPICED, does not replace it.
-- **Challenger — Teach-Tailor-Take Control.** Lead with insight, not interrogation.
-### SPICED + MEDDICC — how they work together
-| Call Type | Lead With | Score With |
+Reps who open discovery calls with *"So, tell me about what your company does"* lose executive credibility in 30 seconds. Complete a **4-point brief** before every call:
+
+| Prep Block | What to Gather (10–15 min max) | Question It Unlocks |
 |---|---|---|
-| First discovery | SPICED + Gap Selling (current state) | Light MEDDICC (note gaps) |
-| Second+ meeting | SPICED gaps + Gap (future state) | Full MEDDICC scorecard |
-| Pre-proposal / exec | Economic buyer prep | MEDDICC must be ≥10/14 |
-| Deal review (internal) | — | MEDDICC evidence inspection |
+| **1. Account Context (Situation)** | 10-K/news, headcount growth, recent leadership hires, tech stack | *"Noticed you're scaling RevOps by 4 roles—how is territory routing holding up?"* |
+| **2. Persona Incentives** | Buyer's exact KPIs (CFO = margin/payback; CRO = ARR/win rate; VP Eng = uptime) | Ties discovery to their personal scorecard |
+| **3. Gap Hypothesis (Keenan)** | Suspected Current State vs. Desired Future State + Cost of Inaction | *"Teams at your stage usually lose 10–15 hrs/wk to X—is that showing up here?"* |
+| **4. MEDDICC / SPICED Gaps** | Which fields are still unknown (`Metrics`, `Economic Buyer`, `Decision Process`, `Critical Event`)? | Ensures the call advances qualification, not just rapport |
 
-## Process & Threshold Guardrails
+## 2. Up-Front Contract & Agenda Control
 
-- **Phase 1: Account Research (5 min)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Attendee Research**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: SPICED Question Bank (Discovery Calls)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: MEDDICC Question Bank (Qualification Calls)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Andy Whyte — Champion Test**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 6: MEDDICC Gap Analysis (Active Deals)**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 7: Competitive Context**: Follow the phase sequence and verify inputs before advancing.
+Open every meeting with a **30-second Up-Front Contract**:
+1. Confirm time (`"Still good for 30 minutes?"`).
+2. State mutual goal (`"Understand your Q1 routing bottlenecks and see if our architecture fits"`).
+3. Agree on exit criteria (`"At minute 25, we'll decide together whether a deeper technical session makes sense—fair?"`).
 
-## Common Pitfalls to Prevent
+## 3. Anti-Patterns
 
-1. **MEDDICC as a discovery script.** Running all seven dimensions on a first call
-2. **Champion = friendly contact.** Enthusiasm without power is score 1, not 2.
-3. **Vendor-defined Metrics.** "You'll save 30%" is not M=2. Fix: buyer must
-4. **Ignoring status quo as Competition.** "No competitors" still has a competitor:
-5. **SPICED and MEDDICC in separate silos.** Reps capture Impact in SPICED notes
+- **Over-Researching (`> 45 min`)** on a `$10K` SMB discovery call instead of running a tight 10-minute check.
+- **Pitching in Minute 3** before uncovering **Pain** and **Impact** (`SPICED`).
 
-## Artifact Quality Criteria
+## Operational Audit & Execution Checklist (`meeting-prep`)
 
-- [ ] Account and attendee research current (last 30 days)
-- [ ] Questions tailored to account — not generic templates
-- [ ] SPICED questions included for discovery; MEDDICC for qualification deals
-- [ ] Champion test applied if a champion is claimed
-- [ ] MEDDICC gaps listed for active deals with target score for this meeting
-- [ ] Brief readable in 60 seconds
-- [ ] SPICED and MEDDICC map to same CRM fields — no conflicting data capture
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/experts.md` | Domain reference material |
-| Deep-dive reference | `references/keenan-gap-selling.md` | Domain reference material |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (Prep me for a call with [company]; Discovery questions for [prospect]; MEDDICC score this deal" or "what's missing on MEDDICC?) and hands off cleanly to `pipeline-management, competitive-intel, objection-handling, demo-scripts, multi-thread-orchestration, roi-calculator` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

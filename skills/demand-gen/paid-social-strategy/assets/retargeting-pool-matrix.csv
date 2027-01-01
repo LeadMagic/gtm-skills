@@ -1,0 +1,6 @@
+platform,window_days,pool_size,weekly_budget_usd,cpm_usd,overlap_pct,exclusions_configured,notes
+meta,7,1850,175,20.00,12.0,true,High-intent 7d pricing and demo page visitors
+meta,30,6400,450,22.00,15.0,true,30d site visitors and video 50pct viewers
+linkedin,30,1450,350,65.00,10.0,true,30d website visitors matched to ICP titles
+linkedin,90,4200,750,60.00,14.0,true,90d engagement + site retargeting pool
+google,30,5200,300,15.00,8.0,true,30d RLSA and YouTube remarketing list

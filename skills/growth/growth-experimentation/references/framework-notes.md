@@ -1,50 +1,30 @@
 # Growth Experimentation — Framework Notes
 
-Operational reference for `growth-experimentation` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Sean Ellis & Morgan Brown (*Hacking Growth*), Brian Balfour (Reforge Four Fits), Andrew Chen, and Fareed Mosavat.
 
-## Framework-to-Decision Mapping
+## 1. High-Tempo Experimentation System (Sean Ellis & Brian Balfour)
 
-- **Sean Ellis & Morgan Brown (Hacking Growth)** — coined "growth hacking."
-North Star Metric. Growth experimentation loop: analyze → ideate →
-prioritize → test → learn.
-- **Brian Balfour (Reforge, ex-HubSpot VP Growth)** — increasing HubSpot's
-experiment velocity from 5 to 20/week produced 3x growth rate improvement.
-Four Fits Framework: Market-Product, Product-Channel, Channel-Model,
-Model-Market.
-- **Andrew Chen (a16z, ex-Uber Growth)** — The Cold Start Problem. Growth
-teams at scale.
-- **Fareed Mosavat (Reforge, ex-Slack Growth)** — experimentation systems.
+Growth teams win on **validated learning velocity**, not one-off brainstorms. Increasing HubSpot's test cadence from `5` to `20` experiments/week drove a `3x` growth-rate step-change:
 
-## Process & Threshold Guardrails
+| Growth Stage | Weekly Test Cadence | Primary Focus (Four Fits) | Win-Rate Expectation |
+|---|---|---|---|
+| **Pre-PMF / Early** | `2 – 4` tests/week | Market-Product & Activation | `20% – 30%` win rate |
+| **Scale (`$3M–$25M ARR`)** | `10 – 20` tests/week | Acquisition, Monetization, Retention Loops | `25% – 35%` win rate |
 
-- **Phase 1: Set the North Star Metric**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: ICE Scoring**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Growth Sprint Cadence**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Experiment Design**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: 4 Layers of Experiments**: Follow the phase sequence and verify inputs before advancing.
-- 1. Channel/tactic assessment — test how channels impact conversions
-- 2. Offer optimization — pricing, packaging, trial length
-- 3. Message personalization — copy and creative by segment
+## 2. ICE Prioritization & Experiment Card Standard
 
-## Common Pitfalls to Prevent
+Score every backlog idea `1–10` on **Impact**, **Confidence**, and **Ease** (`ICE = (I + C + E) / 3`). Require a 1-page **Experiment Card** before launch:
+1. **Hypothesis:** *"If we [change X] for [segment Y], then [North Star / funnel metric Z] will improve by [MDE %] because [evidence]."*
+2. **Primary Metric + Guardrail Metric:** E.g., `Activation Rate (+15% rel)` with guardrail `Support Tickets / User (<= +5%)`.
+3. **Sample Size & Runtime:** Fixed horizon (`>= 7` full days to cover weekday/weekend cycles; never stop early on `p < 0.05`).
 
-1. **Tests too large** — redesigning entire onboarding (4 weeks to build)
-2. **No learning repository** — running 50 experiments without documenting
-3. **Statistical ignorance** — calling a test at 70% confidence produces
-4. **Winner's bias** — only shipping winners without understanding losers
+## 3. Learning Repository & Anti-Patterns
 
-## Artifact Quality Criteria
+- **Document Every Outcome:** Log `Win / Loss / Inconclusive` in a searchable repository with screenshots and exact segment splits so teams never re-test failed ideas 6 months later.
+- **Anti-Pattern ("Local Maxima Trap"):** Spending 6 months micro-testing button colors (`+0.1%`) instead of testing offer structure, onboarding time-to-value, or pricing packaging.
 
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
+## Operational Audit & Execution Checklist (`growth-experimentation`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to Sean Ellis Hacking Growth, Brian Balfour Reforge, Andrew Chen Growth, ICE Scoring rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (Build an experimentation program; Set up growth sprints; Prioritize experiments with ICE) and hands off cleanly to `adjacent GTM skills` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

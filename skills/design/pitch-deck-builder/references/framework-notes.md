@@ -1,52 +1,28 @@
 # Pitch Deck Builder — Framework Notes
 
-Operational reference for `pitch-deck-builder` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Force Management's Command of the Message, Andy Raskin's Strategic Narrative, Corporate Visions' "Why Change -> Why You -> Why Now", and Todd Caponi's Transparency Sale.
 
-## Framework-to-Decision Mapping
+## 1. Andy Raskin & Corporate Visions — 10–11 Slide Narrative Arc
 
-- **Force Management Command of the Message** — Value Messaging Framework.
-Every slide should connect to a Required Capability the buyer has articulated.
-Before Scenario → PBOs → Required Capabilities → Defensible Differentiators.
-- **Andy Raskin** — Strategic narrative arc: name the enemy, show the promised
-land, explain why now, tease the secret sauce.
-- **Corporate Visions** — message architecture. "Why change → Why you → Why now"
-progression beats feature-forward presentations.
+Never open a sales or investor deck with 4 slides of company history and team headshots. Follow the **Strategic Narrative** progression:
 
-## Process & Threshold Guardrails
+| Slide # | Role in Narrative | Core Question Answered | Time Budget (20-min Pitch) |
+|---|---|---|---|
+| **1–2** | **Name the Shift / Enemy** | What undeniable market change makes the old way broken? | `2 min` |
+| **3** | **Stakes & Cost of Inaction (Why Change)** | What happens to revenue/margin if the buyer does nothing? | `2 min` |
+| **4** | **The Promised Land (Before -> After)** | What does winning look like in the new world? | `2 min` |
+| **5–7** | **Required Capabilities & Secret Sauce (Why You)** | Which 3 capabilities solve it, and why only we? | `6 min` |
+| **8–9** | **Proof, Metrics & Case Study** | Who else like the buyer achieved measurable ROI? | `4 min` |
+| **10–11** | **Implementation, Transparency & Why Now** | How fast is time-to-value, and what is the exact next step? | `4 min` |
 
-- **Phase 1: Intake**: Follow the phase sequence and verify inputs before advancing.
-- 1. Who is the audience? (prospect, investor, board, conference)
-- 2. What persona(s)? (CTO, VP Sales, CEO, Champion, mixed)
-- 3. What's the desired outcome? (meeting, investment, approval, purchase)
-- 4. What are the top 3 things you want them to remember?
-- 5. What proof points do you have? (metrics, logos, case studies, testimonials)
-- **Phase 2: Deck Architecture**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Persona Customization**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Speaker Notes**: Follow the phase sequence and verify inputs before advancing.
+## 2. Force Management — Persona-Customized Proof
 
-## Common Pitfalls to Prevent
+Tailor Slides 3–8 to the room's Economic Buyer:
+- **CFO:** Payback months, NRR/gross-margin impact, TCO vs. status quo.
+- **CRO / VP Sales:** Quota attainment, pipeline velocity, win-rate lift.
+- **CTO / CISO:** Security posture, API latency, zero-migration rollout.
 
-1. **Feature dump.** Slides listing features without connecting to outcomes.
-2. **One deck for everyone.** CTO and VP Sales care about different things.
-3. **No speaker notes.** Slides without delivery guidance produce inconsistent
-4. **Too many slides.** 10-11 is the sweet spot. 25 slides = nobody remembers
-5. **Reading slides aloud.** The audience can read. The speaker adds context,
-6. **No clear CTA.** "Let us know if you're interested" is not a next step.
+## 3. Slide Density & Transparency Rules
 
-## Artifact Quality Criteria
-
-- [ ] Deck tells ONE story, not ten
-- [ ] Every slide answers "so what?" for the specific audience
-- [ ] Proof points are specific and verifiable
-- [ ] CTA is singular and clear — one next step
-- [ ] Speaker notes exist for every slide
-- [ ] Persona customization applied (not one-size-fits-all)
-- [ ] Deck can be presented in 20 minutes with 10 minutes for discussion
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+- **1-Idea-Per-Slide Rule:** Headline states the **takeaway** (*"Manual reconciliation costs $360K/yr"*), never a label (*"Problem Overview"*). Max `<= 40` words per slide; keep details in **Speaker Notes**.
+- **Transparency Sale:** Explicitly note 1–2 ideal-fit boundaries (*"Best for 50–500 seat teams; not built for on-prem air-gapped networks"*) to accelerate buyer trust.

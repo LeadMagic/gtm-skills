@@ -1,52 +1,29 @@
-# Plg Strategy — Framework Notes
+# Product-Led Growth Strategy — Framework Notes
 
-Operational reference for `plg-strategy` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of OpenView (Blake Bartlett, Kyle Poyar), Wes Bush (*Product-Led Growth*), Elena Verna's PLG Growth Loops, and Guillermo Rauch's Vercel developer GTM.
 
-## Framework-to-Decision Mapping
+## 1. Freemium vs. Free Trial vs. Reverse Trial (Wes Bush / Elena Verna)
 
-- **OpenView (Blake Bartlett, Kyle Poyar, Mackey Craven)** — coined PLG. 3
-pillars: design for end user, deliver value before capturing value, invest
-in product with GTM intent. PLG companies 2x more likely to grow 100% YoY.
-- **Wes Bush (ProductLed)** — 5 levels of PLG maturity. 434+ companies, $1B+
-self-serve revenue. Freemium conversion: 5%. Free trial conversion: 17%.
-- **Kyle Poyar (Growth Unhinged)** — PLG benchmarks, pricing, product-led
-marketing. Activation rate benchmarks: 20-40% normal.
-→ `references/kyle-poyar-growth-unhinged.md`
-- **Elena Verna (Reforge / Amplitude advisor)** — Growth **loops** over funnels;
-PQL routing; product-led + sales-assist hybrid. Pair Wes Bush onboarding
-with Verna loop design. → `references/elena-verna-plg-growth.md`
-- **Guillermo Rauch (Vercel)** — when the buyer is a developer, PLG runs through
-developer experience: open-source/framework flywheel, ungated docs, and
-self-serve that pulls enterprise sales. For the developer-specific motion, use
-`developer-gtm`.
+Choosing the wrong entry model stalls either top-of-funnel volume or paid conversion:
 
-## Process & Threshold Guardrails
+| Model | Best-Fit Product | Conversion Benchmark (Visitor -> Paid) | Primary Risk |
+|---|---|---|---|
+| **Freemium** | High-virality / collaboration / bottom-up tools | `2% – 5%` (high signup volume, lower % paid) | Free users consume support/compute without upgrading |
+| **Time-Boxed Free Trial (14d)** | Clear single-player ROI achievable in `< 7` days | `8% – 15%` (opt-in) / `30%–45%` (opt-out CC) | Users churn before reaching Aha! Moment if setup is heavy |
+| **Reverse Trial (Elena Verna)** | Paid features unlocked for 14d -> auto-downgrade to Free | `10% – 18%` (combines trial urgency + freemium retention) | Requires crisp paywall-downgrade UX |
 
-- **Phase 1: Model Selection**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: PQL Scoring**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Activation Optimization**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: PLG Metrics**: Follow the phase sequence and verify inputs before advancing.
+## 2. Product-Qualified Lead (PQL) Scoring & Hybrid Sales
 
-## Common Pitfalls to Prevent
+Never route raw signups (`email verified`) to AEs. Trigger **Product-Led Sales (PLS)** only when **ICP Fit + Product Usage Intent** converge:
+- **PQL Threshold Example:** `Company >= 50 employees (ICP)` **AND** `(>= 3 active seats invited OR >= 80% of free usage quota consumed OR pricing/SSO page visited)`.
+- **Time-to-Value (TTV) Ceiling:** Target `< 15 minutes` from signup to first core value event; every extra manual setup step cuts Day-7 retention by `20%+`.
 
-1. **PLG without product readiness** — 97% want to try before buying, but
-2. **Freemium without conversion path** — a free tier without a clear
-3. **Blended metrics** — PLG and sales-led metrics don't mix. Track separately.
+## 3. PLG Growth Loops (K-Factor & Expansion)
 
-## Artifact Quality Criteria
+Build **endogenous loops** (shared workspaces, public embeds, `"Powered by"` watermarks, team invites) so every activated user naturally exposes `>= 1.5` peers to the product.
 
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
+## Operational Audit & Execution Checklist (`plg-strategy`)
 
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/elena-verna-plg-growth.md` | Domain reference material |
-| Deep-dive reference | `references/kyle-poyar-growth-unhinged.md` | Domain reference material |
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to OpenView PLG Framework, Wes Bush Product-Led Growth, Kyle Poyar Growth Unhinged, Elena Verna PLG Growth Loops, Blake Bartlett PLG Traits, Guillermo Rauch Vercel Developer GTM, rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (Build a PLG motion; Should we go freemium or free trial?; Set up PQL scoring) and hands off cleanly to `developer-gtm, freemium-optimization, pricing-strategy, saas-metrics-calculator,` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

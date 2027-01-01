@@ -195,6 +195,11 @@ Before delivering, verify:
 - `references/advocacy-program.md` — Ladder, CRM fields, review triggers
 - `templates/case-study-interview-questions.md`
 - `templates/reference-program-spec.md`
+- `references/chris-walker-mental-models.md` — Supporting execution artifact
+- `references/creator-rate-negotiation.md` — Supporting execution artifact
+- `references/gtm-lifecycle-stages.md` — Supporting execution artifact
+- `scripts/creator-rate-calc.py` — Supporting execution artifact
+- `assets/creator-rate-card.csv` — Supporting execution artifact
 
 ## Related Skills
 

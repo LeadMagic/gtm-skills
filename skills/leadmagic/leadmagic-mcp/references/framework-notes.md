@@ -1,54 +1,27 @@
-# Leadmagic Mcp — Framework Notes
+# LeadMagic MCP — Framework Notes
 
-Operational reference for `leadmagic-mcp` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of the Model Context Protocol (MCP) specification, Anthropic tool-use patterns, and agent-enabled GTM guardrails.
 
-## Framework-to-Decision Mapping
+## 1. Tool Selection & Credit-Safe Execution Rules
 
-### Model Context Protocol Specification
-MCP standardizes tool discovery and invocation. Good MCP design depends on narrow tool descriptions, predictable input schemas, and clear output formats.
-### Anthropic — Tool Use Patterns
-Agents use tools best when each tool has a specific job, the agent has a verification step, and side-effecting operations require confirmation.
-### Agent-Enabled GTM
-In GTM workflows, agents should use tools to gather and verify data, then produce drafts or recommendations. External actions like sending email or mutating CRM should stay gated.
+LeadMagic MCP exposes discovery, enrichment, validation, and bulk/table tools. Follow strict cost-control sequencing:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Define Agent Jobs**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Configure MCP Client**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Define Agent Tool Rules**: Follow the phase sequence and verify inputs before advancing.
-- 1. Call enrichment tools only when required to complete the user request.
-- 2. Prefer batch calls when processing lists.
-- 3. Verify email status before recommending outbound use.
-- 4. Do not infer missing facts if a tool returns no result.
-- 5. Ask for confirmation before writing to CRM or enrolling contacts.
-- **Phase 4: Test Representative Workflows**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **Treating MCP as magic.** Tools still need clear jobs. Fix: map tools to workflows.
-2. **Too many calls.** Per-record calls waste time and credits. Fix: batch where supported.
-3. **Skipping status interpretation.** Found data is not automatically usable. Fix: check status and confidence fields.
-4. **Hardcoding secrets.** Config files leak. Fix: environment variables or secret manager.
-5. **No confirmation gates.** Agent may mutate systems. Fix: require confirmation for writes and sends.
-6. **Inventing missing data.** Empty result means unknown, not permission to guess. Fix: return unknown or ask for more input.
-
-## Artifact Quality Criteria
-
-- [ ] No API key is committed or shown in plaintext
-- [ ] Enabled tool categories match the user workflow
-- [ ] Agent rules distinguish lookup from external side effects
-- [ ] Email-related workflows include validation/status handling
-- [ ] Batch use is recommended for lists
-- [ ] Test workflows cover account, contact, and signal use cases
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Task | Preferred MCP Tool | Cost & Safety Rule |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/agent-tool-guardrails.md` | Domain reference material |
-| Deep-dive reference | `references/gtm-experts-outbound-index.md` | Domain reference material |
-| Deep-dive reference | `references/mcp-patterns.md` | Domain reference material |
-| Deep-dive reference | `references/pat-spielmann-outbound-copy.md` | Domain reference material |
+| **Check Credits / Estimate** | `check_credit_balance`, `preview_cost` | Always free—run before any bulk job or multi-row fill |
+| **Single Company Briefing** | `account_intel` (or `enrich_company`) | Prefer `company_domain` (e.g., `stripe.com`) over company name |
+| **Single Role Holder** | `find_people_by_role` | Report a miss cleanly—never fall back to noisy broad `search_people` loops |
+| **Leadership / Buying Group** | `find_decision_makers` | Returns structured leadership; enrich email/mobile only when requested |
+| **> 5 Rows / CSV Lists** | `process_attached_csv` / `submit_detected_bulk_job` / Sheets | Never loop single-row enrichment calls over `> 5` rows |
+
+## 2. Confirmation Gates & Output Verification
+
+- **Confirmation Tokens:** Bulk jobs, cloud CRM/sequencer imports, deletes, and paid table runs return `needs_confirmation + confirmation_token`. Present the exact credit/row scope to the user and retry with the token **only** after explicit approval.
+- **Zero Invented Data:** Never fabricate emails, phone numbers, domains, or company facts if a lookup returns `not_found`.
+- **Outbound Gate:** Always verify emails (`validate_work_email` / status `valid`) before recommending sequence enrollment.
+
+## Operational Audit & Execution Checklist (`leadmagic-mcp`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to MCP Protocol Specification, Anthropic Tool Use Patterns, Agent-Enabled GTM rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (Client:; Server name:; Required env vars:) and hands off cleanly to `mcp-setup, ai-sdr-setup, leadmagic-integrations` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

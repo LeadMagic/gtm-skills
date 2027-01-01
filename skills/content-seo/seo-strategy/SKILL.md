@@ -155,6 +155,7 @@ Before delivering, verify:
 - `scripts/check-output.py` — Lightweight deliverable validator
 - `references/seo-strategy-playbook.md` — Repo root: full SEO playbook (Schwartz, Fishkin, Ahrefs)
 - the `using-gtm-skills` skill — Pattern 25: B2B SEO Stack (step 1)
+- `references/chris-walker-mental-models.md` — Supporting execution artifact
 
 ## Related Skills
 

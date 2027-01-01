@@ -1,0 +1,10 @@
+{
+  "monthly_budget": 15000,
+  "cpc": 8.50,
+  "ctr": 0.042,
+  "lp_cvr": 0.045,
+  "sql_rate": 0.35,
+  "win_rate": 0.22,
+  "acv": 24000,
+  "target_cpa": 220
+}

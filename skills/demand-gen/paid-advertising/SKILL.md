@@ -1,185 +1,123 @@
 ---
 name: paid-advertising
 description: >-
-  Build and manage paid advertising campaigns across B2B platforms — LinkedIn Ads,
-  Google Ads, Meta (Facebook/Instagram) Ads, TikTok Ads, and programmatic. Use when
-  launching paid campaigns, allocating ad budget, selecting platforms, or optimizing
-  paid acquisition. Triggers on: "paid ads", "LinkedIn ads", "Google Ads", "Meta
-  ads", "Facebook ads", "TikTok ads", "advertising", "paid acquisition", "ad
-  budget", "ad campaign", or any request about paid marketing.
+  Cross-platform B2B paid media allocator and governance hub across Google Ads,
+  LinkedIn Ads, Meta B2B Ads, TikTok, and programmatic. Use when allocating
+  total paid media budget across channels, modeling blended CAC and
+  margin-adjusted ROAS scenarios, or governing cross-channel attribution and
+  creative rotation. Triggers on: "paid ads", "paid media allocator", "ad
+  budget allocation", "blended CAC", "cross-platform paid acquisition".
 license: MIT
 compatibility: Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, Goose, Hermes, Windsurf, Zed
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: jesse
   category: demand-gen
-  tags: [paid-ads, advertising, linkedin, google, meta, acquisition]
-  related_skills: [ad-creative-strategy, a-b-testing, attribution, gtm-metrics]
+  tags: [paid-ads, allocator, budget, roas, cac, linkedin, google, meta]
+  related_skills: [google-ads-playbook, linkedin-ads-playbook, meta-b2b-ads-playbook, paid-social-strategy, ad-creative-strategy, tracking-plan, attribution]
   frameworks:
-    - "Meta Advantage+ campaigns"
-    - "Google Ads — Performance Max"
-    - "LinkedIn Campaign Manager"
+    - "Google Ads — Intent Capture & Performance Max Brand Exclusions"
+    - "LinkedIn Campaign Manager — Buying Committee & Thought Leader Distribution"
+    - "Meta Advantage+ & CAPI — Margin-Adjusted ROAS & Consolidation"
+    - "The B2B Institute (LinkedIn) — 95:5 Rule & Blended Payback"
 ---
 
-# Paid Advertising
+# Paid Advertising — Cross-Platform Allocator & Governance Hub
 
 ## Overview
 
-Paid advertising is a dial, not a switch. Start small, measure everything,
-double down on what works. B2B advertising is fundamentally different from
-B2C — smaller audiences, higher CPCs, longer conversion cycles. Platform
-selection matters more than budget size.
+B2B paid acquisition fails when teams manage Google, LinkedIn, and Meta in isolated silos—over-funding high-CPL awareness without intent capture, double-counting branded conversions, or scaling budgets without margin-adjusted ROAS guardrails.
 
-This skill covers platform selection, budget allocation, campaign structure,
-and measurement across the four major B2B ad platforms plus programmatic.
-
-## Authoritative Foundations
-- **Meta Advantage+ campaigns** — Use broad targeting with diversified creative, and feed server-side conversions so the algorithm optimizes on real outcomes.
-- **Google Ads — Performance Max** — Set conversion goals and audience signals, and exclude brand terms so PMax doesn't claim demand you already own.
-- **LinkedIn Campaign Manager** — Target by company, job function, and seniority; respect minimum audience sizes and use Lead Gen Forms for low-friction capture.
+This skill serves as the **Cross-Platform Paid Media Allocator & Governance Hub**. It allocates total budget across channels by ACV and buyer intent, models blended CAC and `-20%` / `base` / `+30%` scenarios, enforces unified UTMs and server-side conversion tracking, and routes channel execution to the dedicated playbooks (`google-ads-playbook`, `linkedin-ads-playbook`, `meta-b2b-ads-playbook`).
 
 ## When to Use
 
-- "Launch paid ads"
-- "Which ad platform should I use?"
-- "Set up LinkedIn Ads"
-- "Allocate ad budget"
-- "Optimize Google Ads for B2B"
-- "Run Meta ads for SaaS"
-- "Measure ad ROI"
+- Allocating quarterly or monthly paid media budget across Google, LinkedIn, and Meta
+- Modeling blended CAC, break-even ROAS, and margin-adjusted ROAS across channel mixes
+- Establishing cross-platform pixel/CAPI, UTM, and CRM pipeline attribution governance
+
+Do NOT use for deep single-platform execution — route directly to:
+- **Search / PMax / `gclid` OCI:** `google-ads-playbook`
+- **Buying-committee ABM / Thought Leader Ads / `li_fat_id`:** `linkedin-ads-playbook`
+- **ABO → CBO → Advantage+ / `event_id` CAPI:** `meta-b2b-ads-playbook`
+
+## Authoritative Foundations
+
+- **Google Ads — Intent Capture & Brand Exclusions.** Capture existing demand via Search while excluding brand terms from PMax so non-brand ROAS is uninflated (`google-ads-playbook`).
+- **LinkedIn Campaign Manager — Buying Committee Distribution.** Reach the 95% out-of-market buying committee with Thought Leader Ads, Document Ads, Single Image, Video, and Lead Gen Forms — never legacy Text Ads (`linkedin-ads-playbook`).
+- **Meta Advantage+ & CAPI.** Pair lower-CPM retargeting and lookalike prospecting with `event_id`-deduplicated CAPI and margin-adjusted ROAS gates (`meta-b2b-ads-playbook`).
 
 ## Step-by-Step Process
 
-### Phase 1: Platform Selection
+### Phase 1: Channel Selection & Budget Allocation by ACV
 
-| Platform | Best For | CPC Range | Min Budget | B2B Fit |
+| Channel | Primary Role | Recommended Share (`$10K+` ACV) | Min Monthly Budget | Execution Playbook |
 |---|---|---|---|---|
-| **LinkedIn Ads** | B2B targeting by title, company, industry | $5-15 CPC | $3-5K/mo | Highest — native B2B |
-| **Google Ads** | Intent capture (search), retargeting (display) | $2-10 CPC | $2-5K/mo | High — capture demand |
-| **Meta (FB/IG)** | Top-of-funnel awareness, retargeting | $1-5 CPC | $1-3K/mo | Medium — audience building |
-| **TikTok Ads** | Brand awareness, younger demographics | $0.50-3 CPC | $1-3K/mo | Low-Medium — emerging B2B |
-| **Programmatic** | Scale, retargeting, account-based | $2-8 CPM | $5-10K/mo | Medium — ABM |
+| **Google Ads** | High-intent demand capture (Search + PMax) | `30–45%` | `$3,000/mo` | `google-ads-playbook` |
+| **LinkedIn Ads** | Precision ICP & ABM demand creation (TLA, Doc, Image) | `35–50%` | `$3,000/mo` | `linkedin-ads-playbook` |
+| **Meta B2B Ads** | Low-CPM retargeting & lookalike prospecting | `15–25%` | `$1,500/mo` | `meta-b2b-ads-playbook` |
+| **TikTok / Programmatic** | Incremental reach after core 3 are profitable | `0–15%` | `$2,000/mo` | `paid-social-strategy` |
 
-**For most B2B SaaS, stack priority:** LinkedIn (targeting) → Google (intent capture) → Meta (retargeting). Add TikTok and programmatic when the first three are profitable.
+### Phase 2: Blended Unit Economics & Scenario Modeling
 
-### Phase 2: LinkedIn Ads Deep Dive
+1. Populate `assets/channel-budget-scenarios.csv` with per-channel `monthly_spend`, `cpc`, `lp_cvr`, `sql_rate`, `win_rate`, `acv`, and `gross_margin`.
+2. Run `scripts/paid-media-roas-scenarios.py assets/channel-budget-scenarios.csv --json` to compute blended CAC, break-even ROAS (`1 / gross_margin`), margin-adjusted ROAS, and `-20%` / `base` / `+30%` budget scenarios.
 
-LinkedIn is the highest-intent B2B ad platform. Targeting by job title, company
-size, industry, and skills means you reach exactly your ICP.
+### Phase 3: Cross-Platform Tracking & Attribution Governance
 
-**Ad formats:**
-- **Sponsored Content:** In-feed single image, carousel, or video. Best for
-  awareness and content promotion.
-- **Message Ads (InMail):** Direct message to prospects. Higher engagement,
-  higher cost. Best for event invites and demo offers.
-- **Text Ads:** Small sidebar/dashboard ads. Low CPC, low volume. Best for
-  ongoing brand presence.
-- **Document Ads:** Lead gen forms attached to downloadable content. Highest
-  conversion for gated assets.
+1. Enforce standardized UTMs (via sibling skill `tracking-plan` and its `utm-validator.py` script) across every ad URL.
+2. Require server-side conversion syncs on all active platforms: Google `gclid` OCI, LinkedIn CAPI + `li_fat_id`, and Meta CAPI with `event_id` deduplication.
+3. Measure **Cost per SQL**, **Cost per Opportunity**, **Blended CAC**, and **Margin-Adjusted ROAS** in CRM rather than optimizing on platform-reported CPL.
 
-**Campaign structure:**
-1. **Top-of-funnel:** Sponsored content promoting educational content. CTA:
-   "Read more" or "Download guide." Target: ICP title + industry.
-2. **Middle-of-funnel:** Retargeting website visitors with case studies. CTA:
-   "See how [similar company] achieved [result]."
-3. **Bottom-of-funnel:** Message Ads to decision-makers who engaged. CTA:
-   "Book a demo."
+### Phase 4: Creative Velocity & Reallocation Cadence
 
-**Budget:** Start at $3-5K/mo. LinkedIn minimums are higher than other
-platforms. Test for 6-8 weeks before judging ROI.
-
-### Phase 3: Google Ads for B2B
-
-**Search campaigns:** Bid on keywords your ICP searches: problem phrases
-("[problem] solution"), competitor names ("[competitor] alternative"),
-category terms ("best [category] software").
-
-**Performance Max:** Google's AI-driven campaign type. Combines search,
-display, YouTube, discovery, and Gmail. Feed it audience signals (customer
-lists, website visitors) and conversion goals. Works well for B2B when fed
-quality conversion data.
-
-**Budget:** Start at $2-5K/mo. Monitor search terms report weekly. Add
-negative keywords aggressively — B2B search terms leak to consumer intent
-quickly.
-
-### Phase 4: Meta Ads for B2B
-
-Meta's strength is audience building and retargeting, not intent capture.
-
-**Campaign types:**
-- **Lead Ads:** Native forms within FB/IG. Lowest friction for gated content.
-- **Retargeting:** Website visitors, content engagers, video viewers.
-- **Lookalike audiences:** Seed from customer list or LinkedIn followers.
-
-**Budget:** Start at $1-3K/mo. Meta needs 50+ conversions/week for algorithm
-optimization. Below that, manual bidding outperforms automated.
-
-### Phase 5: Measurement
-
-Track everything. Every ad dollar must be attributable.
-
-**Platform pixels:** LinkedIn Insight Tag, Meta Pixel, Google Ads conversion
-tag, TikTok Pixel. Install all four on your website.
-
-**UTM parameters:** Standardize across all campaigns. `utm_source=linkedin`
-`utm_medium=cpc` `utm_campaign=product_demo_q1`. Consistent naming prevents
-attribution chaos.
-
-**KPIs by funnel stage:**
-- **Top-of-funnel:** CPM, CTR, CPC (efficiency metrics)
-- **Middle-of-funnel:** Landing page conversion rate, lead quality
-- **Bottom-of-funnel:** Cost per demo, cost per opportunity, pipeline generated
-- **ROI:** Revenue attributed ÷ ad spend. Target: 3:1+ for B2B, but expect
-  6-12 month payback on enterprise deals.
-
-**Attribution:** B2B sales cycles are 3-12 months. First-touch and last-touch
-both matter. Multi-touch attribution is ideal. At minimum: track UTM source
-through CRM to closed-won.
+1. Maintain `3–5` active creative variants per ad set/campaign and rotate every `14–28` days (`ad-creative-strategy`).
+2. Reallocate `10–20%` of monthly budget every 30 days toward channels beating target Margin-Adjusted ROAS (`>= 3.0x`).
 
 ## Output Format
 
-Paid advertising plan with: platform selection rationale, budget allocation
-by platform and funnel stage, campaign structure per platform, creative
-requirements, pixel/tracking setup, and KPI dashboard.
+Deliver a structured markdown plan matching `templates/output-template.md`:
+1. `## Context`
+2. `## Summary`
+3. `## Channel Allocation & Playbook Routing`
+4. `## Blended CAC & Margin-Adjusted ROAS Scenarios`
+5. `## Cross-Platform Tracking & Attribution Governance`
+6. `## Quality Check`
+7. `## Next Steps`
 
 ## Quality Check
 
-- [ ] Platform selection matches ICP and budget
-- [ ] All four major pixels installed (LinkedIn, Google, Meta, TikTok)
-- [ ] UTM parameters standardized across all campaigns
-- [ ] Campaign structure has clear funnel stage per campaign
-- [ ] Budget allocation per platform with rationale
-- [ ] Measurement: cost per demo, pipeline, closed revenue (not just leads)
+- [ ] Budget allocation aligns with ACV, minimum channel thresholds, and 80/20 test split
+- [ ] Channel execution routes explicitly to `google-ads-playbook`, `linkedin-ads-playbook`, and `meta-b2b-ads-playbook`
+- [ ] Blended CAC, break-even ROAS, and margin-adjusted ROAS reconcile across `-20%`, `base`, and `+30%`
+- [ ] Server-side conversion sync (`gclid`, `li_fat_id`, Meta `event_id`) and UTM governance are enforced
+- [ ] Legacy LinkedIn Text Ads are excluded in favor of Thought Leader, Document, Single Image, and Video formats
 
 ## Common Pitfalls
 
-1. **LinkedIn as the only platform.** LinkedIn gets you targeting but misses
-   intent capture (Google) and retargeting (Meta). Run all three.
-
-2. **Not enough budget to test.** LinkedIn at $1K/mo won't produce meaningful
-   data. Minimum $3K/mo for 6-8 weeks to validate.
-
-3. **B2C metrics for B2B.** Cost per lead is meaningless if those leads don't
-   become pipeline. Measure cost per opportunity and revenue.
-
-4. **No retargeting.** 97% of first-time visitors don't convert. Retargeting
-   captures the other 97%.
-
-5. **Creative fatigue.** Same ad for 6 weeks burns out. Rotate creative every
-   2-3 weeks. Test multiple variants simultaneously.
+1. **Optimizing on platform-reported CPL instead of CRM pipeline.** Inflates spend on low-intent channels while starving high-converting programs. Fix: evaluate every channel on Cost per SQL, Blended CAC, and Margin-Adjusted ROAS.
+2. **Spreading small budgets (<$3K/month/platform) across too many channels.** Prevents algorithms from exiting the learning phase. Fix: concentrate spend on 1–2 primary platforms until unit economics stabilize.
+3. **Skipping server-side conversion syncs.** Browser-only pixels lose 20–40% of conversions to ad blockers and ITP. Fix: enforce Google `gclid` OCI, LinkedIn CAPI + `li_fat_id`, and Meta CAPI `event_id` deduplication.
 
 ## Execution Artifacts
 
-- `references/framework-notes.md` — named frameworks, citation anchors, and operating assumptions
-- `templates/output-template.md` — copy-paste deliverable structure for the user
-- `scripts/check-output.py` — local checklist validator for required sections
-This skill includes lightweight artifacts the agent can load on demand:
-Use the artifacts when the user asks for an implementation-ready deliverable, a repeatable workflow, or a quality check rather than generic advice.
+- `references/framework-notes.md` — Cross-platform allocation thresholds, margin-ROAS math, and governance rules
+- `templates/output-template.md` — Fillable cross-platform paid media plan template
+- `scripts/check-output.py` — Tier-2 deliverable validator with scenario math checks
+- `scripts/paid-media-roas-scenarios.py` — Offline stdlib cross-platform ROAS & blended CAC scenario calculator
+- `assets/channel-budget-scenarios.csv` — Sample multi-channel budget & funnel input table
+- `scripts/fixtures/fail-domain-rule.md` — Supporting execution artifact
+- `scripts/fixtures/fail-math-or-schema.md` — Supporting execution artifact
+- `scripts/fixtures/fail-missing-section.md` — Supporting execution artifact
+- `scripts/fixtures/fail-placeholders.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
 
 ## Related Skills
 
-- **ad-creative-strategy**: Creative development and testing
-- **a-b-testing**: Experiment framework for ad tests
-- **attribution**: Multi-touch attribution models
-- **gtm-metrics**: Revenue attribution and ROI
+- **google-ads-playbook**: Search, PMax brand exclusions, Quality Score, and `gclid` OCI
+- **linkedin-ads-playbook**: Buying-committee ABM, Thought Leader/Document Ads, `li_fat_id`, 35-point audit
+- **meta-b2b-ads-playbook**: ABO→CBO→Advantage+, `event_id` CAPI dedup, high-intent Lead Forms
+- **paid-social-strategy**: Cross-channel retargeting pools and dark-social demand creation
+- **ad-creative-strategy**: Creative testing velocity and fatigue detection
+- **tracking-plan**: Unified event taxonomy and UTM governance
+- **attribution**: Multi-touch and self-reported CRM attribution

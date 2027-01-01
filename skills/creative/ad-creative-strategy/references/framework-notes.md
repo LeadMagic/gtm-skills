@@ -29,3 +29,4 @@ Reference index for `SKILL.md`. Apply named frameworks to justify recommendation
 | Full process      | Follow `SKILL.md` step-by-step     |
 | Build deliverable | Use `templates/output-template.md` |
 | Validate output   | Run `scripts/check-output.py`      |
+| Detect fatigue    | Run `scripts/creative-fatigue-analyzer.py assets/ad-creative-test-log.csv` |

@@ -1,62 +1,25 @@
-# Linkedin Live Strategy — Framework Notes
+# LinkedIn Live Strategy — Framework Notes
 
-Operational reference for `linkedin-live-strategy` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Jessie Lizak's (Reveting) LinkedIn Live content engine, Richard van der Blom's LinkedIn Algorithm Insights, and Chris Walker's dark-social attribution.
 
-## Framework-to-Decision Mapping
+## 1. Anchor Content Engine (Jessie Lizak Model)
 
-**Jessie Lizak (Reveting) — livestream content engine.** Public thesis:
-livestreaming is a **conversation**, not a broadcast — real-time feedback,
-relationship depth, and a repurposing flywheel (Live → podcast → clips → posts).
-Reveting runs 10+ B2B livestream shows; WinsDay is the flagship weekly format.
-Full playbooks, checklists, and repurposing tables →
-`references/jessie-lizak-linkedin-live.md`.
-**Richard van der Blom (Just Connecting) — feed context.** Document carousels
-still top feed reach (~1.39x); Live is heavy to host but generates clip and
-carousel raw material. Golden-hour comment discipline applies to live teasers
-and replay posts. Load `linkedin-algorithm` for link/hashtag/AI-voice rules on
-repurposed posts.
-**Chris Walker (Refine Labs) — attribution.** Live pipeline often shows up as
-dark social (DMs, "I saw your Live"). Pair show metrics with self-reported
-source fields in CRM.
+One well-structured **25–35 minute LinkedIn Live** per week (or biweekly) acts as the anchor asset that feeds an entire week of multi-format distribution:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Decide If Hosting Is Worth It**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Guest-first test (2-4 weeks):** Appear on 2-3 others' Lives; clip best moments
-- 2. **Host if:** founder/exec is the brand, content ops are thin, or you can assign
-- 3. **Kill if:** no one will own weekly prep + repurposing — one-off Lives waste effort.
-- **Phase 2: Design the Show (WinsDay Pattern)**: Follow the phase sequence and verify inputs before advancing.
-- 1. Pick a **recurring slot** (e.g., Wednesday noon) — consistency beats perfection.
-- 2. Name the show with an ICP keyword (marketing, RevOps, data, etc.).
-- 3. Choose format: solo wins, executive interview, customer spotlight, or panel.
-- **Phase 3: Pre-Live Promotion**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Live Execution**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **Treating Live as a one-off webinar.** Without weekly cadence, the algorithm
-2. **Over-production paralysis.** Lizak's origin story started with CEO
-3. **Skipping repurposing.** One Live without clips and carousels leaves feed
-4. **Monologue mode.** Ignoring live chat wastes the format's trust advantage.
-5. **Pitch theater.** Product demos dressed as conversations kill comment depth.
-6. **AI voice on repurposed posts.** Draft with AI, edit for human voice — AI-sounding
-7. **Measuring only viewer count.** Comment quality, DMs, and 30-day meetings
-
-## Artifact Quality Criteria
-
-- [ ] Hosting decision documents guest-first alternative if applicable
-- [ ] Weekly cadence locked with owner for prep + repurposing
-- [ ] Pre-live promotion avoids external links in teaser posts
-- [ ] Repurposing plan lists at least clips + carousel + 2 text posts per Live
-- [ ] Golden-hour engagement assigned for live, replay, and clip posts
-- [ ] Dark social / self-reported attribution field defined in CRM
-- [ ] Cross-check feed posts against `linkedin-algorithm` reach rules
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Timeline | Action | Target Benchmark |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/jessie-lizak-linkedin-live.md` | Domain reference material |
+| **T-10 Days** | Create LinkedIn Event + invite `100–250` ICP connections | `>= 25%` RSVP conversion on warm connections |
+| **T-3 Days** | Publish 1-minute teaser clip + problem poll | Seed 3–5 pre-submitted audience questions |
+| **Live Day (0–30 min)** | Teach 3 tactical frameworks + live Q&A (zero pitch deck) | `>= 20%` attendee engagement (comments/questions) |
+| **T+1 to T+7 Days** | Repurpose into `2` short vertical clips, `1` PDF carousel, `1` text post | `5x` surface area from one recording session |
+
+## 2. Show Format & Conversion Guardrails
+
+- **No 45-Minute Product Demos:** Frame every episode around a concrete practitioner workflow (*"How to Audit HubSpot Attribution in 20 Minutes"*). Mention product capabilities only for `2–3` minutes as a worked example.
+- **Post-Live DM Follow-Up:** Send attendees a non-pushy summary note + downloadable checklist (`"Thanks for joining the attribution breakdown—here's the SQL template we walked through"`). Never dump all RSVPs straight into an automated cold outbound sequence.
+
+## Operational Audit & Execution Checklist (`linkedin-live-strategy`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (How do I start LinkedIn Live for B2B?; Build a weekly livestream like WinsDay; Repurpose live video into LinkedIn posts and podcast) and hands off cleanly to `linkedin-algorithm, social-selling, founder-brand, social-media-strategy, content-distribution` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

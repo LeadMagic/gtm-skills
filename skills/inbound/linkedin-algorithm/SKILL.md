@@ -186,6 +186,9 @@ findings, format mix recommendation with multipliers, post anatomy checklist
 - `templates/output-template.md` — Deliverable shell for agent output
 - `scripts/check-output.py` — Lightweight deliverable validator
 - `references/richard-van-der-blom-algorithm.md` — Report findings, format rankings, tactical tables
+- `references/adam-robinson-founder-brand.md` — Supporting execution artifact
+- `references/chris-walker-mental-models.md` — Supporting execution artifact
+- `references/jessie-lizak-linkedin-live.md` — Supporting execution artifact
 
 ## Related Skills
 

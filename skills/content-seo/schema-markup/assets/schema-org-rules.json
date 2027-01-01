@@ -1,0 +1,19 @@
+{
+  "required_context": "schema.org",
+  "types": {
+    "Organization": ["name", "url"],
+    "WebSite": ["name", "url"],
+    "SoftwareApplication": ["name", "applicationCategory", "operatingSystem"],
+    "Product": ["name"],
+    "Offer": ["price", "priceCurrency"],
+    "Article": ["headline"],
+    "TechArticle": ["headline"],
+    "BreadcrumbList": ["itemListElement"],
+    "VideoObject": ["name", "thumbnailUrl", "uploadDate"],
+    "Dataset": ["name", "description"]
+  },
+  "deprecated_types": {
+    "HowTo": "Google deprecated HowTo rich results in September 2023",
+    "FAQPage": "Google restricted FAQPage rich results to authoritative gov/health sites in 2023"
+  }
+}

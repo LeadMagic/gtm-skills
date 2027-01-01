@@ -1,49 +1,35 @@
-# Roi Calculator — Framework Notes
+# ROI Calculator — Framework Notes
 
-Operational reference for `roi-calculator` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Madhavan Ramanujam's *Monetizing Innovation*, ValueSelling Framework, David Skok's SaaS Unit Economics, MEDDICC Economic Buyer Metrics, and Gartner TCO/ROI methodology.
 
-## Framework-to-Decision Mapping
+## 1. Evidence Hierarchy (Gold / Silver / Bronze / Copper)
 
-- **Madhavan Ramanujam** — Monetizing Innovation (WTP research)
-- **ValueSelling Framework** — Value pyramid and quantified value
-- **David Skok — SaaS Unit Economics** — SaaS metrics — CAC payback, LTV/CAC, unit economics by stage.
-- **MEDDICC — Economic Buyer + Metrics (quantified value)** — Qualification scorecard — Metrics, Economic buyer, Decision criteria, Champion, Competition.
-- **Gartner** — TCO and ROI methodology
+CFOs reject ROI models built on vendor-invented percentages. Tag every input assumption with its evidence tier:
 
-## Process & Threshold Guardrails
+| Tier | Source Type | Credibility with CFO | Haircut Applied |
+|---|---|---|---|
+| **Gold** | Customer's own P&L, ERP, or discovery-validated baseline | `Highest` | `0%` (use customer's exact figure) |
+| **Silver** | Verified peer case study from same industry/headcount | `High` | `15% – 25%` conservative discount |
+| **Bronze** | Third-party analyst benchmark (Gartner, KeyBanc, SaaS Capital) | `Moderate` | `25% – 35%` conservative discount |
+| **Copper** | Internal vendor estimate / unvalidated assumption | `Low` | `50%` haircut + flag for validation |
 
-- **Phase 1: Identify Value Drivers**: Follow the phase sequence and verify inputs before advancing.
-- 1. What changes? (current state → future state)
-- 2. How much changes? (specific number)
-- 3. What's that worth? (× unit cost or value)
-- 4. What's the source? (customer data, industry research, internal measurement)
-- **Phase 2: Build Scenario Models**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Build the Calculator**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Assumption Documentation**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: MEDDICC Integration**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 6: Deliverables**: Follow the phase sequence and verify inputs before advancing.
+## 2. Mandatory 3-Scenario Sensitivity & Financial Math
 
-## Common Pitfalls to Prevent
+Never present a single aggressive ROI number. Model **Conservative / Base / Best** across a **3-year horizon** with explicit Year-1 ramp and discount rate (\(r = 8\%–12\%\)):
 
-1. **Aggressive as default.** Showing only the aggressive scenario trains
-2. **Unrealistic assumptions.** "You'll save 40 hours/week" when your best
-3. **Black-box calculator.** "Trust us, the math works" is not a business case.
-4. **One-size output.** A CFO cares about 3-year NPV. A VP Sales cares about
-5. **No source on assumptions.** "Industry average" without naming the source
-6. **Ignoring implementation cost.** "The software is $50K/year, therefore ROI
+\[
+\text{NPV} = -C_0 + \sum_{t=1}^{3} \frac{\text{Benefit}_t - \text{Cost}_t}{(1 + r)^t}, \quad \text{3Y ROI (\%)} = \frac{\sum \text{Benefit} - \sum \text{Cost}}{\sum \text{Cost}} \times 100
+\]
 
-## Artifact Quality Criteria
+- **Payback Period Target:** Enterprise CFOs generally require `< 12 months` payback on the **Base** case and `< 18 months` on the **Conservative** case.
+- **Zero/Negative Baseline Guardrail:** Refuse to compute ROI if baseline problem cost `<= $0` or sensitivity assumptions are missing.
 
-- [ ] Output matches the user's stated request
-- [ ] Named frameworks or sources are reflected in the recommendation
-- [ ] The deliverable is specific enough for an agent to execute
-- [ ] Any assumptions, risks, or dependencies are explicit
-- [ ] No unsupported claims, invented facts, or private/internal references are included
+## 3. MEDDICC & ValueSelling Co-Authoring Rule
 
-## Skill-Local Execution Routing
+An ROI calculator is a **co-authored champion tool**, not a closing ambush. Walk the Champion and Economic Buyer through the inputs live so they adjust and own the Conservative case before presenting to Finance.
 
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+## Operational Audit & Execution Checklist (`roi-calculator`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**Madhavan Ramanujam** — Monetizing Innovation (WTP research); **ValueSelling Framework** — Value pyramid and quantified value; **David Skok — SaaS Unit Economics** — SaaS metrics — CAC payback, LTV/CAC, unit economics by stage.) and hands off cleanly to `deal-desk, pricing-strategy, saas-metrics-calculator, sales-enablement, demo-scripts` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

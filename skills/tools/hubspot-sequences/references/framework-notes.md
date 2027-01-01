@@ -1,44 +1,31 @@
-# Hubspot Sequences — Framework Notes
+# HubSpot Sequences — Framework Notes
 
-Operational reference for `hubspot-sequences` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of HubSpot Knowledge Base Sequences, Google & Yahoo 2024 Bulk Sender Requirements, and Outreach Sales Engagement Cadence Design.
 
-## Framework-to-Decision Mapping
+## 1. HubSpot Sequence Guardrails (1:1 Sales Email vs. Marketing Bulk)
 
-- **HubSpot Knowledge Base — Sequences** — Configure enrollment, task steps, and automatic unenrollment on reply or meeting booked; sequences send from each rep's connected inbox.
-- **Google and Yahoo — Bulk sender requirements (2024)** — Authenticate with SPF, DKIM, and DMARC, keep spam complaints below 0.3%, and respect per-inbox daily volume.
-- **Outreach — Sales Engagement Cadence Design** — Sequence governance, task-based selling, and CRM-locked cadences.
+HubSpot Sequences send through **connected rep inboxes** (Google Workspace / M365) and are strictly for **1:1 sales engagement**, never cold bulk blasts:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Sequence Architecture**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Step Configuration**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Enrollment Rules**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: A/B Testing**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Analytics**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **Skipping research.** Building output without understanding the specific context. Fix: always gather required inputs before producing deliverables.
-2. **Generic output.** "Improve your process" without concrete steps. Fix: every recommendation must include a specific action, timeline, and owner.
-3. **Missing framework citations.** Advice without named authorities. Fix: ground every recommendation in a cited framework from a recognized authority.
-
-## Artifact Quality Criteria
-
-- [ ] All required sections are complete
-- [ ] Output matches the user's stated need
-- [ ] Named frameworks are cited for key recommendations
-- [ ] No vague claims — every recommendation has a specific action
-- [ ] Deliverable is ready for operational use, not just conceptual
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Parameter | HubSpot Operational Limit / Standard | Consequence of Breach |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/enrichment-enrollment-gate.md` | Domain reference material |
-| Deep-dive reference | `references/eric-nowoslawski-outbound.md` | Domain reference material |
-| Deep-dive reference | `references/gtm-experts-outbound-index.md` | Domain reference material |
-| Deep-dive reference | `references/gtm-table-blueprints.md` | Domain reference material |
-| Deep-dive reference | `references/leadmagic-waterfall.md` | Domain reference material |
+| **Daily Send Cap per Rep Inbox** | `<= 100 – 150` sequence emails/day (keep cold `<= 40/day`) | Google/M365 throttling or account suspension |
+| **Auto-Unenroll Triggers** | Reply to any email, meeting booked, or bounce/unsubscribe | Prevents embarrassing "still following up?" after a call is booked |
+| **Unsubscribe Link** | Enable native HubSpot sequence unsubscribe link on cold touches | Required for 2024+ sender compliance & spam `< 0.1%` |
+| **Sender Reputation** | Never enroll unverified scraped lists in HubSpot Sequences | Protects primary corporate domain reputation |
+
+## 2. Multi-Channel Sequence Cadence (14–21 Days)
+
+Structure high-converting HubSpot sequences across **email + manual call/LinkedIn tasks** (`6–8` touches total):
+- **Day 1:** Automated Email 1 (relevance-first hook, `< 100` words, zero attachments).
+- **Day 2:** Manual Task — LinkedIn profile view + connection request (no pitch).
+- **Day 4:** Automated Email 2 (threaded reply with 1 concrete peer metric/insight).
+- **Day 7:** Manual Task — Phone call + voicemail referencing Email 1.
+- **Day 12–18:** Value-add resource + clean breakup ("Close the loop" permission check).
+
+**Anti-Pattern:** Relying on HubSpot Sequences for high-volume cold outbound from your primary `@company.com` domain—use dedicated secondary domains via `sending-platforms` for cold scale, and keep HubSpot Sequences for warm inbound/SQL/account-based touches.
+
+## Operational Audit & Execution Checklist (`hubspot-sequences`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to industry-standard GTM frameworks rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (**HubSpot Knowledge Base — Sequences** — Configure enrollment, task steps, and automatic unenrollment on reply or meeting booked; sequences send from each rep's connected inbox.; **Google and Yahoo — Bulk sender requirements (2024)** — Authenticate with SPF, DKIM, and DMARC, keep spam complaints below 0.3%, and respect per-inbox daily volume.; **Outreach — Sales Engagement Cadence Design** — Sequence governance, task-based selling, and CRM-locked cadences.) and hands off cleanly to `adjacent GTM skills` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

@@ -407,6 +407,14 @@ Use `references/subject-line-patterns.md` when the task needs subject-line patte
 - `references/email-frameworks.md` — Cold email copy frameworks and rules
 - `references/sequence-touch-library.md` — Multi-touch email templates
 - `references/subject-line-patterns.md` — Subject line pattern library
+- `references/leslie-venetz-buyer-first-outbound.md` — Supporting execution artifact
+- `scripts/cold-email-lint.py` — Supporting execution artifact
+- `scripts/fixtures/fail-duplicate-touch.md` — Supporting execution artifact
+- `scripts/fixtures/fail-spam-slop.md` — Supporting execution artifact
+- `scripts/fixtures/fail-too-long.md` — Supporting execution artifact
+- `scripts/fixtures/fail-unresolved-tokens.md` — Supporting execution artifact
+- `scripts/fixtures/pass-example.md` — Supporting execution artifact
+- `assets/outbound-tone-rules.yaml` — Supporting execution artifact
 
 ## Related Skills
 

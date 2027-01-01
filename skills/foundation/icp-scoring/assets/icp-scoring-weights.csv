@@ -1,0 +1,5 @@
+dimension,weight_pct,max_points,key_attributes,disqualifier_rule
+Firmographic,40,100,"Employee band 200-2000; US/CA/UK; B2B SaaS or Logistics","employees < 25 or excluded_industry == true"
+Technographic,30,100,"Salesforce/HubSpot CRM; Okta SSO; Snowflake/BigQuery","competitor_lock_in == true"
+Behavioral,20,100,"Pricing page visits; product tour; champion engagement","unsubscribe == true"
+Intent,10,100,"Active category search; G2 comparison; hiring RevOps","None"

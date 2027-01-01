@@ -197,6 +197,7 @@ Date | Attendees | Deal stage | MEDDICC score: __/14
 - `templates/output-template.md` — one-page brief structure
 - `scripts/check-output.py` — validates brief sections
 - `references/keenan-gap-selling.md` — Gap Selling discovery, PIC, happy ears, checklists
+- `references/experts.md` — Supporting execution artifact
 
 ## Related Skills
 

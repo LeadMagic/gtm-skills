@@ -1,0 +1,7 @@
+artifact_id,document_name,category,nda_required,owner,refresh_cadence
+SEC-01,SOC 2 Type II Attestation Report,Security,true,Security Lead,Annual
+SEC-02,Penetration Test Executive Summary,Security,true,Security Lead,Semi-Annual
+SEC-03,Standard Data Processing Addendum (DPA),Privacy,false,Legal Counsel,Annual
+SEC-04,Subprocessor List & Data Residency Map,Privacy,false,Legal Counsel,Quarterly
+SEC-05,W-9 & ACH Banking Verification Letter,Procurement,false,Finance Ops,Annual
+SEC-06,Certificate of Insurance (Cyber & GL),Procurement,false,Finance Ops,Annual

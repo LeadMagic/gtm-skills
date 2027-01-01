@@ -1,0 +1,26 @@
+{
+  "platform": "linkedin_capi",
+  "insight_tag_required": true,
+  "deduplication_key": "eventId",
+  "click_id_parameter": "li_fat_id",
+  "events": [
+    {
+      "event_name": "Lead_Submitted",
+      "conversion_type": "LEAD",
+      "attribution_window_days": 30,
+      "required_match_keys": ["sha256_email", "li_fat_id"]
+    },
+    {
+      "event_name": "CRM_SQL_Qualified",
+      "conversion_type": "QUALIFIED_LEAD",
+      "attribution_window_days": 90,
+      "required_match_keys": ["sha256_email", "li_fat_id"]
+    },
+    {
+      "event_name": "CRM_Closed_Won",
+      "conversion_type": "PURCHASE",
+      "attribution_window_days": 90,
+      "required_match_keys": ["sha256_email", "li_fat_id"]
+    }
+  ]
+}

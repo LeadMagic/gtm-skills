@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "weights": {
+    "firmographic": 0.40,
+    "technographic": 0.30,
+    "behavioral": 0.20,
+    "intent": 0.10
+  },
+  "tier_thresholds": {
+    "tier_1_min": 80,
+    "tier_2_min": 60,
+    "tier_3_min": 40
+  },
+  "hard_exclusions": {
+    "min_employees": 25,
+    "excluded_industries": ["gambling", "adult", "sanctioned"],
+    "exclude_competitor_lock_in": true
+  }
+}

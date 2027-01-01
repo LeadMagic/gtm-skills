@@ -1,50 +1,24 @@
-# Mcp Setup — Framework Notes
+# MCP Setup — Framework Notes
 
-Operational reference for `mcp-setup` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of the Model Context Protocol (MCP) specification, Anthropic tool-use design patterns, and Least-Privilege Access Control.
 
-## Framework-to-Decision Mapping
+## 1. Permission Tiering & Least-Privilege Matrix
 
-### Model Context Protocol Specification
-MCP standardizes how agents discover tools, resources, and prompts. The key design principle is clear tool descriptions and predictable tool inputs/outputs.
-### Anthropic — Tool Use Design Patterns
-Tools should be narrowly described, unambiguous, and paired with verification steps. Agents need clear rules for when to call a tool and when to ask for confirmation.
-### Least Privilege Access Control
-Agents should receive the minimum access needed for the current task. Read-only first, write access only where the business process explicitly requires it.
-### Audit Logging
-Log every tool call: tool name, who triggered it, timestamp, and a short summary of inputs/outputs. Without this, you cannot debug mistaken CRM writes or sequence enrollments.
+Never connect GTM MCP servers with blanket admin tokens. Scope every server into one of four explicit permission tiers:
 
-## Process & Threshold Guardrails
+| Tier | Allowed Capabilities | Example GTM Tools | Approval Policy |
+|---|---|---|---|
+| **Tier 1 — Read / Lookup** | Search, read CRM records, check credits, query analytics | `search_people`, `get_account`, `queryDataset` | Auto-approved |
+| **Tier 2 — Draft / Stage** | Create draft emails, draft support replies, stage notes | `create_draft`, `addGeneratedReply`, `createNote` | Auto-approved (zero external send) |
+| **Tier 3 — Mutate / Spend** | Bulk enrichment jobs, CRM field updates, sheet runs | `submit_detected_bulk_job`, `update_record` | Explicit human confirmation + cost preview |
+| **Tier 4 — External Send / Billing** | Send live emails, enroll sequences, transfer money, delete data | `send_message`, `replyToThread`, `requestSendMoney` | Mandatory per-action human sign-off |
 
-- **Phase 1: Inventory Tool Categories**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 2: Define Tool Scope**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Configure MCP Client**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Add Guardrails**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 5: Pair with n8n for Batch Execution**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 6: Test End-to-End**: Follow the phase sequence and verify inputs before advancing.
+## 2. Anthropic Tool-Use & Context Guardrails
 
-## Common Pitfalls to Prevent
+- **Token & Payload Hygiene:** Large CRM/analytics responses bloat context and degrade reasoning. Cap list queries (`limit <= 25`), use `minimal_output` flags where available, and write large exports to files rather than pasting raw JSON.
+- **Idempotency Before Mutation:** Always run a read/lookup (`get_record` / `search_records`) before creating or updating CRM entities to prevent duplicate accounts or contacts.
+- **No Secret Leakage:** Store API keys and OAuth tokens in 1Password/environment managers—never hardcode credentials in `.cursor/mcp.json` committed to git or in tool prompts.
 
-1. **Exposing too many tools.** Agents choose poorly when tool scope is noisy. Fix: only expose tools needed for the workflow.
-2. **Write access by default.** A research agent should not mutate CRM. Fix: read-only first.
-3. **No confirmation gates.** Agents can send or enroll by mistake. Fix: require user confirmation for external side effects.
-4. **Secrets in config.** Public repos and logs leak keys. Fix: env vars or secret manager.
-5. **No logging.** You cannot debug a tool call after the fact. Fix: log every call.
-6. **Ambiguous tool descriptions.** Agents misuse tools with overlapping names. Fix: make tool names and descriptions specific.
+## 3. Audit Logging & Failure Recovery
 
-## Artifact Quality Criteria
-
-- [ ] Secrets are referenced through env vars, not hardcoded
-- [ ] Tool permissions are least-privilege
-- [ ] Side-effecting tools require confirmation
-- [ ] Every tool has a clear description and input schema
-- [ ] Audit logging captures tool name, input, output summary, timestamp, and actor
-- [ ] Test workflow proves tools work end-to-end
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
-|---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
-| Deep-dive reference | `references/byoai-headless-stack.md` | Domain reference material |
+Log `(timestamp, agent_id, server, tool_name, target_record_id, outcome)` for all Tier 2–4 calls. On `401`/`403` auth errors, stop and re-authenticate via OAuth rather than retrying in a loop; on `429` rate limits, respect `Retry-After` backoff.

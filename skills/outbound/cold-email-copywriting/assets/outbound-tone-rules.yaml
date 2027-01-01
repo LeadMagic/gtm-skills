@@ -1,0 +1,27 @@
+version: "1.0.0"
+cold_email_rules:
+  touch_1:
+    target_max_words: 90
+    hard_max_words: 150
+    max_flesch_kincaid_grade: 9.5
+    max_links: 2
+    plain_text_only: true
+    allow_html_or_images: false
+  sequence:
+    max_jaccard_similarity: 0.75
+    min_you_to_i_ratio: 3.0
+  banned_openers:
+    - "hope this email finds you well"
+    - "i hope this finds you well"
+    - "just checking in"
+    - "touching base"
+    - "circling back"
+    - "per my last email"
+  banned_spam_terms:
+    - "act now"
+    - "guaranteed"
+    - "100% free"
+    - "click here"
+    - "limited time"
+    - "risk-free"
+    - "urgent"

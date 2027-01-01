@@ -1,49 +1,29 @@
-# Transparency Selling — Framework Notes
+# Transparency Sale (Todd Caponi) — Framework Notes
 
-Operational reference for `transparency-selling` in `SKILL.md`. Map each named authority to concrete decision rules, thresholds, and deliverable quality checks rather than citing frameworks as decoration.
+> **Attribution & Originality Notice:** Operational synthesis of Todd Caponi's *The Transparency Sale*, Arthur Dunn's *Scientific Selling* (1919), and Daniel Kahneman's System 1/2 buyer cognition.
 
-## Framework-to-Decision Mapping
+## 1. The 4.2–4.5 Trust Effect & Prediction Over Persuasion
 
-- **Todd Caponi** — The Transparency Sale. Research on the 4.2-4.5 rating
-effect, the buying brain's resistance to influence, prediction over
-persuasion, and why negative reviews increase conversion.
-- **Arthur Dunn** — Scientific Selling (1919). The original insight that
-truth is a sales methodology, not just a value. "If the truth won't sell
-it, don't sell it."
-- **Daniel Kahneman** — System 1/2 thinking. Buyers' fast brains detect
-bullshit instantly. Transparency engages the slow brain productively.
+Modern buyers instinctively distrust perfection (`5.0` star ratings or "we do everything" pitch decks). Research shows purchase conversion peaks at **4.2–4.5 stars** because visible, honest flaws help the buyer's brain **predict** risk rather than brace for hidden surprises:
 
-## Process & Threshold Guardrails
-
-- **Phase 1: Build Your Flaws Inventory**: Follow the phase sequence and verify inputs before advancing.
-- 1. **Feature gaps:** What does a competitor do that you don't? Be specific.
-- 2. **Use case limits:** What types of companies/use cases are you bad for?
-- 3. **Customer complaints:** What do real customers say in negative reviews?
-- 4. **Pricing objections:** Where are you genuinely more expensive, and why?
-- 5. **Implementation friction:** What's hard about getting started with you?
-- 6. **Industry segments:** Where do you consistently lose deals?
-- **Phase 2: Build the "Our Flaws" Slide**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 3: Transparency Throughout the Sales Cycle**: Follow the phase sequence and verify inputs before advancing.
-- **Phase 4: Transparent Negotiation**: Follow the phase sequence and verify inputs before advancing.
-
-## Common Pitfalls to Prevent
-
-1. **Humblebragging as transparency.** "We care too much" is not a flaw.
-2. **Leading with flaws but not context.** "We're expensive" without "here's
-3. **Transparency as a phase, not a system.** Doing transparency in the
-
-## Artifact Quality Criteria
-
-- [ ] Flaws are REAL, not humblebrags
-- [ ] At least one competitor is named as better at something
-- [ ] At least one real customer complaint is included
-- [ ] Context is provided for each flaw (who it matters to, who it doesn't)
-- [ ] No discount theater — pricing is transparent
-
-## Skill-Local Execution Routing
-
-| Need | File | Purpose |
+| Stage | Traditional Pitch (Triggers System 1 Skepticism) | Transparency Sale Execution (Unlocks Trust) |
 |---|---|---|
-| Follow full workflow | `SKILL.md` | Step-by-step process and decision gates |
-| Draft deliverable | `templates/output-template.md` | Required sections and fillable fields |
-| Validate deliverable | `scripts/check-output.py` | Automated structure and completeness check |
+| **Opening / Discovery** | *"We're the #1 all-in-one leader for every team."* | State exact ICP fit **and** who you are *not* built for in Minute 2 |
+| **Pitch Deck ("Our Flaws" Slide)** | Hide weaknesses until procurement/legal | Present a dedicated **"Where We're Not a Fit / Tradeoffs"** slide proactively |
+| **Competitive Deals** | Bash competitor's roadmap | Concede where competitor genuinely excels, then isolate your core differentiator |
+| **Negotiation** | Inflated list price -> arbitrary 30% EOQ discount | Transparent give-get pricing matrix tied to term/volume/case-study commitments |
+
+## 2. Building the "Our Flaws" Slide (3-Part Formula)
+
+Every flaw you share must be **real, non-fatal for your ICP, and paired with the exact reason**:
+1. **Concede the Limitation:** *"We do not offer an on-premise self-hosted deployment."*
+2. **Explain the Tradeoff:** *"That's intentional—staying cloud-native lets us ship weekly security and model updates without customer upgrade projects."*
+3. **Disqualify Cleanly:** *"If air-gapped on-prem is a hard requirement, [Competitor] is the better fit."*
+
+**Anti-Pattern:** Fake humble-brag flaws (*"Our biggest flaw is that we care too much about customer success!"*)—buyers spot insincerity immediately.
+
+## Operational Audit & Execution Checklist (`transparency-selling`)
+
+- **Framework Alignment:** Verify every recommendation, threshold, and metric definition maps directly to Todd Caponi Transparency Sale, Arthur Dunn Scientific Selling, Kahneman System 1/2 rather than ad-hoc intuition.
+- **Trigger & Scope Verification:** Confirm the deliverable directly addresses the active operator scenario (Build a transparency-based pitch; Our Flaws slide; Todd Caponi methodology) and hands off cleanly to `buyer-psychology, pitch-deck-builder, objection-handling, deal-desk, competitive-intel, battlecard-builder` where cross-functional execution is required.
+- **Pre-Ship Quality Gate:** Reject outputs containing unverified claims, missing baseline denominators, placeholder brackets (`[...]`), or qualitative advice without concrete numerical thresholds and owners.

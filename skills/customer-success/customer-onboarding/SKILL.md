@@ -404,6 +404,8 @@ security timing (if review still open) → `references/security-questionnaire-de
 - `references/gtm-data-exchange-playbook.md` — Customer data exchange SOP
 - `references/crisis-management-playbook.md` — Post-incident trust rebuild; activation recovery (Pattern 33)
 - `deal-desk/templates/customer-data-exchange-checklist.md` — Pre/on/post-sale checklist
+- `references/lincoln-murphy-customer-success.md` — Supporting execution artifact
+- `references/security-questionnaire-deal-guide.md` — Supporting execution artifact
 
 ## Related Skills
 
